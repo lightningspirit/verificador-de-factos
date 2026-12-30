@@ -1,0 +1,218 @@
+titulo: O Supremo já deu razão a um inquilino, mas o artigo descreve mal o caso
+tema: Habitação
+verificadoEm: 2026-12-30
+resumo: >-
+  O título está certo: em 2023, o Supremo manteve a casa a um viúvo num caso semelhante. O artigo erra num
+  ponto: nesse caso não morreu a arrendatária original, morreu a filha, que já tinha recebido o contrato.
+  Também simplifica as regras dos contratos antigos. As restantes regras legais estão corretas.
+artigo:
+  titulo: Supremo Tribunal já deu razão a inquilino num caso semelhante ao de Ilarina Querub
+  autor: Rafaela Burd Relvas
+  orgao: Público
+  publicadoEm: 2026-12-30
+  url: https://www.publico.pt/2026/12/30/economia/noticia/supremo-tribunal-ja-deu-razao-inquilino-caso-semelhante-ilarina-querub-2199746
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.1'
+acesso:
+  tipo: integral
+  nota: O site do Público recusou o acesso automático. O texto completo foi copiado da página por uma pessoa.
+dadosAte: 2026-12-30
+limites:
+  - Não lemos a sentença do Tribunal de Lisboa. Os factos do caso foram confirmados noutras notícias.
+  - O acórdão do Supremo de 2023 foi lido por extração automática, em resumo e citações curtas.
+  - A lei foi lida na versão consolidada da Procuradoria-Geral Distrital de Lisboa, que não substitui o Diário da República.
+  - Não verificámos as opiniões dos juristas citados.
+  - A inquilina é uma pessoa privada. Omitimos o nome no nosso texto e não avaliámos os dados pessoais e de saúde.
+  - Esta página não é aconselhamento jurídico.
+afirmacoes:
+  - texto: O acórdão do Supremo de 2023 tratou da caducidade «por morte do arrendatário original»
+    classificacao: incorreta
+    explicacao: >-
+      A arrendatária original morreu em 1985 e o contrato passou para a filha. O processo começou depois da
+      morte da filha, em 2020. O Supremo deu razão ao viúvo da filha. O erro esconde a maior semelhança com
+      o caso de Lisboa: nos dois, o contrato já tinha sido transmitido uma vez.
+    fontes: [stj-2023-10]
+    destaque: true
+  - texto: O Supremo Tribunal já deu razão a um inquilino num caso semelhante
+    classificacao: confirmada
+    explicacao: >-
+      O Supremo decidiu que o contrato não caducou, porque o direito já era também do cônjuge. Há diferenças:
+      nesse caso, o casamento era em comunhão de adquiridos e a transmissão foi posterior ao casamento. No
+      caso de Lisboa, segundo o artigo, o regime é a comunhão geral e a transmissão foi anterior.
+    fontes: [stj-2023-10]
+    central: true
+    destaque: true
+  - texto: O contrato não está abrangido pelo NRAU, «uma vez que foi celebrado antes de 1990»
+    classificacao: enganadora
+    explicacao: >-
+      A data não exclui o contrato da lei. O NRAU aplica-se aos contratos que já existiam, com normas
+      transitórias para os anteriores a 1990 (artigos 27.º, 28.º e 59.º). O próprio artigo aplica depois o
+      artigo 57.º do NRAU a este contrato. O que a lei prevê é que certos inquilinos protegidos não transitem
+      para o regime geral.
+    fontes: [nrau-26, nrau-36, nrau-57]
+    destaque: true
+  - texto: Os contratos antigos de inquilinos protegidos «não podem ser denunciados pelos senhorios»
+    classificacao: enganadora
+    explicacao: >-
+      A lei proíbe a denúncia sem motivo, com aviso prévio de cinco anos. Não afasta a denúncia para demolição
+      ou obras profundas, prevista na alínea b) do artigo 1101.º do Código Civil.
+    fontes: [nrau-26, cc-1101]
+  - texto: Nesses contratos, a renda só sobe com a inflação se o inquilino tiver 65 anos, 60% de incapacidade ou baixo rendimento
+    classificacao: confirmada
+    explicacao: >-
+      É a regra dos artigos 35.º e 36.º do NRAU, se não houver acordo sobre outro valor. O limite de rendimento
+      é de cinco salários mínimos anuais. O inquilino tem de invocar e provar a condição.
+    fontes: [nrau-36]
+  - texto: O acórdão do Supremo é de 17 de outubro de 2023 e reconheceu o direito de um cônjuge viúvo
+    classificacao: confirmada
+    explicacao: É o processo 4184/21.6T8FNC.L1.S1. O Supremo negou o recurso da senhoria.
+    fontes: [stj-2023-10]
+  - texto: Desde 2006, o direito do arrendatário comunica-se ao cônjuge de acordo com o regime de bens
+    classificacao: confirmada
+    explicacao: É o texto do artigo 1068.º do Código Civil, na redação da Lei n.º 6/2006.
+    fontes: [cc-1068]
+  - texto: O Supremo tem entendido que esta regra se aplica a contratos anteriores ao NRAU
+    classificacao: confirmada
+    explicacao: Encontrámos três acórdãos com este entendimento, de março de 2018, maio de 2023 e outubro de 2023.
+    fontes: [stj-2018, stj-2023-05, stj-2023-10]
+  - texto: Em 2025, a Relação de Lisboa recusou a comunicação de um arrendamento recebido por morte
+    classificacao: confirmada
+    explicacao: >-
+      É o acórdão de 29 de abril de 2025. Considerou o direito um bem próprio do marido, casado em comunhão de
+      adquiridos. O Supremo tinha decidido o contrário em outubro de 2023. A divergência existe.
+    fontes: [trl-2025, stj-2023-10]
+    destaque: true
+  - texto: O contrato caduca por morte do arrendatário, mas não se sobreviver certo familiar do «primitivo arrendatário»
+    classificacao: confirmada
+    explicacao: >-
+      São os artigos 1051.º do Código Civil e 57.º do NRAU. O artigo omite que os filhos só têm este direito em
+      condições limitadas de idade, estudos, incapacidade ou rendimento.
+    fontes: [cc-1051, nrau-57]
+  - texto: O Tribunal de Lisboa deu razão ao senhorio, porque o contrato já tinha passado do sogro para o marido
+    classificacao: confirmada
+    explicacao: A decisão é de janeiro de 2026. Confirmámos em notícias, não na sentença.
+    fontes: [observador, sapo-ministro]
+  - texto: O marido morreu em novembro de 2023 e a renda era de 768 euros
+    classificacao: confirmada
+    explicacao: Outras notícias indicam a mesma data e 768,68 euros.
+    fontes: [observador, sapo-ministro]
+  - texto: O contrato passou para o marido em 1950, por morte do pai
+    classificacao: confirmada
+    explicacao: A Sábado indica o mesmo ano. Não vimos um documento.
+    fontes: [sabado]
+  - texto: A casa foi arrendada pela primeira vez em 1927
+    classificacao: nao-verificavel
+    explicacao: A Sábado indica 1926. Não vimos o contrato nem a sentença. A diferença não altera as regras aplicáveis.
+    fontes: [sabado]
+  - texto: O senhorio comunicou a caducidade quatro meses depois da morte do marido
+    classificacao: nao-verificavel
+    explicacao: Não encontrámos a data da comunicação noutra fonte.
+  - texto: A inquilina poderá ficar na casa
+    classificacao: confirmada
+    explicacao: A Câmara de Lisboa anunciou em 28 de dezembro um novo contrato, por três anos, com apoio municipal.
+    fontes: [eco]
+  - texto: Em 1961, a comunhão geral era o regime de bens aplicado a quem não escolhia outro
+    classificacao: confirmada
+    explicacao: >-
+      O Supremo descreve-a como o regime supletivo num casamento de 1964. As regras atuais aplicam-se aos
+      casamentos a partir de 1 de junho de 1967.
+    fontes: [stj-1996]
+  - texto: Um despejo suspende-se se um atestado médico provar risco de vida por doença aguda
+    classificacao: confirmada
+    explicacao: É a regra do artigo 863.º, n.º 3, do Código de Processo Civil. O atestado tem de indicar o prazo da suspensão.
+    fontes: [cpc]
+  - texto: A saída pode ser adiada até cinco meses, por carência económica ou incapacidade superior a 60%
+    classificacao: confirmada
+    explicacao: São os artigos 864.º e 865.º do Código de Processo Civil. A carência só conta se tiver causado a falta de pagamento.
+    fontes: [cpc]
+fontes:
+  - id: stj-2023-10
+    entidade: Supremo Tribunal de Justiça
+    titulo: Acórdão do processo 4184/21.6T8FNC.L1.S1
+    data: 17 de outubro de 2023
+    url: https://juris.stj.pt/4184%2F21.6T8FNC.L1.S1
+    tipo: primaria
+  - id: stj-2023-05
+    entidade: Supremo Tribunal de Justiça
+    titulo: Acórdão do processo 1309/20.2T8OER.L1.S1
+    data: 11 de maio de 2023
+    url: https://jurisprudencia.pt/acordao/215254/
+    tipo: primaria
+  - id: stj-2018
+    entidade: Supremo Tribunal de Justiça
+    titulo: Acórdão do processo 4685/14.2T8FNC.L1.S1
+    data: 1 de março de 2018
+    url: https://jurisprudencia.pt/acordao/124761/
+    tipo: primaria
+  - id: stj-1996
+    entidade: Supremo Tribunal de Justiça
+    titulo: Acórdão do processo 96A407
+    data: 12 de novembro de 1996
+    url: https://jurisprudencia.pt/acordao/151988/
+    tipo: primaria
+  - id: trl-2025
+    entidade: Tribunal da Relação de Lisboa
+    titulo: Acórdão do processo 21625/22.8T8SNT.L1-7
+    data: 29 de abril de 2025
+    url: https://jurisprudencia.pt/acordao/234317/
+    tipo: primaria
+  - id: nrau-26
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: NRAU (Lei n.º 6/2006), artigos 26.º a 28.º
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=691A0026&nid=691&tabela=leis&pagina=1&ficha=1
+    tipo: primaria
+  - id: nrau-36
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: NRAU (Lei n.º 6/2006), artigos 35.º e 36.º
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=691A0036&nid=691&tabela=leis&pagina=1&ficha=1
+    tipo: primaria
+  - id: nrau-57
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: NRAU (Lei n.º 6/2006), artigos 57.º e 59.º
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=691A0057&nid=691&tabela=leis&pagina=1&ficha=1
+    tipo: primaria
+  - id: cc-1051
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: Código Civil, artigo 1051.º
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=775A1051&nid=775&tabela=leis&pagina=1&ficha=1
+    tipo: primaria
+  - id: cc-1068
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: Código Civil, artigo 1068.º
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=775A1068&nid=775&tabela=leis&pagina=1&ficha=1
+    tipo: primaria
+  - id: cc-1101
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: Código Civil, artigo 1101.º
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=775A1101&nid=775&tabela=leis&pagina=1&ficha=1
+    tipo: primaria
+  - id: cpc
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: Código de Processo Civil, artigos 863.º a 865.º
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=1959A0863&nid=1959&tabela=leis&pagina=1&ficha=1
+    tipo: primaria
+  - id: observador
+    entidade: Observador
+    titulo: Notícia sobre a pergunta do Livre ao Governo
+    data: 28 de dezembro de 2026
+    url: https://observador.pt/2026/12/28/livre-pergunta-ao-governo-que-solucoes-e-apoios-tem-para-idosa-que-arrisca-despejo-em-lisboa/
+    tipo: secundaria
+  - id: sapo-ministro
+    entidade: SAPO
+    titulo: Notícia sobre o despacho do ministro da Habitação
+    url: https://sapo.pt/artigo/ministro-da-habitacao-intervem-por-despacho-no-caso-da-idosa-despejada-na-estrela-quer-que-ihru-resolva-6b32a81a4ecad1b7e5c6d208
+    tipo: secundaria
+  - id: sabado
+    entidade: Sábado
+    titulo: Notícia sobre a solução para o caso
+    data: 28 de dezembro de 2026
+    url: https://www.sabado.pt/portugal/detalhe/encontrada-solucao-para-caso-de-idosa-de-90-anos-que-ia-ser-despejada-em-lisboa
+    tipo: secundaria
+  - id: eco
+    entidade: ECO
+    titulo: Notícia sobre o novo contrato de três anos
+    data: 28 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/28/idosa-de-lisboa-em-risco-de-despejo-continuara-a-viver-na-mesma-casa-autarquia-apoia-novo-contrato-de-tres-anos/
+    tipo: secundaria

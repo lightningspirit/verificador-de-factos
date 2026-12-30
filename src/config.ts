@@ -2,7 +2,8 @@
 export const SITE = {
   nome: 'Verificador de Factos',
   lema: 'Artigos de imprensa comparados com as fontes',
-  url: 'https://verificadordefactos.pt',
+  // Endereço usado no RSS e nos links canónicos. Mude-o quando o domínio próprio estiver ligado.
+  url: 'https://verificador-de-factos.lightningspirit.workers.dev',
   // Endereço para comunicar erros. Vazio: a página mostra que o contacto ainda não existe.
   contacto: '',
 };

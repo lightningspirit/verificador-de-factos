@@ -19,6 +19,7 @@ const TERCOS: Record<Exclude<Classificacao, 'nao-verificavel'>, number> = {
 
 export const INDICE_MAXIMO = 9;
 export const LIMITE_CENTRAL_INCORRETA = 4;
+export const LIMITE_CENTRAL_ENGANADORA = 6;
 
 export interface Avaliavel {
   classificacao: Classificacao;
@@ -33,6 +34,8 @@ export interface Resultado {
   verificaveis: number;
   total: number;
   limitado: boolean;
+  /** Classificação central que impõe o limite, se houver. */
+  limite: { classificacao: Classificacao; maximo: number } | null;
   contagem: Record<Classificacao, number>;
 }
 
@@ -47,13 +50,18 @@ export function calcularIndice(afirmacoes: readonly Avaliavel[]): Resultado {
   const verificaveis = total - contagem['nao-verificavel'];
   const base = { pontos: tercos / 3, verificaveis, total, contagem };
   if (verificaveis === 0 || verificaveis * 2 < total) {
-    return { ...base, indice: null, exato: null, limitado: false };
+    return { ...base, indice: null, exato: null, limitado: false, limite: null };
   }
   const exato = (tercos * INDICE_MAXIMO) / (3 * verificaveis);
   const arredondado = Math.round(exato);
-  const centralIncorreta = afirmacoes.some((a) => a.central && a.classificacao === 'incorreta');
-  const indice = centralIncorreta ? Math.min(arredondado, LIMITE_CENTRAL_INCORRETA) : arredondado;
-  return { ...base, indice, exato, limitado: indice < arredondado };
+  const central = (c: Classificacao) => afirmacoes.some((a) => a.central && a.classificacao === c);
+  const limite: Resultado['limite'] = central('incorreta')
+    ? { classificacao: 'incorreta', maximo: LIMITE_CENTRAL_INCORRETA }
+    : central('enganadora')
+      ? { classificacao: 'enganadora', maximo: LIMITE_CENTRAL_ENGANADORA }
+      : null;
+  const indice = limite ? Math.min(arredondado, limite.maximo) : arredondado;
+  return { ...base, indice, exato, limitado: indice < arredondado, limite };
 }
 
 export function descreverContagem(contagem: Record<Classificacao, number>): string {

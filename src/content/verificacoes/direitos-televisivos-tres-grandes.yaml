@@ -1,0 +1,222 @@
+titulo: Contas dos direitos televisivos batem certo, mas a perda dos três grandes é só uma simulação
+tema: Desporto
+verificadoEm: 2026-12-30
+resumo: >-
+  A tabela internacional induz em erro: as variações de Portugal e de França cobrem menos épocas do que a coluna
+  indica. A perda de 43,4 milhões dos três grandes é uma simulação que não conseguimos reproduzir. Troca o critério
+  das audiências por partes iguais, o que tende a aumentar a perda. A chave de repartição, os contratos e as datas
+  que pudemos verificar estão certos.
+artigo:
+  titulo: 'Direitos televisivos | Campeonato mais competitivo ou só 3 clubes mais ricos?'
+  autor: Bola na Rede
+  orgao: SAPO
+  publicadoEm: 2026-12-30
+  url: https://sapo.pt/artigo/direitos-televisivos-campeonato-mais-competitivo-ou-so-3-clubes-mais-ricos-6b355ff5425707e5ab45e8fe
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.1'
+acesso:
+  tipo: integral
+  nota: Texto e tabelas lidos na página do SAPO em 30 de dezembro de 2026.
+dadosAte: 2026-12-30
+limites:
+  - É um artigo de opinião. As opiniões do autor, que se declara adepto do Sporting, não contam para o índice.
+  - Não conseguimos abrir o Anuário do Futebol Profissional nem as fontes da maioria dos valores anuais da tabela internacional.
+  - Os contratos dos clubes são confidenciais. Os valores por clube são estimativas do jornal A Bola, numa tabela em imagem que não conseguimos abrir.
+  - Lemos a lei espanhola e uma notícia sobre Itália. As percentagens de Inglaterra e da Alemanha só foram vistas em resultados de pesquisa. As de França não foram confirmadas.
+  - Não abrimos a notícia da Renascença de fevereiro de 2022 com a declaração de Pedro Proença sobre 2023/24. Essa declaração não foi classificada.
+  - A subida de 200 para 267 jogos televisionados em Inglaterra não foi classificada, porque não confirmámos os 200.
+afirmacoes:
+  - texto: Com a centralização, os três grandes receberiam 66,6 milhões, menos 43,4 milhões do que nos contratos estimados
+    classificacao: nao-verificavel
+    explicacao: >-
+      As somas estão certas, mas o artigo não dá os pesos usados no mérito desportivo e não é possível repetir a conta.
+      O autor diz que dividiu 15,94% das receitas em partes iguais. Desses, 10,94 pontos cabem às audiências, segundo
+      a chave. Se seguissem as assistências (64,1% nos jogos em casa dos três grandes), a perda baixaria para cerca de
+      34 milhões. É uma estimativa nossa. Um estudo de Pedro Brinca aponta para perdas de 35 a 46 milhões, mas parte
+      dos contratos atuais e de uma venda de 225 milhões.
+    fontes: [eco-chave, abola-ambicao, 24noticias-brinca]
+    central: true
+    destaque: true
+  - texto: Em «10 épocas», os direitos subiram 31,3% em Portugal e desceram 33,2% em França
+    classificacao: enganadora
+    explicacao: >-
+      As contas estão certas, mas os períodos não são os da coluna. O valor de Portugal compara 2017/18 com 2024/25
+      e o de França compara 2016/17 com 2024/25. Os outros países vão até 2025/26. A tabela mostra as épocas em falta,
+      mas não avisa que a variação cobre menos tempo.
+    fontes: [artigo]
+    destaque: true
+  - texto: Os três grandes recebiam mais do que os outros 15 clubes juntos
+    classificacao: confirmada
+    explicacao: >-
+      A Bola estima 40 milhões para o Benfica e cerca de 35 milhões para o Sporting e para o FC Porto. São 110 milhões.
+      O artigo indica 58%, porque divide pelos 189 milhões do Anuário. Sobre a soma dos contratos estimados
+      (172 milhões), seriam 64%. A Bola indica 61%.
+    fontes: [abola-contas]
+    destaque: true
+  - texto: A I Liga fica com 90% e a II Liga com 10%; na I Liga, 20% em partes iguais e 57,5% por mérito
+    classificacao: confirmada
+    explicacao: >-
+      É a chave aprovada em 8 de junho de 2026, com cerca de 80% dos votos. O resto vai para assistências e audiências
+      (17,5%), condições de transmissão (3%) e infraestruturas (2%). Algumas notícias desse dia ainda indicam outra
+      divisão, com 32,5% em partes iguais.
+    fontes: [eco-chave, observador-guerra]
+    destaque: true
+  - texto: Inglaterra, Espanha, Alemanha e Itália dividem metade das receitas em partes iguais; Portugal reserva 20%
+    classificacao: confirmada
+    explicacao: >-
+      Em Espanha, a lei fixa 50% na primeira divisão. Em Itália são 50% em partes iguais e 28% por resultados.
+      Para Inglaterra e Alemanha, ver os limites desta verificação.
+    fontes: [boe, calcio-finanza, eco-chave]
+  - texto: Os clubes da I Liga registaram 189 milhões de euros em direitos de transmissão em 2024/25
+    classificacao: nao-verificavel
+    explicacao: >-
+      O artigo cita o Anuário do Futebol Profissional, que não conseguimos abrir. A Bola estima os contratos em 170 a
+      180 milhões por ano, um valor próximo.
+    fontes: [abola-ambicao]
+  - texto: Segundo A Bola, os restantes 13 clubes recebiam entre três e quatro milhões cada um
+    classificacao: nao-verificavel
+    explicacao: >-
+      O texto de A Bola fala em 3,5 a 5 milhões e indica 3,5 milhões para o AVS, que no artigo tem 3 milhões.
+      A tabela original está numa imagem que não conseguimos abrir.
+    fontes: [abola-contas]
+  - texto: O Benfica renovou com a NOS por 52,3 milhões anuais em 2026/27 e 2027/28
+    classificacao: confirmada
+    explicacao: >-
+      São 104,6 milhões por duas épocas, pelos jogos em casa no campeonato e pela distribuição da BTV. Com a
+      publicidade, o Benfica anuncia 114,2 milhões.
+    fontes: [abola-nos]
+  - texto: A Liga apontou para 300 milhões por época e depois reviu as estimativas em baixa
+    classificacao: confirmada
+    explicacao: >-
+      O objetivo de 300 milhões foi indicado em 2024 pelo diretor executivo Rui Caeiro, com Pedro Proença na
+      presidência. O cenário de referência da Liga é agora de cerca de 220 milhões.
+    fontes: [sapo-proenca, abola-ambicao]
+  - texto: A proposta foi entregue à Autoridade da Concorrência em julho de 2025 e a repartição aprovada em junho de 2026
+    classificacao: confirmada
+    explicacao: A entrega foi em 30 de julho de 2025. A votação foi em 8 de junho de 2026.
+    fontes: [abola-adc, eco-chave]
+  - texto: O Benfica suspendeu a participação nos grupos de trabalho em maio de 2025
+    classificacao: confirmada
+    explicacao: Foi no fim de maio, depois da final da Taça de Portugal. Em julho, o clube saiu do processo.
+    fontes: [observador-benfica]
+  - texto: Pedro Brinca estima 105 milhões por época se os compradores não venderem pacotes de telecomunicações
+    classificacao: confirmada
+    explicacao: >-
+      O estudo é de 22 de dezembro de 2026 e considera este o cenário mais provável. Nesse caso, os três grandes
+      perderiam 79 a 84 milhões por ano. A condição sobre os pacotes só foi vista em resultados de pesquisa.
+    fontes: [24noticias-brinca]
+  - texto: Nas últimas cinco épocas, os direitos subiram menos de 4% em Inglaterra, Espanha e Alemanha
+    classificacao: confirmada
+    explicacao: >-
+      O novo ciclo inglês vale mais 4% nos jogos em direto, segundo A Bola, e 3,5% na tabela. O contrato alemão subiu
+      cerca de 2%. Em Espanha, o valor é de 990 milhões por época desde 2022.
+    fontes: [abola-ambicao, sportcal, forbes-laliga]
+  - texto: A LaLiga negociou 1.050 milhões anuais para 2027 a 2032, mais 6%
+    classificacao: confirmada
+    explicacao: >-
+      São 5.250 milhões por cinco épocas, face a 4.950 milhões no ciclo anterior. O valor é só do mercado residencial.
+      Com os restantes direitos nacionais, a subida é de 9%.
+    fontes: [forbes-laliga]
+  - texto: Em França, a beIN Sports garantiu um mínimo de 300 milhões por época, de 2027 a 2032
+    classificacao: confirmada
+    explicacao: O mínimo fixo é de 1.500 milhões por cinco épocas. Os 300 milhões são a média anual.
+    fontes: [lfp]
+  - texto: O contrato subiu de 80 para 135 milhões nos Países Baixos e desceu de 103 para 84,2 milhões na Bélgica
+    classificacao: confirmada
+    explicacao: >-
+      Os valores atuais e a descida belga estão confirmados. Os 80 milhões neerlandeses só foram vistos em resultados
+      de pesquisa.
+    fontes: [observador-guerra, sportcal]
+fontes:
+  - id: artigo
+    entidade: SAPO/Bola na Rede
+    titulo: Tabela «Direitos televisivos nacionais por época», no artigo verificado
+    data: 30 de dezembro de 2026
+    url: https://sapo.pt/artigo/direitos-televisivos-campeonato-mais-competitivo-ou-so-3-clubes-mais-ricos-6b355ff5425707e5ab45e8fe
+    tipo: primaria
+  - id: lfp
+    entidade: Ligue de Football Professionnel
+    titulo: La LFP attribue les droits audiovisuels de la Ligue 1 à beIN Sports pour la période 2027-2032
+    data: 8 de dezembro de 2026
+    url: https://www.lfp.fr/article/la-lfp-attribue-les-droits-audiovisuels-de-la-ligue-1-mc-donald-s-a-be-in-sports-pour-la-periode-2027-2032
+    tipo: primaria
+  - id: boe
+    entidade: Boletín Oficial del Estado
+    titulo: Real Decreto-ley 5/2015, repartição dos direitos audiovisuais do futebol
+    data: 30 de abril de 2015, texto consolidado
+    url: https://www.boe.es/buscar/act.php?id=BOE-A-2015-4780
+    tipo: primaria
+  - id: eco-chave
+    entidade: ECO
+    titulo: Clubes aprovam por 80% a chave de distribuição das receitas da centralização no futebol
+    data: 8 de junho de 2026
+    url: https://eco.sapo.pt/2026/06/08/clubes-aprovam-por-80-a-chave-de-distribuicao-das-receitas-da-centralizacao-no-futebol/
+    tipo: secundaria
+  - id: observador-guerra
+    entidade: Observador
+    titulo: O que está em causa na «guerra» da centralização dos direitos
+    data: 2 de dezembro de 2026
+    url: https://observador.pt/especiais/o-que-esta-feito-pela-liga-o-que-quer-o-benfica-e-de-que-realidades-falam-o-que-esta-em-causa-na-guerra-da-centralizacao-dos-direitos/
+    tipo: secundaria
+  - id: abola-contas
+    entidade: A Bola
+    titulo: 'O dinheiro da TV: quem ganha, quem perde e quanto'
+    data: 16 de abril de 2026
+    url: https://www.abola.pt/noticias/o-dinheiro-da-tv-quem-ganha-quem-perde-e-quanto-exercicio-de-distribuicao-de-receitas-2026041623233947861
+    tipo: secundaria
+  - id: abola-ambicao
+    entidade: A Bola
+    titulo: 'Direitos televisivos: a ambição da Liga vs. a realidade'
+    data: 11 de dezembro de 2026
+    url: https://www.abola.pt/noticias/direitos-televisivos-a-ambicao-da-liga-vs-a-realidade-2026121122344438932
+    tipo: secundaria
+  - id: 24noticias-brinca
+    entidade: 24 Notícias
+    titulo: Benfica, FC Porto e Sporting podem perder 35 a 46 milhões por ano com a centralização
+    data: 22 de dezembro de 2026
+    url: https://24noticias.sapo.pt/desporto/artigos/benfica-fc-porto-e-sporting-podem-perder-35-a-46-milhoes-por-ano-com-a-centralizacao-dos-direitos-televisivos
+    tipo: secundaria
+  - id: abola-nos
+    entidade: A Bola
+    titulo: Benfica fecha acordo com a NOS por 52,3 milhões/ano até 2028
+    data: 26 de janeiro de 2026
+    url: https://www.abola.pt/noticias/benfica-fecha-acordo-com-a-nos-por-571-milhoesano-ate-2028-2026012619080069168
+    tipo: secundaria
+  - id: sapo-proenca
+    entidade: SAPO
+    titulo: Benfica recorda declarações de Proença sobre a centralização
+    data: 16 de dezembro de 2026
+    url: https://sapo.pt/artigo/benfica-recorda-declaracoes-de-proenca-sobre-o-tema-centralizacao-ninguem-vai-receber-menos-do-que-recebe-6b2319eb4ded98ad67ccee30
+    tipo: secundaria
+  - id: abola-adc
+    entidade: A Bola
+    titulo: 'Centralização: Liga entrega proposta na Autoridade da Concorrência'
+    data: 30 de julho de 2025
+    url: https://www.abola.pt/noticias/centralizacao-liga-entrega-proposta-na-autoridade-da-concorrencia-2025073017313098094
+    tipo: secundaria
+  - id: observador-benfica
+    entidade: Observador
+    titulo: Benfica retira-se do processo e pede suspensão da centralização de direitos
+    data: 9 de julho de 2025
+    url: https://observador.pt/2025/07/09/de-forma-a-evitar-erro-de-consequencias-irreparaveis-benfica-retira-se-do-processo-e-pede-suspensao-da-centralizacao-de-direitos/
+    tipo: secundaria
+  - id: calcio-finanza
+    entidade: Calcio e Finanza
+    titulo: 'Serie A, i ricavi da diritti tv nel 2025/26'
+    data: 16 de junho de 2026
+    url: https://www.calcioefinanza.it/2026/06/16/serie-a-ricavi-diritti-tv-2025-2026-classifica/
+    tipo: secundaria
+  - id: forbes-laliga
+    entidade: Forbes Colombia
+    titulo: LaLiga asegura 6.135 millones de euros en derechos de TV doméstica para 2027-2032
+    data: 28 de novembro de 2025
+    url: https://forbes.co/2025/11/28/deportes-2/laliga-asegura-6-135-millones-euros-en-derechos-de-tv-domestica-para-2027-2032
+    tipo: secundaria
+  - id: sportcal
+    entidade: Sportcal
+    titulo: DAZN keeps Belgian Pro League rights on lower terms
+    data: 20 de dezembro de 2024
+    url: https://www.sportcal.com/media/dazn-keeps-belgian-pro-league-rights-on-lower-terms/
+    tipo: secundaria

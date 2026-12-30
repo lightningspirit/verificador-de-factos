@@ -1,0 +1,19 @@
+import rss from '@astrojs/rss';
+import type { APIContext } from 'astro';
+import { SITE } from '../config';
+import { todas } from '../lib/verificacoes';
+
+export async function GET(context: APIContext) {
+  return rss({
+    title: SITE.nome,
+    description: SITE.lema,
+    site: context.site!,
+    items: (await todas()).map((v) => ({
+      title: v.data.titulo,
+      description: v.data.resumo,
+      pubDate: v.data.verificadoEm,
+      link: v.href,
+    })),
+    customData: '<language>pt-PT</language>',
+  });
+}

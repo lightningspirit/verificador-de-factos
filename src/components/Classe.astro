@@ -1,0 +1,5 @@
+---
+import { ROTULOS, type Classificacao } from '../lib/indice';
+const { valor } = Astro.props as { valor: Classificacao };
+---
+<span class:list={['classe', valor]}>{ROTULOS[valor][0]}</span>

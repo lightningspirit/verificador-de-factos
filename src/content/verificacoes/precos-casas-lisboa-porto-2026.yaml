@@ -1,0 +1,135 @@
+titulo: Título sobre o preço das casas junta comparações diferentes
+tema: Habitação
+verificadoEm: 2026-12-30
+resumo: >-
+  Os valores de 2026 batem com os relatórios do Imovirtual. O título junta descidas desde janeiro com
+  subidas face ao ano anterior. Várias subidas anuais usam valores de 2025 diferentes dos que o próprio
+  Imovirtual publicou nesse ano, e o artigo não o explica.
+artigo:
+  titulo: Lisboa desce 7,7% e o Porto 9,1% no preço pedido das casas, mas Beja, Viseu e Bragança sobem a dois dígitos
+  autor: Revista Risco
+  orgao: Executive Digest
+  publicadoEm: 2026-12-29
+  url: https://executivedigest.sapo.pt/lisboa-desce-77-e-o-porto-91-no-preco-pedido-das-casas-mas-beja-viseu-e-braganca-sobem-a-dois-digitos/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.0'
+acesso:
+  tipo: integral
+  nota: Texto lido por extração automática.
+dadosAte: 2026-12-30
+limites:
+  - Todos os valores são preços pedidos em anúncios do Imovirtual. Não são preços de transação.
+  - Os valores de novembro de 2026 foram confirmados numa notícia sobre o relatório, não no relatório original.
+  - Os relatórios de 2025 falam em valor médio e o de setembro de 2026 fala em mediana. Uma mudança de método pode explicar as diferenças, mas não encontrámos confirmação.
+afirmacoes:
+  - texto: Lisboa e Porto descem, mas Beja, Viseu e Bragança «sobem a dois dígitos»
+    classificacao: enganadora
+    explicacao: >-
+      As descidas comparam janeiro com novembro de 2026. As subidas comparam com o ano anterior.
+      Na mesma base anual, Lisboa desce 1,7% e o Porto 8%.
+    fontes: [ed-novembro, forbes-janeiro, dv-julho]
+    central: true
+    destaque: true
+  - texto: O preço em Lisboa desceu de 650.000 para 599.900 euros, −7,7%
+    classificacao: confirmada
+    explicacao: Os dois valores e a percentagem estão certos, entre janeiro e novembro de 2026.
+    fontes: [forbes-janeiro, ed-novembro]
+  - texto: O preço no Porto desceu de 420.000 para 381.900 euros, −9,1%
+    classificacao: confirmada
+    explicacao: Os dois valores e a percentagem estão certos, entre janeiro e novembro de 2026.
+    fontes: [forbes-janeiro, ed-novembro]
+  - texto: O preço nacional de venda passou de 435.000 para 430.000 euros, −1,1%
+    classificacao: confirmada
+    explicacao: Os dois valores e a percentagem estão certos.
+    fontes: [forbes-janeiro, ed-novembro]
+  - texto: A renda nacional desceu de 1.450 para 1.300 euros, −10,3%
+    classificacao: confirmada
+    explicacao: >-
+      Os valores estão certos. Janeiro foi um mês alto: a renda tinha subido 7,4% face a dezembro.
+    fontes: [forbes-janeiro, ed-novembro]
+  - texto: Em fevereiro, a venda chegou a 443.200 euros e a renda a 1.500 euros
+    classificacao: confirmada
+    explicacao: São os valores nacionais noticiados em 26 de fevereiro de 2026.
+    fontes: [ed-fevereiro]
+  - texto: Em julho, a venda estava nos 435.000 euros e a renda nos 1.350 euros
+    classificacao: confirmada
+    explicacao: São os valores nacionais do barómetro de julho.
+    fontes: [dv-julho]
+  - texto: A renda em Lisboa desceu de 1.800 para 1.700 euros, −5,6%
+    classificacao: confirmada
+    explicacao: Os dois valores e a percentagem estão certos.
+    fontes: [forbes-janeiro, ed-novembro]
+  - texto: A renda no Porto subiu de 1.150 para 1.200 euros, +4,3%
+    classificacao: confirmada
+    explicacao: Os dois valores e a percentagem estão certos.
+    fontes: [forbes-janeiro, ed-novembro]
+  - texto: Em julho, Bragança subiu 36,8%, para 130.000 euros
+    classificacao: confirmada
+    explicacao: O valor está certo para julho. Em novembro, a subida anual era de 10%.
+    fontes: [dv-julho, ed-novembro]
+  - texto: Beja sobe 23,5% num ano, para 210.000 euros
+    classificacao: nao-verificavel
+    explicacao: >-
+      A percentagem implica cerca de 170.000 euros em novembro de 2025. O relatório desse mês indicava
+      195.000 euros, o que daria +7,7%.
+    fontes: [ed-novembro, imovirtual-2025]
+    destaque: true
+  - texto: Viseu sobe 15,6% num ano, para 260.000 euros
+    classificacao: nao-verificavel
+    explicacao: >-
+      A percentagem implica cerca de 224.900 euros em novembro de 2025. O relatório desse mês indicava
+      229.000 euros, o que daria +13,5%.
+    fontes: [ed-novembro, imovirtual-2025]
+  - texto: A renda no Norte sobe 26,7% num ano, para 950 euros
+    classificacao: nao-verificavel
+    explicacao: >-
+      A percentagem implica cerca de 750 euros em novembro de 2025. O relatório desse mês indicava
+      925 euros, o que daria +2,7%.
+    fontes: [ed-novembro, imovirtual-2025]
+    destaque: true
+  - texto: A renda nacional está 3,7% abaixo da de novembro de 2025
+    classificacao: nao-verificavel
+    explicacao: >-
+      A percentagem implica 1.350 euros em novembro de 2025. O relatório desse mês indicava 1.400 euros,
+      o que daria −7,1%.
+    fontes: [ed-novembro, imovirtual-2025]
+  - texto: O preço nacional de venda é igual ao de novembro de 2025
+    classificacao: nao-verificavel
+    explicacao: O relatório de novembro de 2025 indicava 440.000 euros. Com esse valor, a descida seria de 2,3%.
+    fontes: [ed-novembro, imovirtual-2025]
+  - texto: Os anúncios de venda subiram 10% e os de arrendamento 17,8%
+    classificacao: nao-verificavel
+    explicacao: São dados internos do Imovirtual. Não encontrámos uma tabela pública que os confirme.
+fontes:
+  - id: ed-novembro
+    entidade: Executive Digest
+    titulo: Preços das casas a duas velocidades
+    data: relatório de novembro de 2026
+    url: https://executivedigest.sapo.pt/precos-das-casas-a-duas-velocidades-beja-dispara-235-enquanto-porto-regista-queda-de-8/
+    tipo: secundaria
+  - id: forbes-janeiro
+    entidade: Forbes Portugal
+    titulo: Renda média nacional situa-se nos 1.450 euros
+    data: relatório de janeiro de 2026
+    url: https://www.forbespt.com/habitacao-renda-media-nacional-situa-se-nos-1-450-euros/
+    tipo: secundaria
+  - id: dv-julho
+    entidade: Dinheiro Vivo
+    titulo: Bragança e Portalegre lideram valorizações em julho
+    data: relatório de julho de 2026
+    url: https://dinheirovivo.dn.pt/imobiliario/mercado-imobilirio-bragana-e-portalegre-lideram-valorizaes-em-julho-lisboa-e-porto-mostram-estabilizao
+    tipo: secundaria
+  - id: ed-fevereiro
+    entidade: Executive Digest
+    titulo: Barómetro de fevereiro
+    data: 26 de fevereiro de 2026
+    url: https://executivedigest.sapo.pt/?p=724597
+    tipo: secundaria
+  - id: imovirtual-2025
+    entidade: Imovirtual
+    titulo: Relatório de preços de novembro de 2025
+    data: 11 de dezembro de 2025
+    url: https://www.imovirtual.com/noticias/?p=5398
+    tipo: primaria

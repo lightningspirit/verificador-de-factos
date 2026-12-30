@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, VERSAO_METODO } from '../config';
+---
+<Base titulo="Método" descricao="Como cada artigo é verificado e como se calcula o índice de rigor.">
+  <div class="prosa">
+    <h1>Método</h1>
+    <p class="nota">Versão {VERSAO_METODO}</p>
+    <p>Um modelo de IA lê o artigo, separa as afirmações factuais e compara cada uma com as fontes. Uma pessoa aprova a página antes da publicação.</p>
+
+    <h2>Como se verifica</h2>
+    <ul>
+      <li>As fontes primárias têm prioridade, como o INE ou o relatório original. Cada página indica se a fonte é primária ou secundária.</li>
+      <li>As percentagens e as somas são recalculadas.</li>
+      <li>As comparações têm de usar o mesmo período e a mesma série de dados.</li>
+      <li>A página diz se um valor é provisório ou revisto.</li>
+      <li>Se o artigo não foi lido na íntegra, a página diz isso.</li>
+    </ul>
+
+    <h2>Classificações</h2>
+    <div class="rolar" tabindex="0" role="region" aria-label="Classificações e pontos">
+      <table>
+        <thead><tr><th scope="col">Classificação</th><th scope="col">Significado</th><th scope="col">Pontos</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Confirmada</th><td>A fonte confirma o valor e o contexto.</td><td>1</td></tr>
+          <tr><th scope="row">Desatualizada</th><td>Estava certa, mas já há dados mais recentes.</td><td>2/3</td></tr>
+          <tr><th scope="row">Enganadora</th><td>O número existe, mas o enquadramento induz em erro.</td><td>1/3</td></tr>
+          <tr><th scope="row">Incorreta</th><td>A fonte contradiz a afirmação.</td><td>0</td></tr>
+          <tr><th scope="row">Não verificável</th><td>Não há fonte suficiente, ou as fontes não são comparáveis.</td><td>Não conta</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Índice de rigor</h2>
+    <p>O índice vai de 0 a 9. Somam-se os pontos, divide-se pelo número de afirmações verificáveis e multiplica-se por 9. O resultado é arredondado.</p>
+    <ul>
+      <li>Se uma afirmação central ou o título estiver incorreto, o índice não passa de 4.</li>
+      <li>Se menos de metade das afirmações for verificável, a página não mostra índice.</li>
+    </ul>
+    <p>Esta escala é própria deste site. Não é uma norma externa. O índice não avalia opiniões, intenções nem orientação política.</p>
+
+    <h2>Artigos originais</h2>
+    <p>O site não copia os artigos. Mostra o título, o autor, a data, o link e as afirmações verificadas, em citação curta ou resumidas.</p>
+
+    <h2 id="correcoes">Correções</h2>
+    <p>Um modelo de IA pode errar. Cada correção fica registada na página, com a data e a descrição.</p>
+    {SITE.contacto ? <p>Para comunicar um erro, escreva para <a href={`mailto:${SITE.contacto}`}>{SITE.contacto}</a>.</p> : <p class="nota">O contacto para comunicar erros ainda não está definido.</p>}
+
+    <h2>Privacidade</h2>
+    <p>O site não tem contas, cookies nem estatísticas. As verificações guardadas e a escolha do modo claro ou escuro ficam só no seu browser.</p>
+  </div>
+</Base>

@@ -1,0 +1,188 @@
+titulo: Os grandes números da habitação estão certos, mas quatro afirmações falham
+tema: Habitação
+verificadoEm: 2026-12-30
+resumo: >-
+  O artigo é fiável nos números estruturais. Falha num total de casas e na data das «1.400 casas».
+  Também induz em erro sobre os fundos imobiliários e sobre a retoma da construção. A tese mantém-se:
+  construiu-se muito pouco durante uma década e meia.
+artigo:
+  titulo: Portugal tem muitas casas, Portugal tem poucas casas
+  autor: Joana Petiz
+  orgao: SAPO
+  publicadoEm: 2026-10-23
+  url: https://sapo.pt/artigo/portugal-tem-muitas-casas-portugal-tem-poucas-casas-6ada5c87b89f6b4d329115cc
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.0'
+acesso:
+  tipo: parcial
+  nota: O SAPO bloqueia o acesso automático. As afirmações vêm de excertos lidos em outubro de 2026.
+dadosAte: 2026-12-30
+limites:
+  - Os gráficos e os parágrafos fora dos excertos não foram verificados. O texto das afirmações está resumido.
+  - Os dados do INE sobre casas concluídas entre 2021 e 2025 ainda são provisórios.
+  - Algumas afirmações foram confirmadas em notícias sobre dados do INE, e não na tabela original.
+afirmacoes:
+  - texto: Em 2015 só foram construídas 7.148 casas
+    classificacao: confirmada
+    explicacao: É o valor da série do INE e o mais baixo desde 2000.
+    fontes: [pordata-fogos]
+    destaque: true
+  - texto: Isso é cerca de 10% do ritmo de dez anos antes
+    classificacao: confirmada
+    explicacao: Em 2005 concluíram-se 76.123 casas. O valor de 2015 é 9,4% desse total.
+    fontes: [pordata-fogos]
+  - texto: Nos cinco anos antes de 2015 produziram-se 109.720 casas
+    classificacao: incorreta
+    explicacao: A soma de 2010 a 2014 é 102.572. A de 2011 a 2015 é 74.278.
+    fontes: [pordata-fogos]
+    destaque: true
+  - texto: Em 2025 a construção «inverteu o ciclo ao fim de 11 anos»
+    classificacao: enganadora
+    explicacao: As casas concluídas aumentam todos os anos desde 2016. Em 2025 registou-se o valor mais alto desde 2010.
+    fontes: [pordata-fogos]
+    destaque: true
+  - texto: Mais de 26 mil casas entraram no mercado em 2025
+    classificacao: desatualizada
+    explicacao: O valor mais recente do INE é 27.301. Ainda é provisório.
+    fontes: [pordata-fogos]
+    destaque: true
+  - texto: Outras 42 mil casas foram licenciadas em 2025
+    classificacao: confirmada
+    explicacao: O INE conta 42.066 casas licenciadas em construção nova para habitação familiar.
+    fontes: [idealista-licencas]
+  - texto: António Costa prometeu habitação para todos até 2024 e 26 mil casas
+    classificacao: confirmada
+    explicacao: >-
+      A meta foi apresentada em 2018, para os 50 anos do 25 de Abril. Destinava-se a famílias em carência habitacional.
+    fontes: [poligrafo-1400]
+  - texto: Nos 50 anos do 25 de Abril havia apenas 1.400 casas construídas
+    classificacao: incorreta
+    explicacao: >-
+      O número é de setembro de 2023, não de abril de 2024. Em novembro de 2023 já havia 2.100 casas entregues.
+    fontes: [poligrafo-1400, negocios-2100]
+    destaque: true
+  - texto: A habitação pública representa 2% do total
+    classificacao: confirmada
+    explicacao: >-
+      São 123.053 casas em 2021, cerca de 2% de todos os alojamentos. Se contarmos só as residências habituais, são 3%.
+    fontes: [eco-publica, housing-europe]
+  - texto: O pacote Mais Habitação foi apresentado em fevereiro de 2023
+    classificacao: confirmada
+    explicacao: O Governo apresentou-o em 16 de fevereiro de 2023.
+    fontes: [dv-alp]
+  - texto: Depois do pacote, 20% dos senhorios venderam casas e 20% subiram rendas
+    classificacao: confirmada
+    explicacao: >-
+      São os resultados de um inquérito da associação de proprietários, com 770 respostas. Não representam todos os senhorios.
+    fontes: [dv-alp]
+  - texto: O alojamento local pesa menos do que a habitação pública
+    classificacao: nao-verificavel
+    explicacao: >-
+      Há 111.857 unidades ativas no Continente, em 2026, e 123.053 casas públicas, em 2021. As datas e as áreas são diferentes.
+    fontes: [casayes-al, housing-europe]
+  - texto: Metade do país vive em 31 dos 308 municípios
+    classificacao: confirmada
+    explicacao: É o resultado preliminar dos Censos 2021.
+    fontes: [rtp-municipios]
+  - texto: A Área Metropolitana de Lisboa tem mais de 3 milhões de pessoas
+    classificacao: confirmada
+    explicacao: A estimativa do INE para 2025 é 3.352.939. Consultámos este valor numa fonte secundária.
+    fontes: [wikipedia-aml]
+  - texto: A Área Metropolitana do Porto está perto dos 2 milhões
+    classificacao: confirmada
+    explicacao: A estimativa do INE para 2025 é 1.861.727.
+    fontes: [pordata-amp]
+  - texto: Um em cada quatro agregados tem uma só pessoa
+    classificacao: confirmada
+    explicacao: Nos Censos 2021 eram 24,8%.
+    fontes: [barlavento-censos]
+  - texto: Os fundos representam menos de 7% do imobiliário de rendimento
+    classificacao: enganadora
+    explicacao: >-
+      O valor publicado mais próximo é 6,6%, de uma auditoria do Tribunal de Contas. Mede o peso da habitação
+      no arrendamento dos fundos, não o peso dos fundos no mercado.
+    fontes: [idealista-fundos]
+    destaque: true
+  - texto: Frase atribuída a António Costa em 2015 sobre habitação
+    classificacao: nao-verificavel
+    explicacao: A citação não aparece nos excertos a que tivemos acesso.
+  - texto: A maioria dos senhorios tem entre uma e três casas
+    classificacao: nao-verificavel
+    explicacao: Não encontrámos uma fonte oficial com esta distribuição.
+fontes:
+  - id: pordata-fogos
+    entidade: INE/PORDATA
+    titulo: Fogos concluídos em construções novas para habitação familiar
+    url: https://www.pordata.pt/portugal/fogos+concluidos+em+construcoes+novas+para+habitacao+familiar+total+e+por+tipologia+do+fogo-189
+    tipo: primaria
+  - id: idealista-licencas
+    entidade: idealista/news
+    titulo: Casas licenciadas em máximos de 2011
+    data: julho de 2026
+    url: https://www.idealista.pt/news/imobiliario/construcao/2026/07/17/76633-casas-licenciadas-em-maximos-de-2011-mas-demoram-a-chegar-ao-mercado
+    tipo: secundaria
+  - id: poligrafo-1400
+    entidade: Polígrafo
+    titulo: Costa prometeu habitação para todos até 2024 mas até hoje só entregou 1.400 de 26 mil fogos?
+    data: 15 de setembro de 2023
+    url: https://poligrafo.sapo.pt/fact-check/costa-prometeu-habitacao-para-todos-ate-2024-mas-ate-hoje-so-entregou-1-400-de-26-mil-fogos
+    tipo: secundaria
+  - id: negocios-2100
+    entidade: Jornal de Negócios
+    titulo: Programa 1.º Direito já executou 116 milhões e entregou 2.100 casas
+    data: 9 de novembro de 2023
+    url: https://www.jornaldenegocios.pt/economia/habitacao/detalhe/programa-1-direito-ja-executou-116-milhoes-e-entregou-2100-casas
+    tipo: secundaria
+  - id: eco-publica
+    entidade: ECO
+    titulo: Taxa de habitação pública em Portugal revela desinvestimento crónico
+    data: 25 de setembro de 2025
+    url: https://eco.sapo.pt/2025/09/25/taxa-de-habitacao-publica-em-portugal-revela-desinvestimento-cronico/
+    tipo: secundaria
+  - id: housing-europe
+    entidade: Housing Europe
+    titulo: Social and public housing in Portugal
+    data: '2026'
+    url: https://www.housingeurope.eu/wp-content/uploads/2026/06/portugal.pdf
+    tipo: secundaria
+  - id: dv-alp
+    entidade: Dinheiro Vivo
+    titulo: Pacote Mais Habitação, inquérito aos senhorios
+    data: maio de 2023
+    url: https://dinheirovivo.dn.pt/economia/nacional/amp/pacote-mais-habitacao-senhorios-correm-a-vender-casas-e-a-subir-rendas--16343948.html
+    tipo: secundaria
+  - id: casayes-al
+    entidade: Casa Yes
+    titulo: Novos alojamentos locais no Porto e em Lisboa
+    data: outubro de 2026
+    url: https://noticias.casayes.pt/porto-regista-quase-cinco-vezes-mais-novos-alojamentos-locais-do-que-lisboa/
+    tipo: secundaria
+  - id: rtp-municipios
+    entidade: RTP
+    titulo: Cerca de 50% da população residente concentra-se em 31 dos 308 municípios
+    data: 28 de julho de 2021
+    url: https://www.rtp.pt/noticias/pais/cerca-de-50-da-populacao-residente-em-portugal-concentra-se-em-31-dos-308-municipios_n1338610
+    tipo: secundaria
+  - id: wikipedia-aml
+    entidade: Wikipedia
+    titulo: Lisbon metropolitan area, com dados do INE
+    url: https://en.wikipedia.org/wiki/Lisbon_metropolitan_area
+    tipo: secundaria
+  - id: pordata-amp
+    entidade: INE/PORDATA
+    titulo: Quadro-resumo da Área Metropolitana do Porto
+    url: https://www.pordata.pt/en/municipalities/summary+table/area+metropolitana+do+porto+(nuts+iii)-828757
+    tipo: primaria
+  - id: barlavento-censos
+    entidade: Barlavento
+    titulo: Censos 2021, Portugal tem menos residentes e população envelhecida
+    url: https://www.barlavento.pt/censos-2021-portugal-tem-menos-residentes-e-populacao-envelhecida/
+    tipo: secundaria
+  - id: idealista-fundos
+    entidade: idealista/news
+    titulo: Habitação pesa apenas 6,6% no arrendamento dos fundos imobiliários
+    data: 22 de abril de 2025
+    url: https://www.idealista.pt/news/node/69342
+    tipo: secundaria

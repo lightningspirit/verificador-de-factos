@@ -1,0 +1,164 @@
+titulo: Título dá mais certeza à origem iraniana das armas em Cuba do que Trump
+tema: Internacional
+verificadoEm: 2026-12-30
+resumo: >-
+  O título é enganador: diz que as armas «têm origem iraniana», mas Trump só disse «podia ter sido o Irão».
+  Trump não apresentou provas, e o artigo não avisa o leitor. O texto relata corretamente as declarações.
+  O índice mede o rigor do relato. Não confirma as alegações de Trump nem as de Cuba.
+artigo:
+  titulo: Trump sugere que armas cubanas têm origem iraniana
+  autor: Sem assinatura visível
+  orgao: 24 Notícias
+  publicadoEm: 2026-12-30
+  url: https://24noticias.sapo.pt/atualidade/artigos/trump-diz-que-parte-das-armas-em-cuba-pode-ter-vindo-do-irao
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.1'
+acesso:
+  tipo: integral
+  nota: Texto lido por extração automática, em resumo e citações curtas. O artigo pode ter mudado depois das 08:16 de 30 de dezembro.
+dadosAte: 2026-12-30
+limites:
+  - Nas declarações, «confirmada» significa que a pessoa disse a frase. Não significa que o conteúdo é verdadeiro.
+  - As frases de Trump na Florida foram confirmadas numa transcrição não oficial.
+  - O artigo atribui as declarações à BBC. Não encontrámos essa notícia da BBC.
+  - A situação está em curso e os dados podem mudar.
+  - A imagem do artigo foi gerada por IA. A legenda indica-o.
+afirmacoes:
+  - texto: Trump sugere que armas cubanas têm origem iraniana
+    classificacao: enganadora
+    explicacao: >-
+      Trump disse que os EUA investigam a origem das armas e acrescentou «Could have been Iran» (podia ter sido
+      o Irão). É uma hipótese. O título usa «sugere», mas troca «podia ter» por «têm». O texto do artigo cita
+      a frase com a dúvida.
+    fontes: [transcricao-cimeira, itv]
+    central: true
+    destaque: true
+  - texto: 'Alegação de Trump: parte das armas pode ter vindo do Irão'
+    classificacao: nao-verificavel
+    explicacao: >-
+      Trump não apresentou provas. Um relatório do Departamento de Estado, de julho, refere drones iranianos,
+      mas cita uma notícia da Axios baseada em informação classificada. A Axios escreve que os drones das
+      primeiras fotografias não correspondem aos modelos iranianos Shahed-131 e 136.
+    fontes: [itv, cnn-brasil, axios]
+    destaque: true
+  - texto: 'Alegação de Trump: Cuba preparava drones de ataque'
+    classificacao: nao-verificavel
+    explicacao: >-
+      Trump disse-o e comparou a tecnologia com a usada na Ucrânia. Cuba nega ter armamento ofensivo para
+      atacar os EUA. Especialistas ouvidos pela Al Jazeera dizem que não foram mostradas provas dessa capacidade.
+    fontes: [transcricao-cimeira, cronica-uno, aljazeera]
+  - texto: Trump disse que algumas armas têm «tecnologia antiga», mas são muito fortes
+    classificacao: confirmada
+    explicacao: A frase está certa, mas incompleta. Trump disse também que outras eram de tecnologia nova.
+    fontes: [transcricao-cimeira]
+  - texto: Trump falou na terça-feira, na Florida
+    classificacao: confirmada
+    explicacao: Falou em 29 de dezembro, em Mar-a-Lago, numa reunião com líderes da América Latina.
+    fontes: [transcricao-cimeira, itv]
+  - texto: Trump considerou inaceitável que Cuba tenha estas armas, por se aliar a adversários dos EUA
+    classificacao: confirmada
+    explicacao: A transcrição tem as duas ideias, na mesma parte do discurso.
+    fontes: [transcricao-cimeira]
+  - texto: Trump alertou que as armas podem ser vendidas ou passadas a cartéis
+    classificacao: confirmada
+    explicacao: A frase consta da transcrição. É um aviso sobre um risco, não o relato de uma venda.
+    fontes: [transcricao-cimeira]
+  - texto: Os EUA atacaram instalações militares em Havana na madrugada de segunda-feira
+    classificacao: confirmada
+    explicacao: >-
+      O ataque foi em 28 de dezembro, às 02:57 de Havana, segundo a chefia militar dos EUA. Trump indicou como
+      alvos uma instalação militar e um estaleiro naval no porto.
+    fontes: [transcricao-conferencia, onu]
+  - texto: Washington justificou o ataque com o programa cubano de drones e mísseis ofensivos
+    classificacao: confirmada
+    explicacao: Foi a justificação dada por Trump no dia do ataque.
+    fontes: [afp-ewn, transcricao-conferencia]
+  - texto: Trump ameaçou com um ataque «muito mais» poderoso e severo se Cuba retaliar
+    classificacao: confirmada
+    explicacao: A AFP cita a frase «a much more powerful and severe attack», de 28 de dezembro.
+    fontes: [afp-ewn]
+  - texto: Díaz-Canel disse que Cuba não adquiriu nem desenvolveu armas ofensivas contra os EUA, nem o fará
+    classificacao: confirmada
+    explicacao: Publicou a frase na rede X em 28 de dezembro.
+    fontes: [cronica-uno]
+  - texto: O Conselho de Segurança da ONU reuniu-se de emergência na terça-feira
+    classificacao: confirmada
+    explicacao: A sessão foi em 29 de dezembro.
+    fontes: [kaieteur, itv]
+  - texto: Guterres condenou os ataques «como uma violação do direito internacional»
+    classificacao: confirmada
+    explicacao: Disse-o em 28 de dezembro e repetiu-o no Conselho de Segurança no dia seguinte.
+    fontes: [onu-transcricao, kaieteur]
+  - texto: Guterres pediu contenção e que as partes evitem novas ações militares
+    classificacao: confirmada
+    explicacao: O apelo consta da notícia oficial da ONU de 28 de dezembro.
+    fontes: [onu]
+fontes:
+  - id: transcricao-cimeira
+    entidade: The Singju Post
+    titulo: Transcrição da reunião Shield of the Americas em Mar-a-Lago
+    data: 29 de dezembro de 2026
+    url: https://singjupost.com/full-transcript-of-president-trump-hosts-shield-of-americas-security-summit-at-mar-a-lago/
+    tipo: secundaria
+  - id: transcricao-conferencia
+    entidade: Rev
+    titulo: Trump Holds Press Conference on Cuba Strikes, transcrição
+    data: 28 de dezembro de 2026
+    url: https://www.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes
+    tipo: secundaria
+  - id: onu
+    entidade: ONU
+    titulo: US military attack on Cuba violates international law says UN chief
+    data: 28 de dezembro de 2026
+    url: https://news.un.org/en/story/2026/12/1169081
+    tipo: primaria
+  - id: onu-transcricao
+    entidade: ONU
+    titulo: António Guterres on Cuba, transcrição automática da declaração à imprensa
+    data: 28 de dezembro de 2026
+    url: https://transcripts.un.org/en/asset/k15/k15qcy0gac
+    tipo: primaria
+  - id: itv
+    entidade: ITV News, via Yahoo
+    titulo: Trump suggests Iran may have supplied Cuba with weapons as he defends US strikes
+    data: 30 de dezembro de 2026
+    url: https://uk.news.yahoo.com/trump-suggests-iran-may-supplied-074334805.html
+    tipo: secundaria
+  - id: afp-ewn
+    entidade: AFP, via EWN
+    titulo: Trump threatens 'much more powerful' US attack if Cuba responds
+    data: 28 de dezembro de 2026
+    url: https://www.ewn.co.za/2026/12/28/trump-threatens-much-more-powerful-us-attack-if-cuba-responds
+    tipo: secundaria
+  - id: cronica-uno
+    entidade: Crónica Uno
+    titulo: Cuba niega tener armas ofensivas y detiene a opositor tras bombardeo de EE. UU. a La Habana
+    data: 28 de dezembro de 2026
+    url: https://cronica.uno/enclaves-cuba-niega-tener-armas-ofensivas-y-detiene-a-opositor-tras-bombardeo-de-ee-uu-a-la-habana/
+    tipo: secundaria
+  - id: kaieteur
+    entidade: Kaieteur News
+    titulo: Fiery debate at UN Security Council over U.S. strikes on Cuba
+    data: 29 de dezembro de 2026
+    url: https://kaieteurnewsonline.com/2026/12/29/fiery-debate-at-un-security-council-over-u-s-strikes-on-cuba/
+    tipo: secundaria
+  - id: cnn-brasil
+    entidade: CNN Brasil
+    titulo: Relatório do governo dos EUA em julho mencionou drones de Cuba, mas apenas brevemente
+    data: 28 de dezembro de 2026
+    url: https://www.cnnbrasil.com.br/internacional/relatorio-do-governo-dos-eua-em-julho-mencionou-drones-de-cuba-mas-apenas-brevemente-entenda/
+    tipo: secundaria
+  - id: axios
+    entidade: Axios
+    titulo: Photos show Cuba's "somewhat crude" drone arsenal
+    data: 28 de dezembro de 2026
+    url: https://axios.com/2026/12/28/cuba-drone-program-us-strikes
+    tipo: secundaria
+  - id: aljazeera
+    entidade: Al Jazeera
+    titulo: Did Cuba's missiles, drones really pose a threat to the US?
+    data: 28 de dezembro de 2026
+    url: https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us
+    tipo: secundaria

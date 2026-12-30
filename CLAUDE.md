@@ -22,7 +22,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - Português europeu, frases curtas, erros primeiro.
 - Nunca indiques orientação política, nem no texto nem nos dados.
 - Não copies o artigo. Usa o link e citações curtas.
-- `central: true` só para o título ou a tese do artigo. Se estiver incorreta, limita o índice a 4.
+- `central: true` só para o título ou a tese do artigo. Se estiver incorreta, limita o índice a 4. Se for enganadora, limita a 6.
 - `destaque: true` mostra a afirmação na homepage. Usa poucas por artigo.
 - O índice é calculado. Não o escrevas no ficheiro.
 - Para corrigir uma página publicada, altera o ficheiro e acrescenta uma entrada em `correcoes`. Não mudes o nome do ficheiro.

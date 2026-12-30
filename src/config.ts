@@ -9,4 +9,4 @@ export const SITE = {
   // Endereço para comunicar erros. Vazio: a página mostra que o contacto ainda não existe.
   contacto: '',
 };
-export const VERSAO_METODO = '1.0';
+export const VERSAO_METODO = '1.1';

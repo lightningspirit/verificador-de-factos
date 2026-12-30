@@ -22,3 +22,7 @@ Em **Workers & Pages**, crie uma aplicação a partir deste repositório:
 - Comando para os outros ramos: `npx wrangler versions upload`, que cria o link de pré-visualização
 
 O repositório não precisa de segredos.
+
+## Motores de busca
+
+O site pede aos motores de busca que não o indexem. No lançamento, mude `indexar` para `true` em `src/config.ts`. Isto não torna o site privado: quem tem o link consegue abri-lo.

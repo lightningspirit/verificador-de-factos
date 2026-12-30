@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.0'
+versaoMetodo: '1.1'
 acesso:
   tipo: integral
   nota: Texto lido por extração automática.
@@ -133,3 +133,8 @@ fontes:
     data: 11 de dezembro de 2025
     url: https://www.imovirtual.com/noticias/?p=5398
     tipo: primaria
+correcoes:
+  - data: 2026-12-30
+    descricao: >-
+      O índice passou de 8 para 6. O método 1.1 limita o índice a 6 quando o título ou a tese do artigo é
+      enganador. As classificações não mudaram.

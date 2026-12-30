@@ -25,7 +25,14 @@ describe('calcularIndice', () => {
   it('limita a 4 quando uma afirmação central está incorreta', () => {
     const r = calcularIndice([...lista({ confirmada: 9 }), { classificacao: 'incorreta', central: true }]);
     expect(r).toMatchObject({ indice: 4, limitado: true });
-    expect(calcularIndice([...lista({ confirmada: 9 }), { classificacao: 'enganadora', central: true }]).indice).toBe(8);
+    expect(calcularIndice([...lista({ confirmada: 9 }), { classificacao: 'enganadora', central: true }]).limitado).toBe(true);
+  });
+  it('limita a 6 quando uma afirmação central é enganadora, sem subir índices mais baixos', () => {
+    const r = calcularIndice([...lista({ confirmada: 9 }), { classificacao: 'enganadora', central: true }]);
+    expect(r).toMatchObject({ indice: 6, limitado: true, limite: { classificacao: 'enganadora', maximo: 6 } });
+    expect(calcularIndice([...lista({ incorreta: 9 }), { classificacao: 'enganadora', central: true }])).toMatchObject({ indice: 0, limitado: false });
+    const ambas = calcularIndice([...lista({ confirmada: 9 }), { classificacao: 'enganadora', central: true }, { classificacao: 'incorreta', central: true }]);
+    expect(ambas.indice).toBe(4);
   });
 });
 

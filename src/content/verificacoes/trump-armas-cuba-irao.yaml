@@ -1,9 +1,9 @@
-titulo: Trump admitiu origem iraniana de armas em Cuba, mas não apresentou provas
+titulo: Título dá mais certeza à origem iraniana das armas em Cuba do que Trump
 tema: Internacional
 verificadoEm: 2026-12-30
 resumo: >-
-  O artigo relata corretamente o que disseram Trump, Díaz-Canel e Guterres. O título é mais firme do que a
-  frase de Trump: «Podia ter sido o Irão». Trump não apresentou provas, e o artigo não avisa o leitor.
+  O título é enganador: diz que as armas «têm origem iraniana», mas Trump só disse «podia ter sido o Irão».
+  Trump não apresentou provas, e o artigo não avisa o leitor. O texto relata corretamente as declarações.
   O índice mede o rigor do relato. Não confirma as alegações de Trump nem as de Cuba.
 artigo:
   titulo: Trump sugere que armas cubanas têm origem iraniana
@@ -27,10 +27,11 @@ limites:
   - A imagem do artigo foi gerada por IA. A legenda indica-o.
 afirmacoes:
   - texto: Trump sugere que armas cubanas têm origem iraniana
-    classificacao: confirmada
+    classificacao: enganadora
     explicacao: >-
       Trump disse que os EUA investigam a origem das armas e acrescentou «Could have been Iran» (podia ter sido
-      o Irão). É uma hipótese. O título é mais firme do que a frase.
+      o Irão). É uma hipótese. O título usa «sugere», mas troca «podia ter» por «têm». O texto do artigo cita
+      a frase com a dúvida.
     fontes: [transcricao-cimeira, itv]
     central: true
     destaque: true

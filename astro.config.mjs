@@ -1,7 +1,24 @@
+import { readFile, writeFile } from 'node:fs/promises';
 import { defineConfig } from 'astro/config';
 import { SITE } from './src/config.ts';
 
+// O cabeçalho cobre também o RSS e os outros ficheiros, onde não há etiqueta <meta>.
+// Não use robots.txt para isto: sem ler a página, o motor de busca não vê o pedido.
+const naoIndexar = {
+  name: 'nao-indexar',
+  hooks: {
+    'astro:build:done': async ({ dir }) => {
+      if (SITE.indexar) return;
+      const ficheiro = new URL('_headers', dir);
+      const texto = await readFile(ficheiro, 'utf8');
+      if (!texto.startsWith('/*\n')) throw new Error('public/_headers tem de começar pela regra /*');
+      await writeFile(ficheiro, texto.replace('/*\n', '/*\n  X-Robots-Tag: noindex\n'));
+    },
+  },
+};
+
 export default defineConfig({
+  integrations: [naoIndexar],
   site: SITE.url,
   output: 'static',
   trailingSlash: 'always',

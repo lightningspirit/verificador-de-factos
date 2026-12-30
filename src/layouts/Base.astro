@@ -16,6 +16,7 @@ const menu = [['/', 'Últimas'], ['/#afirmacoes', 'Afirmações'], ['/guardados/
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{completo}</title>
     <meta name="description" content={descricao} />
+    {!SITE.indexar && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={url} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title={SITE.nome} href="/rss.xml" />

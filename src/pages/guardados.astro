@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base titulo="Guardados" descricao="Verificações guardadas neste browser.">
+  <div class="prosa">
+    <h1>Guardados</h1>
+    <p>Esta lista fica só neste browser. O site não a recebe. O Safari pode apagá-la se passar sete dias de uso sem visitar o site. Exporte-a para ter uma cópia.</p>
+    <noscript><p>Para guardar verificações, ative o JavaScript.</p></noscript>
+    <div data-guardados>
+      <p class="nota vazio">Ainda não guardou verificações.</p>
+      <ul class="lista"></ul>
+      <div class="acoes gestao" hidden>
+        <button type="button" id="exportar">Exportar lista</button>
+        <button type="button" id="apagar">Apagar tudo</button>
+      </div>
+    </div>
+  </div>
+</Base>

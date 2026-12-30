@@ -1,0 +1,23 @@
+{
+  "name": "verificador-de-factos",
+  "version": "0.1.0",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/rss": "^4.0.20",
+    "@fontsource-variable/libre-franklin": "^6.0.1",
+    "@fontsource-variable/source-serif-4": "^6.0.2",
+    "astro": "^7.5.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
+  },
+  "type": "module",
+  "private": true
+}

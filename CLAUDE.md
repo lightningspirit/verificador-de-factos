@@ -1,0 +1,33 @@
+# Verificador de Factos
+
+Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por verificação. Sem base de dados, contas, cookies ou estatísticas.
+
+## Comandos
+
+- `npm test`: testes do índice, do formato e dos guardados.
+- `npm run build`: verifica os tipos, valida todas as verificações e gera `dist/`.
+- `npm run dev`: servidor local.
+
+## Publicar uma verificação
+
+1. Lê o artigo. Se não o consegues abrir, pede o texto, um PDF ou imagens. Nunca apresentes excertos de pesquisa como o artigo completo.
+2. Separa as afirmações factuais. Deixa de fora opiniões e previsões.
+3. Verifica cada uma, com fontes primárias primeiro. Abre cada fonte que citas. Recalcula percentagens e somas. Compara o mesmo período e a mesma série. Indica dados provisórios.
+4. Cria `src/content/verificacoes/<id>.yaml`. O nome do ficheiro é o link público: minúsculas, algarismos e hífenes. Usa um ficheiro existente como modelo. O formato está em `src/lib/esquema.ts`.
+5. Em `modelo`, põe o nome e o identificador exato do modelo que fez a verificação. Se não o sabes, repete a verificação. Não adivinhes.
+6. Corre `npm test` e `npm run build`. Abre um pull request em rascunho, uma verificação por pull request. Só o Vitor aprova e faz merge.
+
+## Regras de conteúdo
+
+- Português europeu, frases curtas, erros primeiro.
+- Nunca indiques orientação política, nem no texto nem nos dados.
+- Não copies o artigo. Usa o link e citações curtas.
+- `central: true` só para o título ou a tese do artigo. Se estiver incorreta, limita o índice a 4.
+- `destaque: true` mostra a afirmação na homepage. Usa poucas por artigo.
+- O índice é calculado. Não o escrevas no ficheiro.
+- Para corrigir uma página publicada, altera o ficheiro e acrescenta uma entrada em `correcoes`. Não mudes o nome do ficheiro.
+- Se mudares os pontos ou as classificações, atualiza `src/pages/metodo.astro` e `VERSAO_METODO`.
+
+## Design
+
+Preto, branco, cinzentos e linhas de 1 px. Sem cor de destaque. O CSP em `public/_headers` não aceita scripts nem estilos em linha.

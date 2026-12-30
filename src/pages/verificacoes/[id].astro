@@ -1,0 +1,104 @@
+---
+import Base from '../../layouts/Base.astro';
+import Indice from '../../components/Indice.astro';
+import Classe from '../../components/Classe.astro';
+import { SITE } from '../../config';
+import { INDICE_MAXIMO, LIMITE_CENTRAL_INCORRETA, descreverContagem, numero } from '../../lib/indice';
+import { dataISO, dataLonga, todas } from '../../lib/verificacoes';
+export async function getStaticPaths() {
+  return (await todas()).map((v) => ({ params: { id: v.id }, props: { v } }));
+}
+const { v } = Astro.props;
+const { data: d, resultado: r } = v;
+const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
+const naoVerificaveis = r.total - r.verificaveis;
+const item = JSON.stringify({ id: v.id, titulo: d.titulo, indice: r.indice, data: dataISO(d.verificadoEm) });
+const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Modelo: ${d.modelo.nome} (${d.modelo.id}).`;
+---
+<Base titulo={d.titulo} descricao={d.resumo} tipo="article">
+  <div class="pagina">
+    <div class="abertura">
+      <div>
+        <p class="nota">{d.tema} · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
+        <h1>{d.titulo}</h1>
+        <section class="resumo"><h2>Em resumo</h2><p class="lead">{d.resumo}</p></section>
+        <div class="acoes" id="acoes" data-item={item} hidden>
+          <button type="button" id="guardar" aria-pressed="false">Guardar neste browser</button>
+          <button type="button" data-copiar="link">Copiar link</button>
+          <button type="button" data-copiar={citacao}>Copiar citação</button>
+        </div>
+        <p class="nota" id="estado" role="status"></p>
+      </div>
+      <aside aria-label="Índice e artigo original">
+        <div class="pilha">
+          <Indice valor={r.indice} grande />
+          <p>{descreverContagem(r.contagem)}.</p>
+          <p class="nota">{r.verificaveis} das {r.total} afirmações puderam ser verificadas.{naoVerificaveis > 0 && ' As restantes não contam para o índice.'} <a href="#calculo">Ver o cálculo</a></p>
+        </div>
+        <div class="original">
+          <span class="nota">Artigo original</span>
+          <strong>{d.artigo.titulo}</strong>
+          <span>{d.artigo.autor}, {d.artigo.orgao}, {dataLonga(d.artigo.publicadoEm)}</span>
+          <a class="toque" href={d.artigo.url} rel="noopener">Ler no {d.artigo.orgao}</a>
+        </div>
+      </aside>
+    </div>
+
+    <section class="seccao">
+      <h2>Afirmação a afirmação</h2>
+      <ol class="afirmacoes">
+        {d.afirmacoes.map((a, i) => (
+          <li id={`afirmacao-${i + 1}`}>
+            <div><Classe valor={a.classificacao} /></div>
+            <h3>{i + 1}. {a.texto}</h3>
+            <div>
+              <p>{a.explicacao}</p>
+              {a.central && <p class="nota">Afirmação central do artigo.</p>}
+              {a.fontes.length > 0 && <p class="nota">{a.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {a.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#fonte-${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <div class="colunas">
+      <section class="seccao">
+        <h2>Ficha da verificação</h2>
+        <dl class="ficha">
+          <div><dt>Modelo</dt><dd>{d.modelo.nome}</dd></div>
+          <div><dt>Identificador</dt><dd>{d.modelo.id}</dd></div>
+          <div><dt>Método</dt><dd><a href="/metodo/">Versão {d.versaoMetodo}</a></dd></div>
+          <div><dt>Acesso ao artigo</dt><dd>{d.acesso.tipo === 'integral' ? 'Integral' : 'Parcial'}. {d.acesso.nota}</dd></div>
+          <div><dt>Dados até</dt><dd>{dataLonga(d.dadosAte)}</dd></div>
+          <div><dt>Revisão da página</dt><dd>{d.correcoes.length + 1}</dd></div>
+        </dl>
+      </section>
+      <section class="seccao" id="calculo">
+        <h2>Como se calcula o índice</h2>
+        <div class="texto">
+          <p>Cada afirmação verificável vale entre 0 e 1 ponto: confirmada 1, desatualizada 2/3, enganadora 1/3, incorreta 0.</p>
+          {r.exato !== null
+            ? <p>{numero(r.pontos)} pontos em {r.verificaveis} possíveis. Em {INDICE_MAXIMO}, dá {numero(r.exato, 1)}. O índice é {r.indice}.{r.limitado && ` Uma afirmação central está incorreta, por isso o índice não passa de ${LIMITE_CENTRAL_INCORRETA}.`}</p>
+            : <p>Só {r.verificaveis} de {r.total} afirmações são verificáveis. Abaixo de metade, a página não mostra índice.</p>}
+          <p class="nota">O índice mede as afirmações factuais. Não avalia opiniões nem orientação política.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="seccao"><h2>Limites</h2><div class="texto"><ul>{d.limites.map((l) => <li>{l}</li>)}</ul></div></section>
+
+    <section class="seccao">
+      <h2>Fontes</h2>
+      <ol class="fontes">
+        {d.fontes.map((f, i) => (
+          <li id={`fonte-${i + 1}`}><a href={f.url} rel="noopener">{f.entidade}. {f.titulo}</a>{f.data && `, ${f.data}`}. <span class="nota">Fonte {f.tipo === 'primaria' ? 'primária' : 'secundária'}.</span></li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="seccao">
+      <h2>Correções</h2>
+      {d.correcoes.length === 0 ? <p class="nota">Sem correções.</p> : <ul class="lista">{d.correcoes.map((c) => <li><span class="nota">{dataLonga(c.data)}</span><span>{c.descricao}</span></li>)}</ul>}
+    </section>
+  </div>
+</Base>

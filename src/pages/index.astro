@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import Indice from '../components/Indice.astro';
+import Classe from '../components/Classe.astro';
+import { SITE } from '../config';
+import { descreverContagem } from '../lib/indice';
+import { dataLonga, todas } from '../lib/verificacoes';
+const lista = await todas();
+const [principal, ...resto] = lista;
+const laterais = resto.slice(0, 2);
+const arquivo = resto.slice(2);
+const afirmacoes = lista
+  .flatMap((v) => v.data.afirmacoes.map((a, i) => ({ ...a, href: `${v.href}#afirmacao-${i + 1}`, orgao: v.data.artigo.orgao })))
+  .filter((a) => a.destaque)
+  .slice(0, 9);
+const origem = (v: (typeof lista)[number]) => `${v.data.tema} · ${v.data.artigo.orgao}, ${dataLonga(v.data.artigo.publicadoEm)}`;
+---
+<Base capa descricao={SITE.lema} nota={principal && `Última verificação: ${dataLonga(principal.data.verificadoEm)}`}>
+  <div class="topo">
+    {principal ? (
+      <article class="destaque">
+        <p class="nota">{origem(principal)}</p>
+        <h1><a href={principal.href}>{principal.data.titulo}</a></h1>
+        <p class="lead">{principal.data.resumo}</p>
+        <div class="medida">
+          <Indice valor={principal.resultado.indice} />
+          <p class="nota">{descreverContagem(principal.resultado.contagem)}</p>
+        </div>
+      </article>
+    ) : <p class="destaque">Ainda não há verificações publicadas.</p>}
+    <div class="lateral">
+      {laterais.map((v) => (
+        <article class="breve">
+          <p class="nota">{origem(v)}</p>
+          <h2><a href={v.href}>{v.data.titulo}</a></h2>
+          <p>{v.data.resumo}</p>
+          <p class="nota">{v.resultado.indice === null ? 'Sem índice' : `Índice ${v.resultado.indice} de 9`} · {descreverContagem(v.resultado.contagem)}</p>
+        </article>
+      ))}
+      <section class="seccao" data-guardados="5">
+        <h2>Guardados neste browser</h2>
+        <p class="nota vazio">Ainda não guardou verificações. A lista fica só neste browser.</p>
+        <ul class="lista"></ul>
+        <a class="toque nota" href="/guardados/">Ver e exportar</a>
+      </section>
+    </div>
+  </div>
+  <section class="seccao" id="afirmacoes">
+    <h2>Afirmações verificadas</h2>
+    <div class="grelha">
+      {afirmacoes.map((a) => (
+        <article class="cartao">
+          <Classe valor={a.classificacao} />
+          <h3><a href={a.href}>{a.texto}</a></h3>
+          <p>{a.explicacao}</p>
+          <p class="nota">{a.orgao}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+  {arquivo.length > 0 && (
+    <section class="seccao" id="arquivo">
+      <h2>Verificações anteriores</h2>
+      <ul class="lista">{arquivo.map((v) => <li><a href={v.href}>{v.data.titulo}</a><span class="nota">{origem(v)}</span></li>)}</ul>
+    </section>
+  )}
+</Base>

@@ -1,0 +1,66 @@
+export const CLASSIFICACOES = ['confirmada', 'desatualizada', 'enganadora', 'incorreta', 'nao-verificavel'] as const;
+export type Classificacao = (typeof CLASSIFICACOES)[number];
+
+export const ROTULOS: Record<Classificacao, [singular: string, plural: string]> = {
+  confirmada: ['Confirmada', 'confirmadas'],
+  desatualizada: ['Desatualizada', 'desatualizadas'],
+  enganadora: ['Enganadora', 'enganadoras'],
+  incorreta: ['Incorreta', 'incorretas'],
+  'nao-verificavel': ['Não verificável', 'não verificáveis'],
+};
+
+// Em terços, para que a soma seja exata.
+const TERCOS: Record<Exclude<Classificacao, 'nao-verificavel'>, number> = {
+  confirmada: 3,
+  desatualizada: 2,
+  enganadora: 1,
+  incorreta: 0,
+};
+
+export const INDICE_MAXIMO = 9;
+export const LIMITE_CENTRAL_INCORRETA = 4;
+
+export interface Avaliavel {
+  classificacao: Classificacao;
+  central?: boolean;
+}
+
+export interface Resultado {
+  /** null quando menos de metade das afirmações é verificável. */
+  indice: number | null;
+  exato: number | null;
+  pontos: number;
+  verificaveis: number;
+  total: number;
+  limitado: boolean;
+  contagem: Record<Classificacao, number>;
+}
+
+export function calcularIndice(afirmacoes: readonly Avaliavel[]): Resultado {
+  const contagem = Object.fromEntries(CLASSIFICACOES.map((c) => [c, 0])) as Record<Classificacao, number>;
+  let tercos = 0;
+  for (const { classificacao } of afirmacoes) {
+    contagem[classificacao]++;
+    if (classificacao !== 'nao-verificavel') tercos += TERCOS[classificacao];
+  }
+  const total = afirmacoes.length;
+  const verificaveis = total - contagem['nao-verificavel'];
+  const base = { pontos: tercos / 3, verificaveis, total, contagem };
+  if (verificaveis === 0 || verificaveis * 2 < total) {
+    return { ...base, indice: null, exato: null, limitado: false };
+  }
+  const exato = (tercos * INDICE_MAXIMO) / (3 * verificaveis);
+  const arredondado = Math.round(exato);
+  const centralIncorreta = afirmacoes.some((a) => a.central && a.classificacao === 'incorreta');
+  const indice = centralIncorreta ? Math.min(arredondado, LIMITE_CENTRAL_INCORRETA) : arredondado;
+  return { ...base, indice, exato, limitado: indice < arredondado };
+}
+
+export function descreverContagem(contagem: Record<Classificacao, number>): string {
+  return CLASSIFICACOES.filter((c) => contagem[c] > 0)
+    .map((c) => `${contagem[c]} ${contagem[c] === 1 ? ROTULOS[c][0].toLowerCase() : ROTULOS[c][1]}`)
+    .join(', ');
+}
+
+export const numero = (n: number, casas = 2) =>
+  n.toLocaleString('pt-PT', { maximumFractionDigits: casas });

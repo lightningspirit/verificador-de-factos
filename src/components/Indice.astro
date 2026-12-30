@@ -1,0 +1,13 @@
+---
+import { INDICE_MAXIMO } from '../lib/indice';
+interface Props { valor: number | null; grande?: boolean }
+const { valor, grande } = Astro.props;
+---
+{valor === null ? (
+  <p><strong>Sem índice.</strong> Menos de metade das afirmações pôde ser verificada.</p>
+) : (
+  <div class:list={['indice', { grande }]} role="img" aria-label={`Índice de rigor: ${valor} de ${INDICE_MAXIMO}`}>
+    <p><strong>{valor}</strong> de {INDICE_MAXIMO} · índice de rigor</p>
+    <div class="segmentos">{Array.from({ length: INDICE_MAXIMO }, (_, i) => <i class:list={{ cheio: i < valor }} />)}</div>
+  </div>
+)}

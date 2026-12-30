@@ -1,0 +1,170 @@
+titulo: Números dos ciberataques estão certos, mas o total da PJ é só de uma unidade
+tema: Cibersegurança
+verificadoEm: 2026-12-30
+resumo: >-
+  O artigo apresenta 242 inquéritos de cibercrime como o total da Polícia Judiciária em 2026. O número é só
+  da unidade nacional de cibercrime. Os dados de todo o país ainda não estão compilados. Os outros números
+  conferem. A tese também tem apoio: os ataques são mais rápidos e a IA contribui para isso.
+artigo:
+  titulo: 'Ciberataques com IA, mais alvos e cada vez menos tempo para reagir: estamos preparados para o que 2027 pode trazer?'
+  autor: Francisca Andrade
+  orgao: TEK Notícias
+  publicadoEm: 2026-12-30
+  url: https://tek.sapo.pt/noticias/computadores/artigos/ciberataques-com-ia-mais-alvos-e-cada-vez-menos-tempo-para-reagir-estamos-preparados-para-o-que-2027-pode-trazer/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.0'
+acesso:
+  tipo: integral
+  nota: Texto lido por extração automática, em resumo e citações curtas. Versão atualizada às 13h24 de 30 de dezembro.
+dadosAte: 2026-12-30
+limites:
+  - As previsões para 2027 e as opiniões dos quatro especialistas não contam para o índice. São de Rui Duro (Check Point), David Silva (CyberX), David Russo (CyberS3C) e Rui Branco (Fortinet).
+  - As declarações dos especialistas foram feitas ao TEK. Não encontrámos outra fonte que as confirme.
+  - Não conseguimos abrir o relatório da Hiscox nem a notícia da TSF com os dados do CNCS. Usámos notícias que os citam.
+  - Os dados da PJ para dezembro são parciais. O mês ainda não tinha terminado.
+  - Os títulos de outras notícias, mostrados em caixas no meio do artigo, não foram avaliados.
+afirmacoes:
+  - texto: Ciberataques com IA, mais alvos e cada vez menos tempo para reagir
+    classificacao: confirmada
+    explicacao: >-
+      O CNCS descreve ataques com a ferramenta de IA ARTEX que deixam «muito pouco tempo para reagir». A
+      CrowdStrike mediu 29 minutos, em média, entre a entrada e o avanço na rede em 2025, 65% mais rápido do que em
+      2024. O CNCS registou cerca de 50% mais incidentes em 2026, o que apoia «mais alvos» de forma indireta. A
+      Mandiant ressalva que a maioria das intrusões de 2025 ainda resultou de falhas humanas e de sistemas.
+    fontes: [cncs-artex, crowdstrike, dn-incidentes, mandiant]
+    central: true
+    destaque: true
+  - texto: A PJ abriu 76 inquéritos de cibercrime em dezembro, 31,4% dos 242 registados este ano
+    classificacao: enganadora
+    explicacao: >-
+      A conta está certa: 76 a dividir por 242 dá 31,4%. Mas os números são só da UNC3T, a unidade nacional de
+      cibercrime da PJ. Os dados de todo o país «não estão ainda compilados». O artigo não o diz e apresenta
+      os 242 como o total da PJ.
+    fontes: [eco-pj, observador-pj]
+    destaque: true
+  - texto: Este ano, 115 entidades foram notificadas para corrigir 5.730 vulnerabilidades
+    classificacao: confirmada
+    explicacao: >-
+      São dados do CNCS, divulgados pela TSF em 23 de dezembro, e contam desde o início de 2026. As notícias não
+      dizem quantas falhas já foram corrigidas.
+    fontes: [eco-cncs, tek-cncs]
+    destaque: true
+  - texto: A média de ataques ligados a novas vulnerabilidades de IA passou de 1,60 para 3,48 num ano, cerca de 118%
+    classificacao: confirmada
+    explicacao: >-
+      Os valores são do relatório da Hiscox e o aumento é de 117,5%. O artigo não descreve a amostra: em Portugal
+      foram inquiridos 250 profissionais, de empresas com menos de 250 trabalhadores, em junho de 2026.
+    fontes: [itinsight-hiscox]
+    destaque: true
+  - texto: O Conselho Superior de Segurança do Ciberespaço ativou o Gabinete de Crise no Modo de Alerta
+    classificacao: confirmada
+    explicacao: >-
+      A decisão é de 22 de dezembro. O Governo refere o aumento dos incidentes e o uso de IA para encontrar e
+      explorar vulnerabilidades.
+    fontes: [governo-gabinete]
+  - texto: Vários ciberataques atingiram empresas e instituições em todo o mundo nas últimas semanas
+    classificacao: confirmada
+    explicacao: Em dezembro foram noticiados ataques em Portugal, em Espanha e na Polónia, entre outros países.
+    fontes: [tek-onda]
+  - texto: A Caixa Geral de Depósitos foi alvo de um ataque recente
+    classificacao: confirmada
+    explicacao: >-
+      O banco confirmou o ataque em 21 de dezembro. Nas fontes consultadas não há confirmação de que tenha
+      sido usada IA.
+    fontes: [nam-cgd]
+  - texto: A IA ainda não trouxe uma forma radicalmente nova de atacar
+    classificacao: confirmada
+    explicacao: >-
+      A frase é de David Silva, da CyberX. O CNCS diz o mesmo sobre o ARTEX: a ferramenta «não inventa técnicas
+      novas», mas reduz a perícia e os recursos necessários.
+    fontes: [cncs-artex]
+  - texto: A diretiva NIS2 foi transposta para Portugal pelo Regime Jurídico da Cibersegurança
+    classificacao: confirmada
+    explicacao: É o Decreto-Lei n.º 125/2025, publicado em 4 de dezembro de 2025.
+    fontes: [rtp-regime, pwc-nis2]
+fontes:
+  - id: cncs-artex
+    entidade: Centro Nacional de Cibersegurança
+    titulo: Orientação técnica sobre o ARTEX
+    data: 14 de dezembro de 2026
+    url: https://www.cncs.gov.pt/docs/orientacao-tecnica-cncs-artex.pdf
+    tipo: primaria
+  - id: governo-gabinete
+    entidade: Governo de Portugal
+    titulo: 'Cibersegurança: Gabinete de Crise ativado em Modo de Alerta'
+    data: 22 de dezembro de 2026
+    url: https://portugal.gov.pt/gc25/comunicacao/noticias/ciberseguranca-gabinete-de-crise-ativado-em-modo-de-alerta-
+    tipo: primaria
+  - id: crowdstrike
+    entidade: CrowdStrike
+    titulo: 2026 CrowdStrike Global Threat Report
+    data: 24 de fevereiro de 2026
+    url: https://crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report
+    tipo: primaria
+  - id: mandiant
+    entidade: Google/Mandiant
+    titulo: M-Trends 2026, dados e conclusões
+    data: '2026'
+    url: https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026
+    tipo: primaria
+  - id: dn-incidentes
+    entidade: Diário de Notícias/Lusa
+    titulo: Cibersegurança nacional registou mais 50% de incidentes do que em 2025
+    data: 18 de dezembro de 2026
+    url: https://www.dn.pt/sociedade/cibersegurana-nacional-registou-mais-50-de-incidentes-do-que-em-2025
+    tipo: secundaria
+  - id: eco-pj
+    entidade: ECO/Lusa
+    titulo: Um em cada três inquéritos de cibercrime foram abertos em dezembro
+    data: 29 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/29/um-em-cada-tres-inqueritos-de-cibercrime-foram-abertos-em-dezembro/
+    tipo: secundaria
+  - id: observador-pj
+    entidade: Observador/Lusa
+    titulo: Cerca de um em cada três inquéritos relacionados com cibercrime foram abertos em dezembro
+    data: 29 de dezembro de 2026
+    url: https://observador.pt/2026/12/29/cerca-de-um-em-cada-tres-inqueritos-relacionados-com-cibercrime-foram-abertos-em-dezembro/
+    tipo: secundaria
+  - id: eco-cncs
+    entidade: ECO
+    titulo: Autoridade da cibersegurança já detetou 5.730 vulnerabilidades em 115 entidades em 2026
+    data: 23 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/23/autoridade-da-ciberseguranca-ja-detetou-5-730-vulnerabilidades-em-115-entidades-em-2026/
+    tipo: secundaria
+  - id: tek-cncs
+    entidade: TEK Notícias
+    titulo: 5.730 falhas de segurança detetadas em 115 entidades portuguesas
+    data: 23 de dezembro de 2026
+    url: https://tek.sapo.pt/noticias/computadores/artigos/5-730-falhas-de-seguranca-detetadas-em-115-entidades-portuguesas-ia-esta-a-acelerar-os-ciberataques/
+    tipo: secundaria
+  - id: itinsight-hiscox
+    entidade: IT Insight
+    titulo: Incidentes ligados à IA quase duplicam em Portugal
+    data: 16 de setembro de 2026
+    url: https://www.itinsight.pt/news/seguranca/incidentes-ligados-a-ia-quase-duplicam-em-portugal
+    tipo: secundaria
+  - id: tek-onda
+    entidade: TEK Notícias
+    titulo: CGD continua em baixo. Endesa, ginásios GoFit, IKEA e mais empresas não escapam à onda de ciberataques
+    data: 23 de dezembro de 2026
+    url: https://tek.sapo.pt/noticias/computadores/artigos/cgd-continua-em-baixo-endesa-ginasios-gofit-ikea-e-mais-empresas-nao-escapam-a-onda-de-ciberataques/
+    tipo: secundaria
+  - id: nam-cgd
+    entidade: Notícias ao Minuto
+    titulo: Ciberataque à CGD, o que se passou e o que falta resolver
+    data: 21 de dezembro de 2026
+    url: https://www.noticiasaominuto.com/tech/3103547/ciberataque-a-cgd-o-que-se-passou-e-o-que-falta-resolver
+    tipo: secundaria
+  - id: rtp-regime
+    entidade: RTP
+    titulo: Regime que reforça Centro Nacional de Cibersegurança publicado em Diário da República
+    data: 4 de dezembro de 2025
+    url: https://www.rtp.pt/noticias/economia/regime-que-reforca-centro-nacional-de-ciberseguranca-publicado-em-diario-da-republica_n1702457
+    tipo: secundaria
+  - id: pwc-nis2
+    entidade: PwC Portugal
+    titulo: Transposição da Diretiva NIS2
+    url: https://www.pwc.pt/pt/temas-actuais/dl-125-2025.html
+    tipo: secundaria

@@ -1,0 +1,99 @@
+titulo: "Renováveis acima de 80% só no primeiro trimestre. Até novembro foram 63%"
+tema: Energia
+verificadoEm: 2026-12-31
+resumo: >-
+  Os números da eletricidade estavam certos para o primeiro trimestre de 2026, muito chuvoso e ventoso. O título não indica o período e já não descreve o ano: até novembro, as renováveis abasteceram 63% do consumo e as importações 24%. No gás há um erro: a Nigéria não forneceu 3,8%, mas cerca de 36%. Ficou quase empatada com os Estados Unidos, e a REN coloca-a em primeiro lugar.
+artigo:
+  titulo: "Portugal bate recorde no consumo de eletricidade com renováveis acima dos 80%"
+  autor: "Redação"
+  orgao: "Líder / SAPO"
+  publicadoEm: 2026-04-09
+  url: https://sapo.pt/artigo/portugal-bate-recorde-no-consumo-de-eletricidade-com-renovaveis-acima-dos-80-69d79fd346c0e470bb4b7dde
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: "Texto completo lido no SAPO em 31 de dezembro de 2026. O resumo feito por inteligência artificial no topo da página não foi avaliado."
+dadosAte: 2026-12-31
+limites:
+  - "O valor da Nigéria no comunicado da ADENE tem uma gralha («3,.8%»). Os 35,8% são o nosso cálculo: o que falta para 100%."
+  - "A REN e a ADENE indicam quotas de gás um pouco diferentes para o mesmo trimestre. Não sabemos a causa da diferença."
+  - "Os dados de 2026 podem ser revistos. Dezembro ainda não estava publicado."
+afirmacoes:
+  - texto: "Portugal bate recorde no consumo de eletricidade com renováveis acima dos 80%"
+    classificacao: desatualizada
+    explicacao: >-
+      É verdade só para o primeiro trimestre. A produção hidroelétrica possível esteve 52% acima da média histórica e a eólica 15%. A quota desceu para 64% até setembro e 63% até novembro.
+    fontes: [adene, ren-t1, ren-setembro, ren-novembro]
+    central: true
+    destaque: true
+  - texto: "O consumo atingiu 14.624 GWh no primeiro trimestre, mais 3,8% do que o recorde de 2025"
+    classificacao: confirmada
+    explicacao: >-
+      O anterior máximo para um primeiro trimestre era de 14.086 GWh.
+    fontes: [adene, ren-t1]
+  - texto: "As renováveis abasteceram 80,4% do consumo: hídrica 38%, eólica 31,9%, solar 6,3% e biomassa 4,3%"
+    classificacao: confirmada
+    explicacao: >-
+      São os valores da ADENE, com dados da REN. A soma das parcelas dá 80,5% por causa dos arredondamentos.
+    fontes: [adene, ren-t1]
+  - texto: "A produção térmica não renovável subiu 40,8% e a eólica 12,4%. A solar desceu 7,5% e a biomassa 8,2%"
+    classificacao: confirmada
+    explicacao: >-
+      Os valores conferem. A REN liga o uso do gás às restrições na rede depois da depressão Kristin.
+    fontes: [adene, ren-t1]
+  - texto: "O saldo importador caiu 54%, para 3,3% do consumo, e reflete uma menor dependência externa"
+    classificacao: desatualizada
+    explicacao: >-
+      O valor do trimestre está certo. Depois, a situação inverteu-se: o saldo importador foi de 24% do consumo até outubro, a quota mais alta de sempre para esse período.
+    fontes: [adene, ren-outubro, ren-novembro]
+    destaque: true
+  - texto: "O consumo de gás natural subiu 13,8%, para 13.167 GWh, com mais 53,6% no setor elétrico"
+    classificacao: confirmada
+    explicacao: >-
+      Os valores do trimestre conferem. Até novembro, o consumo de gás já estava 2,8% abaixo do de 2025.
+    fontes: [adene, ren-t1, ren-novembro]
+  - texto: "Os Estados Unidos lideraram o fornecimento de gás a Portugal, com 36,6%"
+    classificacao: enganadora
+    explicacao: >-
+      A ADENE diz isto, mas a diferença para a Nigéria é inferior a um ponto. Para o mesmo trimestre, a REN indica o contrário: Nigéria 37% e Estados Unidos 36%. Até novembro, a Nigéria forneceu 54% e os Estados Unidos 35%.
+    fontes: [adene, ren-t1, ren-novembro]
+  - texto: "A Nigéria forneceu cerca de 3,8% do gás"
+    classificacao: incorreta
+    explicacao: >-
+      O artigo copiou uma gralha do comunicado da ADENE. As outras origens somam 64,2%, por isso faltam 35,8%. A REN indica 37%.
+    fontes: [adene, ren-t1]
+    destaque: true
+fontes:
+  - id: adene
+    entidade: "ADENE"
+    titulo: "Primeiro trimestre do ano marcado pela muito elevada produção renovável"
+    data: "6 de abril de 2026"
+    url: https://www.adene.pt/wp-content/uploads/2026/04/ADENE-Primeiro-trimestre-marcado-por-elevada-producao-renovavel-e-pela-forte-reducao-do-saldo-exportador-de-eletricidade.pdf
+    tipo: primaria
+  - id: ren-t1
+    entidade: "REN"
+    titulo: "Primeiro trimestre de 2026 com consumo recorde de energia elétrica"
+    data: "1 de abril de 2026"
+    url: https://www.ren.pt/media/noticias/primeiro-trimestre-de-2026-com-consumo-recorde-de-energia-eletrica
+    tipo: primaria
+  - id: ren-setembro
+    entidade: "REN"
+    titulo: "Portugal bate recorde de consumo de energia elétrica nos primeiros nove meses"
+    data: "2 de outubro de 2026"
+    url: https://www.ren.pt/media/noticias/portugal-bate-recorde-de-consumo-de-energia-eletrica-nos-primeiros-nove-meses
+    tipo: primaria
+  - id: ren-outubro
+    entidade: "REN"
+    titulo: "Renováveis abastecem 62% do consumo de energia elétrica ao fim de 10 meses"
+    data: "3 de novembro de 2026"
+    url: https://www.ren.pt/media/noticias/renovaveis-abastecem-62-do-consumo-de-energia-eletrica-ao-fim-de-10-meses
+    tipo: primaria
+  - id: ren-novembro
+    entidade: "REN"
+    titulo: "Consumo de energia elétrica sobe e renováveis abastecem 66%"
+    data: "3 de dezembro de 2026"
+    url: https://www.ren.pt/media/noticias/consumo-de-energia-eletrica-sobe-e-renovaveis-abastecem-66
+    tipo: primaria

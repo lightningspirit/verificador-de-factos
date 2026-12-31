@@ -1,0 +1,100 @@
+titulo: Lucros da banca e da Galp conferem, mas os da grande distribuição não foram recorde
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  Paulo Raimundo acerta nos dois valores que indicou. Em 2025, os cinco maiores bancos lucraram 5.226,5 milhões de euros e a Galp
+  cerca de 1.150 milhões. Já falar em lucros recorde da grande distribuição é enganador. As vendas bateram recordes, mas a dona do Pingo Doce
+  lucrou mais em 2023 do que em 2024 ou 2025.
+artigo:
+  titulo: Paulo Raimundo quer lucros dos grupos económicos a pagar custos da guerra
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-03-14
+  url: https://observador.pt/2026/03/14/paulo-raimundo-quer-lucros-dos-grupos-economicos-a-pagar-custos-da-guerra/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Observador.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Paulo Raimundo que o artigo cita. Só três têm factos verificáveis. É uma base pequena.
+  - Os lucros de cada banco vêm da agência Lusa, publicada na RTP. Refizemos a soma, mas não abrimos os relatórios dos cinco bancos.
+  - Os lucros de 2025 da Jerónimo Martins e da Sonae só foram publicados a 18 e 19 de março de 2026, dias depois do discurso.
+  - Os lucros da Sonae incluem outros negócios, como telecomunicações e centros comerciais. Não encontrámos o lucro só do Continente. Também não verificámos outras cadeias, como o Lidl ou o Auchan.
+  - Não avaliámos se estes lucros devem pagar custos da guerra. É uma opção política.
+afirmacoes:
+  - texto: Os cinco maiores bancos tiveram lucros de «mais de 5 mil milhões de euros»
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025, foram 5.226,5 milhões de euros, mais 5,9% do que em 2024 e um novo recorde. A soma confere: Caixa Geral de Depósitos 1.904
+      milhões, BCP 1.018,6, Santander Totta 963,8, Novo Banco 828,1 e BPI 512. A Caixa, com mais de um terço do total, é
+      do Estado.
+    fontes: [rtp-bancos]
+    destaque: true
+  - texto: A Galp teve «mais de mil milhões de euros de lucros»
+    classificacao: confirmada
+    explicacao: >-
+      A Galp anunciou 1,15 mil milhões de euros de resultado ajustado em 2025, o maior de sempre. Pelas normas contabilísticas internacionais, foram 1,12
+      mil milhões. Cerca de 83% do resultado operacional veio de fora de Portugal, e mais de metade do Brasil.
+    fontes: [galp, rtp-galp]
+    destaque: true
+  - texto: A grande distribuição tem lucros «históricos e recordes»
+    classificacao: enganadora
+    explicacao: >-
+      O recorde é nas vendas, e não nos lucros. A Jerónimo Martins lucrou 756 milhões de euros em 2023, 599 milhões em 2024 e 646 milhões em 2025. A
+      Sonae lucrou 357, 223 e 247 milhões nos mesmos anos. O valor da Sonae em 2023 inclui um ganho único de 168 milhões. Sem ele,
+      2025 seria o melhor dos três anos.
+    fontes: [eco-jm-2023, eco-jm-2025, rtp-distribuicao-2024, rtp-sonae-2024, sonae-2025]
+    destaque: true
+fontes:
+  - id: rtp-bancos
+    entidade: RTP
+    titulo: Principais bancos portugueses com lucros agregados superiores a cinco milhões de euros em 2025
+    data: março de 2026
+    url: https://www.rtp.pt/noticias/economia/principais-bancos-portugueses-com-lucros-agregados-superiores-a-cinco-milhoes-de-euros-em-2025_n1724071
+    tipo: secundaria
+  - id: galp
+    entidade: Galp
+    titulo: Produção no Brasil e comercialização de gás sustentam resultado recorde da Galp em 2025
+    data: 2 de março de 2026
+    url: https://www.galp.com/corp/Portals/0/Comunicados_Media/2026/03-MAR/02_03_2026%20PR%20Resultados%20Galp%202025.pdf
+    tipo: primaria
+  - id: rtp-galp
+    entidade: RTP
+    titulo: Galp com lucro recorde de 1.154 milhões de euros em 2025
+    data: 2 de março de 2026
+    url: https://www.rtp.pt/noticias/economia/galp-com-lucro-recorde-de-1154-milhoes-de-euros-em-2025_n1722695
+    tipo: secundaria
+  - id: eco-jm-2023
+    entidade: ECO
+    titulo: Lucros da Jerónimo Martins sobem 28% para 756 milhões em 2023
+    data: 6 de março de 2024
+    url: https://eco.sapo.pt/2024/03/06/lucros-da-jeronimo-martins-sobem-28-para-756-milhoes-em-2023-dividendo-sobe-para-0655-euros-por-acao/
+    tipo: secundaria
+  - id: eco-jm-2025
+    entidade: ECO
+    titulo: Lucro da Jerónimo Martins sobe 8% para 646 milhões em 2025
+    data: 18 de março de 2026
+    url: https://eco.sapo.pt/2026/03/18/lucro-da-jeronimo-martins-sobe-8-para-646-milhoes-em-2025-dividendo-cresce-para-065-euros/
+    tipo: secundaria
+  - id: rtp-distribuicao-2024
+    entidade: RTP
+    titulo: Em 2024, Sonae lucrou 223 milhões, a Jerónimo Martins 599 milhões
+    data: março de 2025
+    url: https://www.rtp.pt/noticias/economia/em-2024-sonae-lucrou-223-milhoes-a-jeronimo-martins-599-milhoes_v1642317
+    tipo: secundaria
+  - id: rtp-sonae-2024
+    entidade: RTP
+    titulo: Sonae com lucro de 223 ME e vendas recorde de quase 10 mil ME em 2024
+    data: março de 2025
+    url: https://www.rtp.pt/noticias/economia/sonae-com-lucro-de-223-me-e-vendas-recorde-de-quase-10-mil-me-em-2024_n1642088
+    tipo: secundaria
+  - id: sonae-2025
+    entidade: Sonae
+    titulo: Resultados de 2025
+    data: 19 de março de 2026
+    url: https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/03/19/Connect_20260319easonaesgpsfy25pt0.pdf
+    tipo: primaria

@@ -9,7 +9,7 @@ Um site que compara artigos de imprensa e afirmações públicas com as fontes. 
 1. Um modelo de IA lê o artigo e separa as afirmações que se podem verificar. As opiniões e as previsões ficam de fora.
 2. Compara cada afirmação com as fontes. As fontes oficiais, como o INE, uma lei ou o relatório original, vêm primeiro.
 3. Dá uma classificação a cada afirmação e explica porquê, com links para as fontes.
-4. O responsável pelo projeto decide o que é publicado.
+4. Uma segunda revisão, feita por outra sessão de IA, volta a abrir o artigo e as fontes. Se não houver dúvidas, a verificação é publicada. Se houver, decide o responsável pelo projeto. As regras estão em [Revisão e merge automáticos](docs/revisao-automatica.md).
 
 A IA pode errar. Por isso, cada página mostra as fontes, o modelo usado e as correções feitas.
 
@@ -41,7 +41,7 @@ Confirmamos o erro nas fontes antes de corrigir. A correção fica registada na 
 2. Crie um ficheiro em `src/content/verificacoes/`. Use um dos que já existem como modelo.
 3. Siga as regras de [CLAUDE.md](CLAUDE.md). Servem para pessoas e para modelos de IA. O ficheiro tem de indicar o modelo que fez a verificação.
 4. Corra `npm test` e `npm run build`.
-5. Abra um pull request em rascunho, com uma só verificação.
+5. Abra um pull request em rascunho, com uma só verificação. Na descrição, junte a secção «Dúvidas em aberto». Quando estiver pronta, tire-o de rascunho.
 
 Não copie o texto do artigo: use o link e citações curtas.
 
@@ -49,7 +49,7 @@ Não copie o texto do artigo: use o link e citações curtas.
 
 Abra um pull request pequeno, com uma só mudança, e explique o problema que resolve. As regras de design também estão em [CLAUDE.md](CLAUDE.md).
 
-O responsável pelo projeto revê as propostas de outras pessoas e decide se as aceita.
+As propostas de outras pessoas nunca são publicadas automaticamente: o responsável pelo projeto decide se as aceita.
 
 ## Correr o site no seu computador
 

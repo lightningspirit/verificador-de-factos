@@ -1,0 +1,142 @@
+titulo: O novo regime das escolas ainda não é definitivo, ao contrário do que o artigo deixa entender
+tema: Educação
+verificadoEm: 2026-12-31
+resumo: >-
+  O artigo relata bem as críticas da Fenprof, mas omite que o Governo aprovou o decreto-lei só na generalidade
+  e para audições. O texto ainda pode mudar. Também simplifica o modelo dos Açores e da Madeira: os pais e os
+  alunos votam através de representantes. As datas de dezembro e a regra dos dois candidatos estão corretas.
+artigo:
+  titulo: Fenprof contra novo regime de governação das escolas
+  autor: Agência Lusa
+  orgao: Observador, no SAPO
+  publicadoEm: 2026-12-30
+  url: https://sapo.pt/artigo/fenprof-contra-novo-regime-de-governacao-das-escolas-6b35697c4ecad1b7e5039962
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.1'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo no SAPO e comparámo-lo com a versão publicada no Observador.
+dadosAte: 2026-12-31
+limites:
+  - Não encontrámos o texto do decreto-lei. A proposta foi verificada no comunicado do Governo e em notícias.
+  - Não avaliámos as opiniões da Fenprof, como a de que o professor passa a «mero funcionário».
+  - A lei da Madeira foi lida na versão de 2006. Não encontrámos alterações posteriores às regras de eleição, mas não consultámos todo o Jornal Oficial.
+  - Quatro afirmações dependem só da Fenprof ou de um texto que não é público. Não contam para o índice.
+afirmacoes:
+  - texto: O Conselho de Ministros aprovou, no dia 21, um decreto-lei que estabelece um novo regime
+    classificacao: enganadora
+    explicacao: >-
+      A data está certa, mas falta uma informação essencial. O comunicado diz que o decreto-lei foi aprovado
+      «na generalidade e para audições». Não é a versão final. O Governo disse que o vai discutir com partidos
+      e sindicatos. O próprio documento da Fenprof cita esta condição.
+    fontes: [conselho-ministros, observador-cm, fenprof-posicao]
+    destaque: true
+  - texto: Nos Açores e na Madeira, o órgão de gestão é escolhido «por sufrágio de toda a comunidade, por listas, com Conselhos Executivos»
+    classificacao: enganadora
+    explicacao: >-
+      Há eleição por listas, sem pré-seleção. Mas nem toda a comunidade vota diretamente. Os pais e os alunos
+      participam através de representantes, e só os alunos do secundário os têm. Na Madeira, a lei também
+      permite que a escola opte por um diretor. A Fenprof explica estes limites no seu documento e diz que, na
+      prática, as escolas da Madeira escolheram o Conselho Executivo.
+    fontes: [acores-2023, madeira-2006, fenprof-posicao]
+    destaque: true
+  - texto: A Fenprof está contra o novo regime de governação das escolas
+    classificacao: confirmada
+    explicacao: A federação publicou a sua posição a 30 de dezembro. Contesta a proposta e exige negociação.
+    fontes: [fenprof-comunicado, fenprof-posicao]
+    central: true
+  - texto: A comunidade escolar escolhe entre dois candidatos a diretor, «previamente nomeados»
+    classificacao: confirmada
+    explicacao: >-
+      O Conselho Geral seleciona dois candidatos, depois de uma apresentação pública. A seguir, votam
+      professores, pessoal não docente, pais e alunos. O artigo não explica que hoje é o Conselho Geral que
+      elege o diretor, sem esta votação alargada.
+    fontes: [observador-diretores]
+    destaque: true
+  - texto: O ministério apresentou o novo Regime de Autonomia e Governação Escolar a 15 de dezembro
+    classificacao: confirmada
+    explicacao: >-
+      Foi num encontro com diretores, em Lisboa, com o lema «Educação com Futuro: Mais Autonomia, Melhor
+      Aprendizagem».
+    fontes: [observador-diretores, observador-encontro, fenprof-posicao]
+  - texto: A conferência de imprensa foi no Porto, no Sindicato dos Professores do Norte, e é a primeira de três
+    classificacao: confirmada
+    explicacao: A Fenprof confirma a data, 30 de dezembro, o local e a série de três conferências.
+    fontes: [fenprof-comunicado]
+  - texto: A proposta prevê a «escolha uninominal dos membros do Conselho Geral»
+    classificacao: nao-verificavel
+    explicacao: >-
+      O texto da proposta não é público. Um resumo da apresentação, publicado num blogue de educação, fala em
+      candidaturas individuais, mas com «votação plurinominal», em que se vota em vários nomes. Não
+      encontrámos um documento oficial que esclareça a diferença.
+    fontes: [blogue-arlindo]
+  - texto: O decreto-lei não foi enviado às estruturas sindicais
+    classificacao: nao-verificavel
+    explicacao: A Fenprof afirma-o no seu documento. Não encontrámos uma confirmação ou um desmentido do ministério.
+    fontes: [fenprof-posicao]
+  - texto: A Fenprof tem uma reunião marcada para 6 de janeiro
+    classificacao: nao-verificavel
+    explicacao: Não encontrámos a convocatória nem outra fonte independente.
+  - texto: Seguem-se conferências a 5 de janeiro, em Coimbra, e a 11 de janeiro, em Lisboa
+    classificacao: nao-verificavel
+    explicacao: >-
+      A Fenprof confirma que haverá mais duas conferências e os seus temas. O comunicado que lemos não indica
+      as datas nem os locais.
+    fontes: [fenprof-comunicado]
+fontes:
+  - id: conselho-ministros
+    entidade: Governo de Portugal
+    titulo: Comunicado do Conselho de Ministros
+    data: 21 de dezembro de 2026
+    url: https://portugal.gov.pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-21-de-dezembro-de-2026
+    tipo: primaria
+  - id: acores-2023
+    entidade: Diário da República
+    titulo: Decreto Legislativo Regional n.º 19/2023/A, artigos 72.º e 73.º
+    data: 31 de maio de 2023
+    url: https://files.dre.pt/1s/2023/05/10500/0003300085.pdf
+    tipo: primaria
+  - id: madeira-2006
+    entidade: Diário da República
+    titulo: Decreto Legislativo Regional n.º 21/2006/M, regras do conselho executivo ou diretor
+    data: 21 de junho de 2006
+    url: https://escoladigital.madeira.gov.pt/ebspsol/wp-content/uploads/sites/40/2024/10/Decreto-Legislativo-Regional-n.o-21_2006_M-de-21-de-junho.pdf
+    tipo: primaria
+  - id: fenprof-comunicado
+    entidade: Fenprof
+    titulo: Comunicado sobre a conferência de imprensa
+    data: 30 de dezembro de 2026
+    url: https://www.fenprof.pt/fenprof-contesta-proposta-do-governo-para-a-governacao-escolar-e-exige-negociacao-nao-e-possivel-educar-para-a-democracia-sem-uma-escola-democratica
+    tipo: primaria
+  - id: fenprof-posicao
+    entidade: Fenprof
+    titulo: Revisão do regime de autonomia e gestão das escolas, posição da Fenprof
+    data: dezembro de 2026
+    url: https://www.fenprof.pt/media/download/B26B29FD744B77922AF84DC35139E54D/rage-posicao-fenprof.pdf
+    tipo: primaria
+  - id: observador-cm
+    entidade: Observador
+    titulo: Conselho de Ministros em direto
+    data: 21 de dezembro de 2026
+    url: https://observador.pt/liveblogs/conselho-de-ministros-reune-se-na-tarde-desta-segunda-feira-antes-da-apresentacao-de-boas-festas-ao-presidente-da-republica/
+    tipo: secundaria
+  - id: observador-diretores
+    entidade: Observador
+    titulo: Notícia sobre a eleição direta dos diretores
+    data: 15 de dezembro de 2026
+    url: https://observador.pt/2026/12/15/diretores-escolares-passam-a-ser-eleitos-diretamente-pela-comunidade-com-maior-peso-dos-professores/
+    tipo: secundaria
+  - id: observador-encontro
+    entidade: Observador
+    titulo: Notícia sobre as propostas entregues pela Fenprof
+    data: 4 de dezembro de 2026
+    url: https://observador.pt/2026/12/04/fenprof-quer-ser-ouvida-sobre-novo-modelo-de-gestao-escolar/
+    tipo: secundaria
+  - id: blogue-arlindo
+    entidade: Blog DeAr Lindo
+    titulo: Resumo da proposta apresentada pelo ministério
+    data: 15 de dezembro de 2026
+    url: https://www.arlindovsky.net/2026/12/novo-regime-de-autonomia-e-governacao-escolar-as-principais-alteracoes-apresentadas-pelo-meci
+    tipo: secundaria

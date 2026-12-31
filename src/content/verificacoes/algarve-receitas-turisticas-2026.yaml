@@ -1,0 +1,111 @@
+titulo: Alojamento turístico do Algarve já rendeu mais até novembro do que em todo o ano de 2025
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  Os números estão certos. Até novembro, o alojamento turístico do Algarve rendeu 1.872 milhões de euros, mais 70
+  milhões do que em todo o ano de 2025, e teve 20,3 milhões de dormidas. Faltam dois dados de contexto: passar o ano
+  anterior até novembro acontece todos os anos desde 2023, e em novembro o Algarve teve a maior quebra regional de dormidas do
+  país. Só os dados do aeroporto em novembro ficam por confirmar.
+artigo:
+  titulo: Algarve ultrapassa receitas turísticas de 2025 e supera 20 milhões de dormidas
+  autor: Cristina Mendonça
+  orgao: Postal, no SAPO
+  publicadoEm: 2026-12-30
+  url: https://sapo.pt/artigo/algarve-ultrapassa-receitas-turisticas-de-2025-e-supera-20-milhoes-de-dormidas-6b353c888a37cc8e25cb3472
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido no SAPO, que republica o artigo do Postal, em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Os dados de 2026 ainda podem mudar. O INE indica que os de novembro são preliminares.
+  - Os dados do INE não incluem o alojamento local com menos de 10 camas.
+  - Os proveitos são valores em euros de cada ano, sem descontar a inflação.
+  - O INE ainda não publicou os passageiros dos aeroportos em novembro de 2026.
+afirmacoes:
+  - texto: O Algarve ultrapassa as receitas turísticas de 2025, com cerca de 70 milhões de euros a mais
+    classificacao: confirmada
+    explicacao: >-
+      Os proveitos foram de 1.872,4 milhões de euros até novembro e de 1.802,5 milhões em todo o ano de 2025. A
+      diferença é de 69,9 milhões. São só as receitas dos estabelecimentos de alojamento, como o artigo explica no
+      texto, e não todo o dinheiro gasto por turistas. O mesmo aconteceu em 2023, 2024 e 2025: até novembro, os
+      proveitos já superavam os do ano anterior completo.
+    fontes: [ine-turismo]
+    central: true
+    destaque: true
+  - texto: O Algarve supera 20 milhões de dormidas até novembro, mais 1% do que no mesmo período de 2025
+    classificacao: confirmada
+    explicacao: >-
+      Foram 20,33 milhões, face a 20,13 milhões, mais 1,0%. O Algarve foi a região com mais dormidas. A marca dos 20
+      milhões até novembro já tinha sido passada em 2024 e em 2025.
+    fontes: [ine-turismo]
+    central: true
+  - texto: Os proveitos totais cresceram 6,3% até novembro e os de aposento 6,7%, para 1.406 milhões de euros
+    classificacao: confirmada
+    explicacao: >-
+      Os proveitos totais passaram de 1.761,0 para 1.872,4 milhões de euros. Os de aposento, que são só as dormidas,
+      passaram de 1.318,0 para 1.405,8 milhões. As percentagens estão certas.
+    fontes: [ine-turismo]
+  - texto: A região recebeu 5,2 milhões de hóspedes até novembro, mais 1,8%
+    classificacao: confirmada
+    explicacao: Foram 5,23 milhões de hóspedes, face a 5,14 milhões no mesmo período de 2025.
+    fontes: [ine-turismo]
+  - texto: O Algarve concentra 25,8% das dormidas do país e tem a estada média mais longa do continente, 3,89 noites
+    classificacao: confirmada
+    explicacao: >-
+      São 20,33 milhões num total de 78,81 milhões de dormidas, ou 25,8%. A estada média nacional é de 2,54 noites. A
+      Madeira tem uma estada mais longa, de 4,43 noites, mas o artigo fala só do continente.
+    fontes: [ine-turismo]
+  - texto: Albufeira teve mais de 7,5 milhões de dormidas até novembro, mais 3,9%, e só fica atrás de Lisboa
+    classificacao: confirmada
+    explicacao: >-
+      Foram 7,52 milhões, face a 15,19 milhões em Lisboa. Só em novembro, as dormidas em Albufeira caíram 15,9% e o
+      município ficou em quarto lugar, atrás de Lisboa, Porto e Funchal. O artigo não o diz.
+    fontes: [ine-turismo]
+  - texto: Sete municípios do Algarve estão entre os 15 do país com mais dormidas
+    classificacao: confirmada
+    explicacao: >-
+      São Albufeira, Loulé, Portimão, Lagos, Lagoa, Vila Real de Santo António e Tavira, no acumulado até novembro.
+    fontes: [ine-turismo]
+  - texto: Em novembro, o Algarve teve 802 mil dormidas, menos 8,3%, e 232 mil hóspedes, menos 7,4%
+    classificacao: confirmada
+    explicacao: >-
+      Os valores estão certos, tal como as quebras nacionais de 3,2% nas dormidas e de 3,8% nos hóspedes. O artigo não
+      diz que a quebra de dormidas do Algarve foi a maior entre todas as regiões. Nesse mês, a Grande Lisboa e o Norte
+      tiveram mais dormidas do que o Algarve.
+    fontes: [ine-turismo]
+    destaque: true
+  - texto: Em novembro, os proveitos totais do Algarve desceram 1,3%, para 54,8 milhões de euros
+    classificacao: confirmada
+    explicacao: Eram 55,5 milhões em novembro de 2025. No conjunto do país, os proveitos subiram 0,1%.
+    fontes: [ine-turismo]
+  - texto: Em novembro, o rendimento por quarto disponível subiu 2,3% no Algarve e desceu 2,7% no país
+    classificacao: confirmada
+    explicacao: >-
+      No Algarve, passou de 27,4 para 28,0 euros. No país, desceu de 47,2 para 45,9 euros. O rendimento por quarto
+      ocupado também está certo: mais 5,3% no Algarve e mais 1,6% no país. O valor por quarto disponível subiu apesar
+      de os proveitos de aposento terem descido 1,0%, o que indica que havia menos quartos disponíveis.
+    fontes: [ine-turismo]
+  - texto: O Aeroporto de Faro perdeu 8,9% dos passageiros em novembro e soma 10,3 milhões no ano, mais 2,8%
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos uma fonte pública com os dados de novembro. O artigo não indica a origem. Os valores são
+      coerentes com os do INE: 9,90 milhões até outubro e 448 mil em novembro de 2025. Com menos 8,9% em novembro, o
+      total seria de 10,31 milhões, mais 2,8%. O recorde de 2025 foi de 10,39 milhões.
+    fontes: [ine-aereo]
+fontes:
+  - id: ine-turismo
+    entidade: INE
+    titulo: Atividade turística, estimativa rápida de novembro de 2026 (quadros 1, 2, 7, 12, 17, 19, 21, 23 e 25)
+    data: 30 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770296155&DESTAQUESmodo=2
+    tipo: primaria
+  - id: ine-aereo
+    entidade: INE
+    titulo: Estatísticas rápidas do transporte aéreo, outubro de 2026 (quadro 3)
+    data: 14 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=707280077&DESTAQUEStema=55488&DESTAQUESmodo=2
+    tipo: primaria

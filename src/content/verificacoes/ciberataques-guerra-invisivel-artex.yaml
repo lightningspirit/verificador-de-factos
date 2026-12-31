@@ -1,0 +1,256 @@
+titulo: Alertas do ARTEX têm as datas certas, mas a Coreia do Sul reagiu antes das empresas citadas
+tema: Cibersegurança
+verificadoEm: 2026-12-31
+resumo: >-
+  O artigo diz que as empresas privadas deram o alarme em outubro e que «só mais tarde os Estados reagiram». Omite a
+  Coreia do Sul. O regulador financeiro coreano reuniu de emergência em 2 de outubro, cinco dias antes do alerta da
+  CrowdStrike sobre os mesmos ataques. Os outros números verificados conferem, alguns com ressalvas.
+artigo:
+  titulo: Ciberataques. Uma guerra invisível que poucos querem assumir, mas faz vítimas diárias (II)
+  autor: Ricardo Simões Ferreira
+  orgao: Diário de Notícias
+  publicadoEm: 2026-12-30
+  url: https://sapo.pt/artigo/ciberataques-uma-guerra-invisivel-que-poucos-querem-assumir-mas-faz-vitimas-diarias-ii-6b344ab64ecad1b7e5ea4a67
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do SAPO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - É um artigo de opinião, o segundo de uma série. As opiniões e as propostas sobre o papel do Estado, das empresas e das seguradoras não contam para o índice. Não avaliámos a primeira parte.
+  - Não conseguimos abrir a orientação técnica do CNCS, o alerta do FBI nem o relatório completo da Verizon. Para o CNCS e a Verizon, usámos fontes que os citam. Não avaliámos a data do alerta do FBI.
+  - Não avaliámos o memorando dos Estados Unidos sobre operações de empresas privadas, porque não conseguimos abrir o texto nem uma análise jurídica.
+  - Os números da CrowdStrike, da Verizon, da Chainalysis e do NCC Group são de empresas do setor. Dependem dos casos que cada uma acompanha.
+afirmacoes:
+  - texto: Uma guerra invisível que «faz vítimas diárias»
+    classificacao: confirmada
+    explicacao: >-
+      O CNCS registou 5.797 incidentes em Portugal até 14 de dezembro de 2026, sem contar a deteção automática. São
+      cerca de 17 por dia. Um incidente não corresponde sempre a uma vítima diferente.
+    fontes: [observador-cncs]
+    central: true
+  - texto: As empresas deram o alarme sobre o ARTEX em outubro e «só mais tarde os Estados reagiram»
+    classificacao: enganadora
+    explicacao: >-
+      A ordem é válida para as entidades que o artigo cita, mas não para todos os Estados. Em 2 de outubro, o regulador
+      financeiro da Coreia do Sul reuniu de emergência, mandou os bancos rever a segurança e partilhou os endereços dos
+      atacantes. Nesse dia falou de agentes de IA, sem referir o ARTEX na notícia consultada. No dia 5, a imprensa já
+      noticiava vestígios do ARTEX num servidor. A CrowdStrike publicou a sua análise destes ataques em 7 de outubro.
+    fontes: [sbs-coreia, korea-times, crowdstrike-artex]
+    destaque: true
+  - texto: O CERT-EU alertou para o ARTEX em 5 de novembro, o SIRP e a CISA no dia 30
+    classificacao: confirmada
+    explicacao: As três datas conferem. O alerta português é do SIS, o serviço de segurança que integra o SIRP.
+    fontes: [cert-eu, sapo-sis, cisa]
+  - texto: Quando o CNCS lançou a orientação técnica, em 14 de dezembro, já havia cerca de 40 incidentes no país
+    classificacao: confirmada
+    explicacao: >-
+      São incidentes associados ao ARTEX, registados até à primeira semana de dezembro. Não é o total de
+      ciberataques em Portugal.
+    fontes: [observador-opiniao, euronews-artex]
+    destaque: true
+  - texto: O ARTEX atinge quase 3000 tentativas por minuto e obtém privilégios em menos de três horas
+    classificacao: confirmada
+    explicacao: >-
+      A Microsoft mediu um pico de cerca de 2.900 tentativas falhadas por minuto em 11 de outubro. As menos de três horas
+      são de alguns ataques, não de todos. O artigo não faz essa ressalva.
+    fontes: [microsoft, cert-eu-dezembro]
+  - texto: O ARTEX tentou aceder a mais de 2250 ambientes Microsoft 365 através da ConnectWise
+    classificacao: confirmada
+    explicacao: >-
+      É o número da Microsoft. São tentativas de acesso, como o artigo diz, e não 2.250 ambientes invadidos.
+    fontes: [microsoft]
+  - texto: O tempo médio para um atacante se espalhar pela rede caiu para 29 minutos em 2025
+    classificacao: confirmada
+    explicacao: >-
+      O recorde de 27 segundos e a subida de 89% também estão no relatório da CrowdStrike. Os 89% medem a atividade de
+      atacantes que usam IA, em comparação com 2024.
+    fontes: [crowdstrike-relatorio]
+  - texto: Em 2026, foram publicadas mais de 100.000 vulnerabilidades
+    classificacao: confirmada
+    explicacao: >-
+      A base de dados dos Estados Unidos publicou 124.307 entre 1 de janeiro e 22 de dezembro, segundo a contagem da
+      Stingrai. Em todo o ano de 2025 foram 48.149.
+    fontes: [stingrai]
+  - texto: Só dois Estados-membros transpuseram a diretiva NIS2 dentro do prazo
+    classificacao: confirmada
+    explicacao: O prazo era outubro de 2024. O Tribunal de Contas Europeu confirma que só dois países o cumpriram.
+    fontes: [tce]
+    destaque: true
+  - texto: Dezoito meses depois, não havia um único contrato assinado para os dois polos europeus de alerta
+    classificacao: confirmada
+    explicacao: >-
+      O Tribunal de Contas Europeu escreve que nenhum lote tinha contrato 18 meses após o lançamento do concurso. É a
+      situação à data da auditoria. Os concursos dos polos ENSOC e ATHENA abriram em maio e julho de 2024.
+    fontes: [tce]
+  - texto: No caso da CGD, a deteção veio de dentro e não de um aviso oficial
+    classificacao: confirmada
+    explicacao: O banco diz que o ataque foi «detetado através dos seus sistemas de segurança internos». A única fonte é a própria CGD.
+    fontes: [euronews-cgd]
+  - texto: A exploração de falhas foi a principal porta de entrada (31%) e só 26% foram totalmente resolvidas
+    classificacao: confirmada
+    explicacao: >-
+      Os 31% referem-se às violações de dados analisadas pela Verizon. Os 26% e a mediana de 43 dias são só das falhas da
+      lista da CISA de vulnerabilidades já exploradas, e não de todas. O artigo não o diz.
+    fontes: [verizon, zafran]
+  - texto: Os resgates pagos caíram cerca de 8% em 2025, para 820 milhões de dólares, com 28% das vítimas a pagar
+    classificacao: confirmada
+    explicacao: >-
+      Os valores são da Chainalysis, mas são provisórios. A empresa prevê que o total de 2025 chegue aos 900 milhões ou
+      os ultrapasse, o que pode anular a queda face aos 892 milhões de 2024. O artigo não o diz. O resgate mediano subiu 368%.
+    fontes: [chainalysis]
+    destaque: true
+  - texto: O NCC Group registou um recorde de 7874 incidentes de ransomware em 2025, mais 50%
+    classificacao: confirmada
+    explicacao: O total, o aumento e o recorde estão no comunicado do NCC Group.
+    fontes: [ncc]
+  - texto: O filtro britânico de DNS travou 1,5 milhões de domínios maliciosos em sete anos
+    classificacao: confirmada
+    explicacao: >-
+      O número é do centro britânico de cibersegurança, em abril de 2024. A Nominet operava então o serviço. O contrato com
+      a Cloudflare, em colaboração com a Accenture, foi anunciado no mesmo dia, para começar em setembro de 2024.
+    fontes: [ncsc]
+  - texto: O Reino Unido tem um pacote de 90 milhões de libras para apoiar pequenas entidades
+    classificacao: confirmada
+    explicacao: >-
+      O valor é para três anos e inclui as pequenas e médias empresas, mas não é só para elas.
+    fontes: [reino-unido]
+  - texto: O Decreto-Lei n.º 125/2025 aditou o artigo 8.º-A à Lei do Cibercrime
+    classificacao: confirmada
+    explicacao: >-
+      O artigo afasta a punição de quem procura vulnerabilidades com a única intenção de as identificar e comunicar, se
+      cumprir várias condições. Não autoriza contra-ataques.
+    fontes: [lei-cibercrime]
+fontes:
+  - id: tce
+    entidade: Tribunal de Contas Europeu
+    titulo: 'Special report 19/2026: Detecting and responding to cybersecurity incidents (pontos 33 e 66 a 70)'
+    data: setembro de 2026
+    url: https://www.eca.europa.eu/ECAPublications/SR-2026-19/SR-2026-19_EN.pdf
+    tipo: primaria
+  - id: cert-eu
+    entidade: CERT-EU
+    titulo: 'From Penetration Testing to Cyber Threat: Beware of ARTEX'
+    data: 5 de novembro de 2026
+    url: https://www.cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex
+    tipo: primaria
+  - id: cert-eu-dezembro
+    entidade: CERT-EU
+    titulo: AI-driven attacks are here. Close the doors before the break
+    data: 16 de dezembro de 2026
+    url: https://www.cert.europa.eu/blog/close-the-doors-before-the-break
+    tipo: primaria
+  - id: cisa
+    entidade: CISA
+    titulo: Defending Against Malicious Use of Agentic Offensive Frameworks
+    data: 30 de novembro de 2026, atualizado em 15 de dezembro
+    url: https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks
+    tipo: primaria
+  - id: microsoft
+    entidade: Microsoft
+    titulo: AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise
+    data: 21 de outubro de 2026
+    url: https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/
+    tipo: primaria
+  - id: crowdstrike-artex
+    entidade: CrowdStrike
+    titulo: Unknown Threat Actor Uses AI-Driven ARTEX to Target South Korean Finance
+    data: 7 de outubro de 2026
+    url: https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/
+    tipo: primaria
+  - id: crowdstrike-relatorio
+    entidade: CrowdStrike
+    titulo: 2026 CrowdStrike Global Threat Report
+    data: 24 de fevereiro de 2026
+    url: https://www.crowdstrike.com/en-us/press-releases/2026-crowdstrike-global-threat-report/
+    tipo: primaria
+  - id: verizon
+    entidade: Verizon
+    titulo: Vulnerability exploitation top breach entry point, 2026 industry-wide DBIR finds
+    data: '2026'
+    url: https://www.verizon.com/about/news/breach-industry-wide-dbir-finds
+    tipo: primaria
+  - id: chainalysis
+    entidade: Chainalysis
+    titulo: Pagamentos de ransomware em 2025
+    data: '2026'
+    url: https://www.chainalysis.com/blog/crypto-ransomware-2026/
+    tipo: primaria
+  - id: ncc
+    entidade: NCC Group
+    titulo: Annual Cyber Threat Intelligence 2025
+    data: março de 2026
+    url: https://www.nccgroup.com/newsroom/ncc-group-annual-cyber-threat-intelligence-2025/
+    tipo: primaria
+  - id: ncsc
+    entidade: National Cyber Security Centre (Reino Unido)
+    titulo: Nova parceria para o serviço de DNS protetor
+    data: 17 de abril de 2024
+    url: https://www.ncsc.gov.uk/news/ncsc-new-pdns-partnership
+    tipo: primaria
+  - id: reino-unido
+    entidade: Governo do Reino Unido
+    titulo: Call to action for AI companies to work with UK government on national cyber defence
+    data: 22 de abril de 2026
+    url: https://www.gov.uk/government/news/call-to-action-for-ai-companies-to-work-with-uk-government-on-national-cyber-defence
+    tipo: primaria
+  - id: lei-cibercrime
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: Lei do Cibercrime (Lei n.º 109/2009), versão atualizada
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=1137&tabela=leis
+    tipo: primaria
+  - id: stingrai
+    entidade: Stingrai
+    titulo: CVE Statistics 2026, com os dados da base NVD
+    data: 23 de dezembro de 2026
+    url: https://www.stingrai.io/blog/cve-statistics-2026
+    tipo: secundaria
+  - id: zafran
+    entidade: Zafran
+    titulo: 'Patches Take Weeks, Exploits Take Hours: The 2026 DBIR'
+    data: '2026'
+    url: https://www.zafran.io/resources/patches-take-weeks-exploits-take-hours-the-2026-dbir-makes-the-math-brutal
+    tipo: secundaria
+  - id: sbs-coreia
+    entidade: SBS News
+    titulo: Authorities Order Banks and Credit Card Companies to Conduct Self-Security Checks
+    data: 2 de outubro de 2026
+    url: https://news.sbs.co.kr/amp/news.amp?news_id=N1008781221
+    tipo: secundaria
+  - id: korea-times
+    entidade: The Korea Times
+    titulo: AI-powered attacks on banks expose technological lag in Korea's financial cyber defenses
+    data: 5 de outubro de 2026
+    url: https://www.koreatimes.co.kr/business/banking-finance/20261005/ai-powered-attacks-on-banks-expose-technological-lag-in-koreas-financial-cyber-defenses
+    tipo: secundaria
+  - id: sapo-sis
+    entidade: SAPO
+    titulo: SIS alerta para nova ferramenta de inteligência artificial usada em ciberataques contra Portugal
+    url: https://sapo.pt/artigo/sis-alerta-para-nova-ferramenta-de-inteligencia-artificial-usada-em-ciberataques-contra-portugal-6b105680fe173f2a747db48c
+    tipo: secundaria
+  - id: observador-cncs
+    entidade: Observador
+    titulo: Portugal sofreu 5.797 ciberataques em 2026, mais 50% do que em 2025
+    data: 18 de dezembro de 2026
+    url: https://observador.pt/2026/12/18/portugal-sofreu-5-797-ciberataques-em-2026-mais-50-do-que-em-2025-ia-facilita-ataques-e-encurta-margem-de-resposta/
+    tipo: secundaria
+  - id: observador-opiniao
+    entidade: Observador
+    titulo: Um ciberataque não espera por despacho (opinião, cita a orientação do CNCS)
+    url: https://observador.pt/opiniao/um-ciberataque-nao-espera-por-despacho/
+    tipo: secundaria
+  - id: euronews-artex
+    entidade: Euronews
+    titulo: Agente de IA explora falhas antigas e invade sistemas de quatro organismos públicos portugueses
+    data: 16 de dezembro de 2026
+    url: https://pt.euronews.com/2026/12/16/agente-de-ia-explora-falhas-antigas-e-invade-sistemas-de-quatro-organismos-publicos-portug
+    tipo: secundaria
+  - id: euronews-cgd
+    entidade: Euronews
+    titulo: Caixa Geral de Depósitos confirma que foi alvo de um ciberataque
+    data: 21 de dezembro de 2026
+    url: https://pt.euronews.com/2026/12/21/caixa-geral-de-depositos-confirma-que-foi-alvo-de-um-ciberataque
+    tipo: secundaria

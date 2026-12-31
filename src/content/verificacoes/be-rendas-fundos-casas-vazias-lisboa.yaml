@@ -25,8 +25,13 @@ limites:
   - A comparação das rendas usa os países com dados no Eurostat. Não cobre o mundo todo, mas basta um país com um aumento maior para desmentir a afirmação.
   - O índice de rendas inclui contratos antigos e novos. Não há uma comparação oficial só com contratos novos.
   - Não avaliámos as acusações entre o deputado e o presidente da Câmara de Lisboa, nem se a ocupação é legítima.
+pessoas:
+  - nome: Fabian Figueiredo
+    cargo: deputado
+    data: 2026-12-18
 afirmacoes:
   - texto: Portugal tem «os aumentos das rendas mais altos do mundo»
+    citado: Fabian Figueiredo
     classificacao: incorreta
     explicacao: >-
       Em novembro de 2026, as rendas subiram 5,2% num ano em Portugal. Subiram mais em 12 países com dados no Eurostat, como a
@@ -36,6 +41,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: Há «fundos imobiliários que têm casas vazias no centro da cidade» de Lisboa
+    citado: Fabian Figueiredo
     classificacao: nao-verificavel
     explicacao: >-
       É plausível, mas não encontrámos dados públicos sobre casas vazias por tipo de proprietário. Há cerca de 48 mil casas vagas em Lisboa,
@@ -48,6 +54,7 @@ afirmacoes:
     explicacao: A CNN Portugal, que esteve no local, indica o mesmo número. A operação foi em 17 de dezembro de 2026.
     fontes: [cnn-fanqueiros]
   - texto: A crise na habitação atingiu níveis nunca vistos em democracia
+    citado: Fabian Figueiredo
     classificacao: nao-verificavel
     explicacao: >-
       Depende da medida. A relação entre preços e rendimentos em 2025 é a pior da série do Eurostat, mas a série só começa em 2000. Não

@@ -25,9 +25,13 @@ limites:
   - Não encontrar o cálculo não prova que o valor esteja errado. Pode existir e não estar publicado.
   - Não verificámos a queda da taxa de substituição em 2065, também citada no artigo.
   - Não avaliámos se a idade da reforma deve descer. É uma opção política.
+pessoas:
+  - nome: Maria do Rosário Palma Ramalho
+    cargo: ministra do Trabalho
+    data: 2026-12-15
 afirmacoes:
   - texto: Baixar a idade da reforma para 65 anos ou 40 de descontos tem «um impacto direto anual de 2,6 mil milhões»
-    autor: Ministra do Trabalho
+    autor: Maria do Rosário Palma Ramalho
     classificacao: nao-verificavel
     explicacao: >-
       Não encontrámos o cálculo nem os pressupostos. A UTAO só estudou outra proposta, a de manter a idade nos 66 anos e
@@ -36,21 +40,21 @@ afirmacoes:
     central: true
     destaque: true
   - texto: Os 2,6 mil milhões são «0,9% do PIB»
-    autor: Ministra do Trabalho
+    autor: Maria do Rosário Palma Ramalho
     classificacao: desatualizada
     explicacao: >-
       Com o PIB que o Governo prevê para 2026, 325,5 mil milhões, são 0,8%. Com o de 2027, são 0,76%. A conta só dá 0,9%
       com o PIB de 2024, de 291,2 mil milhões.
     fontes: [oe2027]
   - texto: A medida antecipa em cinco anos o défice da Segurança Social e esgota o fundo de reserva em 2055
-    autor: Ministra do Trabalho
+    autor: Maria do Rosário Palma Ramalho
     classificacao: nao-verificavel
     explicacao: >-
       Não encontrámos esta simulação publicada. O relatório oficial prevê os primeiros défices no início da década de 2040 e
       um fundo que não se esgota até 2070. Nenhum dos cenários publicados testa uma descida da idade da reforma.
     fontes: [eic]
   - texto: Congelar a idade nos 66 anos e 9 meses custa 2,1 mil milhões em cinco anos, em linha com a UTAO
-    autor: Ministra do Trabalho
+    autor: Maria do Rosário Palma Ramalho
     classificacao: confirmada
     explicacao: >-
       A UTAO calcula 2.058 milhões entre 2027 e 2031 nos saldos da Segurança Social e da Caixa Geral de Aposentações. No
@@ -59,7 +63,7 @@ afirmacoes:
     fontes: [utao]
     destaque: true
   - texto: A idade da reforma chega aos 67 anos em 2028
-    autor: Ministra do Trabalho
+    autor: Maria do Rosário Palma Ramalho
     classificacao: confirmada
     explicacao: >-
       Na data do artigo era uma previsão. A portaria publicada a 23 de dezembro confirmou-a. Em 2027, a idade é de 66 anos e

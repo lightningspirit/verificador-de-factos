@@ -25,6 +25,10 @@ limites:
   - Não encontrámos os quadros oficiais das duas reprogramações de 2026. Os 2.698 milhões finais vêm só da tabela da CNA-PRR.
   - As citações longas do relatório sobre concursos, mão de obra e funcionamento dos serviços não foram classificadas uma a uma.
   - As opiniões e as intenções do Governo não contam para o índice.
+pessoas:
+  - nome: Pedro Dominguinhos
+    cargo: presidente da comissão de acompanhamento do PRR
+    data: 2026-12-28
 afirmacoes:
   - texto: A habitação foi das áreas mais sacrificadas nas revisões do PRR, com um corte de 528 milhões de euros, ou 16%
     classificacao: confirmada
@@ -90,6 +94,7 @@ afirmacoes:
     fontes: [eco-casas, observador-cna]
     destaque: true
   - texto: A comissão não tem dados que lhe permitam confirmar as 12 mil casas novas
+    citado: Pedro Dominguinhos
     classificacao: confirmada
     explicacao: O presidente da CNA-PRR disse-o em 28 de dezembro. A comissão pediu os dados ao IHRU, mas não os recebeu.
     fontes: [observador-cna, eco-casas]

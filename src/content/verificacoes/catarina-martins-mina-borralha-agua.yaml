@@ -25,8 +25,13 @@ limites:
     anterior.
   - Não encontrámos medições que provem que a água da captação pública está contaminada. A albufeira tem classificação oficial «boa».
   - A Quercus contesta a declaração ambiental em tribunal. Não verificámos o processo.
+pessoas:
+  - nome: Catarina Martins
+    cargo: eurodeputada
+  - nome: Minerália
 afirmacoes:
   - texto: A declaração ambiental adiou para a fase de execução «a definição do plano de gestão de águas ácidas»
+    citado: Catarina Martins
     classificacao: confirmada
     explicacao: >-
       A declaração de 8 de janeiro de 2026 aprova o projeto com condições. Na lista do que a empresa tem de entregar com o projeto de execução
@@ -34,6 +39,7 @@ afirmacoes:
     fontes: [dia]
     destaque: true
   - texto: Persistem escorrências contaminadas da antiga mina para uma zona de captação de água para consumo humano
+    citado: Catarina Martins
     classificacao: confirmada
     explicacao: >-
       A comissão de avaliação visitou o local em outubro de 2025 e identifica a escombreira de sulfuretos como foco de drenagem ácida. A ribeira
@@ -41,6 +47,7 @@ afirmacoes:
       público. A albufeira está classificada como «boa»: o risco existe, mas não está provada contaminação da água captada.
     fontes: [parecer]
   - texto: O risco para a qualidade da água está identificado como potencial impacte negativo na avaliação ambiental
+    citado: Catarina Martins
     classificacao: confirmada
     explicacao: >-
       O parecer classifica a degradação das águas superficiais durante a exploração como impacte negativo. Diz também que é pouco provável e pouco

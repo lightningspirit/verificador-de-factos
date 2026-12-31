@@ -26,6 +26,10 @@ limites:
   - Os números do emprego e do PIB ainda usam a população antiga. O INE só os revê em fevereiro e março de 2027. Não avaliámos a previsão de uma grande revisão do PIB.
   - Os valores de 2026 são estimativas e os de 2027 são previsões do Ministério das Finanças.
   - Não avaliámos as frases sobre as exportações, a refinaria de Sines e o emprego.
+pessoas:
+  - nome: Joaquim Miranda Sarmento
+    cargo: ministro das Finanças
+    data: 2026-10-21
 afirmacoes:
   - texto: Teremos «mais 800 mil pessoas do que as estatísticas oficiais»
     autor: Joaquim Miranda Sarmento

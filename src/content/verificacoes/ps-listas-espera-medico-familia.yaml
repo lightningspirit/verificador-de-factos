@@ -24,8 +24,13 @@ limites:
   - "Não avaliámos a intenção do Governo. O título relata uma acusação, e não a apresenta como facto."
   - "Em julho de 2026 mudaram as regras de inscrição nos centros de saúde. Os dados posteriores não são comparáveis."
   - "Os dados do SNS são provisórios e podem ser revistos. As diferenças e as percentagens são cálculos nossos."
+pessoas:
+  - nome: José Luís Carneiro
+    cargo: deputado
+    data: 2026-07-30
 afirmacoes:
   - texto: "Há «mais de 1,6 milhões de pessoas sem médico de família»"
+    citado: José Luís Carneiro
     classificacao: confirmada
     explicacao: >-
       Eram 1.672.130 em junho de 2026, ou 15,5% dos inscritos. No fim de março de 2024, antes da posse do Governo,
@@ -34,6 +39,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: "Os tempos de espera aumentaram desde que o Governo tomou posse"
+    citado: José Luís Carneiro
     classificacao: enganadora
     explicacao: >-
       Só em parte. Nas cirurgias, sim: em março de 2024, 75.109 pessoas esperavam há mais de 180 dias, 28% da
@@ -41,6 +47,7 @@ afirmacoes:
       prazo no primeiro semestre de 2026, contra 49,8% dois anos antes.
     fontes: [lic, cth]
   - texto: "No Amadora-Sintra, «cerca de 30%» dos utentes não têm médico de família"
+    citado: José Luís Carneiro
     classificacao: confirmada
     explicacao: >-
       Eram 194.681 em 582.385 inscritos em junho de 2026, ou 33,4%. Com as regras em vigor desde julho, são 29,1% dos
@@ -55,18 +62,21 @@ afirmacoes:
     fontes: [p274, p135, obs-peq, ed-peq]
     destaque: true
   - texto: "O novo sistema de acesso a consultas e cirurgias começa a funcionar a 1 de agosto"
+    citado: José Luís Carneiro
     classificacao: desatualizada
     explicacao: >-
       Era a data prevista quando a notícia saiu. O arranque foi depois adiado. Em outubro, a ministra da Saúde indicou
       janeiro de 2027.
     fontes: [dn-sinacc, ed-peq]
   - texto: "O Governo quer tirar das listas de espera os portugueses que vivem no estrangeiro"
+    citado: José Luís Carneiro
     classificacao: nao-verificavel
     explicacao: >-
       Encontrámos essa regra para as listas de médico de família, e não para consultas e cirurgias. O artigo não
       indica a norma a que Carneiro se refere.
     fontes: [obs-peq]
   - texto: "O Hospital Amadora-Sintra «precisava de ter mais 20% de recursos financeiros»"
+    citado: José Luís Carneiro
     classificacao: nao-verificavel
     explicacao: >-
       O artigo não indica a conta nem o documento de origem. Não encontrámos dados públicos que a confirmem.

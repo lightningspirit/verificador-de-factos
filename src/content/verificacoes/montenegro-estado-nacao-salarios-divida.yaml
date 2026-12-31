@@ -23,6 +23,10 @@ limites:
   - "Os salários são médias do INE para trabalhadores por conta de outrem. Não mostram a situação de cada pessoa."
   - "Os valores de 2025 e 2026 do saldo e da dívida ainda podem ser revistos."
   - "Não verificámos os 2.000 milhões de euros de IRS «devolvidos» às famílias."
+pessoas:
+  - nome: Luís Montenegro
+    cargo: primeiro-ministro
+    data: 2026-07-16
 afirmacoes:
   - texto: "Os salários líquidos cresceram «quase 15% em dois anos»"
     autor: Luís Montenegro

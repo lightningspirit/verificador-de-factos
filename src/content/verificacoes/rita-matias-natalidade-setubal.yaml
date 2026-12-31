@@ -26,6 +26,9 @@ limites:
 - O INE conta mães nascidas no estrangeiro, na Península de Setúbal. O registo civil conta mães com nacionalidade estrangeira, no distrito. São
   medidas diferentes, com resultados próximos.
 - Não verificámos a afirmação de que o PSD teve pela primeira vez menos de 20% em sondagens.
+pessoas:
+  - nome: Rita Matias
+    cargo: deputada
 afirmacoes:
 - texto: No distrito de Setúbal, «no último ano, quase 50% dos bebés são filhos de mães estrangeiras»
   autor: Rita Matias

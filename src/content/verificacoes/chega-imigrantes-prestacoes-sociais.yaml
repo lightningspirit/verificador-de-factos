@@ -26,8 +26,13 @@ limites:
   - Os números de beneficiários vêm do Ministério do Trabalho e foram lidos no Observador e na RTP. As percentagens são cálculos nossos.
   - O total de beneficiários conta quem recebeu algum apoio durante o ano. Alguns já podem ter saído do país. O abono de uma criança também ajuda a família, que não entra na conta.
   - Não avaliámos a proposta de exigir cinco anos de contribuições. É uma opção política.
+pessoas:
+  - nome: André Ventura
+    cargo: deputado
+    data: 2026-06-05
 afirmacoes:
   - texto: «25 a 30%» dos imigrantes recebem prestações sociais, «desde abonos a rendimentos sociais de inserção»
+    citado: André Ventura
     classificacao: incorreta
     explicacao: >-
       Em 2025, 324,6 mil estrangeiros receberam alguma prestação. São 20,5% dos 1.585.854 residentes que a AIMA
@@ -38,6 +43,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: Há imigrantes que recebem apoios sem descontarem
+    citado: André Ventura
     classificacao: confirmada
     explicacao: >-
       Alguns apoios dependem dos rendimentos ou da família, e não dos descontos. É assim também para os portugueses. Em 2025, os
@@ -46,6 +52,7 @@ afirmacoes:
     fontes: [cfp]
     destaque: true
   - texto: Nos Açores, «conseguimos baixar em 40%» o Rendimento Social de Inserção
+    citado: André Ventura
     classificacao: enganadora
     explicacao: >-
       A descida existe e é até maior. Havia 14.563 beneficiários em 2020 e 5.173 em março de 2026, menos 64%. Mas
@@ -53,10 +60,12 @@ afirmacoes:
       dados não mostram que parte da descida se deve ao Chega.
     fontes: [tribunal-contas, sapo-acores]
   - texto: Muitos dos que deixaram de receber RSI nos Açores «não precisavam»
+    citado: André Ventura
     classificacao: nao-verificavel
     explicacao: >-
       Não encontrámos dados sobre a situação de quem deixou de receber. A descida, só por si, não mostra o motivo.
   - texto: O dinheiro poupado no RSI dos Açores foi para pescadores e para o setor social
+    citado: André Ventura
     classificacao: nao-verificavel
     explicacao: >-
       Não encontrámos um documento que ligue as duas despesas. O Tribunal de Contas indica que a despesa com o RSI

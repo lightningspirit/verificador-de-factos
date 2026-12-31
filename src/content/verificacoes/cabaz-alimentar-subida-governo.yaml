@@ -24,8 +24,15 @@ limites:
   - O Governo de Luís Montenegro tomou posse a 2 de abril de 2024. Usámos como ponto de partida o cabaz da primeira semana de março de 2024, o valor mais próximo que conseguimos abrir.
   - O cabaz da DECO PROteste tem 63 produtos e só existe desde janeiro de 2022. Não permite comparar com governos anteriores. Usa preços médios das lojas online.
   - Uma subida durante um governo não prova que o governo a causou. A guerra na Ucrânia e o preço da energia também contam.
+pessoas:
+  - nome: André Ventura
+    cargo: deputado
+    data: 2026-12-10
+  - nome: Luís Montenegro
+    cargo: primeiro-ministro
+    data: 2026-12-10
 afirmacoes:
-  - texto: «Foi com este Governo que o cabaz alimentar subiu mais do que nunca na sua história» (André Ventura)
+  - texto: «Foi com este Governo que o cabaz alimentar subiu mais do que nunca na sua história»
     autor: André Ventura
     classificacao: incorreta
     explicacao: >-
@@ -36,7 +43,7 @@ afirmacoes:
     fontes: [deco, cabaz-marco-2024, cabaz-dezembro-2026, cabaz-maximo, eurostat-alimentos]
     central: true
     destaque: true
-  - texto: O cabaz alimentar custa «mais um por cento do que aquilo que custava em fevereiro» (Luís Montenegro)
+  - texto: O cabaz alimentar custa «mais um por cento do que aquilo que custava em fevereiro»
     autor: Luís Montenegro
     classificacao: enganadora
     explicacao: >-
@@ -46,7 +53,7 @@ afirmacoes:
       ou 5,8%.
     fontes: [cabaz-fevereiro-2026, cabaz-dezembro-2026]
     destaque: true
-  - texto: «É com este Governo que o preço das casas atingiu o valor mais alto da sua história» (André Ventura)
+  - texto: «É com este Governo que o preço das casas atingiu o valor mais alto da sua história»
     autor: André Ventura
     classificacao: confirmada
     explicacao: >-
@@ -54,7 +61,7 @@ afirmacoes:
       estava 42% acima do primeiro trimestre de 2024. São preços sem descontar a inflação. O índice já batia máximos
       antes deste Governo.
     fontes: [eurostat-casas]
-  - texto: O complemento solidário para idosos chega a 251 mil pessoas, mais 113 mil do que em abril de 2024 (Luís Montenegro)
+  - texto: O complemento solidário para idosos chega a 251 mil pessoas, mais 113 mil do que em abril de 2024
     autor: Luís Montenegro
     classificacao: confirmada
     explicacao: >-

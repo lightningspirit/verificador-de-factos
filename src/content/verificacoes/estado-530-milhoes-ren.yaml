@@ -22,8 +22,13 @@ limites:
   - O índice avalia as afirmações de André Ventura e os factos que o artigo relata. O artigo atribui as declarações corretamente, mas não confronta o valor da REN com os dados.
   - Não avaliámos as suspeitas de «negociata» ou de conflito de interesses. O artigo não apresenta provas.
   - A conversa privada entre André Ventura e o primeiro-ministro não é verificável e não entrou na lista.
+pessoas:
+  - nome: André Ventura
+    cargo: deputado
+    data: 2026-12-08
 afirmacoes:
   - texto: O Governo gastou «530 milhões de euros para comprar a REN»
+    citado: André Ventura
     classificacao: enganadora
     explicacao: >-
       O valor está certo, mas pagou só 19% do capital. A Parpública comprou 13,7% à Pontegadea por 389,8 milhões e 5,3% à Fidelidade
@@ -32,6 +37,7 @@ afirmacoes:
     fontes: [governo-ren, eco-ren, observador-ren]
     destaque: true
   - texto: O Estado investiu na TAP «cerca de 3,2 mil milhões de euros»
+    citado: André Ventura
     classificacao: confirmada
     explicacao: >-
       O ECO soma 3.344 milhões, entre o empréstimo de 2020 convertido em capital, as compensações pela pandemia e os aumentos de

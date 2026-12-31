@@ -25,6 +25,10 @@ limites:
   - A queda de 46% é um cálculo nosso. Junta números de 2025 do INE e de 2024 do Eurostat, que usam os mesmos totais.
   - As entradas contam quem vem residir por um ano ou mais. Não são o mesmo que o número de residentes, que subiu em 2025.
   - Não avaliámos o efeito da política do Governo na descida, nem as consequências de deportações para a economia.
+pessoas:
+  - nome: Paulo Portas
+    cargo: comentador
+    data: 2026-12-20
 afirmacoes:
   - texto: Em 2025 entraram menos 35% de estrangeiros em Portugal
     autor: Paulo Portas

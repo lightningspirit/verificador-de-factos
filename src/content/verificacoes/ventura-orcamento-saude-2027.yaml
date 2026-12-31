@@ -30,6 +30,10 @@ limites:
 - >-
     «Desinvestimento» é a palavra do título. A notícia não a apresenta entre aspas como frase de André Ventura.
     A frase sobre a troika é do jornalista.
+pessoas:
+  - nome: André Ventura
+    cargo: deputado
+    data: 2026-11-18
 afirmacoes:
 - texto: A proposta de Orçamento para 2027 traz um desinvestimento na saúde
   classificacao: enganadora
@@ -49,12 +53,14 @@ afirmacoes:
     uma descida. Não verificámos a proposta de 2015. A frase é do jornalista, e não de André Ventura.
   fontes: [cnn-saude, observador-oe2026, sapo-oe2020, sapo-oe2019, observador-oe2018, observador-oe2017, rtp-oe2016]
 - texto: Na proposta do PS, a descida do ISP «é financiada via IRC, que não baixa como o Governo planeava»
+  citado: André Ventura
   classificacao: confirmada
   explicacao: >-
     A proposta do PS compensava a descida do ISP com a suspensão da redução do IRC já prevista. Não era uma subida do imposto: a taxa deixava
     de descer.
   fontes: [observador-isp]
 - texto: Na proposta do PS, o IVA zero nos alimentos dependia do fim do regime das «rendas moderadas»
+  citado: André Ventura
   classificacao: confirmada
   explicacao: >-
     O PS propôs pagar o IVA zero no cabaz de bens essenciais com o fim do benefício fiscal das rendas moderadas. O Chega acabou por votar a favor

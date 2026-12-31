@@ -22,6 +22,10 @@ limites:
   - "Comparamos com os dados mais próximos dessa data, não com os de hoje."
   - "Uma pensão baixa não significa sempre um rendimento baixo. O CSI conta também os outros rendimentos da pessoa ou do casal."
   - "Não encontrámos o número de pessoas com pensão abaixo de 500 euros que também recebem CSI."
+pessoas:
+  - nome: Paulo Raimundo
+    cargo: deputado
+    data: 2025-10-08
 afirmacoes:
   - texto: "Mais de um milhão de reformados e pensionistas recebe menos de 500 euros"
     autor: Paulo Raimundo

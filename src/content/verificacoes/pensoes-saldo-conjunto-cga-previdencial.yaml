@@ -24,8 +24,13 @@ limites:
   - Os saldos conjuntos são cálculos do grupo de trabalho. Não os refizemos a partir das contas de cada ano.
   - As palavras «ilusória» e «fragiliza» são juízos e não foram classificadas. As propostas de reforma também não.
   - As projeções da Caixa Geral de Aposentações são a preços correntes, com a inflação futura incluída.
+pessoas:
+  - nome: Jorge Bravo
+    cargo: coordenador do grupo de trabalho das pensões
+    data: 2026-08-18
 afirmacoes:
   - texto: Analisar só o sistema previdencial dá uma leitura incompleta. A análise correta é conjunta
+    citado: Jorge Bravo
     classificacao: confirmada
     explicacao: >-
       O Tribunal de Contas concluiu o mesmo em 2024: o relatório oficial não é completo, porque deixa de fora a Caixa
@@ -35,6 +40,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: O saldo conjunto é negativo em todos os anos analisados e, corrigido, foi de -1.944 milhões em 2025
+    citado: Jorge Bravo
     classificacao: confirmada
     explicacao: >-
       A tabela 3.7 do relatório mostra défices em todos os anos de 2014 a 2025. Em 2025, o excedente previdencial foi
@@ -43,24 +49,28 @@ afirmacoes:
     fontes: [gt]
     destaque: true
   - texto: O saldo conjunto dos sistemas contributivos sempre foi negativo em Portugal
+    citado: Jorge Bravo
     classificacao: nao-verificavel
     explicacao: >-
       A série do relatório tem 12 anos, de 2014 a 2025. O próprio relatório só fala da «década em análise». Não
       encontrámos uma série mais antiga, calculada da mesma forma, que confirme ou negue a palavra «sempre».
     fontes: [gt]
   - texto: As contribuições de novos funcionários públicos são 11% do total e somam 26.500 milhões desde 2006
+    citado: Jorge Bravo
     classificacao: confirmada
     explicacao: >-
       O relatório indica 11,1% das contribuições de 2025 e 26.576,2 milhões de euros entre 2006 e 2025. Desde 2006, os
       novos trabalhadores do Estado descontam para a Segurança Social e não para a CGA.
     fontes: [gt, tc]
   - texto: Capitalizadas, essas contribuições valeriam hoje 34 mil milhões, cerca de 82% do fundo de reserva
+    citado: Jorge Bravo
     classificacao: confirmada
     explicacao: >-
       O relatório calcula 34.286,6 milhões, ou 81,7% do fundo no final de 2025. É uma simulação: supõe que todo o
       dinheiro tinha sido guardado e que rendia o mesmo que o fundo.
     fontes: [gt]
   - texto: Sem este efeito, não teria havido a maior parte dos excedentes do sistema previdencial
+    citado: Jorge Bravo
     classificacao: confirmada
     explicacao: >-
       Em 2025, 71,2% do excedente resulta de dois efeitos somados: os descontos dos novos funcionários públicos e as
@@ -68,6 +78,7 @@ afirmacoes:
       dinheiro recebido. As pensões correspondentes é que só se pagam mais tarde.
     fontes: [gt]
   - texto: As pensões da CGA vão atingir um pico entre 2045 e 2050, de cerca de 20 mil milhões de euros
+    citado: Jorge Bravo
     classificacao: enganadora
     explicacao: >-
       O valor está certo, a data não. O relatório indica um máximo de 20.058 milhões em 2044 e uma descida a partir
@@ -75,6 +86,7 @@ afirmacoes:
       a inflação futura incluída.
     fontes: [gt]
   - texto: Até 2110 haverá despesa na CGA, que terá de ser toda financiada pelo Orçamento do Estado
+    citado: Jorge Bravo
     classificacao: enganadora
     explicacao: >-
       O relatório prevê despesa até cerca de 2110. Mas a CGA ainda recebe descontos dos seus subscritores, que só

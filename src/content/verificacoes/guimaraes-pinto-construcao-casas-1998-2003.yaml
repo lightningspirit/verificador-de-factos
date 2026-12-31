@@ -26,8 +26,13 @@ limites:
   - Não avaliámos o peso do alojamento local nem o da construção pública. O artigo não indica a fonte destes valores.
   - O INE não publica no destaque o número de casas fora do mercado por estado de conservação. Calculámo-lo pela diferença entre dois valores da figura 26, 402.609 menos 154.075.
   - Os Censos contam como vagas casas em situações muito diferentes, como heranças por partilhar ou obras.
+pessoas:
+  - nome: Carlos Guimarães Pinto
+    cargo: deputado
+    data: 2026-10-20
 afirmacoes:
   - texto: Depois de 2000 a subida dos preços abrandou e os preços «até começaram a cair»
+    citado: Carlos Guimarães Pinto
     classificacao: enganadora
     explicacao: >-
       Só caíram com a inflação descontada: 2,8% em 2002 e 2,1% em 2003. Os preços pagos continuaram a subir, 0,7% em 2002 e 1,1% em 2003.
@@ -35,12 +40,14 @@ afirmacoes:
     fontes: [bis]
     destaque: true
   - texto: O aumento dos preços em 1998, 1999 e 2000 é muito semelhante ao de 2017 a 2019
+    citado: Carlos Guimarães Pinto
     classificacao: enganadora
     explicacao: >-
       De 1998 a 2000, os preços subiram 4,5%, 9,0% e 7,8%. De 2017 a 2019, subiram 9,2%, 10,3% e 10,0%. São 23% contra 32% em
       três anos. Sem a inflação, a diferença é maior: 14% contra 29%.
     fontes: [bis]
   - texto: Destas 375 mil casas vagas fora do mercado, «237 mil» precisam de «obras médias ou profundas»
+    citado: Carlos Guimarães Pinto
     classificacao: enganadora
     explicacao: >-
       Pelos dados do INE, calculamos que 248.534 destas casas não precisam de obras ou só precisam de obras ligeiras. Sobram cerca de
@@ -48,42 +55,50 @@ afirmacoes:
     fontes: [ine-parque, publico-vagas]
     destaque: true
   - texto: Para cobrar IMI agravado, as autarquias encontraram «pouco mais de 11 mil» casas devolutas «no país todo»
+    citado: Carlos Guimarães Pinto
     classificacao: enganadora
     explicacao: >-
       Foram 10.998 prédios em 2022, mas em apenas 35 dos 308 municípios. O número não mede as casas devolutas do país. O artigo admite falhas de
       fiscalização, mas não diz que a maioria dos municípios ficou de fora.
     fontes: [eco-imi]
   - texto: De 1998 a 2003, a média anual «superou as 100 mil casas», com 125.708 em 2002
+    citado: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: >-
       Foram 90.946, 108.198, 112.612, 115.154, 125.708 e 92.508 fogos. O total é de 645.126, ou 107,5 mil por ano.
     fontes: [ine-fogos]
     destaque: true
   - texto: Cerca de um décimo das casas do país foi construído nesses seis anos
+    citado: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: Os 645 mil fogos equivalem a 10,8% dos 5,97 milhões de casas contadas em 2021.
     fontes: [ine-fogos, ine-parque]
   - texto: Só em 2002 construíram-se «quase tantos fogos» como nos últimos seis anos
+    citado: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: De 2020 a 2025 foram concluídos 132.143 fogos. Em 2002 foram 125.708, ou 95% desse valor.
     fontes: [ine-fogos]
   - texto: A década anterior foi a pior em construção «desde que há democracia»
+    citado: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: >-
       De 2010 a 2019 concluíram-se 149.547 fogos, menos de 15 mil por ano. Os Censos apontam no mesmo sentido: 110.784 edifícios
       construídos de 2011 a 2021, apenas 3,1% do total.
     fontes: [ine-fogos, ine-parque, ine-censos]
   - texto: Em termos reais, só 19 anos depois os preços voltaram ao nível de 2000
+    citado: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: Com 2010 igual a 100, o índice real era de 120,1 em 2000, 119,5 em 2019 e 130,0 em 2020.
     fontes: [bis]
   - texto: As casas vagas fora do mercado baixaram de 460 mil para 375 mil entre os dois últimos Censos
+    citado: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: >-
       Eram cerca de 460 mil em 2011 e 375.118 em 2021. O total de casas vagas desceu menos, de 735 mil para 723 mil, porque há mais casas para
       venda ou arrendamento.
     fontes: [observador-vagas, publico-vagas]
   - texto: «O problema resolveu-se em poucos anos através do maior surto de construção da história do país»
+    citado: Carlos Guimarães Pinto
     classificacao: nao-verificavel
     explicacao: >-
       A construção foi muito alta e os preços reais desceram depois. Mas os dados não separam este efeito de outros, como a

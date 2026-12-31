@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Autoria from '../../components/Autoria.astro';
 import Aviso from '../../components/Aviso.astro';
 import Calculo from '../../components/Calculo.astro';
 import Indice from '../../components/Indice.astro';
@@ -8,7 +9,7 @@ import Contagem from '../../components/Contagem.astro';
 import { SITE } from '../../config';
 import { favicon } from '../../lib/favicons';
 import { slugTema } from '../../lib/temas';
-import { dataISO, dataLonga, todas } from '../../lib/verificacoes';
+import { dataISO, dataLonga, quemDisse, todas } from '../../lib/verificacoes';
 export async function getStaticPaths() {
   return (await todas()).map((v) => ({ params: { tema: slugTema(v.data.tema), id: v.id }, props: { v } }));
 }
@@ -57,10 +58,12 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
         {d.afirmacoes.map((a, i) => (
           <li id={`afirmacao-${i + 1}`}>
             <div><Classe valor={a.classificacao} /></div>
-            <h3>{i + 1}. {a.texto}</h3>
+            <div class="dito">
+              <h3>{i + 1}. {a.texto}</h3>
+              <Autoria pessoa={quemDisse(d, a)} orgao={d.artigo.orgao} publicadoEm={d.artigo.publicadoEm} />
+            </div>
             <div>
               <p>{a.explicacao}</p>
-              {a.autor && <p class="nota">Afirmação de {a.autor}.</p>}
               {a.central && <p class="nota">{a.autor ? 'Afirmação principal desta verificação.' : 'Afirmação central do artigo.'}</p>}
               {a.fontes.length > 0 && <p class="nota">{a.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {a.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#fonte-${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>}
             </div>

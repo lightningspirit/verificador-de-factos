@@ -23,8 +23,16 @@ limites:
   - O índice avalia as afirmações do ministro Miguel Pinto Luz e do deputado André Ventura. O artigo atribui-as, mas não as confronta com dados.
   - As declarações vêm do relato da Lusa. O ministro pode ter querido referir outro contrato, o das 117 automotoras.
   - A pontualidade mais recente é do primeiro semestre de 2026 e inclui todos os comboios da rede. A CP usa o seu próprio indicador, só para os seus comboios.
+pessoas:
+  - nome: Miguel Pinto Luz
+    cargo: ministro das Infraestruturas
+    data: 2026-12-16
+  - nome: André Ventura
+    cargo: deputado
+    data: 2026-12-16
 afirmacoes:
   - texto: As primeiras três das 22 novas automotoras da CP vão para Beja
+    citado: Miguel Pinto Luz
     classificacao: confirmada
     explicacao: >-
       A CP diz o mesmo: as primeiras unidades são para a Linha do Alentejo. O artigo não indica a data. O contrato previa a
@@ -49,6 +57,7 @@ afirmacoes:
     fontes: [cp-2020, eco-2020, eco-2023, eco-alstom]
     destaque: true
   - texto: Faltam comboios em Portugal, numa falta «que supera hoje 25% em média comparada»
+    citado: André Ventura
     classificacao: nao-verificavel
     explicacao: >-
       O artigo não indica a fonte nem o termo de comparação, e não encontrámos este número. A falta de comboios é reconhecida pela CP e pelo
@@ -56,12 +65,14 @@ afirmacoes:
       ferroviários de passageiros por milhão de habitantes, e a União cerca de 256.
     fontes: [eurostat, eurostat-pop, observador-cp]
   - texto: O Governo conseguiu antecipar «em 17 meses a entrega» dos novos comboios
+    citado: Miguel Pinto Luz
     classificacao: confirmada
     explicacao: >-
       É a antecipação da última entrega do contrato com a Alstom, agora em 2031. Os primeiros comboios continuam previstos para 2029. A
       mudança do calendário custou 105 milhões de euros.
     fontes: [observador-alstom, eco-frota]
   - texto: Estão a ser construídos «153 novos comboios» em Barcelona e em Matosinhos
+    citado: Miguel Pinto Luz
     classificacao: enganadora
     explicacao: >-
       A encomenda é de 153 comboios, mas em Matosinhos ainda não há fábrica pronta. A primeira pedra foi lançada em junho de 2026 e a

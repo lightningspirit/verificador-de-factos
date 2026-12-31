@@ -1,0 +1,101 @@
+titulo: O ministro disse que o limite de 2.300 euros inclui rendas de 1.000. Não disse que 1.000 é baixo
+tema: Habitação
+verificadoEm: 2026-12-31
+resumo: >-
+  O Governo considera moderada uma renda até 2.300 euros, e os preços das casas subiram três vezes mais do que na UE. Mas, nas notícias do debate,
+  o ministro das Finanças disse que o limite inclui rendas de 1.000 euros, e não que esse valor é baixo. Uma renda de 1.000 euros fica abaixo
+  do salário médio líquido, mas acima do que ganham muitos trabalhadores. Nos dados que abrimos, Portugal não é «recordista».
+artigo:
+  titulo: Catarina vira discurso para Habitação e promete veto ao pacote do Governo. "É uma questão de regime"
+  autor: Miguel Pereira Santos
+  orgao: Observador
+  publicadoEm: 2026-01-11
+  url: https://observador.pt/2026/01/11/catarina-vira-discurso-para-habitacao-e-promete-veto-ao-pacote-do-governo-e-uma-questao-de-regime/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Observador.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Catarina Martins na campanha presidencial, em janeiro de 2026, que o artigo cita ou resume.
+  - Não vimos a gravação do debate parlamentar. Usámos as notícias da CNN Portugal e do Observador sobre o que o ministro disse.
+  - O artigo não diz que indicador apoia a palavra «recordista». Outro indicador pode dar outro resultado.
+  - «Todo o pequeno comércio fechou», sobre o Porto, é uma forma de expressão. Não a classificámos.
+afirmacoes:
+  - texto: O ministro das Finanças disse que 1.000 euros por mês são uma renda baixa
+    classificacao: enganadora
+    explicacao: >-
+      No debate de 9 de janeiro de 2026, o ministro respondeu às críticas ao limite de 2.300 euros. Disse que o limite vai «até 2.300» e que por
+      isso abrange rendas de 1.000, 1.200, 1.500, 1.700 e 2.000 euros. Nas duas notícias que lemos, não chama baixa a uma renda de 1.000 euros.
+    fontes: [cnn-debate, observador-debate]
+    destaque: true
+  - texto: Uma renda baixa, para o ministro, «é superior aos salários que as pessoas ganham em Portugal»
+    classificacao: enganadora
+    explicacao: >-
+      Depende do valor e da pessoa. O salário médio líquido foi de 1.282 euros em 2025, acima de 1.000 e abaixo de 2.300. Mas o salário mínimo
+      de 2026 é de 920 euros brutos, e os vendedores e seguranças ganhavam em média 976 euros líquidos.
+    fontes: [eco-salarios, lisboa-salario]
+  - texto: O pacote do Governo diz que «uma renda moderada são 2.300 euros»
+    classificacao: confirmada
+    explicacao: >-
+      O pacote dá benefícios fiscais a casas arrendadas por até 2.300 euros por mês. O Governo chamou-lhes «rendas moderadas». É um limite máximo,
+      igual para todo o país.
+    fontes: [cnn-debate, observador-debate]
+  - texto: Portugal é «recordista» na diferença entre os salários e as rendas
+    classificacao: enganadora
+    explicacao: >-
+      O problema é grave, mas não encontrámos esse recorde. Em 2024, 30,3% dos inquilinos com renda de mercado gastavam mais de 40% do rendimento
+      em habitação. Era o sexto valor da UE, e a média era 19,2%. Entre as capitais, Lisboa era a segunda em que a renda mais pesava no salário
+      mínimo, atrás de Praga.
+    fontes: [eurostat-rendas, euronews-capitais]
+  - texto: Segundo o Eurostat, os preços da habitação cresceram mais do que a média da UE no 3.º trimestre de 2025
+    classificacao: confirmada
+    explicacao: >-
+      Em Portugal, os preços subiram 17,7% num ano. Na UE, subiram 5,5%. Portugal teve a segunda maior subida, depois da Hungria.
+    fontes: [eurostat-precos]
+fontes:
+  - id: cnn-debate
+    entidade: CNN Portugal
+    titulo: Pacote de Habitação aprovado na generalidade por PSD, CDS-PP e IL
+    data: 9 de janeiro de 2026
+    url: https://cnnportugal.iol.pt/geral/pacote-de-habitacao-aprovado-na-generalidade-por-psd-cds-pp-e-il/20260109/6961084bd34e0ec52ec1e6a4
+    tipo: secundaria
+  - id: observador-debate
+    entidade: Observador
+    titulo: Pacote da habitação do Governo avança para a especialidade, onde PS promete ser construtivo
+    data: janeiro de 2026
+    url: https://observador.pt/especiais/pacote-da-habitacao-do-governo-avanca-para-a-especialidade-onde-ps-promete-ser-construtivo-apesar-dos-esgares-do-ministro/
+    tipo: secundaria
+  - id: eco-salarios
+    entidade: ECO
+    titulo: Salário médio líquido salta 8% para 1.282 euros em 2025
+    data: 5 de fevereiro de 2026
+    url: https://eco.sapo.pt/2026/02/05/salario-medio-liquido-salta-8-para-1-282-euros-em-2025-veja-as-profissoes-com-maiores-aumentos/
+    tipo: secundaria
+  - id: lisboa-salario
+    entidade: Lisboa Para Pessoas
+    titulo: Notícia sobre a nova lei do arrendamento, com o salário mínimo de 2026
+    data: 7 de outubro de 2026
+    url: https://lisboaparapessoas.pt/2026/10/07/nova-lei-arrendamento-habitacao/
+    tipo: secundaria
+  - id: eurostat-rendas
+    entidade: Eurostat
+    titulo: Taxa de sobrecarga das despesas em habitação por regime de ocupação (ilc_lvho07c)
+    data: dados de 2024
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho07c?tenure=RENT_MKT&unit=PC&time=2024
+    tipo: primaria
+  - id: euronews-capitais
+    entidade: Euronews
+    titulo: Which EU capitals have rents higher than minimum wages?
+    data: 11 de maio de 2026
+    url: https://www.euronews.com/business/2026/05/11/which-eu-capitals-have-rents-higher-than-minimum-wages
+    tipo: secundaria
+  - id: eurostat-precos
+    entidade: Eurostat
+    titulo: Índice de preços da habitação, variação homóloga (prc_hpi_q)
+    data: 3.º trimestre de 2025
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hpi_q?unit=RCH_A&purchase=TOTAL&time=2025-Q3
+    tipo: primaria

@@ -27,7 +27,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
         <p class="nota"><a class="tema" href={v.hrefTema}>{d.tema}</a> · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
         <h1>{d.titulo}</h1>
         <Aviso publicadoEm={d.artigo.publicadoEm} completo />
-        <section class="resumo"><h2>Em resumo</h2><p class="lead">{d.resumo}</p></section>
+        <section class="resumo"><h2><mark>Em resumo</mark></h2><p class="lead">{d.resumo}</p></section>
         <div class="acoes" id="acoes" data-item={item} hidden>
           <button type="button" id="guardar" aria-pressed="false">Guardar neste browser</button>
           <button type="button" data-copiar="link">Copiar link</button>

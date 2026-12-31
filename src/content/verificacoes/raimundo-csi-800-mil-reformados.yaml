@@ -1,0 +1,90 @@
+titulo: "Um milhão de pensões abaixo de 500 euros é real, mas a descida do IRC não é só para 19 grupos"
+tema: Segurança Social
+verificadoEm: 2026-12-31
+resumo: >-
+  Paulo Raimundo disse que o aumento do Complemento Solidário para Idosos deixa de fora 800 mil reformados com menos de 500 euros. A ordem de grandeza está certa, mas o apoio já chegava a mais pessoas do que disse. A «borla fiscal» de 2.000 milhões para 19 grupos económicos está errada: a descida do IRC abrange todas as empresas que pagam a taxa geral.
+artigo:
+  titulo: "Raimundo alerta que aumento de CSI vai deixar 800 mil reformados de fora"
+  autor: RTP
+  orgao: RTP
+  publicadoEm: 2025-10-08
+  url: https://www.rtp.pt/noticias/politica/raimundo-alerta-que-aumento-de-csi-vai-deixar-800-mil-reformados-de-fora_n1689408
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o artigo completo. Não ouvimos as declarações.
+dadosAte: 2026-12-31
+limites:
+  - "O índice avalia afirmações de Paulo Raimundo a 8 de outubro de 2025, na campanha para as autárquicas. Não avalia o trabalho do jornal, que as cita."
+  - "Comparamos com os dados mais próximos dessa data, não com os de hoje."
+  - "Uma pensão baixa não significa sempre um rendimento baixo. O CSI conta também os outros rendimentos da pessoa ou do casal."
+  - "Não encontrámos o número de pessoas com pensão abaixo de 500 euros que também recebem CSI."
+afirmacoes:
+  - texto: "Mais de um milhão de reformados e pensionistas recebe menos de 500 euros"
+    classificacao: confirmada
+    explicacao: >-
+      No fim de 2024, 986,2 mil pensionistas de velhice da Segurança Social recebiam menos de 500 euros por mês, segundo a CGTP, com dados do Ministério do Trabalho. São 51,2% do total. O número não inclui as pensões de invalidez e de sobrevivência. O Banco de Portugal confirma a escala: metade dos pensionistas de velhice do regime geral recebia menos de 462 euros.
+    fontes: [cgtp, bdp]
+    destaque: true
+  - texto: "O aumento do CSI chega a 200 mil pessoas e deixa 800 mil de fora"
+    classificacao: desatualizada
+    explicacao: >-
+      O CSI tinha 208 mil beneficiários em dezembro de 2024, mas já eram 229 mil em julho de 2025 e cerca de 233 mil em setembro. Com estes dados, ficavam de fora cerca de 770 mil pessoas. É uma conta aproximada. Nem todas teriam direito ao apoio, porque o CSI depende do rendimento total.
+    fontes: [cfp-csi, csi]
+    central: true
+  - texto: "PSD, CDS, Chega e IL deram uma «borla fiscal» de 2.000 milhões de euros a 19 grupos económicos, com a descida do IRC"
+    classificacao: incorreta
+    explicacao: >-
+      A lei desce a taxa geral de IRC de 20% para 17% até 2028, para todas as empresas a que se aplica. Também desce a taxa das pequenas e médias empresas. O Governo estima um custo de cerca de 300 milhões de euros por cada ponto. São 900 milhões por ano em 2028 e 1.800 milhões somados em três anos, para todas as empresas. As maiores empresas ganham mais em valor, mas não recebem tudo.
+    fontes: [irc-lei, irc]
+  - texto: "Os benefícios fiscais do Orçamento chegavam para aumentar todos os reformados em 70 euros"
+    classificacao: confirmada
+    explicacao: >-
+      A conta está certa. O Orçamento de 2025 previa 16.681 milhões de euros de despesa fiscal. Mais 70 euros em 14 meses para 2,5 milhões de pensionistas de velhice custam cerca de 2.450 milhões por ano. Mas 60,5% dessa despesa fiscal é IVA, quase toda por taxas reduzidas e intermédias, que baixam o preço de bens de consumo.
+    fontes: [fiscal, bdp]
+fontes:
+  - id: cgtp
+    entidade: Observador / Agência Lusa
+    titulo: "Metade dos pensionistas com reforma até 500 euros no final de 2024"
+    data: "28 de maio de 2025"
+    url: https://observador.pt/2025/05/28/metade-dos-pensionistas-da-seguranca-social-com-reforma-ate-500-euros-no-final-de-2024/
+    tipo: secundaria
+  - id: bdp
+    entidade: ECO
+    titulo: "Metade dos pensionistas recebe menos de 462 euros por mês, segundo o Banco de Portugal"
+    data: "12 de dezembro de 2025"
+    url: https://eco.sapo.pt/2025/12/12/metade-dos-pensionistas-recebe-menos-de-462-euros-por-mes/
+    tipo: secundaria
+  - id: cfp-csi
+    entidade: Conselho das Finanças Públicas
+    titulo: "Caixa 4: Complemento Solidário para Idosos"
+    data: "2025"
+    url: https://www.cfp.pt/uploads/publicacoes_ficheiros/caixa-4-complemento-solidario-para-idosos.pdf
+    tipo: primaria
+  - id: csi
+    entidade: ECO
+    titulo: "Síntese do Ministério do Trabalho: beneficiários do CSI em outubro de 2025"
+    data: "24 de novembro de 2025"
+    url: https://eco.sapo.pt/2025/11/24/trabalhadores-em-lay-off-aumentam-22-entre-setembro-e-outubro/
+    tipo: secundaria
+  - id: irc-lei
+    entidade: Observador / Agência Lusa
+    titulo: "Descida do IRC até 17% em 2028 aprovada na generalidade"
+    data: "19 de setembro de 2025"
+    url: https://observador.pt/2025/09/19/descida-do-irc-ate-17-em-2028-aprovada-na-generalidade-por-psd-cds-pp-chega-il-pan-e-jpp/
+    tipo: secundaria
+  - id: irc
+    entidade: Jornal Económico
+    titulo: "OE2026: IRC desce 1 ponto por ano até 2028, com um custo anual de 300 milhões"
+    data: "9 de outubro de 2025"
+    url: https://jornaleconomico.sapo.pt/noticias/oe2026-irc-desce-1-por-ano-ate-2028-com-um-custo-anual-de-300-milhoes/
+    tipo: secundaria
+  - id: fiscal
+    entidade: Executive Digest / Agência Lusa
+    titulo: "OE2025: despesa fiscal do Estado deverá subir para mais de 16.680 milhões"
+    data: "10 de outubro de 2024"
+    url: https://executivedigest.sapo.pt/oe2025-despesa-fiscal-do-estado-devera-subir-32-para-mais-de-16-680-me/
+    tipo: secundaria

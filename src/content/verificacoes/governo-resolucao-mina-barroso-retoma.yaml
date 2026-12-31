@@ -1,0 +1,108 @@
+titulo: O Governo podia fazer retomar os trabalhos na mina do Barroso sem esperar pelo tribunal
+tema: Ambiente
+verificadoEm: 2026-12-31
+resumo: >-
+  A lei deixa o Governo afastar a suspensão automática com uma resolução fundamentada. Os factos que o Ministério do Ambiente invoca estão certos.
+  Isto não quer dizer que a servidão seja legal: o tribunal pode rejeitar as razões do Governo e não encontrámos uma decisão final. O emprego
+  prometido é uma previsão.
+artigo:
+  titulo: 'Lítio: Savannah pode retomar trabalhos em Boticas após suspensão de 20 dias'
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-06-29
+  url: https://observador.pt/2026/06/29/litio-savannah-pode-retomar-trabalhos-em-boticas-apos-suspensao-de-20-dias/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado pelo Observador. Não tivemos acesso à resolução completa do Ministério.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia os argumentos do Ministério do Ambiente citados no artigo, não as declarações da Savannah.
+  - Não avaliámos as previsões de emprego, investimento e fixação de população.
+  - Não encontrámos uma decisão final do tribunal sobre esta servidão nem sobre as razões da resolução.
+  - Os baldios dizem que a resolução ignora denúncias de corte de vegetação fora do período autorizado. A Savannah nega. Não encontrámos uma decisão das autoridades.
+afirmacoes:
+  - texto: A resolução do Ministério permite retomar os trabalhos suspensos pela providência cautelar
+    classificacao: confirmada
+    explicacao: >-
+      A lei proíbe continuar os trabalhos depois da citação, salvo se o Governo enviar ao tribunal uma resolução fundamentada. Tem de explicar
+      porque a espera prejudica gravemente o interesse público. O tribunal pode depois considerar essas razões improcedentes. A empresa retirou a
+      máquina de perfuração do baldio em outubro de 2026.
+    fontes: [cpta, udcb-fim]
+    central: true
+    destaque: true
+  - texto: A servidão temporária abrange 24 parcelas
+    classificacao: confirmada
+    explicacao: O despacho impõe a servidão a 24 parcelas durante um ano. Uma delas, o baldio de Covas do Barroso, representa 95% da área.
+    fontes: [despacho]
+  - texto: Os trabalhos estão ligados à declaração ambiental favorável condicionada de 2023
+    classificacao: confirmada
+    explicacao: >-
+      O despacho diz que a declaração de 30 de maio de 2023 já previa estas atividades. Essa declaração está contestada em tribunal desde 2023 e o Ministério
+      Público defendeu a sua anulação em 2024. Continua em vigor enquanto não houver sentença.
+    fontes: [despacho, rtp-mp, ptgreen]
+  - texto: Os terrenos afetados vão ser repostos no fim dos trabalhos
+    classificacao: confirmada
+    explicacao: >-
+      É uma obrigação escrita no despacho: a empresa tem de retirar as instalações, tratar os resíduos e recuperar a paisagem. Não verificámos se
+      a recuperação foi feita.
+    fontes: [despacho]
+  - texto: A região é marcada por «fenómenos de desertificação»
+    classificacao: confirmada
+    explicacao: O concelho de Boticas passou de 5.630 residentes em 2011 para 4.781 em 2023, segundo as estimativas do INE. É uma descida de 15%.
+    fontes: [ine]
+  - texto: A Comissão Europeia reconheceu a mina como projeto estratégico em 2025
+    classificacao: confirmada
+    explicacao: >-
+      A Comissão manteve o estatuto em novembro de 2025, contra o pedido de três associações. Em outubro de 2026, lembrou que pode reavaliar os projetos em qualquer fase.
+    fontes: [cnn-estatuto, nm-ce]
+fontes:
+  - id: cpta
+    entidade: Diário da República
+    titulo: Código de Processo nos Tribunais Administrativos, artigo 128.º
+    url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2002-34464475
+    tipo: primaria
+  - id: despacho
+    entidade: Diário da República
+    titulo: Despacho n.º 5823/2026, servidão administrativa na Mina do Barroso
+    data: 6 de maio de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/despacho/5823-2026-1110001657
+    tipo: primaria
+  - id: ine
+    entidade: INE
+    titulo: População residente em Boticas, estimativas anuais
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&Dim1=S7A2023&Dim2=11B1702&Dim3=T&Dim4=T&lang=PT
+    tipo: primaria
+  - id: udcb-fim
+    entidade: Unidos em Defesa de Covas do Barroso
+    titulo: Savannah retira máquina de perfuração do baldio
+    data: outubro de 2026
+    url: https://udcb.pt/comunicados/savannah-retira-maquina-de-perfuracao-do-baldio
+    tipo: secundaria
+  - id: rtp-mp
+    entidade: RTP
+    titulo: MP defende nulidade da Declaração de Impacto Ambiental da mina do Barroso
+    data: fevereiro de 2024
+    url: https://www.rtp.pt/noticias/pais/mp-defende-nulidade-da-declaracao-de-impacto-ambiental-da-mina-do-barroso_n1549355
+    tipo: secundaria
+  - id: ptgreen
+    entidade: Jornal PT Green
+    titulo: Savannah reconhece que anulação da DIA em tribunal pode afetar projeto da Mina do Barroso
+    data: 26 de novembro de 2026
+    url: https://sapo.pt/artigo/savannah-reconhece-que-anulacao-da-dia-em-tribunal-pode-afetar-projeto-da-mina-do-barroso-6b07dae1ed7962199d2056bc
+    tipo: secundaria
+  - id: cnn-estatuto
+    entidade: CNN Portugal
+    titulo: Savannah diz que Comissão Europeia reafirma e reforça mina do Barroso
+    data: 4 de dezembro de 2025
+    url: https://cnnportugal.iol.pt/litio/ong/savannah-diz-que-comissao-europeia-reafirma-e-reforca-mina-do-barroso/20251204/69315da1d34e3caad84c01af
+    tipo: secundaria
+  - id: nm-ce
+    entidade: Notícias ao Minuto
+    titulo: CE recorda critérios de aceitação pública após críticas a mina em Boticas
+    data: 21 de outubro de 2026
+    url: https://www.noticiasaominuto.com/pais/3070563/ce-recorda-criterios-de-aceitacao-publica-apos-criticas-a-mina-em-boticas
+    tipo: secundaria

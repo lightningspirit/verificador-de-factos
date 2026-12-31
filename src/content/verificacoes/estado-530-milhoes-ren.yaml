@@ -1,0 +1,112 @@
+titulo: Os 530 milhões de euros pagaram 19% da REN, e não a empresa toda
+tema: Transportes
+verificadoEm: 2026-12-31
+resumo: >-
+  O valor está certo: o Estado pagou 528,6 milhões de euros. Mas comprou 19% da REN, e não a empresa. O maior acionista
+  continua a ser a chinesa State Grid, com 25%. As outras afirmações verificadas, sobre a TAP e o jogo online, estão confirmadas.
+artigo:
+  titulo: Ventura coloca devolução de 3,2 mil milhões de euros investidos na TAP como uma das condições para a privatização total
+  autor: Agência Lusa e António Moura dos Santos
+  orgao: Observador
+  publicadoEm: 2026-12-08
+  url: https://observador.pt/2026/12/08/ventura-acusa-montenegro-de-tentar-criar-nova-crise-artificial-e-suspeita-de-negociata/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Observador.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de André Ventura e os factos que o artigo relata. O artigo atribui as declarações corretamente, mas não confronta o valor da REN com os dados.
+  - Não avaliámos as suspeitas de «negociata» ou de conflito de interesses. O artigo não apresenta provas.
+  - A conversa privada entre André Ventura e o primeiro-ministro não é verificável e não entrou na lista.
+afirmacoes:
+  - texto: O Governo gastou «530 milhões de euros para comprar a REN»
+    classificacao: enganadora
+    explicacao: >-
+      O valor está certo, mas pagou só 19% do capital. A Parpública comprou 13,7% à Pontegadea por 389,8 milhões e 5,3% à Fidelidade
+      por 138,8 milhões, num total de 528,6 milhões. O Estado é o segundo maior acionista. A State Grid tem 25%. Falar em «comprar
+      a REN», ao lado da venda da TAP toda, sugere uma compra total.
+    fontes: [governo-ren, eco-ren, observador-ren]
+    destaque: true
+  - texto: O Estado investiu na TAP «cerca de 3,2 mil milhões de euros»
+    classificacao: confirmada
+    explicacao: >-
+      O ECO soma 3.344 milhões, entre o empréstimo de 2020 convertido em capital, as compensações pela pandemia e os aumentos de
+      capital. A TAP devolveu 25 milhões.
+    fontes: [eco-tap]
+  - texto: O Governo escolheu a Lufthansa, em outubro, para a venda de até 49% da TAP
+    classificacao: confirmada
+    explicacao: >-
+      A decisão foi de 14 de outubro de 2026. O limite exato é 49,9%: 44,9% para a Lufthansa e 5% reservados aos trabalhadores. A
+      Lufthansa pode ficar com as ações que os trabalhadores não comprarem.
+    fontes: [eco-outubro, je]
+  - texto: O primeiro-ministro disse que, se dependesse só do Governo, já faria a venda de 100% da TAP
+    classificacao: confirmada
+    explicacao: >-
+      Em 7 de dezembro, Luís Montenegro afirmou: «Se dependesse de mim ou do Governo, já estava decidido». A venda total precisa do
+      apoio do PS ou do Chega no Parlamento.
+    fontes: [sapo24, eco-outubro]
+  - texto: O PSD votou contra os diplomas do jogo online um dia depois de anunciar que os viabilizava
+    classificacao: confirmada
+    explicacao: >-
+      O líder parlamentar do PSD confirmou que deu a ordem para mudar o voto. Alegou que os projetos eram contraditórios. Lembrou também que
+      seriam aprovados com os votos do PS e do Chega. O Chega absteve-se ou votou contra os projetos da oposição.
+    fontes: [rtp-jogo, observador-jogo]
+fontes:
+  - id: governo-ren
+    entidade: Governo de Portugal
+    titulo: Governo conclui a operação de aquisição de participação na REN
+    data: 2 de novembro de 2026
+    url: https://portugal.gov.pt/gc25/comunicacao/comunicados/governo-conclui-a-operacao-de-aquisicao-de-participacao-na-ren-
+    tipo: primaria
+  - id: eco-ren
+    entidade: ECO
+    titulo: Estado pagou 528,6 milhões de euros pela participação de 19% na REN
+    data: 30 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/30/governo-pagou-1388-milhoes-para-reforcar-na-ren-para-19/
+    tipo: secundaria
+  - id: observador-ren
+    entidade: Observador
+    titulo: Estado faz acordo para comprar 5,3% da REN à Fidelidade e já garantiu 19% do capital
+    data: 9 de outubro de 2026
+    url: https://observador.pt/2026/10/09/estado-faz-acordo-para-comprar-53-da-ren-a-fidelidade-e-ja-garantiu-19-do-capital/
+    tipo: secundaria
+  - id: eco-tap
+    entidade: ECO
+    titulo: Lufthansa quer chegar a 100% da TAP por mais 1.351 milhões. Governo vê recuperação da injeção do Estado
+    data: 14 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/14/lufthansa-quer-chegar-a-100-da-tap-por-mais-1-351-milhoes-governo-ve-recuperacao-da-injecao-do-estado/
+    tipo: secundaria
+  - id: eco-outubro
+    entidade: ECO
+    titulo: Montenegro quer avançar para venda de 100% da TAP até 2028 com troca de participações com Lufthansa
+    data: 14 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/14/montenegro-quer-avancar-para-venda-de-100-da-tap-ate-2028-com-troca-de-participacoes-com-lufthansa/
+    tipo: secundaria
+  - id: je
+    entidade: Jornal Económico
+    titulo: TAP vendida por 1,2 mil milhões foi o negócio do ano
+    data: dezembro de 2026
+    url: https://jornaleconomico.sapo.pt/noticias/tap-vendida-por-12-mil-milhoes-foi-o-negocio-do-ano/
+    tipo: secundaria
+  - id: sapo24
+    entidade: 24 Notícias
+    titulo: 'Montenegro defende privatização de 100% da TAP: "Se dependesse de mim ou do Governo, já estava decidido"'
+    data: 7 de dezembro de 2026
+    url: https://24noticias.sapo.pt/economia/artigos/montenegro-defende-privatizacao-de-100-da-tap-se-dependesse-de-mim-ou-do-governo-ja-estava-decidido
+    tipo: secundaria
+  - id: rtp-jogo
+    entidade: RTP
+    titulo: PSD rejeita qualquer pressão no jogo online e acusa PS e Chega de ignorância e má-fé
+    data: dezembro de 2026
+    url: https://www.rtp.pt/noticias/politica/psd-rejeita-qualquer-pressao-no-jogo-online-e-acusa-ps-e-chega-de-ignorancia-e-ma-fe_n1784334
+    tipo: secundaria
+  - id: observador-jogo
+    entidade: Observador
+    titulo: Hugo Soares assume responsabilidade por voto sobre jogo online
+    data: dezembro de 2026
+    url: https://observador.pt/especiais/hugo-soares-assume-responsabilidade-por-voto-sobre-jogo-online-para-evitar-alhada-juridica-e-nega-que-chumbo-favoreca-solverde/
+    tipo: secundaria

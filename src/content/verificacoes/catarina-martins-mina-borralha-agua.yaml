@@ -1,0 +1,84 @@
+titulo: 'Mina da Borralha: a declaração ambiental deixou o plano das águas ácidas para mais tarde'
+tema: Ambiente
+verificadoEm: 2026-12-31
+resumo: >-
+  Os factos nas perguntas de Catarina Martins estão certos. A declaração ambiental pede o plano das águas ácidas só na fase do projeto de execução.
+  A avaliação oficial identifica uma escombreira antiga como foco de drenagem ácida, a montante de uma captação pública. Duas respostas da empresa
+  são enganadoras: o projeto prevê descargas de água tratada, e a ribeira de Amiar tem estado químico «insuficiente».
+artigo:
+  titulo: Catarina Martins questiona Comissão Europeia sobre mina da Borralha em Montalegre
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-12-22
+  url: https://observador.pt/2026/12/22/catarina-martins-questiona-comissao-europeia-sobre-mina-da-borralha-em-montalegre/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Observador.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Catarina Martins e as respostas da empresa, a Minerália.
+  - Não encontrámos publicadas as análises recentes à ribeira que a empresa refere. Não as pudemos comparar com a classificação oficial, que é
+    anterior.
+  - Não encontrámos medições que provem que a água da captação pública está contaminada. A albufeira tem classificação oficial «boa».
+  - A Quercus contesta a declaração ambiental em tribunal. Não verificámos o processo.
+afirmacoes:
+  - texto: A declaração ambiental adiou para a fase de execução «a definição do plano de gestão de águas ácidas»
+    classificacao: confirmada
+    explicacao: >-
+      A declaração de 8 de janeiro de 2026 aprova o projeto com condições. Na lista do que a empresa tem de entregar com o projeto de execução
+      está o «Plano detalhado para gestão de águas ácidas, incluindo sistemas de neutralização e tratamento».
+    fontes: [dia]
+    destaque: true
+  - texto: Persistem escorrências contaminadas da antiga mina para uma zona de captação de água para consumo humano
+    classificacao: confirmada
+    explicacao: >-
+      A comissão de avaliação visitou o local em outubro de 2025 e identifica a escombreira de sulfuretos como foco de drenagem ácida. A ribeira
+      de Amiar tem estado químico «insuficiente», por causa do cádmio. A jusante, na albufeira da Venda Nova, há uma captação para abastecimento
+      público. A albufeira está classificada como «boa»: o risco existe, mas não está provada contaminação da água captada.
+    fontes: [parecer]
+  - texto: O risco para a qualidade da água está identificado como potencial impacte negativo na avaliação ambiental
+    classificacao: confirmada
+    explicacao: >-
+      O parecer classifica a degradação das águas superficiais durante a exploração como impacte negativo. Diz também que é pouco provável e pouco
+      significativo, embora a dimensão possa ir de reduzida a elevada, conforme o poluente.
+    fontes: [parecer]
+  - texto: Em janeiro, a Agência Portuguesa do Ambiente emitiu uma declaração favorável condicionada
+    classificacao: confirmada
+    explicacao: >-
+      A declaração tem a data de 8 de janeiro de 2026. Exige estudos, medidas e programas de monitorização antes da obra.
+    fontes: [dia, rtp-apa]
+  - texto: «Não há descargas para o meio ambiente», disse a empresa
+    classificacao: enganadora
+    explicacao: >-
+      O projeto usa a água em circuito fechado, mas prevê uma exceção. Segundo o parecer, o excedente de água tratada «será descarregado no meio
+      natural», dentro dos limites legais. A declaração ambiental pede o licenciamento de todas as descargas de águas residuais.
+    fontes: [dia, parecer]
+  - texto: «As análises contínuas à ribeira não apontam para qualquer contaminação», disse a empresa
+    classificacao: enganadora
+    explicacao: >-
+      Não encontrámos essas análises publicadas. Na classificação oficial usada na avaliação, a ribeira de Amiar tem estado químico «insuficiente»
+      e estado global «inferior a bom». A própria declaração ambiental prevê a recuperação da ribeira.
+    fontes: [dia, parecer]
+fontes:
+  - id: dia
+    entidade: Agência Portuguesa do Ambiente
+    titulo: Declaração de Impacte Ambiental da mina da Borralha (AIA 3738)
+    data: 8 de janeiro de 2026
+    url: https://siaia.apambiente.pt/AIADOC/AIA3738/aia3738_dia(anexotua)202618173956.pdf
+    tipo: primaria
+  - id: parecer
+    entidade: Comissão de Avaliação, Agência Portuguesa do Ambiente
+    titulo: Parecer sobre a mina da Borralha (AIA 3738)
+    data: janeiro de 2026
+    url: https://siaia.apambiente.pt/AIADOC/AIA3738/aia3738_parecerca_mina_borralha202618174151.pdf
+    tipo: primaria
+  - id: rtp-apa
+    entidade: RTP
+    titulo: APA dá parecer favorável condicionado à mina da Borralha em Montalegre
+    data: janeiro de 2026
+    url: https://www.rtp.pt/noticias/economia/apa-da-parecer-favoravel-condicionado-a-mina-da-borralha-em-montalegre_n1709827
+    tipo: secundaria

@@ -1,0 +1,84 @@
+titulo: Os 65% e os 45% do orçamento da UE juntam a coesão e a agricultura
+tema: Internacional
+verificadoEm: 2026-12-31
+resumo: >-
+  O corte existe, mas os números não são só dos fundos de coesão. No orçamento atual, a coesão e a agricultura somam cerca de dois terços. Na
+  proposta para 2028 a 2034, os planos nacionais, que juntam as duas políticas e outras, valem cerca de 43%. O programa de saúde perde autonomia,
+  mas a saúde não sai do orçamento. É verdade que a Europa é das maiores potências do mundo em despesa militar.
+artigo:
+  titulo: Orçamento da UE até 2034 sob fortes críticas da totalidade dos eurodeputados portugueses
+  autor: Lusa
+  orgao: ECO
+  publicadoEm: 2026-12-19
+  url: https://eco.sapo.pt/2026/12/19/orcamento-da-ue-ate-2034-sob-fortes-criticas-da-totalidade-dos-eurodeputados-portugueses/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no ECO.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia só as afirmações de Catarina Martins. O artigo cita também eurodeputados de outros partidos, que não verificámos.
+  - A ligação entre os «fundos de coesão» e os 65% está no texto da notícia. Não encontrámos a gravação das declarações à Lusa.
+  - O orçamento para 2028 a 2034 ainda é uma proposta em negociação. Os valores podem mudar.
+  - As percentagens de um orçamento e do outro não são totalmente comparáveis, porque a proposta muda a organização das rubricas.
+afirmacoes:
+  - texto: Os fundos de coesão «representavam 65% do orçamento comunitário e agora, na melhor das hipóteses, vão representar 45%»
+    classificacao: enganadora
+    explicacao: >-
+      Em 2021-2027, a rubrica da coesão, resiliência e valores vale 35% e a dos recursos naturais e ambiente, onde está a agricultura, vale 33%.
+      Só juntas chegam perto de 65%. Na proposta, os planos nacionais e regionais valem 865 mil milhões em quase 2 biliões de euros, cerca de
+      43%, e incluem também pescas, migração e fronteiras. Para a coesão, a Comissão indica cerca de 450 mil milhões, perto de 23%.
+    fontes: [tribunal-contas, rtp, comissao-coesao]
+    destaque: true
+  - texto: «Os programas de saúde desapareceram do orçamento»
+    classificacao: enganadora
+    explicacao: >-
+      O orçamento atual tem um programa próprio, o EU4Health, criado com 5,3 mil milhões de euros. A lista de programas da nova proposta não tem
+      um só para a saúde. Mas a saúde aparece em dois sítios: numa das quatro áreas do Fundo Europeu de Competitividade e na resposta a emergências
+      de saúde, com a proteção civil.
+    fontes: [comissao-proposta, euronews-saude]
+  - texto: «A Europa é uma das maiores potências militares do mundo»
+    classificacao: confirmada
+    explicacao: >-
+      É verdade em despesa. Em 2025, a Europa gastou 864 mil milhões de dólares e os 29 países europeus da NATO gastaram 559 mil milhões. Os Estados
+      Unidos gastaram 954 mil milhões e a China 336 mil milhões. É uma soma de países: não há um comando único, e a despesa não mede sozinha a
+      capacidade militar.
+    fontes: [sipri]
+fontes:
+  - id: tribunal-contas
+    entidade: Tribunal de Contas Europeu
+    titulo: As finanças da UE
+    url: https://www.eca.europa.eu/en/the-eu-finances
+    tipo: primaria
+  - id: comissao-proposta
+    entidade: Comissão Europeia
+    titulo: Proposta de orçamento da UE para 2028-2034
+    data: 16 de julho de 2025
+    url: https://ec.europa.eu/commission/presscorner/detail/en/ip_25_1847
+    tipo: primaria
+  - id: comissao-coesao
+    entidade: Comissão Europeia
+    titulo: O futuro da política de coesão
+    url: https://ec.europa.eu/regional_policy/policy/how/future-cohesion-policy_en
+    tipo: primaria
+  - id: rtp
+    entidade: RTP
+    titulo: Bruxelas propõe que Portugal tenha 33,5 mil ME até 2034 com plano no novo orçamento da UE
+    data: julho de 2025
+    url: https://www.rtp.pt/noticias/economia/bruxelas-propoe-que-portugal-tenha-335-mil-me-ate-2034-com-plano-no-novo-orcamento-da-ue_n1670187
+    tipo: secundaria
+  - id: euronews-saude
+    entidade: Euronews
+    titulo: 'EU long-term budget: Is health funding on the chopping block?'
+    data: 13 de junho de 2025
+    url: https://www.euronews.com/health/2025/06/13/eu-long-term-budget-is-health-funding-on-the-chopping-block
+    tipo: secundaria
+  - id: sipri
+    entidade: SIPRI
+    titulo: Trends in World Military Expenditure, 2025
+    data: abril de 2026
+    url: https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf
+    tipo: primaria

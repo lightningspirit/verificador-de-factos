@@ -1,0 +1,81 @@
+titulo: 'Confisco de bens: o valor em causa na União Europeia é de milhares de milhões, não de 140 milhões'
+tema: Política
+verificadoEm: 2026-12-31
+resumo: >-
+  No debate sobre o confisco de bens, Cristina Rodrigues disse que não recuperar os bens do crime custa cerca de 140 milhões de euros na União
+  Europeia. O valor está errado por um fator de mil: a Comissão Europeia fala em mais de 139 mil milhões por ano, e esse é o total das receitas
+  do crime. O anúncio de voto cumpriu-se: o Chega absteve-se e depois votou a favor da versão final, com prazos de prescrição mais longos.
+artigo:
+  titulo: Parlamento aprova proposta do Governo para confisco de bens, a contar com alterações
+  autor: Jornal Económico com Lusa
+  orgao: Jornal Económico
+  publicadoEm: 2026-02-13
+  url: https://jornaleconomico.sapo.pt/noticias/parlamento-aprova-proposta-do-governo-para-confisco-de-bens-a-contar-com-alteracoes/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo da notícia e a transcrição oficial do debate, de onde vêm as citações.
+dadosAte: 2026-12-31
+limites:
+- A notícia não refere o valor de 140 milhões. A frase está na transcrição oficial do debate.
+- Não encontrámos os pareceres do Conselho Superior da Magistratura e do Conselho Superior do Ministério Público. Duas afirmações dependem deles
+  e não contam para o índice.
+- O valor da Comissão Europeia é de 2022 e é uma estimativa. «Retrocesso» é uma opinião.
+afirmacoes:
+- texto: A não recuperação dos ativos do crime «custa cerca de 140 milhões de euros, no seio da União Europeia»
+  classificacao: incorreta
+  explicacao: >-
+    A ordem de grandeza está errada. A Comissão Europeia indica mais de 139 mil milhões de euros por ano, cerca de mil vezes mais. O valor também
+    mede outra coisa: são as receitas dos grupos criminosos, e não o que fica por recuperar. Segundo a Comissão, só 1% dos bens do crime é confiscado.
+  fontes: [dar, comissao]
+  destaque: true
+- texto: «O Governo, em vez de aumentar o prazo [de prescrição], ainda reduz esse prazo»
+  classificacao: nao-verificavel
+  explicacao: >-
+    Não conseguimos confirmar qual era o prazo anterior. No mesmo debate, o PSD disse que a lei não previa nenhum para este processo e que a proposta
+    criava dois, de 10 e 15 anos. A ministra confirmou apenas que não quis aumentar o prazo.
+  fontes: [dar]
+- texto: O Conselho Superior do Ministério Público diz que o artigo 6.º-A «não transpõe o artigo 14.º da Diretiva»
+  classificacao: nao-verificavel
+  explicacao: >-
+    A citação está na transcrição do debate, mas não encontrámos o parecer para a confirmar.
+  fontes: [dar]
+- texto: «O Chega não vai inviabilizar a proposta»
+  classificacao: confirmada
+  explicacao: >-
+    O Chega absteve-se na votação de 13 de fevereiro de 2026. Na votação final, votou a favor, com o PSD e o CDS-PP. A exigência de prazos mais
+    longos foi atendida: a lei fixa 15 anos após a decisão final ou 20 anos após o crime, conforme o que ocorrer primeiro.
+  fontes: [dar, rtp-final, lei-37]
+- texto: A proposta foi aprovada na generalidade com votos de PSD, CDS-PP e PAN, a oposição da IL e a abstenção dos restantes
+  classificacao: confirmada
+  explicacao: >-
+    A transcrição oficial regista os mesmos votos. Abstiveram-se Chega, PS, Livre, PCP, BE e JPP.
+  fontes: [dar]
+fontes:
+- id: dar
+  entidade: Assembleia da República
+  titulo: Diário da Assembleia da República, I Série, n.º 55
+  data: 14 de fevereiro de 2026
+  url: https://app.parlamento.pt/webutils/docs/doc.pdf?path=6148523063446f764c324679626d56304c334e706447567a4c31685753556c4d5a576376524546535353394551564a4a51584a7864576c32627938784c734b714a5449775532567a63384f6a627955794d45786c5a326c7a6247463061585a684c3052425569314a4c5441314e5335775a47593d&fich=DAR-I-055.pdf&Inline=true
+  tipo: primaria
+- id: comissao
+  entidade: Comissão Europeia
+  titulo: Perguntas e respostas sobre a recuperação e a perda de bens
+  data: 25 de maio de 2022
+  url: https://ec.europa.eu/commission/presscorner/detail/en/qanda_22_3265
+  tipo: primaria
+- id: rtp-final
+  entidade: RTP
+  titulo: Parlamento aprova confisco de bens mesmo sem condenação
+  data: '2026'
+  url: https://www.rtp.pt/noticias/pais/parlamento-aprova-confisco-de-bens-mesmo-sem-condenacao_n1746727
+  tipo: secundaria
+- id: lei-37
+  entidade: Diário da República
+  titulo: Lei n.º 37/2026
+  data: 28 de julho de 2026
+  url: https://files.diariodarepublica.pt/1s/2026/07/14400/0000300033.pdf
+  tipo: primaria

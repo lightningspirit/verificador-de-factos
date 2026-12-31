@@ -1,0 +1,85 @@
+titulo: Montenegro falou mesmo em «crime» na TAP, mas recuperar o investimento ainda não é certo
+tema: Transportes
+verificadoEm: 2026-12-31
+resumo: >-
+  Luís Montenegro disse, em 2022 e em 2023, que o que foi feito na TAP era um «crime político e financeiro». A Comissão Europeia concluiu que,
+  sem o auxílio do Estado, a companhia teria de declarar insolvência. Mas a venda já decidida vale 1.201 milhões de euros, cerca de um terço do
+  que o Estado pôs na TAP. Recuperar tudo depende de uma segunda venda, das ações da Lufthansa e dos dividendos.
+artigo:
+  titulo: 'Pedro Nuno Santos sobre a TAP: “Foi um dia divertido. Montenegro disse que era crime político e financeiro”'
+  autor: Jornal Económico
+  orgao: Jornal Económico
+  publicadoEm: 2026-10-16
+  url: https://jornaleconomico.sapo.pt/noticias/pedro-nuno-santos-sobre-a-tap-foi-um-dia-divertido-montenegro-disse-que-era-crime-politico-e-financeiro/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Jornal Económico.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Pedro Nuno Santos numa entrevista à CNN Portugal, citadas no artigo, e os números que o artigo acrescenta.
+    A entrevista completa não foi vista.
+  - O que teria acontecido sem o resgate não se pode observar. Usámos a conclusão da Comissão Europeia, feita na altura com as contas da empresa.
+  - Não avaliámos se o resgate foi uma boa decisão. É uma opinião.
+  - A proposta para os restantes 50,1% da TAP não é vinculativa e precisa de aprovação.
+afirmacoes:
+  - texto: «Nos termos deles, nós vamos recuperar o investimento que foi feito na TAP»
+    classificacao: enganadora
+    explicacao: >-
+      O Estado pôs 3.344 milhões de euros na TAP. A venda decidida, de 49,9%, vale 1.201 milhões, ou 36%. Com a segunda fase, que não está decidida,
+      o total sobe para 2.552 milhões, ou 76%, e inclui 488 milhões em ações da Lufthansa. O resto depende de dividendos e da subida dessas ações.
+      É o cenário do Governo, não um resultado garantido.
+    fontes: [eco-proposta]
+    destaque: true
+  - texto: «Luís Montenegro disse que era um crime político e financeiro»
+    classificacao: confirmada
+    explicacao: >-
+      Disse-o em 1 de outubro de 2022, em Montemor-o-Velho: «Foi um crime político e financeiro, que tem custos». Voltou a acusar o Governo de
+      «crime político e crime financeiro» em outubro de 2023. Falava da forma como o Governo conduziu todo o processo da TAP.
+    fontes: [observador-2022, eco-2023]
+  - texto: Luís Montenegro disse «que era impossível algum dia recuperar o investimento»
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos esta frase nem uma equivalente nas declarações de Luís Montenegro que consultámos. Isso não prova que não a tenha dito.
+    fontes: []
+  - texto: A venda «só existiu porque […] houve um Governo que resgatou e salvou a TAP»
+    classificacao: confirmada
+    explicacao: >-
+      Em 2021, a Comissão Europeia concluiu que, sem o auxílio, a TAP não conseguiria pagar as dívidas, teria de pedir a insolvência e deixaria
+      de operar. Concluiu também que os acionistas privados não tinham capacidade para cobrir os 1.200 milhões de euros necessários para seis
+      meses.
+    fontes: [comissao-tap]
+  - texto: O Estado pôs 3.200 milhões na TAP e quase metade do capital vai para a Lufthansa
+    classificacao: confirmada
+    explicacao: >-
+      O ECO soma 3.344 milhões, com o empréstimo de 2020, as compensações pela pandemia e os aumentos de capital. O valor de 3.200 milhões é uma
+      aproximação aceitável. O Conselho de Ministros aprovou a venda de até 49,9%.
+    fontes: [eco-proposta]
+fontes:
+  - id: eco-proposta
+    entidade: ECO
+    titulo: Lufthansa quer chegar a 100% da TAP por mais 1.351 milhões. Governo vê recuperação da injeção do Estado
+    data: 14 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/14/lufthansa-quer-chegar-a-100-da-tap-por-mais-1-351-milhoes-governo-ve-recuperacao-da-injecao-do-estado/
+    tipo: secundaria
+  - id: observador-2022
+    entidade: Observador
+    titulo: 'Montenegro: "Aquilo que foi feito na TAP foi um crime político e financeiro"'
+    data: 1 de outubro de 2022
+    url: https://observador.pt/2022/10/01/montenegro-aquilo-que-foi-feito-na-tap-foi-um-crime-politico-e-financeiro/
+    tipo: secundaria
+  - id: eco-2023
+    entidade: ECO
+    titulo: Montenegro acusa Governo de “crime político e crime financeiro” na TAP
+    data: 29 de outubro de 2023
+    url: https://eco.sapo.pt/2023/10/29/montenegro-acusa-governo-de-crime-politico-e-crime-financeiro-na-tap/
+    tipo: secundaria
+  - id: comissao-tap
+    entidade: Comissão Europeia
+    titulo: Decisão sobre o auxílio à reestruturação da TAP (SA.60165)
+    data: dezembro de 2021
+    url: https://ec.europa.eu/competition/state_aid/cases1/202207/SA_60165_C036DE7E-0000-C67F-9BD8-F585BE03EBD8_300_1.pdf
+    tipo: primaria

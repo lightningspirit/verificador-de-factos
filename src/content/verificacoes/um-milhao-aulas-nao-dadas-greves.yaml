@@ -1,0 +1,120 @@
+titulo: Mais de um milhão de aulas ficaram por dar, mas a parte das greves não tem dados públicos
+tema: Educação
+verificadoEm: 2026-12-31
+resumo: >-
+  O total está certo: 424 mil aulas em outubro e 597 mil em novembro. A parte das greves vem só do ministro da Educação,
+  em números redondos que não batem certo entre si. O artigo diz que 98,7 mil alunos foram afetados por aulas não
+  dadas. Esse número só conta faltas prolongadas de professor. Quem perdeu aulas por greve ou tempestade fica de fora.
+artigo:
+  titulo: 'Mais de um milhão de aulas não foram dadas em outubro e novembro: quase 200 mil por causa de greves'
+  autor: Pedro Santos Guerreiro
+  orgao: CNN Portugal
+  publicadoEm: 2026-12-14
+  url: https://cnnportugal.iol.pt/falta-de-professores/ministro-da-educacao/mais-de-um-milhao-de-aulas-nao-foram-dadas-em-outubro-e-novembro-quase-200-mil-por-causa-de-greves/20261214/6b1f33f80cf2c0fc744b9a38
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo na CNN Portugal. Não vimos a entrevista em vídeo.
+dadosAte: 2026-12-31
+limites:
+  - Não conseguimos abrir o painel de dados da AGSE, a agência que gere o sistema educativo. Lemos a ficha técnica oficial e os números publicados por vários meios.
+  - Os dados resultam dos registos das escolas públicas do continente. Só entram agrupamentos com pelo menos 95% dos registos completos.
+  - Algumas notícias indicam 697.364 aulas em novembro. Usámos 597.364, porque só este valor concorda com «quase 600 mil», dito pelo ministro e publicado por vários meios.
+  - Não avaliámos a dimensão da falta de professores nem as causas das greves.
+afirmacoes:
+  - texto: Mais de um milhão de aulas não foram dadas em outubro e novembro
+    classificacao: confirmada
+    explicacao: >-
+      São cerca de 424 mil em outubro e 597.364 em novembro. A soma é de cerca de 1,02 milhões. O número conta aulas de
+      turmas, e não horas perdidas por cada aluno.
+    fontes: [nm-nasa, cm-aulas]
+    central: true
+    destaque: true
+  - texto: Quase 200 mil dessas aulas não foram dadas por causa de greves
+    classificacao: nao-verificavel
+    explicacao: >-
+      A única fonte é o ministro da Educação. Falou em «cerca de 20%» e em «cerca de 100 mil» em outubro, mas 20% de 424
+      mil são 85 mil. Para novembro, disse apenas «um número parecido». O sistema regista os motivos, mas não encontrámos
+      essa divisão publicada.
+    fontes: [ficha-nasa, cm-aulas]
+    central: true
+    destaque: true
+  - texto: Em outubro ficaram por dar 424 mil aulas, 6,7% das programadas
+    classificacao: confirmada
+    explicacao: >-
+      O Correio da Manhã publicou o mesmo número, com a percentagem arredondada para 7%. A CNN Portugal e o Correio da
+      Manhã citam o mesmo sistema do ministério.
+    fontes: [cm-aulas]
+  - texto: Em novembro foram quase 600 mil, 10,5% das programadas
+    classificacao: confirmada
+    explicacao: >-
+      O valor exato é 597.364. O encerramento das escolas por causa da depressão Charles entra nesta conta. Nesse dia, mais
+      de um milhão de alunos ficaram sem aulas, segundo o ministro.
+    fontes: [nm-nasa, eco-nasa, observador-nasa]
+  - texto: Em novembro, «um total de 98,7 mil alunos foi afetado por aulas não lecionadas»
+    classificacao: enganadora
+    explicacao: >-
+      O número real é 98.662, mas só conta alunos sem aulas a uma disciplina durante pelo menos uma semana, por não haver
+      professor ou por ausência prolongada. Greves e tempestades ficam de fora. Só a depressão deixou mais de um milhão de
+      alunos sem aulas num dia.
+    fontes: [ficha-nasa, observador-nasa, nm-nasa]
+    destaque: true
+  - texto: Quase 35 mil alunos estiveram sem aulas a pelo menos uma disciplina durante quatro ou mais semanas
+    classificacao: confirmada
+    explicacao: >-
+      Foram 34.799 em novembro. Os outros grupos do artigo, de uma, duas e três semanas, somam com este o total de cerca
+      de 98,7 mil.
+    fontes: [nm-nasa]
+  - texto: Há 4.417 alunos sem aulas a pelo menos uma disciplina desde o início do ano letivo
+    classificacao: confirmada
+    explicacao: >-
+      O ministério apresentou este número com dados até 30 de novembro. Destes, 4.227 não tinham aulas a uma só
+      disciplina. As parcelas do artigo somam o total.
+    fontes: [cnn-nasa, eco-nasa]
+  - texto: A descida de 50.128 alunos, em setembro, para 4.417 é «uma forte redução»
+    classificacao: enganadora
+    explicacao: >-
+      O indicador só conta quem nunca teve uma aula da disciplina desde setembro. Basta uma aula para o aluno sair da
+      conta, mesmo que volte a ficar sem professor. Por isso, o número tende sempre a descer. Os alunos sem aulas durante
+      quatro ou mais semanas desceram menos, de quase 42 mil em outubro para 34.799 em novembro.
+    fontes: [ficha-nasa, nm-nasa]
+fontes:
+  - id: ficha-nasa
+    entidade: AGSE
+    titulo: 'Ficha técnica: Número de Alunos Sem Aulas (NASA)'
+    data: dezembro de 2026
+    url: https://agse.pt/documentacao/ficha-tecnica-nasa/
+    tipo: primaria
+  - id: nm-nasa
+    entidade: Notícias ao Minuto
+    titulo: Mais de 80 mil alunos sem aulas a pelo menos uma disciplina em novembro
+    data: 14 de dezembro de 2026
+    url: https://www.noticiasaominuto.com/pais/3099235/mais-de-80-mil-alunos-sem-aulas-a-uma-disciplina-em-novembro
+    tipo: secundaria
+  - id: cm-aulas
+    entidade: Correio da Manhã
+    titulo: Alunos perderam mais de um milhão de aulas nos dois últimos meses
+    data: 13 de dezembro de 2026
+    url: https://www.cmjornal.pt/sociedade/detalhe/alunos-perderam-mais-de-um-milhao-de-aulas-nos-dois-ultimos-meses
+    tipo: secundaria
+  - id: eco-nasa
+    entidade: ECO
+    titulo: Como é feito o NASA e quantos alunos estão sem aulas?
+    data: 15 de dezembro de 2026
+    url: https://eco.sapo.pt/descodificador/como-e-feito-o-nasa-e-quantos-alunos-estao-sem-aulas/
+    tipo: secundaria
+  - id: observador-nasa
+    entidade: Observador
+    titulo: Quase 100 mil alunos sem aulas durante pelo menos uma semana em novembro
+    data: 14 de dezembro de 2026
+    url: https://observador.pt/2026/12/14/quase-100-mil-alunos-sem-aulas-durante-uma-semana-em-novembro-ministerio-lanca-sistema-inedito-para-monitorizar-falhas/
+    tipo: secundaria
+  - id: cnn-nasa
+    entidade: CNN Portugal
+    titulo: A «tarefa ciclópica» que permitiu revelar 4.417 alunos sem aulas
+    data: 14 de dezembro de 2026
+    url: https://cnnportugal.iol.pt/nasa-agse/alunos-sem-aulas/a-tarefa-ciclopica-que-permitiu-revelar-4-417-alunos-sem-aulas/20261214/6b1ffa250cf294b9345edced
+    tipo: secundaria

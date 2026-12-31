@@ -1,0 +1,103 @@
+titulo: "Os 127 mil milhões de euros são só dos dez desastres mais caros, e não do ano inteiro"
+tema: Ambiente
+verificadoEm: 2026-12-31
+resumo: >-
+  O valor confere com o relatório da Christian Aid, mas soma só dez desastres e só danos materiais diretos. O próprio relatório indica outros custos fora dessa soma, como 128 mil milhões de dólares das ondas de calor na Europa. O artigo não refere este valor. O relatório também não calcula que parte dos prejuízos se deve às alterações climáticas.
+artigo:
+  titulo: "Desastres climáticos causam prejuízos de 127 mil milhões de euros em 2026"
+  autor: "Lusa"
+  orgao: "ECO"
+  publicadoEm: 2026-12-29
+  url: https://eco.sapo.pt/2026/12/29/desastres-climaticos-causam-prejuizos-de-127-mil-milhoes-de-euros-em-2026/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: "Texto completo lido na página do ECO em 31 de dezembro de 2026. O relatório original também foi lido."
+dadosAte: 2026-12-31
+limites:
+  - "A Christian Aid é uma organização que defende medidas para o clima. Os custos são estimativas da corretora de seguros Aon, que não consultámos diretamente."
+  - "A conversão para euros usa o câmbio do fim de dezembro. Com o câmbio médio do ano, o total ficaria perto de 118 mil milhões de euros."
+  - "Os 128 mil milhões de dólares das ondas de calor incluem custos indiretos. Não se podem somar aos 136 mil milhões, que só incluem danos diretos."
+afirmacoes:
+  - texto: "Desastres climáticos causam prejuízos de 127 mil milhões de euros em 2026"
+    classificacao: enganadora
+    explicacao: >-
+      O valor é a soma dos dez desastres mais caros, como o texto do artigo explica. Não é o total do ano. O relatório avisa que o custo real é quase de certeza muito mais alto.
+    fontes: [relatorio]
+    central: true
+    destaque: true
+  - texto: "Os dez desastres mais caros custaram 136 mil milhões de dólares, ou 127,4 mil milhões de euros"
+    classificacao: confirmada
+    explicacao: >-
+      A soma das dez parcelas dá 136,3 mil milhões de dólares. A conversão é compatível com o câmbio do fim de dezembro, cerca de 1,07 dólares por euro.
+    fontes: [relatorio, cambio]
+  - texto: "O relatório identifica fenómenos influenciados pelas alterações climáticas"
+    classificacao: enganadora
+    explicacao: >-
+      O relatório cita estudos que mostram essa influência em vários casos, como a seca e os incêndios. Mas não a mede em todos nem calcula a parte dos custos. Na depressão Kristin, diz só que o aquecimento pode agravar casos futuros. No frio nos Estados Unidos, não apresenta qualquer ligação. Um estudo das chuvas na Península Ibérica aponta para mais intensidade, com muita incerteza.
+    fontes: [relatorio, wwa]
+    destaque: true
+  - texto: "As tempestades nos Estados Unidos custaram mais de 54 mil milhões de dólares, e as da Europa 26,8 mil milhões"
+    classificacao: confirmada
+    explicacao: >-
+      São os dois valores mais altos da lista. O dos Estados Unidos foi inferior ao dos três anos anteriores.
+    fontes: [relatorio]
+  - texto: "A depressão Kristin custou 4,5 mil milhões de dólares, e as cheias seguintes 4,25 mil milhões"
+    classificacao: confirmada
+    explicacao: >-
+      Os dois valores juntam Portugal e Espanha. O relatório não separa os países.
+    fontes: [relatorio]
+    destaque: true
+  - texto: "As secas na Europa custaram 14,5 mil milhões de dólares, dos quais 7,5 mil milhões em França"
+    classificacao: confirmada
+    explicacao: >-
+      São os valores do relatório para o período de março a setembro.
+    fontes: [relatorio]
+  - texto: "Os incêndios em Espanha e França custaram 5,7 mil milhões de dólares, dos quais 4 mil milhões em Espanha"
+    classificacao: confirmada
+    explicacao: >-
+      Ocupam o sétimo lugar da lista, como diz o artigo.
+    fontes: [relatorio]
+  - texto: "As tempestades e tufões no Sudeste Asiático custaram 9,5 mil milhões de dólares"
+    classificacao: enganadora
+    explicacao: >-
+      O valor está certo, mas a região não. O relatório fala da Ásia Oriental, com destaque para a China, as Filipinas, o Japão e Taiwan. O tufão mais caro atingiu a China.
+    fontes: [relatorio]
+  - texto: "Completam a lista o frio nos Estados Unidos e desastres na China, Canadá, Nepal, Madagáscar e Moçambique"
+    classificacao: confirmada
+    explicacao: >-
+      Os valores são, pela mesma ordem, 9,3, 7,5, 3,3, 2,8 e 2,5 mil milhões de dólares, com os dois últimos países juntos.
+    fontes: [relatorio]
+  - texto: "Outros dez fenómenos têm custos pouco documentados ou inferiores aos dos principais desastres"
+    classificacao: enganadora
+    explicacao: >-
+      Falta um terceiro motivo, indicado no relatório: há custos altos, mas calculados por outras entidades. As ondas de calor na Europa surgem com 128 mil milhões de dólares e os incêndios na Indonésia com 30 mil milhões.
+    fontes: [relatorio]
+    destaque: true
+  - texto: "As ondas de calor na Europa causaram mais de 50 mil mortes, 32 mil das quais atribuíveis ao clima"
+    classificacao: confirmada
+    explicacao: >-
+      O relatório cita um estudo de 854 cidades, entre junho e agosto. São estimativas estatísticas, e não uma contagem de casos.
+    fontes: [relatorio]
+fontes:
+  - id: relatorio
+    entidade: "Christian Aid"
+    titulo: "Counting the Cost 2026: A year of climate extremes"
+    data: "dezembro de 2026"
+    url: https://www.christianaid.org.uk/sites/default/files/2026-12/emb-counting-the-cost-2026-report-final.pdf
+    tipo: primaria
+  - id: wwa
+    entidade: "World Weather Attribution"
+    titulo: "Increasingly severe rainstorms put people and structures built on floodplains at risk"
+    data: "2026"
+    url: https://www.worldweatherattribution.org/increasingly-severe-rainstorms-pose-growing-risk-for-people-and-structures-build-in-the-floodplains/
+    tipo: primaria
+  - id: cambio
+    entidade: "Eurostat"
+    titulo: "Taxas de câmbio do euro, dados diários (ert_bil_eur_d)"
+    data: "dezembro de 2026"
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ert_bil_eur_d?format=JSON&currency=USD&sinceTimePeriod=2026-12-14
+    tipo: primaria

@@ -1,0 +1,123 @@
+titulo: Subir de escalão no IRS não faz ganhar menos, e o exemplo com 18 000 euros está certo
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  Não encontrámos erros neste post do Reddit. A taxa mais alta incide só sobre a parte do rendimento que passa o limite do
+  escalão. As taxas de 2026 e as contas do exemplo estão certas. Com salários baixos, cada euro a mais pode pagar mais IRS do
+  que a taxa do escalão indica, mas o rendimento líquido de IRS continua a subir.
+artigo:
+  titulo: 'Escalões do IRS em 2026: porque não ganhas menos ao subir de escalão, taxa marginal e taxa média, e um exemplo com números'
+  autor: Utilizador de r/literaciafinanceira
+  orgao: Reddit
+  publicadoEm: 2026-12-29
+  url: https://www.reddit.com/r/literaciafinanceira/comments/1ywes04/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo do post, copiado do Reddit em 31 de dezembro de 2026. Não abrimos a página nem lemos os comentários.
+dadosAte: 2026-12-31
+limites:
+  - O texto é um post de um utilizador, não uma notícia. A data é a que o próprio post indica.
+  - Não verificámos as taxas dos Açores e da Madeira. O post avisa que podem ser diferentes.
+  - Avaliámos só o IRS. Não verificámos se um rendimento mais alto faz perder apoios sociais.
+  - O post diz que foi confirmado nas fontes oficiais. Não podemos verificar esse processo, só os valores.
+afirmacoes:
+  - texto: Passar para o escalão seguinte do IRS não faz ganhar menos. A taxa mais alta aplica-se apenas à parte que ultrapassa o limite
+    classificacao: confirmada
+    explicacao: >-
+      O Código do IRS divide o rendimento coletável em partes e aplica a taxa mais alta só ao excedente. Há um caso especial: com
+      salários baixos, o abatimento do mínimo de existência diminui quando o salário sobe. Pelas nossas contas, um trabalhador com
+      salário bruto anual entre 12 880 e cerca de 14 628 euros paga até 43,9 cêntimos de IRS por cada euro a mais, antes das
+      deduções. Mesmo assim, não fica a ganhar menos.
+    fontes: [cirs68, cirs70, cirs25]
+    central: true
+    destaque: true
+  - texto: Em 2026 há nove escalões, com taxas de 12,20% até 8 342 euros e de 48% acima de 86 634 euros
+    classificacao: confirmada
+    explicacao: Os nove limites e as nove taxas do post são iguais aos do decreto-lei e aos do Código do IRS.
+    fontes: [dl212, cirs68]
+  - texto: O Decreto-Lei n.º 212/2026, de 4 de novembro, reduziu as taxas dos primeiros seis escalões para os rendimentos de 2026
+    classificacao: confirmada
+    explicacao: >-
+      A taxa do primeiro escalão desceu de 12,50% para 12,20% e a do sexto de 34,90% para 34,60%. As três taxas mais altas não
+      mudaram. A redução aplica-se desde 1 de janeiro de 2026.
+    fontes: [dl212, cirs68ant]
+  - texto: Com 18 000 euros de rendimento coletável, o imposto é de 2 788,15 euros. Dos 162 euros acima do limite, 38,23 vão para o IRS
+    classificacao: confirmada
+    explicacao: >-
+      Refizemos a conta por partes e o resultado é o mesmo. Com 17 838 euros, o imposto é de 2 749,92 euros. Dos 162 euros a mais,
+      ficam 123,77. São valores antes das deduções ao imposto.
+    fontes: [cirs68]
+    destaque: true
+  - texto: No exemplo, a taxa marginal é de 23,60% e a taxa média é de 15,49%
+    classificacao: confirmada
+    explicacao: >-
+      O rendimento de 18 000 euros está no quarto escalão, com taxa de 23,60%. A taxa média é 2 788,15 a dividir por 18 000, ou
+      15,49%.
+    fontes: [cirs68]
+  - texto: Os escalões aplicam-se ao rendimento coletável, depois das deduções e abatimentos, e não ao salário bruto
+    classificacao: confirmada
+    explicacao: O artigo 22.º define assim o rendimento coletável. No trabalho por conta de outrem, a dedução mínima é de 8,54 vezes o IAS.
+    fontes: [cirs22, cirs25]
+  - texto: Ao imposto calculado ainda se podem abater deduções, como as de saúde ou educação
+    classificacao: confirmada
+    explicacao: O artigo 78.º prevê estas deduções. Acima do primeiro escalão, a soma de várias delas, incluindo saúde e educação, tem um limite.
+    fontes: [cirs78]
+  - texto: O valor de referência do mínimo de existência é o maior entre 12 880 euros e 1,5 × 14 × IAS
+    classificacao: confirmada
+    explicacao: A regra está no artigo 70.º. Com o IAS de 2026, de 537,13 euros, a fórmula dá 11 279,73 euros. Aplica-se, por isso, o valor de 12 880 euros.
+    fontes: [cirs70, rtp]
+  - texto: A taxa adicional de solidariedade é de 2,5% entre 80 000 e 250 000 euros e de 5% acima disso
+    classificacao: confirmada
+    explicacao: O artigo 68.º-A tem estes limites e estas taxas. A taxa incide só sobre a parte do rendimento coletável acima de 80 000 euros.
+    fontes: [cirs68a]
+fontes:
+  - id: dl212
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 212/2026, que reduz as taxas gerais dos primeiros seis escalões do IRS
+    data: 4 de novembro de 2026
+    url: https://files.diariodarepublica.pt/gratuitos/1s/2026/11/21400.pdf
+    tipo: primaria
+  - id: cirs68
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Código do IRS, artigo 68.º, taxas gerais
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68.aspx
+    tipo: primaria
+  - id: cirs68ant
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Código do IRS, artigo 68.º, taxas em vigor até novembro de 2026
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/ra/Pages/irs68ra-202611.aspx
+    tipo: primaria
+  - id: cirs68a
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Código do IRS, artigo 68.º-A, taxa adicional de solidariedade
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68a.aspx
+    tipo: primaria
+  - id: cirs70
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Código do IRS, artigo 70.º, mínimo de existência
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs70.aspx
+    tipo: primaria
+  - id: cirs22
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Código do IRS, artigo 22.º, englobamento
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs22.aspx
+    tipo: primaria
+  - id: cirs25
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Código do IRS, artigo 25.º, deduções do trabalho dependente
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs25.aspx
+    tipo: primaria
+  - id: cirs78
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Código do IRS, artigo 78.º, deduções à coleta
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78.aspx
+    tipo: primaria
+  - id: rtp
+    entidade: RTP
+    titulo: Indexante dos apoios sociais sobe para 537,13 euros em 2026
+    url: https://www.rtp.pt/noticias/economia/indexante-dos-apoios-sociais-sobe-para-53713-euros-em-2026_n1706890
+    tipo: secundaria

@@ -1,0 +1,81 @@
+titulo: A Marinha contou 416 navios da «frota fantasma» e, à parte, 75 navios da Federação Russa
+tema: Segurança
+verificadoEm: 2026-12-31
+resumo: >-
+  O título chama «navios russos» aos 416 navios da «frota fantasma». A Marinha conta 75 navios da Federação
+  Russa e, à parte, 416 da «frota fantasma», que servem a exportação russa mas usam frequentemente bandeiras de
+  conveniência e têm propriedade opaca. Os restantes números do texto coincidem com o comunicado da Marinha,
+  citado por dois jornais, e as somas batem com o balanço de 2025.
+artigo:
+  titulo: Marinha vigou 416 navios russos da “frota fantasma” em 2026
+  autor: ECO
+  orgao: ECO
+  publicadoEm: 2026-12-31
+  url: https://eco.sapo.pt/2026/12/31/marinha-vigou-416-navios-russos-da-frota-fantasma-em-2026/
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto integral lido na página do ECO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - O comunicado de 2026 foi enviado às redações e não o encontrámos no site da Marinha. Usámos as citações publicadas pelo Notícias ao Minuto e pelo Correio da Manhã.
+  - Os números são da própria Marinha. Não há contagem independente.
+  - Não verificámos a bandeira nem o dono de cada um dos 416 navios.
+  - O balanço de 2025 conta «ações de monitorização» da «frota fantasma» e o de 2026 conta navios. Os dois valores podem não ser comparáveis.
+afirmacoes:
+  - texto: A Marinha vigiou 416 navios russos da «frota fantasma» em 2026
+    classificacao: enganadora
+    explicacao: >-
+      A Marinha monitorizou 416 navios da chamada «frota fantasma», mas não lhes chama navios russos. Os
+      navios da Federação Russa que acompanhou foram 75, contados à parte. A «frota fantasma» serve a
+      exportação de petróleo russo, mas usa frequentemente bandeiras de conveniência e tem propriedade opaca.
+    fontes: [nam, cm]
+    central: true
+    destaque: true
+  - texto: A Marinha acompanhou 75 navios da Federação Russa e monitorizou 416 da «frota fantasma» em 2026
+    classificacao: confirmada
+    explicacao: É o que diz o comunicado. Os 416 foram monitorizados através do Centro de Operações Marítimas.
+    fontes: [nam, cm]
+    destaque: true
+  - texto: Dos 75 navios russos, 35 eram militares, 7 científicos e 33 de apoio logístico
+    classificacao: confirmada
+    explicacao: Os valores coincidem com o comunicado e a soma dá 75.
+    fontes: [nam, cm]
+  - texto: O acompanhamento dos navios russos fez-se em 33 missões, com 1886 horas, cerca de 78 dias
+    classificacao: confirmada
+    explicacao: Coincide com o comunicado. 1886 horas são 78,6 dias.
+    fontes: [nam, cm]
+  - texto: Nas missões estiveram 2034 militares e percorreram-se mais de 20 590 milhas náuticas, cerca de 38 mil km
+    classificacao: confirmada
+    explicacao: >-
+      Coincide com o comunicado. 20 590 milhas náuticas são cerca de 38 100 km. Os 2034 militares são a soma
+      dos efetivos de cada missão, como o artigo explica.
+    fontes: [nam, cm]
+  - texto: Desde 2022, a Marinha fez 224 missões deste tipo e acompanhou 287 navios da Federação Russa
+    classificacao: confirmada
+    explicacao: >-
+      Coincide com o comunicado. O balanço de 2025 dava 191 missões e 212 navios. Somando 33 missões e 75 navios
+      de 2026, dá 224 e 287.
+    fontes: [nam, marinha-2025]
+fontes:
+  - id: nam
+    titulo: Em 2026, Marinha acompanhou 75 navios da Rússia. E a "frota fantasma"?
+    entidade: Notícias ao Minuto
+    data: '31 de dezembro de 2026'
+    url: https://www.noticiasaominuto.com/pais/3107167/em-2026-marinha-acompanhou-75-navios-da-russia-e-a-frota-fantasma
+    tipo: secundaria
+  - id: cm
+    titulo: Marinha portuguesa acompanhou 75 navios militares russos
+    entidade: Correio da Manhã
+    data: '31 de dezembro de 2026'
+    url: https://www.cmjornal.pt/sociedade/detalhe/marinha-portuguesa-acompanhou-75-navios-militares-russos
+    tipo: secundaria
+  - id: marinha-2025
+    titulo: Em 2025 a Marinha acompanhou 69 navios da Federação Russa e efetuou 373 ações de monitorização a navios da chamada “frota fantasma”
+    entidade: Marinha
+    data: '2026'
+    url: https://www.marinha.pt/pt/media-center/Noticias/Paginas/Em-2025-a-Marinha-acompanhou-69-navios-da-Federacao-Russa-e-efetuou-373-acoes-de-monitorizacao-a-navios-da-frota-fantasma.aspx
+    tipo: primaria

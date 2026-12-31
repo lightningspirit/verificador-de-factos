@@ -1,0 +1,95 @@
+titulo: "Portugal cresce mais do que a UE, mas já não lidera a subida do rendimento na OCDE"
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  O primeiro-ministro disse que a economia cresce mais do que a média da União Europeia. Os dados confirmam-no. Disse também que Portugal teve a maior subida do rendimento das pessoas na OCDE. Era o que mostravam os dados de maio de 2025. Os dados publicados nove dias antes da declaração já davam o primeiro lugar à Polónia.
+artigo:
+  titulo: "Montenegro assinala que Portugal está a crescer mais do que a média da União Europeia"
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-05-22
+  url: https://observador.pt/2026/05/22/montenegro-assinala-que-portugal-esta-a-crescer-mais-do-que-a-media-da-uniao-europeia/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o artigo completo. Não ouvimos as declarações.
+dadosAte: 2026-12-31
+limites:
+  - "O índice avalia as afirmações do primeiro-ministro a 22 de maio de 2026. Não avalia o trabalho do jornal, que as cita."
+  - "A comparação da OCDE só inclui os países com dados disponíveis. Mede o rendimento real das famílias por pessoa, não os salários."
+  - "Os dados do PIB português de 2026 são provisórios."
+afirmacoes:
+  - texto: "A economia portuguesa cresce mais do que a média da União Europeia"
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025, o PIB cresceu 1,9% em Portugal e 1,4% na UE. No primeiro trimestre de 2026, cresceu 2,4% em Portugal e 0,9% na UE, face ao mesmo trimestre de 2025. A diferença manteve-se no segundo e no terceiro trimestres.
+    fontes: [pib-ano, pib-tri]
+    central: true
+  - texto: "Portugal foi o país da OCDE com a maior valorização do rendimento das pessoas"
+    classificacao: desatualizada
+    explicacao: >-
+      A OCDE escreveu isso em maio de 2025, sobre o ano de 2024: mais 6,7%, a maior subida entre os países com dados. A 13 de maio de 2026, publicou dados novos. A Polónia teve a maior subida em 2025 e, com os valores revistos, também em 2024. Portugal continuou acima da média da OCDE.
+    fontes: [ocde-2025, ocde-2026]
+    destaque: true
+  - texto: "Portugal tem uma situação financeira de equilíbrio"
+    classificacao: confirmada
+    explicacao: >-
+      O saldo das contas públicas foi positivo em 2024 e em 2025: 0,7% do PIB em cada ano. A Comissão Europeia prevê mais 0,1% em 2026, muito perto do zero. A dívida continua acima da média da UE.
+    fontes: [eurostat-divida, ce]
+  - texto: "O Governo tem baixado os impostos sobre os rendimentos das pessoas e das empresas"
+    classificacao: confirmada
+    explicacao: >-
+      As taxas de IRS desceram em 2024 e em 2025, e a tabela de 2026 trouxe nova descida. A de 2024 resultou de uma proposta do PS. A taxa geral do IRC passou de 21% para 20% em 2025 e para 19% em 2026. Outros impostos, como o dos combustíveis, tiveram subidas no período.
+    fontes: [irs, irc]
+fontes:
+  - id: pib-ano
+    entidade: Eurostat
+    titulo: "Crescimento anual do PIB em volume (nama_10_gdp)"
+    data: "23 de dezembro de 2026"
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=en
+    tipo: primaria
+  - id: pib-tri
+    entidade: Eurostat
+    titulo: "Crescimento homólogo trimestral do PIB (namq_10_gdp)"
+    data: "23 de dezembro de 2026"
+    url: https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en
+    tipo: primaria
+  - id: ocde-2025
+    entidade: OCDE
+    titulo: "Growth and economic well-being: fourth quarter 2024"
+    data: "13 de maio de 2025"
+    url: https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2025/5/Growth-and-economic-well-being-oecd-05-2025.pdf
+    tipo: primaria
+  - id: ocde-2026
+    entidade: OCDE
+    titulo: "Growth and economic well-being: fourth quarter 2025"
+    data: "13 de maio de 2026"
+    url: https://www.oecd.org/content/dam/oecd/en/data/insights/statistical-releases/2026/5/Growth-and-economic-well-being-oecd-05-2026.pdf
+    tipo: primaria
+  - id: eurostat-divida
+    entidade: Eurostat
+    titulo: "Saldo orçamental e dívida pública, em percentagem do PIB (gov_10dd_edpt1)"
+    data: "21 de outubro de 2026"
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+    tipo: primaria
+  - id: ce
+    entidade: Comissão Europeia
+    titulo: "Previsões económicas do outono de 2026"
+    data: "17 de novembro de 2026"
+    url: https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf
+    tipo: primaria
+  - id: irs
+    entidade: Notícias ao Minuto / Agência Lusa
+    titulo: "Novo corte no IRS: lista das descidas desde 2024"
+    data: "8 de setembro de 2026"
+    url: https://www.noticiasaominuto.com/pais/3048296/nova-descida-do-irs-em-2026-e-a-quinta-desde-que-montenegro-e-primeiro-ministro
+    tipo: secundaria
+  - id: irc
+    entidade: Jornal Económico
+    titulo: "OE2026: IRC desce 1 ponto por ano até 2028, com um custo anual de 300 milhões"
+    data: "9 de outubro de 2025"
+    url: https://jornaleconomico.sapo.pt/noticias/oe2026-irc-desce-1-por-ano-ate-2028-com-um-custo-anual-de-300-milhoes/
+    tipo: secundaria

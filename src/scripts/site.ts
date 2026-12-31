@@ -1,5 +1,6 @@
 import { maisDeUmAno } from '../lib/datas';
 import { alternar, contem, escrever, ler, type Guardado } from '../lib/guardados';
+import { numero } from '../lib/indice';
 
 const armazem = {
   getItem: (k: string) => localStorage.getItem(k),
@@ -80,7 +81,7 @@ const pintar = () => {
         a.textContent = g.titulo;
         const nota = document.createElement('span');
         nota.className = 'nota';
-        nota.textContent = g.indice === null ? 'Sem índice' : `Índice ${g.indice} de 9`;
+        nota.textContent = g.indice === null ? 'Sem índice' : `Índice ${numero(g.indice)} de 9`;
         li.append(a, nota);
         return li;
       }),

@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.1'
+versaoMetodo: '1.2'
 acesso:
   tipo: integral
   nota: Lemos o texto completo no SAPO e comparámo-lo com a versão publicada no Observador.

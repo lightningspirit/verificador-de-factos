@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.1'
+versaoMetodo: '1.2'
 acesso:
   tipo: integral
   nota: Texto lido por extração automática, em resumo e citações curtas. Versão atualizada às 13h24 de 30 de dezembro.
@@ -168,3 +168,6 @@ fontes:
     titulo: Transposição da Diretiva NIS2
     url: https://www.pwc.pt/pt/temas-actuais/dl-125-2025.html
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: O índice passou de 8 para 8,5. O método 1.2 arredonda ao meio ponto mais próximo, em vez do número inteiro. As classificações não mudaram.

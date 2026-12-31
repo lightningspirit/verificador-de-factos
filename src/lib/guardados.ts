@@ -14,7 +14,7 @@ const valido = (x: any): x is Guardado =>
   /^[a-z0-9][a-z0-9-]*$/.test(x.id) &&
   typeof x.titulo === 'string' &&
   typeof x.data === 'string' &&
-  (x.indice === null || (Number.isInteger(x.indice) && x.indice >= 0 && x.indice <= 9));
+  (x.indice === null || (Number.isInteger(x.indice * 2) && x.indice >= 0 && x.indice <= 9));
 
 /** Lê a lista. Dados corrompidos ou acesso bloqueado dão uma lista vazia. */
 export function ler(armazem: Armazem): Guardado[] {

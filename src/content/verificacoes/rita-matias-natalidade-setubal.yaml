@@ -1,0 +1,107 @@
+titulo: 'Quase metade dos bebés de Setúbal tem mãe estrangeira: o número de Rita Matias está certo'
+tema: Sociedade
+verificadoEm: 2026-12-31
+resumo: >-
+  Os números e factos que verificámos na entrevista de Rita Matias estão certos. Em 2025, 48,6% dos bebés da Península de Setúbal tinham mãe nascida
+  no estrangeiro. O número não prova uma «substituição» da população: conta o país de nascimento ou a nacionalidade da mãe, não a do bebé. Na
+  Hungria e na Polónia, a fecundidade voltou a descer apesar dos apoios. Não encontrámos a sondagem que daria 28% ao Chega entre os jovens.
+artigo:
+  titulo: 'Rita Matias: "Não quero que soe a graxa, mas André Ventura é o português da década"'
+  autor: Inês André Figueiredo
+  orgao: Observador
+  publicadoEm: 2026-11-19
+  url: https://observador.pt/especiais/rita-matias-nao-quero-que-soe-a-graxa-mas-andre-ventura-e-o-portugues-da-decada/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo da entrevista, publicado no Observador.
+dadosAte: 2026-12-31
+limites:
+- O índice avalia cinco afirmações concretas da entrevista. Não avalia opiniões nem previsões.
+- O INE conta mães nascidas no estrangeiro, na Península de Setúbal. O registo civil conta mães com nacionalidade estrangeira, no distrito. São
+  medidas diferentes, com resultados próximos.
+- Não verificámos a afirmação de que o PSD teve pela primeira vez menos de 20% em sondagens.
+afirmacoes:
+- texto: No distrito de Setúbal, «no último ano, quase 50% dos bebés são filhos de mães estrangeiras»
+  classificacao: confirmada
+  explicacao: >-
+    Os dados do registo civil apontam para 49,3% de mães com nacionalidade estrangeira no distrito, em 2025. O INE indica 48,6% de mães nascidas
+    no estrangeiro na Península de Setúbal. No país, são 35,3%. Uma mãe nascida no estrangeiro pode ser portuguesa.
+  fontes: [ine-vitais, digest-setubal]
+  destaque: true
+- texto: Hungria e Polónia dão apoios diretos à natalidade, mas esta não cresce assim tanto
+  classificacao: confirmada
+  explicacao: >-
+    Na Hungria, o número médio de filhos por mulher subiu de 1,25 em 2010 para 1,63 em 2021, e desceu para 1,41 em 2024. Na Polónia, passou de
+    1,41 em 2010 para 1,48 em 2017 e 1,14 em 2024. Portugal tinha 1,27 em 2024.
+  fontes: [eurostat]
+- texto: «Neste orçamento, temos uma quebra no orçamento de saúde»
+  classificacao: confirmada
+  explicacao: >-
+    A proposta para 2027 prevê menos 1,5% de despesa total do que o estimado para 2026. Falta contexto: a queda vem do fim do PRR. Sem ele, a
+    despesa sobe 3,0%, segundo o Conselho Económico e Social.
+  fontes: [cnn-saude, ces]
+- texto: A Aliança Democrática «teve tanta dificuldade em aceitar um alargamento da licença parental»
+  classificacao: confirmada
+  explicacao: >-
+    PSD e CDS-PP votaram contra em setembro de 2024 e abstiveram-se em janeiro de 2026. Falta o desfecho: em 16 de outubro de 2026, um mês antes
+    da entrevista, o alargamento foi aprovado por unanimidade.
+  fontes: [observador-licenca-jan, observador-licenca-out]
+- texto: Uma sondagem recente dá 28% ao Chega, em primeiro lugar entre os jovens
+  classificacao: nao-verificavel
+  explicacao: >-
+    A entrevista não identifica a sondagem, e não a encontrámos. O resultado é plausível: a sondagem da CNN Portugal de setembro de 2026 dava
+    26% ao Chega entre os 18 e os 34 anos, também em primeiro lugar.
+  fontes: [cnn-sondagem]
+fontes:
+- id: ine-vitais
+  entidade: Instituto Nacional de Estatística
+  titulo: Estatísticas vitais, 2025
+  data: '2026'
+  url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=790402515&att_display=n&att_download=y
+  tipo: primaria
+- id: digest-setubal
+  entidade: Executive Digest
+  titulo: Quase metade dos bebés que nascem em Setúbal têm mãe estrangeira
+  data: 16 de fevereiro de 2026
+  url: https://executivedigest.sapo.pt/quase-metade-dos-bebes-que-nascem-em-setubal-tem-mae-estrangeira/
+  tipo: secundaria
+- id: eurostat
+  entidade: Eurostat
+  titulo: Indicadores de fecundidade (demo_find)
+  data: dezembro de 2026
+  url: https://ec.europa.eu/eurostat/databrowser/view/demo_find/default/table?lang=en
+  tipo: primaria
+- id: cnn-saude
+  entidade: CNN Portugal
+  titulo: Cortes na saúde eram "esperados" com fim do PRR
+  data: 8 de outubro de 2026
+  url: https://cnnportugal.iol.pt/oe2027/oe-2027/cortes-na-saude-eram-esperados-com-fim-do-prr-mas-a-questao-mantem-se-que-garantidas-temos-que-aquilo-que-e-dito-este-ano-vai-ser-cumprido-no-proximo/20261008/6ac7d4bfd34e53c759c759b5
+  tipo: secundaria
+- id: ces
+  entidade: Conselho Económico e Social
+  titulo: Parecer sobre a proposta de Orçamento do Estado para 2027
+  data: novembro de 2026
+  url: https://ces.pt/wp-content/uploads/2026/11/Parecer-OE2027.pdf
+  tipo: primaria
+- id: observador-licenca-jan
+  entidade: Observador
+  titulo: Licença parental inicial de seis meses paga a 100% passa primeira votação no Parlamento, com abstenções do PSD e CDS
+  data: 23 de janeiro de 2026
+  url: https://observador.pt/2026/01/23/licenca-parental-inicial-de-seis-meses-paga-a-100-passa-primeira-votacao-no-parlamento-com-abstencoes-do-psd-e-cds/
+  tipo: secundaria
+- id: observador-licenca-out
+  entidade: Observador
+  titulo: Parlamento aprova alargamento da licença parental na votação final global por unanimidade
+  data: 16 de outubro de 2026
+  url: https://observador.pt/2026/10/16/parlamento-aprova-alargamento-da-licenca-parental-na-votacao-final-global-por-unanimidade/
+  tipo: secundaria
+- id: cnn-sondagem
+  entidade: CNN Portugal
+  titulo: 'Tracking poll: eleitorado mais velho trava crescimento do Chega'
+  data: 18 de setembro de 2026
+  url: https://cnnportugal.iol.pt/andre-ventura/chega/tracking-poll-eleitorado-mais-velho-trava-crescimento-do-chega/20260918/6aad4b0cd34e9a786e7588f8
+  tipo: secundaria

@@ -16,7 +16,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 4. Cria `src/content/verificacoes/<id>.yaml`. O link público é `/<tema>/<id>/`: o tema sem acentos e o nome do ficheiro. No nome do ficheiro, usa minúsculas, algarismos e hífenes. Usa um ficheiro existente como modelo. O formato está em `src/lib/esquema.ts`.
 5. Em `modelo`, põe o nome e o identificador exato do modelo que fez a verificação. Se não o sabes, repete a verificação. Não adivinhes.
 6. Se o site do artigo ainda não tem ícone, junta o favicon oficial em `src/assets/favicons/<domínio sem www>.png`, de preferência com 48 px ou mais. É opcional: sem ficheiro, a página não mostra ícone.
-7. Corre `npm test` e `npm run build`. Abre um pull request em rascunho, uma verificação por pull request. Só o Vitor aprova e faz merge.
+7. Corre `npm test` e `npm run build`. Abre um pull request em rascunho, uma verificação por pull request. Só o responsável pelo projeto aprova e faz merge.
 
 ## Regras de conteúdo
 
@@ -28,6 +28,9 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - `tema` é a categoria e a base do link. Usa um tema que já exista, com a mesma grafia, e cria outro só se nenhum servir. Não o mudes depois de publicar: o link `/<tema>/<id>/` deixa de funcionar.
 - `/verificacoes/<id>/` redireciona sempre para o artigo. O build cria `_redirects`. Os guardados do leitor usam este link.
 - O índice é calculado. Não o escrevas no ficheiro.
+- Um erro comunicado por um leitor é uma pista, não uma prova. Confirma-o nas fontes antes de corrigir.
+- Não escrevas nos ficheiros, commits ou pull requests nomes, emails ou links internos de quem trabalha no projeto.
+- Omite no nosso texto o nome de pessoas privadas. O título e o link do artigo original ficam como foram publicados.
 - Para corrigir uma página publicada, altera o ficheiro e acrescenta uma entrada em `correcoes`. Não mudes o nome do ficheiro.
 - Se mudares os pontos ou as classificações, atualiza `src/pages/metodo.astro` e `VERSAO_METODO`.
 

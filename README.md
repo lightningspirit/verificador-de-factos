@@ -2,6 +2,14 @@
 
 Site estático que publica verificações de factos de artigos de imprensa. O nome é provisório e muda-se em `src/config.ts`.
 
+Um modelo de IA compara as afirmações de cada artigo com as fontes. Uma pessoa aprova a página antes da publicação. Cada verificação é um ficheiro em `src/content/verificacoes/`, com as fontes, o modelo usado e as correções. O cálculo do índice está em `src/lib/indice.ts` e a explicação na página Método.
+
+## Comunicar um erro
+
+Abra uma issue com o modelo «Comunicar um erro». Indique o link da verificação e uma fonte. As issues são públicas: não inclua dados pessoais. Se o erro se confirmar, a página é corrigida e a correção fica registada nela.
+
+## Desenvolvimento
+
 ```sh
 npm ci
 npm run dev      # servidor local
@@ -26,3 +34,13 @@ O repositório não precisa de segredos.
 ## Motores de busca
 
 O site pede aos motores de busca que não o indexem. No lançamento, mude `indexar` para `true` em `src/config.ts`. Isto não torna o site privado: quem tem o link consegue abri-lo.
+
+## Contacto para erros
+
+O site só mostra o link para comunicar erros quando `contacto` estiver preenchido em `src/config.ts`. Preencha-o quando o repositório for público.
+
+## Licenças
+
+- Código: [MIT](LICENSE).
+- Textos das verificações e da página Método: [CC BY 4.0](LICENCA-CONTEUDO.md).
+- Os ícones dos jornais, os títulos e as citações pertencem aos seus titulares e ficam de fora.

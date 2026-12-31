@@ -1,0 +1,241 @@
+titulo: "Cidades e clima: os números principais conferem, mas a névoa de Roterdão está numa só praça"
+tema: Ambiente
+verificadoEm: 2026-12-31
+resumo: >-
+  Os principais valores de Barcelona, Paris, Atenas, Milão, Londres e Guimarães conferem com as fontes. Há um erro: em De Kuil, Roterdão, o projetista indica névoa numa praça, e não em duas. Não conseguimos verificar o número de escolas de Paris ligadas à rede de frio nem a transformação de um parque de estacionamento em Barcelona.
+artigo:
+  titulo: "Europa adapta 5 cidades ao clima extremo com cidades esponja e arrefecimento por rios"
+  autor: "Craig Sauers (Euronews)"
+  orgao: "SAPO"
+  publicadoEm: 2026-12-31
+  url: https://sapo.pt/artigo/europa-adapta-5-cidades-ao-clima-extremo-com-cidades-esponja-e-arrefecimento-por-rios-6b35f0d2a27590ca0e5c614e
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: "Texto completo lido na página do SAPO em 31 de dezembro de 2026."
+dadosAte: 2026-12-31
+limites:
+  - "O artigo é uma tradução feita com ajuda de inteligência artificial, segundo a própria página."
+  - "Vários valores vêm das entidades responsáveis pelos projetos. Não medimos os resultados no terreno."
+  - "A capacidade de absorver água e a poupança de eletricidade são valores de projeto, sem método de cálculo publicado nas fontes."
+  - "Não verificámos a frase sobre as temperaturas de verão em Guimarães."
+  - "Não verificámos o balanço inicial sobre cheias, incêndios, calor e tempestades na Europa em 2026."
+afirmacoes:
+  - texto: "Em De Kuil, Roterdão, há jatos de névoa em duas praças públicas"
+    classificacao: incorreta
+    explicacao: >-
+      O atelier que desenhou o espaço indica duas praças centrais, mas a névoa está só numa delas, a praça da Névoa. A outra é a praça do Bairro.
+    fontes: [flux]
+    destaque: true
+  - texto: "Três escolas de Paris foram ligadas à rede de frio em 2026 e serão 29 até ao próximo verão"
+    classificacao: nao-verificavel
+    explicacao: >-
+      A empresa do grupo Engie confirma a ligação da primeira escola, na primavera de 2026. Não abrimos uma fonte com os totais de três e de 29 escolas.
+    fontes: [escola]
+  - texto: "Em Barcelona, um antigo parque de estacionamento deu lugar a jardins, sombras e voleibol de praia"
+    classificacao: nao-verificavel
+    explicacao: >-
+      O município prevê novos campos de voleibol na obra. As fontes que abrimos não falam da transformação de um estacionamento.
+    fontes: [obra]
+  - texto: "Europa adapta cinco cidades ao clima extremo com cidades esponja e arrefecimento por rios"
+    classificacao: confirmada
+    explicacao: >-
+      Há obras concluídas ou em curso para o calor e a água nas cidades referidas, como a rede de frio de Paris e o programa de drenagem de Milão.
+    fontes: [frio, milao, earthshot]
+    central: true
+  - texto: "Barcelona investe 150 milhões de euros em 22 hectares da frente marítima, com 17 000 toneladas recicladas e mais de 2700 árvores"
+    classificacao: confirmada
+    explicacao: >-
+      Os quatro valores coincidem com a ficha do projeto, finalista do prémio Earthshot.
+    fontes: [earthshot]
+    destaque: true
+  - texto: "No Port Olímpic, um habitat marinho restaurado tem mais de 100 espécies"
+    classificacao: confirmada
+    explicacao: >-
+      A ficha do projeto refere mais de 100 espécies marinhas em doze meses.
+    fontes: [earthshot]
+  - texto: "Toda a marginal da Mar Bella deverá abrir na primavera de 2027"
+    classificacao: confirmada
+    explicacao: >-
+      O município prevê o fim das obras na primavera de 2027.
+    fontes: [obra]
+  - texto: "Paris arrefece cerca de 850 edifícios, incluindo o Louvre, com 120 quilómetros de tubagens"
+    classificacao: confirmada
+    explicacao: >-
+      A Euronews já indicava estes valores em julho. A rede existe desde 1991. A página da operadora não abriu.
+    fontes: [euronews-julho, frio]
+  - texto: "Segundo a Comissão Europeia, a rede de Paris gasta menos 35% de eletricidade do que o ar condicionado convencional"
+    classificacao: confirmada
+    explicacao: >-
+      Uma página da Comissão, do Pacto de Autarcas, indica uma redução de 35% no consumo de eletricidade.
+    fontes: [autarcas, euronews-julho]
+    destaque: true
+  - texto: "Atenas abriu em março, em Rizoupoli, um parque de 3800 metros quadrados com mais de 500 arbustos"
+    classificacao: confirmada
+    explicacao: >-
+      A notícia da inauguração indica 3,8 mil metros quadrados, 118 árvores e 535 arbustos.
+    fontes: [rizoupoli]
+  - texto: "Atenas comprometeu-se a plantar 5000 árvores por ano"
+    classificacao: confirmada
+    explicacao: >-
+      O presidente da câmara prometeu 25 000 árvores em cinco anos, o que dá 5000 por ano. É a promessa, e não a contagem das árvores plantadas.
+    fontes: [arvores]
+  - texto: "O calor em Atenas, acima de 40 °C, fechou escolas e limitou o acesso à Acrópole"
+    classificacao: confirmada
+    explicacao: >-
+      Em 2023, a Acrópole fechou nas horas de maior calor, com cerca de 40 graus. Em 2024, o calor também fechou escolas.
+    fontes: [acropole, escolas-grecia]
+  - texto: "Atenas está a criar em Elaionas um parque de 21,5 hectares, maior do que o Jardim Nacional"
+    classificacao: confirmada
+    explicacao: >-
+      O município indica um parque de 215 mil metros quadrados. O Jardim Nacional tem 158 mil.
+    fontes: [elaionas, jardim]
+  - texto: "A área metropolitana de Milão concluiu 88 projetos do programa Spugna este ano"
+    classificacao: confirmada
+    explicacao: >-
+      Os 88 trabalhos ficaram concluídos até 30 de junho de 2026, em 32 municípios.
+    fontes: [milao]
+    destaque: true
+  - texto: "Os jardins de Grosvenor Square reabriram em julho com mais de 70 000 plantas e duas zonas húmidas"
+    classificacao: confirmada
+    explicacao: >-
+      A reabertura foi a 20 de julho. Os valores coincidem com os do proprietário.
+    fontes: [grosvenor]
+  - texto: "O jardim de Grosvenor Square pode absorver até 1,4 milhões de litros de água da chuva"
+    classificacao: confirmada
+    explicacao: >-
+      É o valor do proprietário e do atelier que executou o projeto.
+    fontes: [grosvenor, bdp]
+  - texto: "De Kuil, em Roterdão, tem 232 casas em torno de um jardim rebaixado que recolhe a água da chuva"
+    classificacao: confirmada
+    explicacao: >-
+      O atelier indica 232 casas e um pátio verde com desníveis que retêm e infiltram a chuva.
+    fontes: [flux]
+  - texto: "Guimarães inaugurou em julho, em Briteiros, um parque de seis hectares com mais de 900 árvores junto ao rio Febras"
+    classificacao: confirmada
+    explicacao: >-
+      O Laboratório da Paisagem indica cerca de seis hectares, mais de 900 árvores preservadas e a renaturalização das margens do rio.
+    fontes: [parque]
+  - texto: "Guimarães, Capital Verde Europeia em 2026, tem três bacias de retenção contra cheias no centro"
+    classificacao: confirmada
+    explicacao: >-
+      As três bacias na ribeira de Couros já funcionavam em 2016. Não são uma obra deste ano.
+    fontes: [bacias]
+  - texto: "Guimarães instalou um sistema de alerta de cheias de 95 000 euros"
+    classificacao: confirmada
+    explicacao: >-
+      O investimento foi de 94 710 euros, dos quais 63 408 de fundos europeus.
+    fontes: [sensores]
+fontes:
+  - id: flux
+    entidade: "Flux Landscape Architecture"
+    titulo: "De Kuil Rotterdam completed!"
+    data: "10 de setembro de 2026"
+    url: https://www.fluxlandscape.nl/news/
+    tipo: primaria
+  - id: escola
+    entidade: "Engie Solutions"
+    titulo: "Paris : la première école raccordée au réseau de froid urbain"
+    data: "2026"
+    url: https://www.engie-solutions.com/fr/presse/Paris-1ere-ecole-rafaichie-reseau-froid-urbain
+    tipo: primaria
+  - id: obra
+    entidade: "Ajuntament de Barcelona"
+    titulo: "Transformation of Passeig de la Mar Bella under way"
+    url: https://www.barcelona.cat/infobarcelona/en/tema/urban-transformations/comencen-les-obres-de-reurbanitzacio-del-passeig-de-la-mar-bella_1535936.html
+    tipo: primaria
+  - id: earthshot
+    entidade: "The Earthshot Prize"
+    titulo: "The City of Barcelona, 2026 finalist"
+    data: "2026"
+    url: https://earthshotprize.org/winners-finalists/city-of-barcelona/
+    tipo: secundaria
+  - id: frio
+    entidade: "Engie"
+    titulo: "Sustainable cooling solutions for Paris"
+    url: https://www.engie.com/en/explore/projects/engie-x-fraicheur-de-paris/
+    tipo: primaria
+  - id: euronews-julho
+    entidade: "Euronews"
+    titulo: "Can Europe's waterways cool us down and replace air con?"
+    data: "8 de julho de 2026"
+    url: https://www.euronews.com/2026/07/08/more-deadly-heat-is-on-the-way-can-europes-waterways-cool-us-down-and-replace-air-con
+    tipo: secundaria
+  - id: autarcas
+    entidade: "Comissão Europeia, Pacto de Autarcas"
+    titulo: "Decarbonised district cooling: how cities can both refresh and detox"
+    url: https://eu-mayors.ec.europa.eu/en/news/decarbonised-district-cooling-how-cities-can-both-refresh-and-detox
+    tipo: primaria
+  - id: rizoupoli
+    entidade: "Athens Voice"
+    titulo: "Δήμος Αθηναίων: Νέος πράσινος πνεύμονας 3,8 στρεμμάτων στη Ριζούπολη"
+    data: "13 de março de 2026"
+    url: https://www.athensvoice.gr/life/life-in-athens/952240/dimos-athinaion-neos-prasinos-pneumonas-38-stremmaton-sti-rizoupoli/
+    tipo: secundaria
+  - id: arvores
+    entidade: "The Star (AFP)"
+    titulo: "Athens' mayor plans to plant 5,000 trees a year to cool the city down"
+    data: "14 de março de 2024"
+    url: https://www.thestar.com.my/lifestyle/living/2024/03/14/athens039-mayor-plans-to-plant-5000-trees-a-year-to-cool-the-city-down
+    tipo: secundaria
+  - id: acropole
+    entidade: "Observador"
+    titulo: "Vaga de calor extremo na Europa obrigou encerramento de Acrópole de Atenas"
+    data: "15 de julho de 2023"
+    url: https://observador.pt/2023/07/15/vaga-de-calor-extremo-na-europa-obrigou-encerramento-de-acropole-de-atenas/
+    tipo: secundaria
+  - id: escolas-grecia
+    entidade: "Euronews"
+    titulo: "Europa afetada por ondas de calor, tempestades e inundações"
+    data: "14 de junho de 2024"
+    url: https://pt.euronews.com/2024/06/14/europa-afetada-por-ondas-de-calor-tempestades-e-inundacoes
+    tipo: secundaria
+  - id: elaionas
+    entidade: "Município de Atenas"
+    titulo: "Το μεγαλύτερο πάρκο της Αθήνας συνολικής έκτασης 215 στρεμμάτων"
+    data: "28 de agosto de 2023"
+    url: https://www.cityofathens.gr/deltio-typoy/to-megalytero-parko-tis-athinas-synoli/
+    tipo: primaria
+  - id: jardim
+    entidade: "Município de Atenas"
+    titulo: "Ιστορία του Εθνικού Κήπου"
+    url: https://www.cityofathens.gr/istoria-toy-ethnikoy-kipoy/
+    tipo: primaria
+  - id: milao
+    entidade: "Città Metropolitana Spugna"
+    titulo: "Conclusi tutti gli 88 interventi, si entra in una nuova fase"
+    data: "15 de setembro de 2026"
+    url: https://www.puicmmspugna.it/2026/09/15/citta-metropolitana-spugna-conclusi-tutti-gli-88-interventi-si-entra-in-una-nuova-fase/
+    tipo: primaria
+  - id: grosvenor
+    entidade: "Grosvenor"
+    titulo: "Historic Grosvenor Square reopens after £25m transformation"
+    data: "12 de julho de 2026"
+    url: https://www.grosvenor.com/news-insights/historic-grosvenor-square-reopens-after-%C2%A325m-transformation-into-climate-resilient-urban-garden
+    tipo: primaria
+  - id: bdp
+    entidade: "BDP"
+    titulo: "Grosvenor Square Gardens"
+    url: https://www.bdp.com/in/design-stories/grosvenor-square-gardens
+    tipo: primaria
+  - id: parque
+    entidade: "Laboratório da Paisagem"
+    titulo: "Guimarães inaugurates Quinta da Ponte Forest Park in Briteiros"
+    data: "8 de julho de 2026"
+    url: https://labpaisagem.pt/en/noticia/guimaraes-inaugurates-quinta-da-ponte-forest-park-in-briteiros/
+    tipo: primaria
+  - id: bacias
+    entidade: "O Minho"
+    titulo: "Solução adotada em Guimarães para prevenir cheias é «exemplo nacional»"
+    data: "19 de fevereiro de 2016"
+    url: https://ominho.pt/solucao-adotada-em-guimaraes-para-prevenir-cheias-e-exemplo-nacional/
+    tipo: secundaria
+  - id: sensores
+    entidade: "Observador (Lusa)"
+    titulo: "Guimarães instala rede de sensores em rios e ribeiras para alertar para cheias em tempo real"
+    data: "7 de agosto de 2026"
+    url: https://observador.pt/2026/08/07/guimaraes-instala-rede-de-sensores-em-rios-e-ribeiras-para-alertar-para-cheias-em-tempo-real/
+    tipo: secundaria

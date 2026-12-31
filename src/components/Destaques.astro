@@ -1,0 +1,23 @@
+---
+import Contagem from './Contagem.astro';
+import Indice from './Indice.astro';
+import Origem from './Origem.astro';
+import type { Item } from '../lib/verificacoes';
+interface Props { lista: Item[] }
+const { lista } = Astro.props;
+// Separa as palavras com hífen («confirma-se»), que não devem partir no título.
+const partes = (titulo: string) => titulo.split(/(\S+-\S+)/);
+---
+<div class="destaques">
+  {lista.map((v) => (
+    <article class="destaque">
+      <p class="nota"><Origem v={v} /></p>
+      <h2><a href={v.href}>{partes(v.data.titulo).map((t, i) => (i % 2 ? <span class="junto">{t}</span> : t))}</a></h2>
+      <p class="lead">{v.data.resumo}</p>
+      <div class="medida">
+        <Indice valor={v.resultado.indice} />
+        <Contagem contagem={v.resultado.contagem} />
+      </div>
+    </article>
+  ))}
+</div>

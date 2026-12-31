@@ -6,9 +6,10 @@ import Contagem from '../../components/Contagem.astro';
 import { SITE } from '../../config';
 import { favicon } from '../../lib/favicons';
 import { INDICE_MAXIMO, ROTULOS, numero } from '../../lib/indice';
+import { slugTema } from '../../lib/temas';
 import { dataISO, dataLonga, todas } from '../../lib/verificacoes';
 export async function getStaticPaths() {
-  return (await todas()).map((v) => ({ params: { id: v.id }, props: { v } }));
+  return (await todas()).map((v) => ({ params: { tema: slugTema(v.data.tema), id: v.id }, props: { v } }));
 }
 const { v } = Astro.props;
 const { data: d, resultado: r } = v;
@@ -22,7 +23,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
   <div class="pagina">
     <div class="abertura">
       <div>
-        <p class="nota"><span class="tema">{d.tema}</span> · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
+        <p class="nota"><a class="tema" href={v.hrefTema}>{d.tema}</a> · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
         <h1>{d.titulo}</h1>
         <section class="resumo"><h2>Em resumo</h2><p class="lead">{d.resumo}</p></section>
         <div class="acoes" id="acoes" data-item={item} hidden>

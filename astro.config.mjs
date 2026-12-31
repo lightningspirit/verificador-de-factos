@@ -1,6 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { defineConfig } from 'astro/config';
 import { SITE } from './src/config.ts';
+import { redirecionamentos } from './src/lib/temas.ts';
 
 // O cabeçalho cobre também o RSS e os outros ficheiros, onde não há etiqueta <meta>.
 // Não use robots.txt para isto: sem ler a página, o motor de busca não vê o pedido.
@@ -17,8 +18,17 @@ const naoIndexar = {
   },
 };
 
+// Os endereços /verificacoes/<id>/ já foram partilhados e são os que o browser do leitor guarda.
+const enderecosAntigos = {
+  name: 'enderecos-antigos',
+  hooks: {
+    'astro:build:done': ({ dir, pages }) =>
+      writeFile(new URL('_redirects', dir), redirecionamentos(pages.map((p) => p.pathname))),
+  },
+};
+
 export default defineConfig({
-  integrations: [naoIndexar],
+  integrations: [naoIndexar, enderecosAntigos],
   site: SITE.url,
   output: 'static',
   trailingSlash: 'always',

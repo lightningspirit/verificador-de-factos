@@ -70,6 +70,7 @@ const pintar = () => {
       ...guardados.slice(0, max).map((g) => {
         const li = document.createElement('li');
         const a = document.createElement('a');
+        // Endereço permanente: redireciona para a categoria atual do artigo (ver src/lib/temas.ts).
         a.href = `/verificacoes/${g.id}/`;
         a.textContent = g.titulo;
         const nota = document.createElement('span');

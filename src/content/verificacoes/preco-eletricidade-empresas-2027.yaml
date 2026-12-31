@@ -1,0 +1,193 @@
+titulo: A eletricidade custou 210 euros por MWh a 9 de dezembro, mas a indexação não domina em todas as empresas
+tema: Energia
+verificadoEm: 2026-12-31
+resumo: >-
+  Quase todos os preços do artigo estão certos. Há três falhas. A 9 de dezembro, o preço por hora variou entre 174 e
+  249 euros por MWh, não entre 188 e 255. A média de 94,9 euros em 2026 parou nesse dia: no ano completo é de 97,9.
+  E os contratos indexados só dominam nos grandes consumidores, não na maioria das empresas.
+artigo:
+  titulo: 'Gestão energética em 2027: os picos fazem manchetes, as decisões fazem a diferença'
+  autor: Susana Pires
+  orgao: Jornal Económico
+  publicadoEm: 2026-12-31
+  url: https://jornaleconomico.sapo.pt/noticias/gestao-energetica-em-2027-os-picos-fazem-manchetes-as-decisoes-fazem-a-diferenca/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do Jornal Económico em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - É um artigo de opinião. A autora dirige a área de gestão de energia da Youdera. Não avaliámos os conselhos nem as previsões.
+  - Calculámos as médias de Portugal com os ficheiros diários do OMIE. Falta um dia de 2025, que não muda o resultado.
+  - Os preços de França e da Finlândia vêm de um site que agrega dados europeus, não dos operadores de cada mercado.
+  - Não confirmámos o vento, o sol e a produção hídrica de 9 de dezembro.
+afirmacoes:
+  - texto: A 9 de dezembro, o preço variou entre 188 e 255 €/MWh ao longo do dia
+    classificacao: incorreta
+    explicacao: >-
+      Nos dados do OMIE, a hora mais barata custou 174,00 euros e a mais cara 249,23. Em períodos de 15 minutos, os
+      extremos são 172,71 e 250 euros. Nenhum período chegou a 255.
+    fontes: [omie]
+    destaque: true
+  - texto: A maioria dos contratos empresariais está hoje indexada ao mercado
+    classificacao: enganadora
+    explicacao: >-
+      Só é claro nos grandes consumidores, com 83% da energia em contratos indexados em 2025. Nos clientes industriais
+      são 46%. Nos pequenos negócios, 75% da energia é vendida a preço fixo. A ERSE mede a energia vendida, não o
+      número de contratos, e ainda não há dados de 2026.
+    fontes: [erse-precos]
+    destaque: true
+  - texto: Desde o início de 2026, o preço médio em Portugal ronda os 94,9 €/MWh, contra 66,2 €/MWh em 2025
+    classificacao: desatualizada
+    explicacao: >-
+      Os 94,9 euros são a média exata até 9 de dezembro, três semanas antes da publicação. Com todos os dias do ano, a
+      média é de 97,9 euros, mais 48% do que em 2025. O valor de 2025 está certo.
+    fontes: [omie, wattic-2026, wattic-2025]
+  - texto: A 9 de dezembro, o preço grossista fechou nos 210 €/MWh em Portugal e em Espanha
+    classificacao: confirmada
+    explicacao: A média do dia foi de 210,12 euros por MWh, igual nos dois países.
+    fontes: [omie]
+    destaque: true
+  - texto: Foi um dia com o consumo a subir e uma central nuclear espanhola parada
+    classificacao: confirmada
+    explicacao: >-
+      Em Espanha, o consumo passou de 689 GWh a 8 de dezembro, feriado, para 805 GWh no dia 9. O reator Ascó II estava
+      parado para recarga de combustível: os trabalhos já decorriam a 6 de novembro e o arranque ainda estava em curso
+      a 26 de dezembro.
+    fontes: [ree, csn-nov, csn-dez]
+  - texto: Com o gás a 79 €/MWh, produzir eletricidade a gás custa cerca de 195 €/MWh
+    classificacao: confirmada
+    explicacao: >-
+      O índice do MIBGAS para 9 de dezembro foi de 78,61 euros em Espanha e 78,49 em Portugal. O custo de produção é uma
+      estimativa. Com um rendimento de 50% e licenças de CO2 a 85 euros por tonelada, obtemos cerca de 192 euros.
+    fontes: [mibgas, erse-commodities]
+  - texto: Em outubro, o preço médio chegou aos 168,9 €/MWh, mais 120,8% do que em outubro de 2025
+    classificacao: confirmada
+    explicacao: >-
+      A média dos dados do OMIE é de 168,85 euros, contra 76,47 em outubro de 2025. A subida é de 120,8%. São também os
+      valores do barómetro da CIP e do ISEG, noticiados pela Executive Digest.
+    fontes: [omie, barometro]
+  - texto: O preço médio de 2026 ronda 105,7 €/MWh em França, contra 61 em 2025, e 59,3 €/MWh na Finlândia
+    classificacao: confirmada
+    explicacao: >-
+      No ano completo, a média é de 107,1 euros em França e de 60,2 na Finlândia. As diferenças são inferiores a 2%. Em
+      2025, a média francesa foi de 61,1 euros.
+    fontes: [wattic-2026, wattic-2025]
+  - texto: Portugal continua entre os mercados mais baratos da Europa continental
+    classificacao: confirmada
+    explicacao: >-
+      Em 2026, Portugal tem o nono preço mais baixo de 40 zonas europeias. Fora dos países nórdicos e bálticos, só
+      Espanha é mais barata, com 97,5 euros. Na Alemanha a média é de 130,2 euros.
+    fontes: [wattic-2026]
+  - texto: O preço médio está muito acima do valor de referência da ERSE para as tarifas de 2026
+    classificacao: confirmada
+    explicacao: >-
+      A ERSE usou 59,11 euros por MWh. A média do ano ficou 66% acima. Para 2027, a ERSE prevê 81,20 euros, menos do que
+      os 99,15 que estimou para 2026.
+    fontes: [omie, erse-2026, erse-2027]
+  - texto: O custo de apoiar a produção com remuneração garantida começa a ser negativo
+    classificacao: confirmada
+    explicacao: >-
+      A ERSE prevê para 2027 um valor de -112 milhões de euros, a devolver às tarifas. Mas os consumidores ainda pagam
+      575 milhões de anos anteriores. O saldo nas tarifas é um custo de 463 milhões. Também já foi negativo em 2022 e 2023.
+    fontes: [erse-2027]
+  - texto: A energia mais barata está hoje ao meio-dia e a mais cara ao fim do dia e à noite
+    classificacao: confirmada
+    explicacao: >-
+      Em 2026, a média foi de cerca de 40 euros por MWh entre as 12h e as 14h de Lisboa. O máximo foi de 156 euros,
+      entre as 20h e as 21h.
+    fontes: [omie]
+  - texto: Em novembro, os futuros apontavam para cerca de 70 €/MWh em 2028 e entre 60 e 65 €/MWh nos anos seguintes
+    classificacao: confirmada
+    explicacao: >-
+      A 13 de novembro, o contrato de base para Portugal estava a 70,95 euros para 2028, 64 para 2029 e 62,15 para 2030.
+      Os valores mudaram durante o mês: a 2 de novembro, o de 2028 estava a 76,45.
+    fontes: [omip-13, omip-02]
+fontes:
+  - id: omie
+    entidade: OMIE
+    titulo: Preços horários do mercado diário em Portugal e Espanha, ficheiro de 9 de dezembro de 2026 e restantes dias de 2025 e 2026
+    data: 2025 e 2026
+    url: https://www.omie.es/pt/file-download?parents=marginalpdbcpt&filename=marginalpdbcpt_20261209.1
+    tipo: primaria
+  - id: erse-precos
+    entidade: ERSE
+    titulo: Evolução dos preços médios faturados e das margens comerciais no mercado retalhista de eletricidade em 2025 (figura 2)
+    data: outubro de 2026
+    url: https://www.erse.pt/media/sbkj2arg/relat%C3%B3rio-anual-pre%C3%A7os-e-margens-eletricidade-2025.pdf
+    tipo: primaria
+  - id: erse-2026
+    entidade: ERSE
+    titulo: Tarifas e preços para a energia elétrica em 2026 (quadro 0-15)
+    data: dezembro de 2025
+    url: https://www.erse.pt/media/irglmtt3/tarifas-e-pre%C3%A7os-se-2026.pdf
+    tipo: primaria
+  - id: erse-2027
+    entidade: ERSE
+    titulo: Tarifas e preços para a energia elétrica em 2027
+    data: dezembro de 2026
+    url: https://www.erse.pt/media/nrzbuoja/tarifas-e-pre%C3%A7os-se-2027.pdf
+    tipo: primaria
+  - id: erse-commodities
+    entidade: ERSE
+    titulo: Boletim de commodities, 3.º trimestre de 2026
+    data: outubro de 2026
+    url: https://www.erse.pt/media/f4jdotqz/boletim_commodities_3t2026.pdf
+    tipo: primaria
+  - id: mibgas
+    entidade: MIBGAS
+    titulo: Dados do mercado ibérico do gás em 2026 (folha de índices)
+    data: dezembro de 2026
+    url: https://www.mibgas.es/en/file-access/MIBGAS_Data_2026.xlsx?path=AGNO_2026/XLS
+    tipo: primaria
+  - id: omip-13
+    entidade: OMIP
+    titulo: Futuros de eletricidade de base para Portugal, sessão de 13 de novembro de 2026
+    data: 13 de novembro de 2026
+    url: https://www.omip.pt/pt/dados-mercado?date=2026-11-13&product=EL&zone=PT&instrument=FPB
+    tipo: primaria
+  - id: omip-02
+    entidade: OMIP
+    titulo: Futuros de eletricidade de base para Portugal, sessão de 2 de novembro de 2026
+    data: 2 de novembro de 2026
+    url: https://www.omip.pt/pt/dados-mercado?date=2026-11-02&product=EL&zone=PT&instrument=FPB
+    tipo: primaria
+  - id: ree
+    entidade: Red Eléctrica
+    titulo: Evolução diária do consumo de eletricidade em Espanha, 1 a 15 de dezembro de 2026
+    data: dezembro de 2026
+    url: https://apidatos.ree.es/es/datos/demanda/evolucion?start_date=2026-12-01T00:00&end_date=2026-12-15T23:59&time_trunc=day
+    tipo: primaria
+  - id: csn-nov
+    entidade: Conselho de Segurança Nuclear de Espanha
+    titulo: Nota sobre o reator Ascó II, durante a recarga de combustível
+    data: 6 de novembro de 2026
+    url: https://www.csn.es/documents/10182/3333165/2026-11-06+NW+ISN+24+HORAS+ASCO+II.pdf/7a3fbd96-73a9-f9f8-2920-27c86f9abb6b?version=1.1&t=1794302984424
+    tipo: primaria
+  - id: csn-dez
+    entidade: Conselho de Segurança Nuclear de Espanha
+    titulo: Nota sobre o reator Ascó II, durante o arranque após a recarga
+    data: 26 de dezembro de 2026
+    url: https://www.csn.es/documents/10182/3221472/2026-12-26+NP+ISN+4+HORAS+ASC%C3%93+II.pdf/3a0821ad-9f67-6b78-dd69-c3c84f7c5395?version=2.0&t=1798296289453
+    tipo: primaria
+  - id: barometro
+    entidade: Executive Digest
+    titulo: CIP avisa que o início de 2027 será «particularmente duro»
+    data: 3 de dezembro de 2026
+    url: https://executivedigest.sapo.pt/embargo-03-12-0000-cip-avisa-que-o-inicio-de-2027-sera-particularmente-duro-com-estimulos-de-800-milhoes-a-segurar-a-economia-no-fim-de-2026/
+    tipo: secundaria
+  - id: wattic-2026
+    entidade: Wattic
+    titulo: Preços médios da eletricidade na Europa em 2026, com dados da ENTSO-E
+    data: 31 de dezembro de 2026
+    url: https://wattic.fi/en/eu/year/2026
+    tipo: secundaria
+  - id: wattic-2025
+    entidade: Wattic
+    titulo: Preços médios da eletricidade na Europa em 2025, com dados da ENTSO-E
+    data: '2025'
+    url: https://wattic.fi/en/eu/year/2025
+    tipo: secundaria

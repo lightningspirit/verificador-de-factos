@@ -1,5 +1,5 @@
 /** Primeiro segmento de endereços que já são do site. Uma categoria não os pode usar. */
-const RESERVADOS = ['404', 'guardados', 'metodo', 'verificacoes'];
+const RESERVADOS = ['404', 'guardados', 'metodo', 'pagina', 'verificacoes'];
 
 export const slugTema = (tema: string) =>
   tema

@@ -1,0 +1,16 @@
+---
+import { hrefPagina, numeros } from '../lib/paginas';
+interface Props { atual: number; total: number; base: string }
+const { atual, total, base } = Astro.props;
+---
+{total > 1 && (
+  <nav class="paginador" aria-label="Páginas de artigos">
+    {atual > 1 && <a class="recentes" rel="prev" href={hrefPagina(base, atual - 1)}><span aria-hidden="true">←</span> Mais recentes</a>}
+    <ol>
+      {numeros(atual, total).map((n) => (
+        <li>{n === null ? <span aria-hidden="true">…</span> : <a href={hrefPagina(base, n)} aria-label={`Página ${n}`} aria-current={n === atual ? 'page' : undefined}>{n}</a>}</li>
+      ))}
+    </ol>
+    {atual < total && <a class="anteriores" rel="next" href={hrefPagina(base, atual + 1)}>Anteriores <span aria-hidden="true">→</span></a>}
+  </nav>
+)}

@@ -30,4 +30,4 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 
 ## Design
 
-Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, e `--acento` para temas, links e foco. O índice não tem cor. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha.
+Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, e `--acento` para temas, links e foco. O índice não tem cor. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 no texto e 3:1 nos quadrados, nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha.

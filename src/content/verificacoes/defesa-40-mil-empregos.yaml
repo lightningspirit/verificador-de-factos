@@ -1,0 +1,94 @@
+titulo: Os 40 mil empregos na Defesa são uma hipótese da CIP, com condições
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  O título não diz que os 40 mil empregos são uma estimativa da CIP, nem que dependem da participação das empresas
+  portuguesas. O texto explica estas duas condições. Não encontrámos o método da estimativa. Os valores das fragatas, do
+  empréstimo europeu e das compras fora da União Europeia estão certos.
+artigo:
+  titulo: Investimento em Defesa pode criar mais 40 mil empregos em Portugal
+  autor: Tiago Martins d'Oliveira
+  orgao: ECO
+  publicadoEm: 2026-10-12
+  url: https://eco.sapo.pt/2026/10/12/investimento-em-defesa-pode-criar-mais-40-mil-empregos-em-portugal/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Não conseguimos ler o Radar CIP n.º 5, de julho de 2026, porque exige registo. Usámos as notícias que o citam.
+  - A CIP representa empresas, incluindo as que podem receber estas encomendas. Isso não invalida os números, mas é informação útil para o leitor.
+  - O número de empregos é uma previsão. Avaliámos a forma como o título a apresenta, não se vai acontecer.
+  - Para o valor das fragatas, usámos a notícia sobre a audição do ministro no Parlamento. Não vimos o contrato.
+afirmacoes:
+  - texto: Investimento em Defesa pode criar mais 40 mil empregos em Portugal
+    classificacao: enganadora
+    explicacao: >-
+      A CIP disse que «há potencial» para criar esses empregos, se a indústria portuguesa participar nas grandes
+      compras. O título omite o autor da estimativa e a condição. Não encontrámos o método nem o prazo. Na maior compra
+      já anunciada, a das fragatas, a parte da indústria portuguesa é de 8,3%.
+    fontes: [observador-cip, eco-fragatas]
+    central: true
+    destaque: true
+  - texto: O setor reúne cerca de 424 entidades, fatura mais de 4,6 mil milhões de euros e emprega cerca de 40 mil pessoas
+    classificacao: nao-verificavel
+    explicacao: >-
+      Os números são do Radar CIP, que não conseguimos ler. A idD Portugal Defence, empresa pública do setor, indica
+      outros: 440 empresas e 8,68 mil milhões de euros de vendas, dos quais 3,47 mil milhões para fins de defesa. As
+      definições podem ser diferentes.
+    fontes: [eco-idd]
+  - texto: Portugal prevê investir cerca de 10 mil milhões de euros em Defesa na próxima década
+    classificacao: nao-verificavel
+    explicacao: O valor é da CIP. Não encontrámos um documento oficial com este total e este prazo.
+    fontes: [observador-cip]
+  - texto: As fragatas custam 3,9 mil milhões de euros, com 325 milhões para a indústria portuguesa
+    classificacao: confirmada
+    explicacao: >-
+      O ministro da Defesa indicou no Parlamento um total de 3 914 milhões de euros e uma incorporação nacional de 325
+      milhões. A conta dá 8,3%.
+    fontes: [eco-fragatas]
+    destaque: true
+  - texto: Portugal garantiu uma fatia de 5,8 mil milhões de euros do programa de empréstimos SAFE
+    classificacao: confirmada
+    explicacao: A proposta da Comissão Europeia fixa o máximo em 5 841 milhões de euros. É um empréstimo, que Portugal terá de pagar.
+    fontes: [safe]
+  - texto: Cerca de 78% das compras europeias de Defesa em 2022 e 2023 vieram de fora da União Europeia, das quais 63% dos Estados Unidos
+    classificacao: confirmada
+    explicacao: >-
+      A Comissão Europeia publicou estes valores. Referem-se ao período entre o início da guerra na Ucrânia, em
+      fevereiro de 2022, e junho de 2023, e não aos dois anos completos. As fontes não são claras sobre os 63%: podem
+      ser uma parte do total ou uma parte dos 78%.
+    fontes: [edis]
+fontes:
+  - id: observador-cip
+    entidade: Observador
+    titulo: CIP pede ao Governo que garanta participação das empresas portuguesas nos 10 mil milhões em defesa
+    url: https://observador.pt/2026/10/12/cip-pede-ao-governo-que-garanta-participacao-das-empresas-portuguesas-nos-10-mil-milhoes-em-defesa/
+    tipo: secundaria
+  - id: eco-fragatas
+    entidade: ECO
+    titulo: Fragatas. 325 milhões é o valor da incorporação da indústria
+    data: 22 de setembro de 2026
+    url: https://eco.sapo.pt/2026/09/22/incorporacao-da-industria-de-defesa-nacional-na-compra-das-fragatas-e-de-325-milhoes/
+    tipo: secundaria
+  - id: eco-idd
+    entidade: ECO
+    titulo: Defesa. Cinco empresas a que deve estar atento (dados da idD Portugal Defence)
+    url: https://eco.sapo.pt/especiais/defesa-cinco-empresas-a-que-deve-estar-atento/
+    tipo: secundaria
+  - id: safe
+    entidade: Comissão Europeia
+    titulo: Proposta de decisão sobre o empréstimo SAFE a Portugal, COM(2026) 24
+    data: 15 de janeiro de 2026
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=COM:2026:24:FIN
+    tipo: primaria
+  - id: edis
+    entidade: Comissão Europeia
+    titulo: Estratégia Industrial de Defesa Europeia, JOIN(2024) 10
+    data: 5 de março de 2024
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52024JC0010
+    tipo: primaria

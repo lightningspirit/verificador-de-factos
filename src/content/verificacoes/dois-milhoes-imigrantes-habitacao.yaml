@@ -140,3 +140,6 @@ fontes:
     data: 16 de dezembro de 2026
     url: https://observador.pt/2026/12/16/a-lei-das-rendas-nao-e-para-cair-pinto-luz-rejeita-despejos-selvagens-e-defende-proposta-como-equilibrada/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: Acrescentámos aos limites a razão pela qual o limite de 6 no índice não se aplica. As classificações e o índice não mudaram.

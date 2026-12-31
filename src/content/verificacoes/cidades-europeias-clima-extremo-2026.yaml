@@ -2,7 +2,7 @@ titulo: "Cidades e clima: os números principais conferem, mas a névoa de Roter
 tema: Ambiente
 verificadoEm: 2026-12-31
 resumo: >-
-  A maioria dos valores de Barcelona, Paris, Atenas, Milão, Londres e Guimarães confere com as fontes. Há um erro: em De Kuil, Roterdão, o projetista indica névoa numa praça, e não em duas. Não conseguimos verificar os 850 edifícios e 120 quilómetros da rede de frio de Paris nem a transformação de um parque de estacionamento em Barcelona.
+  A maioria dos valores de Barcelona, Paris, Atenas, Milão, Londres e Guimarães confere com as fontes. Há um problema: em De Kuil, Roterdão, há duas praças centrais, mas o projetista indica névoa só numa. Não conseguimos verificar a transformação de um parque de estacionamento em Barcelona.
 artigo:
   titulo: "Europa adapta 5 cidades ao clima extremo com cidades esponja e arrefecimento por rios"
   autor: "Craig Sauers (Euronews)"
@@ -21,13 +21,13 @@ limites:
   - "O artigo é uma tradução feita com ajuda de inteligência artificial, segundo a própria página."
   - "Vários valores vêm das entidades responsáveis pelos projetos. Não medimos os resultados no terreno."
   - "A capacidade de absorver água e a poupança de eletricidade são valores de projeto, sem método de cálculo publicado nas fontes."
-  - "Para a rede de frio de Paris, o dado oficial que abrimos é de 2024. O site da operadora recusou o acesso."
+  - "Para a rede de frio de Paris, a Câmara conta clientes ligados, e não edifícios."
   - "Não abrimos nenhuma fonte sobre o antigo parque de estacionamento de Barcelona, além do próprio artigo."
   - "Não verificámos a frase sobre as temperaturas de verão em Guimarães."
   - "Não verificámos o balanço inicial sobre cheias, incêndios, calor e tempestades na Europa em 2026."
 afirmacoes:
   - texto: "Em De Kuil, Roterdão, há jatos de névoa em duas praças públicas"
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
       O atelier que desenhou o espaço indica duas praças centrais, mas a névoa está só numa delas, a praça da Névoa. A outra é a praça do Bairro.
     fontes: [flux]
@@ -62,18 +62,18 @@ afirmacoes:
   - texto: "Toda a marginal da Mar Bella deverá abrir na primavera de 2027"
     classificacao: confirmada
     explicacao: >-
-      O município prevê o fim das obras na primavera de 2027.
+      O município prevê o fim das obras na primavera de 2027. Esta obra é o troço central, uma de três áreas da transformação da avenida.
     fontes: [obra]
   - texto: "Paris arrefece cerca de 850 edifícios, incluindo o Louvre, com 120 quilómetros de tubagens"
-    classificacao: nao-verificavel
+    classificacao: confirmada
     explicacao: >-
-      A Câmara de Paris confirma a rede desde 1991 e a ligação ao Louvre. Em 2024 indicava 92 quilómetros, e não dá o número de edifícios. Não encontrámos dados oficiais atuais.
-    fontes: [camara-paris]
+      A operadora indicava 120 quilómetros em junho de 2026. A Câmara contava 867 clientes ligados no fim de 2024 e refere o Louvre. Cliente e edifício não são a mesma unidade.
+    fontes: [operadora, camara-paris]
   - texto: "Segundo a Comissão Europeia, a rede de Paris gasta menos 35% de eletricidade do que o ar condicionado convencional"
     classificacao: confirmada
     explicacao: >-
-      Uma página da Comissão, do Pacto de Autarcas, indica uma redução de 35% no consumo de eletricidade.
-    fontes: [autarcas]
+      Uma página da Comissão, do Pacto de Autarcas, indica uma redução de 35% no consumo de eletricidade. A operadora indica um valor maior, de 50%.
+    fontes: [autarcas, operadora]
     destaque: true
   - texto: "Atenas abriu em março, em Rizoupoli, um parque de 3800 metros quadrados com mais de 500 arbustos"
     classificacao: confirmada
@@ -159,6 +159,12 @@ fontes:
     entidade: "Engie"
     titulo: "Sustainable cooling solutions for Paris"
     url: https://www.engie.com/en/explore/projects/engie-x-fraicheur-de-paris/
+    tipo: primaria
+  - id: operadora
+    entidade: "Fraîcheur de Paris"
+    titulo: "Communiqué de presse: première école raccordée au réseau de froid"
+    data: "25 de junho de 2026"
+    url: https://www.engie-solutions.com/sites/default/files/assets/2026-06/20260625_communique_de_presse_fraicheur_de_paris_ecole_monceau_vdef_1.pdf
     tipo: primaria
   - id: camara-paris
     entidade: "Câmara de Paris"

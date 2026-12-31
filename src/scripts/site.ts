@@ -11,11 +11,11 @@ const botaoTema = $<HTMLButtonElement>('#tema');
 const escuroNoSistema = matchMedia('(prefers-color-scheme: dark)');
 const escuro = () => (document.documentElement.dataset.tema ?? (escuroNoSistema.matches ? 'escuro' : 'claro')) === 'escuro';
 const mostrarTema = () => {
-  if (botaoTema) botaoTema.textContent = escuro() ? 'Modo claro' : 'Modo escuro';
+  botaoTema?.setAttribute('aria-checked', String(escuro()));
 };
 if (botaoTema) {
-  botaoTema.hidden = false;
   mostrarTema();
+  botaoTema.hidden = false;
   escuroNoSistema.addEventListener('change', mostrarTema);
   botaoTema.addEventListener('click', () => {
     const tema = escuro() ? 'claro' : 'escuro';

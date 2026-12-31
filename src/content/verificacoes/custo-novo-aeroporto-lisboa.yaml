@@ -1,0 +1,91 @@
+titulo: O novo aeroporto custa 7,9 a 8,9 mil milhões; só com acessos se aproxima dos 12 a 14 mil milhões
+tema: Transportes
+verificadoEm: 2026-12-31
+resumo: >-
+  Passos Coelho diz que vamos gastar 12 a 14 mil milhões de euros no aeroporto. A ANA estima 7,9 a 8,9 mil milhões, a pagar com
+  taxas aeroportuárias. O valor só se aproxima dos 12 mil milhões se somarmos a nova travessia do Tejo, que também serve a alta velocidade.
+  O custo das estradas ainda não é conhecido.
+artigo:
+  titulo: Passos Coelho diz que não aceitaria que fosse o Parlamento a governar
+  autor: Lusa
+  orgao: ECO
+  publicadoEm: 2026-11-21
+  url: https://eco.sapo.pt/2026/11/21/passos-coelho-diz-que-nao-aceitaria-que-fosse-o-parlamento-a-governar/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no ECO. Não ouvimos o discurso.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Pedro Passos Coelho que o artigo cita. O artigo atribui-as corretamente, mas não as confronta com dados.
+  - O custo do aeroporto é uma estimativa a preços de 2024. A ANA entrega o relatório financeiro em janeiro de 2027 e o valor pode mudar.
+  - Lemos as estimativas da ANA e da Comissão Técnica Independente em notícias, e não nos relatórios originais.
+  - Não avaliámos as opiniões sobre o Governo, o Parlamento ou a escolha de Alcochete.
+afirmacoes:
+  - texto: «A preços de hoje, vamos gastar 12 ou 13 ou 14 mil milhões de euros, que não temos, para fazer um aeroporto»
+    classificacao: enganadora
+    explicacao: >-
+      A estimativa da ANA para o aeroporto é de 7,9 a 8,9 mil milhões, a preços de 2024. Com os 3,5 mil milhões da terceira
+      travessia do Tejo, chega a 11,4 a 12,4 mil milhões. Faltam os 250 km de estradas novas, ainda sem custo. Mas a travessia também serve a
+      linha Lisboa-Madrid. O plano é pagar o aeroporto com taxas aeroportuárias, e só os acessos com dinheiro público.
+    fontes: [eco-falta-saber, eco-ana, eco-centeno]
+    destaque: true
+  - texto: O atual aeroporto e um complementar davam «e sobrava, na altura, para os próximos 25 a 30 anos»
+    classificacao: enganadora
+    explicacao: >-
+      A Comissão Técnica Independente estudou a Portela com o Montijo. No cenário base, a solução esgotava em 2038. Mesmo com a
+      procura mais baixa, não passava de 2050. Era, porém, a opção com menor investimento inicial e a melhor na análise de custo-benefício.
+    fontes: [eco-localizacoes]
+    destaque: true
+  - texto: O PS e o Chega aprovaram alterações ao Orçamento do Estado para 2027 contra a vontade do Governo
+    classificacao: confirmada
+    explicacao: >-
+      Três medidas propostas pelo PS passaram com o apoio do Chega: o IVA zero em alimentos essenciais, a passagem de suplementos das
+      pensões a aumentos permanentes e o fim de um benefício fiscal ao arrendamento. O Governo contesta-as.
+    fontes: [eco-oe]
+  - texto: A economia portuguesa está a crescer
+    classificacao: confirmada
+    explicacao: >-
+      No terceiro trimestre de 2026, o PIB subiu 2,4% em termos reais face ao mesmo trimestre de 2025. Tinha subido 2,4% no primeiro e
+      2,6% no segundo. Os valores ainda podem ser revistos.
+    fontes: [eurostat]
+fontes:
+  - id: eco-falta-saber
+    entidade: ECO
+    titulo: O que falta saber sobre o novo aeroporto
+    data: 22 de julho de 2026
+    url: https://eco.sapo.pt/2026/07/22/o-que-nao-se-sabe-sobre-o-novo-aeroporto-de-lisboa/
+    tipo: secundaria
+  - id: eco-ana
+    entidade: ECO
+    titulo: ANA quer ganhar um ano na abertura do novo aeroporto
+    data: 7 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/07/ana-quer-ganhar-um-ano-na-abertura-do-novo-aeroporto/
+    tipo: secundaria
+  - id: eco-centeno
+    entidade: ECO
+    titulo: Mário Centeno e Carlos Tavares questionam localização e custo do novo aeroporto
+    data: 16 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/16/mario-centeno-e-carlos-tavares-criticam-localizacao-e-custo-do-novo-aeroporto-valor-sera-proximo-do-ptrr/
+    tipo: secundaria
+  - id: eco-localizacoes
+    entidade: ECO
+    titulo: Onde ganham e perdem as localizações para o novo aeroporto
+    data: dezembro de 2023
+    url: https://eco.sapo.pt/especiais/onde-ganham-e-perdem-as-localizacoes-para-o-novo-aeroporto/
+    tipo: secundaria
+  - id: eco-oe
+    entidade: ECO
+    titulo: Parlamento pode alterar o Orçamento, mas há limites constitucionais
+    data: 25 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/25/parlamento-pode-alterar-o-orcamento-mas-ha-limites-constitucionais-o-que-esta-em-causa-nas-tres-medidas-da-oposicao/
+    tipo: secundaria
+  - id: eurostat
+    entidade: Eurostat
+    titulo: PIB trimestral, variação homóloga em volume, Portugal (namq_10_gdp)
+    data: atualizado a 23 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en
+    tipo: primaria

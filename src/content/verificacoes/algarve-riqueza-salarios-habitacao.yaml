@@ -1,0 +1,223 @@
+titulo: Algarve tem PIB acima da média e os salários mais baixos do país, mas a pobreza já subiu
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  A tese confere: o Algarve produz mais por habitante do que a média do país e tem o ganho mediano mais baixo das nove
+  regiões. As contas da habitação também estão certas. Mas o INE publicou dados novos depois do artigo. O risco de pobreza
+  na região subiu de 15,1% para 19,8% e está agora acima da média nacional.
+artigo:
+  titulo: O Algarve é rico. E quem cá trabalha?
+  autor: Luís Serra Coelho
+  orgao: SAPO
+  publicadoEm: 2026-12-07
+  url: https://sapo.pt/artigo/o-algarve-e-rico-e-quem-ca-trabalha-6b0da9a2c5870b6e08ae1d57
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no SAPO.
+dadosAte: 2026-12-31
+limites:
+  - É um artigo de opinião. Verificámos os números, e não as causas nem as soluções que o autor propõe.
+  - O artigo é de 7 de dezembro de 2026. O INE publicou novos dados da pobreza a 10 de dezembro e novas contas regionais a 17 de dezembro. O autor não os podia conhecer.
+  - Classificámos como desatualizados os números citados que o INE já reviu, ou cuja conclusão mudou no ano seguinte. Os números que não foram revistos e mantêm a conclusão ficam confirmados.
+  - Os ganhos vêm dos Quadros de Pessoal de outubro de 2024. Só contam trabalhadores por conta de outrem a tempo completo e com remuneração completa.
+  - Os valores do Eurostat para 2024 usados nas contas do emprego e dos setores são provisórios.
+afirmacoes:
+  - texto: O Algarve produz mais por habitante do que a média nacional, mas quem lá trabalha tem os ganhos mais baixos do país
+    classificacao: confirmada
+    explicacao: >-
+      As duas partes conferem. O PIB por habitante está cerca de 7% acima da média do país. O ganho mediano é o mais baixo das nove
+      regiões. A diferença para os Açores, a segunda região mais baixa, é de apenas 6 euros.
+    fontes: [ine-pib-habitante, ine-ganho-mediano]
+    central: true
+    destaque: true
+  - texto: Em 2024, o PIB por habitante do Algarve foi de 29,3 mil euros, 108% da média nacional e 89% da média da UE
+    classificacao: desatualizada
+    explicacao: >-
+      Eram os valores provisórios. Nas contas finais de 2024, o INE indica 29.230 euros, face a 27.224 no país. São 107% da média
+      nacional. Os 89% da média da União Europeia mantêm-se.
+    fontes: [eurostat-pib, ine-pib-habitante, ine-pib-ppc]
+  - texto: Em 2024, a economia algarvia cresceu 2,3%, acima dos 2,1% do país
+    classificacao: desatualizada
+    explicacao: >-
+      Eram os valores provisórios. O INE reviu-os para 2,8% no Algarve e 2,7% no país. Em 2025, a ordem inverteu-se: o Algarve cresceu
+      1,6% e o país 1,9%, em dados provisórios.
+    fontes: [ine-contas-2025, ine-contas-2026]
+    destaque: true
+  - texto: Em outubro de 2024, o ganho mensal mediano era de 1.100 euros no Algarve e de 1.187 euros no país
+    classificacao: confirmada
+    explicacao: O INE indica 1.100,00 e 1.186,55 euros. O Algarve tem o valor mais baixo das nove regiões. A diferença é de 7%.
+    fontes: [ine-ganho-mediano]
+  - texto: A produtividade no Algarve é 3% inferior à média nacional, mas os ganhos salariais médios são 16% inferiores
+    classificacao: confirmada
+    explicacao: >-
+      Nas contas finais, a produtividade é de 46,4 mil euros por pessoa empregada, face a 48,0 mil no país. O artigo usa o valor
+      provisório do país, 47,7 mil, mas a diferença continua a ser de 3%. O ganho médio é de 1.320 euros, face a 1.576. Atenção: os 16% comparam médias. Com as medianas que o artigo cita antes, a diferença é de 7%.
+    fontes: [ine-produtividade, eurostat-vab, eurostat-emprego, ine-ganho-medio]
+    destaque: true
+  - texto: As atividades imobiliárias valiam 13,9% do VAB regional em 2024 e, com o comércio, os transportes, o alojamento e a restauração, 54,3%
+    classificacao: desatualizada
+    explicacao: >-
+      Recalculámos as duas percentagens com os dados provisórios do Eurostat e conferem. Nas contas novas, as atividades imobiliárias
+      valem 13,8%. A mudança é mínima e a ideia mantém-se.
+    fontes: [eurostat-vab, hipersuper-contas]
+  - texto: Em 2023, o rendimento disponível das famílias do Algarve foi de 20.727 euros por habitante, o mais alto do país e 23% acima da média
+    classificacao: confirmada
+    explicacao: >-
+      A média do país era de 16.785 euros e a da Grande Lisboa de 20.080. Já há dados de 2024, com a mesma conclusão: 22.696 euros no
+      Algarve e 18.432 no país.
+    fontes: [ine-rendimento]
+  - texto: Em 2024, o risco de pobreza no Algarve era ligeiramente inferior ao do país, 15,1% contra 15,4%
+    classificacao: desatualizada
+    explicacao: >-
+      Os valores de 2024 estão certos. Três dias depois do artigo, o INE publicou os de 2025: 19,8% no Algarve e 16,6% no país. A região
+      passou a ter a segunda taxa mais alta, depois da Península de Setúbal. A ideia de que os algarvios não são mais pobres
+      perde este apoio.
+    fontes: [ine-pobreza-2025, ine-pobreza-2026, executive-pobreza]
+    destaque: true
+  - texto: Em 2025, o preço mediano da habitação foi de 3.139 euros por m² no Algarve e de 2.076 no país, mais de 50% de diferença
+    classificacao: confirmada
+    explicacao: Os valores conferem com o INE. A diferença é de 51%. Só a Grande Lisboa tinha um preço mais alto, 3.439 euros.
+    fontes: [ine-precos]
+  - texto: Uma casa de 80 m² custa mais de 16 anos de ganho mediano bruto no Algarve e cerca de 10 anos no país
+    classificacao: confirmada
+    explicacao: >-
+      A conta está certa: 251.120 euros a dividir por 15.400 euros por ano dá 16,3 anos. No país dá 10,0. É uma ilustração:
+      compara preços de 2025 com ganhos de 2024 e não inclui impostos nem juros.
+    fontes: [ine-precos, ine-ganho-mediano]
+    destaque: true
+  - texto: O Algarve concentrou 42,4% do valor das casas compradas em 2025 por quem tem domicílio fiscal no estrangeiro
+    classificacao: confirmada
+    explicacao: >-
+      O valor confere. Estes compradores ficaram com 20,1% das casas vendidas na região, cerca de uma em cada cinco, como diz o
+      artigo. Esse peso desceu 3,7 pontos face a 2024.
+    fontes: [ine-iphab]
+  - texto: A renda mediana dos novos contratos no Algarve, 10,53 euros por m², leva 77% do ganho mediano numa casa de 80 m², contra 63% no país
+    classificacao: confirmada
+    explicacao: >-
+      A renda dá 842 euros por mês, 77% de 1.100 euros. No país, com 9,29 euros por m², dá 63%. Também aqui a renda é de 2025
+      e o ganho é de 2024.
+    fontes: [ine-rendas, ine-ganho-mediano]
+  - texto: No índice de desenvolvimento regional de 2024, o Algarve ficou abaixo da média na competitividade (94,2) e na coesão (91,8)
+    classificacao: confirmada
+    explicacao: O INE indica 94,21 e 91,76, com Portugal igual a 100.
+    fontes: [ine-competitividade, ine-coesao]
+fontes:
+  - id: ine-pib-habitante
+    entidade: INE
+    titulo: PIB por habitante, por região, 2024
+    data: 19 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014103&contexto=bd&selTab=tab2
+    tipo: primaria
+  - id: ine-pib-ppc
+    entidade: INE
+    titulo: PIB por habitante em paridades de poder de compra, por região, 2024
+    data: 19 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014105&contexto=bd&selTab=tab2
+    tipo: primaria
+  - id: eurostat-pib
+    entidade: Eurostat
+    titulo: PIB por região NUTS 2, dados provisórios de 2024
+    data: 10 de fevereiro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10r_2gdp/default/table
+    tipo: primaria
+  - id: ine-contas-2025
+    entidade: INE
+    titulo: Contas Regionais, 2024 (dados preliminares)
+    data: 17 de dezembro de 2025
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=766741486&att_display=n&att_download=y
+    tipo: primaria
+  - id: ine-contas-2026
+    entidade: INE
+    titulo: Contas Regionais, 2024 final e 2025 provisório (em inglês)
+    data: 17 de dezembro de 2026
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=835994593&att_display=n&att_download=y
+    tipo: primaria
+  - id: ine-ganho-mediano
+    entidade: INE, com dados do MTSSS/GEP
+    titulo: Ganho mensal por região, sexo e quartis, Quadros de Pessoal, 2024
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0013008&contexto=bd&selTab=tab2
+    tipo: primaria
+  - id: ine-ganho-medio
+    entidade: INE, com dados do MTSSS/GEP
+    titulo: Ganho médio mensal por região, Quadros de Pessoal, 2024
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0012656&contexto=bd&selTab=tab2
+    tipo: primaria
+  - id: ine-produtividade
+    entidade: INE
+    titulo: Produtividade aparente do trabalho, por região, 2024
+    data: 19 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014130&contexto=bd&selTab=tab2
+    tipo: primaria
+  - id: hipersuper-contas
+    entidade: Hipersuper, no SAPO, com dados do INE e da CCDR Algarve
+    titulo: Região do Algarve representa 4,93% da economia nacional
+    data: 23 de dezembro de 2026
+    url: https://sapo.pt/artigo/regiao-do-algarve-representa-4-93-da-economia-nacional-6b2bd4ff425707e5ab77ebc1
+    tipo: secundaria
+  - id: eurostat-vab
+    entidade: Eurostat
+    titulo: Valor acrescentado bruto por região e setor, 2024
+    data: 23 de março de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3gva/default/table
+    tipo: primaria
+  - id: eurostat-emprego
+    entidade: Eurostat
+    titulo: Emprego por região, 2024
+    data: 31 de julho de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10r_3empers/default/table
+    tipo: primaria
+  - id: ine-rendimento
+    entidade: INE
+    titulo: Rendimento disponível bruto das famílias por habitante, por região, 2023 e 2024
+    data: 19 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014107&contexto=bd&selTab=tab2
+    tipo: primaria
+  - id: ine-pobreza-2025
+    entidade: INE
+    titulo: Rendimento e Condições de Vida, 2025
+    data: 11 de dezembro de 2025
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=765651766&att_display=n&att_download=y
+    tipo: primaria
+  - id: ine-pobreza-2026
+    entidade: INE
+    titulo: Rendimento e Condições de Vida, 2026 (em inglês)
+    data: 10 de dezembro de 2026
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=834521616&att_display=n&att_download=y
+    tipo: primaria
+  - id: executive-pobreza
+    entidade: Executive Digest
+    titulo: Risco de pobreza aumenta em Portugal e atinge 1,9 milhões de pessoas
+    data: 10 de dezembro de 2026
+    url: https://executivedigest.sapo.pt/risco-de-pobreza-aumenta-em-portugal-e-atinge-19-milhoes-de-pessoas-trabalhadores-e-familias-com-criancas-sao-os-mais-afetados/
+    tipo: secundaria
+  - id: ine-precos
+    entidade: INE
+    titulo: Estatísticas de Preços da Habitação ao Nível Local, 4.º trimestre de 2025
+    data: 24 de abril de 2026
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=789055201&att_display=n&att_download=y
+    tipo: primaria
+  - id: ine-iphab
+    entidade: INE
+    titulo: Índice de Preços da Habitação, 4.º trimestre de 2025
+    data: 23 de março de 2026
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=782896328&att_display=n&att_download=y
+    tipo: primaria
+  - id: ine-rendas
+    entidade: INE
+    titulo: Valor mediano das rendas de novos contratos, por região, 2025
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014698&contexto=bd&selTab=tab2
+    tipo: primaria
+  - id: ine-competitividade
+    entidade: INE
+    titulo: Índice sintético de desenvolvimento regional, competitividade, 2024
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014455&contexto=bd&selTab=tab2
+    tipo: primaria
+  - id: ine-coesao
+    entidade: INE
+    titulo: Índice sintético de desenvolvimento regional, coesão, 2024
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014456&contexto=bd&selTab=tab2
+    tipo: primaria

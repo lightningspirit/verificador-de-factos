@@ -1,0 +1,73 @@
+titulo: 'Combustíveis: a diferença para Espanha está mesmo nos impostos, como disse André Ventura'
+tema: Energia
+verificadoEm: 2026-12-31
+resumo: >-
+  André Ventura tem razão sobre Espanha. Em 28 de setembro de 2026, os combustíveis sem impostos eram mais caros em Espanha do que em Portugal.
+  Com impostos, eram mais baratos. Também é verdade que os preços eram mais baixos na segunda metade de 2022, quando Luís Montenegro, na oposição,
+  pediu uma descida do IVA da energia. O erro é da notícia: o desconto espanhol no gasóleo passou para 20 cêntimos, mas partiu de cerca de 10,
+  e não de 5.
+artigo:
+  titulo: 'OE2027: Chega vai insistir com Governo para baixar o IVA dos combustíveis'
+  autor: Bianca Marques
+  orgao: Jornal Económico
+  publicadoEm: 2026-09-28
+  url: https://jornaleconomico.sapo.pt/noticias/oe2027-chega-vai-insistir-com-governo-para-baixar-o-iva-dos-combustiveis/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Jornal Económico. Não ouvimos a entrevista à RTP.
+dadosAte: 2026-12-31
+limites:
+- Os preços são médias nacionais semanais comunicadas à Comissão Europeia. Não incluem descontos de cada posto.
+- Que baixar impostos seja «a única forma» de reduzir o impacto é uma opinião. Não a classificámos.
+- O desconto espanhol foi calculado por nós a partir dos preços com e sem impostos. Não abrimos o diploma espanhol.
+afirmacoes:
+- texto: «Espanha não tem o petróleo mais barato que nós, Espanha tem é menos impostos do que nós nos combustíveis»
+  classificacao: confirmada
+  explicacao: >-
+    Em 28 de setembro de 2026, sem impostos, a gasolina 95 custava 1,180 euros por litro em Espanha e 1,123 em Portugal. O gasóleo custava 1,420
+    e 1,343. Com impostos, a ordem inverte-se: 1,940 e 2,099 na gasolina, 1,934 e 2,186 no gasóleo. Os impostos por litro de gasóleo eram de 51
+    cêntimos em Espanha e 84 em Portugal.
+  fontes: [boletim]
+  destaque: true
+- texto: Em 2022, com Luís Montenegro na oposição, «os combustíveis estavam mais baixos do que estão hoje»
+  classificacao: confirmada
+  explicacao: >-
+    Luís Montenegro passou a liderar o PSD no verão de 2022. De 4 de julho até ao fim desse ano, o preço semanal mais alto foi de 2,084 euros
+    na gasolina e 1,993 no gasóleo. Em 28 de setembro de 2026, eram 2,099 e 2,186. São preços nominais, sem descontar a inflação.
+  fontes: [boletim]
+- texto: Luís Montenegro disse em 2022 que era preciso baixar já os impostos dos combustíveis
+  classificacao: confirmada
+  explicacao: >-
+    Luís Montenegro pediu uma descida temporária do IVA da energia para 6%, incluindo os combustíveis: «Faça-o transitoriamente, mas faça-o agora».
+    A ideia está certa. Não encontrámos a frase exata que André Ventura citou.
+  fontes: [digest-montenegro]
+- texto: Em setembro de 2026, Espanha aumentou o desconto no gasóleo de 5 para 20 cêntimos por litro
+  classificacao: enganadora
+  explicacao: >-
+    O valor final está certo, o de partida não. Pelos preços comunicados à Comissão Europeia, o imposto especial sobre o gasóleo era de 37,9 cêntimos
+    por litro antes dos descontos. Em agosto estava em 27,9, ou menos 10. A partir de 7 de setembro passou a 17,9, ou menos 20. A subida foi de
+    10 cêntimos, e não de 15.
+  fontes: [boletim, euronews]
+fontes:
+- id: boletim
+  entidade: Comissão Europeia
+  titulo: Weekly Oil Bulletin, histórico de preços com e sem impostos
+  data: 28 de setembro de 2026
+  url: https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en
+  tipo: primaria
+- id: digest-montenegro
+  entidade: Executive Digest
+  titulo: Há quatro anos, Montenegro dizia a Costa para baixar o IVA da energia para 6%. Agora, Governo rejeita fazê-lo
+  data: 28 de setembro de 2026
+  url: https://executivedigest.sapo.pt/ha-quatro-anos-montenegro-dizia-a-costa-para-baixar-o-iva-da-energia-para-6-agora-governo-rejeita-faze-lo/
+  tipo: secundaria
+- id: euronews
+  entidade: Euronews
+  titulo: Gasóleo em Portugal sobe para máximo histórico, Espanha introduz novo desconto
+  data: 12 de setembro de 2026
+  url: https://pt.euronews.com/my-europe/2026/09/12/gasoleo-em-portugal-sobe-para-maximo-historico-espanha-introduz-novo-desconto
+  tipo: secundaria

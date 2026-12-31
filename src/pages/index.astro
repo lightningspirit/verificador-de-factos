@@ -7,6 +7,7 @@ import Classe from '../components/Classe.astro';
 import { SITE } from '../config';
 import { dataLonga, todas } from '../lib/verificacoes';
 const lista = await todas();
+const ultima = lista.length > 0 && new Date(Math.max(...lista.map((v) => +v.data.verificadoEm)));
 const EM_DESTAQUE = 8; // número par, para preencher as duas colunas
 const destaques = lista.slice(0, EM_DESTAQUE);
 const arquivo = lista.slice(EM_DESTAQUE);
@@ -15,7 +16,7 @@ const afirmacoes = lista
   .filter((a) => a.destaque)
   .slice(0, 9);
 ---
-<Base capa descricao={SITE.lema} nota={destaques[0] && `Última verificação: ${dataLonga(destaques[0].data.verificadoEm)}`}>
+<Base capa descricao={SITE.lema} nota={ultima ? `Última verificação: ${dataLonga(ultima)}` : undefined}>
   {destaques.length === 0 && <p class="sem-verificacoes">Ainda não há verificações publicadas.</p>}
   <Categorias />
   <Destaques lista={destaques} />

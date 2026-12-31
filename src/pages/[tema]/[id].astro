@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Aviso from '../../components/Aviso.astro';
 import Indice from '../../components/Indice.astro';
 import Classe from '../../components/Classe.astro';
 import Contagem from '../../components/Contagem.astro';
@@ -25,11 +26,11 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
       <div>
         <p class="nota"><a class="tema" href={v.hrefTema}>{d.tema}</a> · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
         <h1>{d.titulo}</h1>
-        <section class="resumo"><h2>Em resumo</h2><p class="lead">{d.resumo}</p></section>
+        <Aviso publicadoEm={d.artigo.publicadoEm} completo />
+        <section class="resumo"><h2><mark>Em resumo</mark></h2><p class="lead">{d.resumo}</p></section>
         <div class="acoes" id="acoes" data-item={item} hidden>
-          <button type="button" id="guardar" aria-pressed="false">Guardar neste browser</button>
-          <button type="button" data-copiar="link">Copiar link</button>
-          <button type="button" data-copiar={citacao}>Copiar citação</button>
+          <button type="button" id="guardar" aria-pressed="false"><svg viewBox="0 0 16 16" width="16" height="16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 2h9v12L8 10.5 3.5 14z" /></svg><span>Guardar neste browser</span></button>
+          <button type="button" data-copiar={citacao}><svg viewBox="0 0 16 16" width="16" height="16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6.5 4C4 4.5 2.5 6.2 2.5 9v3h4V8.5h-4M13.5 4C11 4.5 9.5 6.2 9.5 9v3h4V8.5h-4" /></svg>Copiar citação</button>
         </div>
         <p class="nota" id="estado" role="status"></p>
       </div>

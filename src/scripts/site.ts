@@ -1,3 +1,4 @@
+import { maisDeUmAno } from '../lib/datas';
 import { alternar, contem, escrever, ler, type Guardado } from '../lib/guardados';
 
 const armazem = {
@@ -27,6 +28,11 @@ if (botaoTema) {
   });
 }
 
+// Aviso de artigo antigo: a idade conta-se no dia da visita, não no dia do build
+document.querySelectorAll<HTMLElement>('[data-publicado]').forEach((aviso) => {
+  if (maisDeUmAno(new Date(aviso.dataset.publicado!))) aviso.hidden = false;
+});
+
 // Guardar e copiar, na página de uma verificação
 const acoes = $('#acoes');
 if (acoes) {
@@ -36,7 +42,7 @@ if (acoes) {
   const mostrar = () => {
     const sim = contem(ler(armazem), item.id);
     guardar.setAttribute('aria-pressed', String(sim));
-    guardar.textContent = sim ? 'Guardado neste browser' : 'Guardar neste browser';
+    guardar.querySelector('span')!.textContent = sim ? 'Guardado neste browser' : 'Guardar neste browser';
   };
   acoes.hidden = false;
   mostrar();
@@ -46,17 +52,16 @@ if (acoes) {
     estado.textContent = ok ? '' : 'O browser não permitiu guardar. Copie o link em alternativa.';
     mostrar();
   });
-  acoes.querySelectorAll<HTMLButtonElement>('[data-copiar]').forEach((b) =>
-    b.addEventListener('click', async () => {
-      const texto = b.dataset.copiar === 'link' ? location.href.split('#')[0] : `${b.dataset.copiar} ${location.href.split('#')[0]}`;
-      try {
-        await navigator.clipboard.writeText(texto);
-        estado.textContent = 'Copiado.';
-      } catch {
-        estado.textContent = `Copie este texto: ${texto}`;
-      }
-    }),
-  );
+  const copiar = $<HTMLButtonElement>('[data-copiar]')!;
+  copiar.addEventListener('click', async () => {
+    const texto = `${copiar.dataset.copiar} ${location.href.split('#')[0]}`;
+    try {
+      await navigator.clipboard.writeText(texto);
+      estado.textContent = 'Citação e link copiados.';
+    } catch {
+      estado.textContent = `Copie este texto: ${texto}`;
+    }
+  });
 }
 
 // Listas de guardados

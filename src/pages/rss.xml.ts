@@ -8,7 +8,8 @@ export async function GET(context: APIContext) {
     title: SITE.nome,
     description: SITE.lema,
     site: context.site!,
-    items: (await todas()).map((v) => ({
+    // O feed segue a data da verificação, para que uma verificação nova de um artigo antigo apareça primeiro.
+    items: (await todas()).sort((a, b) => +b.data.verificadoEm - +a.data.verificadoEm).map((v) => ({
       title: v.data.titulo,
       description: v.data.resumo,
       pubDate: v.data.verificadoEm,

@@ -1,0 +1,150 @@
+titulo: 30% dos comboios chegam atrasados, mas não foi este Governo a desbloquear as 22 automotoras
+tema: Transportes
+verificadoEm: 2026-12-31
+resumo: >-
+  Os 30% de comboios atrasados de que falou André Ventura estão certos. Já a compra das 22 automotoras da Stadler não foi desbloqueada
+  por este Governo: o tribunal levantou o bloqueio em 2020. As primeiras três vão para a ligação a Beja, mas só no verão de
+  2027. Não encontrámos a origem da falta de 25% de comboios.
+artigo:
+  titulo: Pinto Luz promete três novas automotoras para ligação a Beja
+  autor: Lusa
+  orgao: ECO
+  publicadoEm: 2026-12-16
+  url: https://eco.sapo.pt/2026/12/16/pinto-luz-promete-tres-novas-automotoras-para-ligacao-a-beja/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no ECO. Não vimos a gravação do debate.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações do ministro Miguel Pinto Luz e do deputado André Ventura. O artigo atribui-as, mas não as confronta com dados.
+  - As declarações vêm do relato da Lusa. O ministro pode ter querido referir outro contrato, o das 117 automotoras.
+  - A pontualidade mais recente é do primeiro semestre de 2026 e inclui todos os comboios da rede. A CP usa o seu próprio indicador, só para os seus comboios.
+afirmacoes:
+  - texto: As primeiras três das 22 novas automotoras da CP vão para Beja
+    classificacao: confirmada
+    explicacao: >-
+      A CP diz o mesmo: as primeiras unidades são para a Linha do Alentejo. O artigo não indica a data. O contrato previa a
+      primeira em dezembro de 2026. A Stadler propõe agora entregar as primeiras 12 no verão de 2027.
+    fontes: [observador-cp, eco-stadler]
+    central: true
+  - texto: 30% dos comboios andam atrasados em Portugal
+    classificacao: confirmada
+    explicacao: >-
+      No primeiro semestre de 2026, a pontualidade na rede foi de 70%. A meta era 85%. Tinha sido de 77% um ano antes. Só nos comboios da
+      CP, foi pior: 62,2% em 2025. A CP conta como atraso mais de 3 minutos nos urbanos e mais de 5 nos restantes.
+    fontes: [ip, cp-2025]
+    destaque: true
+  - texto: O contrato das 22 automotoras da Stadler estava «parado nos tribunais» e este Governo «desbloqueou» o processo
+    classificacao: incorreta
+    explicacao: >-
+      O tribunal levantou o bloqueio em outubro de 2020 e a CP assinou o contrato nesse mês. O visto do Tribunal de Contas chegou em 2021. O
+      atual primeiro-ministro só tomou posse em 2024. O concurso parado nos tribunais até 2025 foi outro, o das 117 automotoras
+      ganho pela Alstom.
+    fontes: [cp-2020, eco-2020, eco-2023, eco-alstom]
+    destaque: true
+  - texto: Faltam comboios em Portugal, numa falta «que supera hoje 25% em média comparada»
+    classificacao: nao-verificavel
+    explicacao: >-
+      O artigo não indica a fonte nem o termo de comparação, e não encontrámos este número. A falta de comboios é reconhecida pela CP e pelo
+      Governo. Os dados do Eurostat apontam para uma diferença maior face à União Europeia: em 2025, Portugal tinha cerca de 81 veículos
+      ferroviários de passageiros por milhão de habitantes, e a União cerca de 256.
+    fontes: [eurostat, eurostat-pop, observador-cp]
+  - texto: O Governo conseguiu antecipar «em 17 meses a entrega» dos novos comboios
+    classificacao: confirmada
+    explicacao: >-
+      É a antecipação da última entrega do contrato com a Alstom, agora em 2031. Os primeiros comboios continuam previstos para 2029. A
+      mudança do calendário custou 105 milhões de euros.
+    fontes: [observador-alstom, eco-frota]
+  - texto: Estão a ser construídos «153 novos comboios» em Barcelona e em Matosinhos
+    classificacao: enganadora
+    explicacao: >-
+      A encomenda é de 153 comboios, mas em Matosinhos ainda não há fábrica pronta. A primeira pedra foi lançada em junho de 2026 e a
+      conclusão está prevista para 2028. Dali vão sair 81 comboios.
+    fontes: [eco-matosinhos]
+  - texto: O Presidente da República teve cerca de uma hora de atraso na viagem de comboio entre Lisboa e Beja
+    classificacao: confirmada
+    explicacao: >-
+      António José Seguro confirmou-o à chegada a Beja, em 16 de dezembro: «Uma hora de atraso é muito atraso».
+    fontes: [observador-cp]
+fontes:
+  - id: ip
+    entidade: Infraestruturas de Portugal
+    titulo: Relatório e Contas Consolidado do 1.º semestre de 2026
+    data: setembro de 2026
+    url: https://www.infraestruturasdeportugal.pt/sites/default/files/document%20(2)_0.pdf
+    tipo: primaria
+  - id: cp-2025
+    entidade: CP
+    titulo: Relatório e Contas 2025
+    data: junho de 2026
+    url: https://cp.pt/info/documents/d/cp/relatorio-contas-2025?download=true
+    tipo: primaria
+  - id: cp-2020
+    entidade: CP
+    titulo: Relatório e Contas 2020
+    data: '2021'
+    url: https://cp.pt/info/documents/d/cp/relatorio-contas-2020?download=true
+    tipo: primaria
+  - id: eurostat
+    entidade: Eurostat
+    titulo: Veículos ferroviários de passageiros, por tipo (rail_eq_pa_nty)
+    data: atualizado a 15 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/rail_eq_pa_nty/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-pop
+    entidade: Eurostat
+    titulo: População a 1 de janeiro (demo_gind)
+    url: https://ec.europa.eu/eurostat/databrowser/view/demo_gind/default/table?lang=en
+    tipo: primaria
+  - id: eco-2020
+    entidade: ECO
+    titulo: CP assinou contrato para compra de 22 novos comboios por 158 milhões
+    data: 21 de outubro de 2020
+    url: https://eco.sapo.pt/2020/10/21/cp-assinou-contrato-para-compra-de-22-novos-comboios-por-158-milhoes/
+    tipo: secundaria
+  - id: eco-2023
+    entidade: ECO
+    titulo: Novos comboios regionais da CP chegam em outubro de 2025
+    data: 7 de março de 2023
+    url: https://eco.sapo.pt/2023/03/07/novos-comboios-regionais-da-cp-chegam-em-outubro-de-2025/
+    tipo: secundaria
+  - id: eco-alstom
+    entidade: ECO
+    titulo: CP e Alstom/DST assinam contrato para compra de 117 comboios
+    data: 17 de outubro de 2025
+    url: https://eco.sapo.pt/2025/10/17/cp-e-alstom-dst-assinam-contrato-para-compra-de-117-comboios/
+    tipo: secundaria
+  - id: eco-stadler
+    entidade: ECO
+    titulo: CP está a analisar proposta da Stadler para adiar entrega de comboios
+    data: 7 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/07/cp-esta-a-analisar-proposta-da-stadler-para-adiar-entrega-de-comboios/
+    tipo: secundaria
+  - id: observador-cp
+    entidade: Observador
+    titulo: CP não recebe comboios novos há mais de 20 anos, diz presidente da empresa após viagem surpresa de Seguro ao Alentejo
+    data: 16 de dezembro de 2026
+    url: https://observador.pt/2026/12/16/cp-nao-recebe-comboios-novos-ha-mais-de-20-anos-diz-presidente-da-empresa-apos-viagem-surpresa-de-seguro-ao-alentejo/
+    tipo: secundaria
+  - id: observador-alstom
+    entidade: Observador
+    titulo: Portugal compra mais 36 comboios à Alstom-DST
+    data: 10 de março de 2026
+    url: https://observador.pt/2026/03/10/governo-faz-maior-investimento-na-compra-de-comboios-em-portugal-diz-o-ministro-das-infraestruturas/
+    tipo: secundaria
+  - id: eco-frota
+    entidade: ECO
+    titulo: Alstom defende “renovação completa” da frota da CP. Ainda vai a metade
+    data: 12 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/12/alstom-defende-renovacao-completa-da-frota-da-cp-ainda-vai-a-metade/
+    tipo: secundaria
+  - id: eco-matosinhos
+    entidade: ECO
+    titulo: Montenegro lança primeira pedra da fábrica de comboios em Matosinhos
+    data: 30 de junho de 2026
+    url: https://eco.sapo.pt/2026/06/30/este-dia-esteve-para-nao-acontecer-montenegro-lanca-primeira-pedra-da-fabrica-de-comboios-em-matosinhos/
+    tipo: secundaria

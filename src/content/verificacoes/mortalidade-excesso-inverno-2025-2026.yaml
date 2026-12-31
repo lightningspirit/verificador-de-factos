@@ -1,0 +1,94 @@
+titulo: "O excesso de mortes no inverno foi o maior em dez anos fora da pandemia, mas por pouca margem"
+tema: Saúde
+verificadoEm: 2026-12-31
+resumo: >-
+  O título está certo: os 4.685 óbitos acima do esperado superam os 4.467 de 2016/2017. A diferença é de 218 e cabe na
+  margem de erro destas estimativas. O artigo falha num número: em 2014/2015 houve 5.591 óbitos em excesso, e não
+  5.491.
+artigo:
+  titulo: "Mortalidade em excesso no inverno foi a mais alta em 10 anos, excluindo a pandemia"
+  autor: Executive Digest com Lusa
+  orgao: Executive Digest
+  publicadoEm: 2026-04-22
+  url: https://executivedigest.sapo.pt/mortalidade-em-excesso-no-inverno-foi-a-mais-alta-em-10-anos-excluindo-a-pandemia/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: "Lemos o texto completo no Executive Digest. Não encontrámos publicado o relatório a que a Lusa teve acesso."
+dadosAte: 2026-12-31
+limites:
+  - "O excesso de mortalidade é uma estimativa: compara os óbitos registados com os que um modelo previa. Não é uma contagem de mortes por gripe ou por frio."
+  - "Os relatórios do Instituto Ricardo Jorge (INSA) não abriram neste ambiente. Lemos os números dos invernos anteriores em notícias que citam esses relatórios."
+  - "Não confirmámos os números de 2017/2018 e de 2019/2020 numa fonte que pudéssemos abrir, nem os 1.609 óbitos de 2024/2025."
+  - "Não confirmámos a divisão por idades nem os números do INEM, da Linha SNS 24 e das urgências."
+afirmacoes:
+  - texto: "A mortalidade em excesso no inverno foi a mais alta dos últimos 10 anos, sem contar com a pandemia"
+    classificacao: confirmada
+    explicacao: >-
+      Houve 4.467 óbitos em excesso em 2016/2017, 2.844 em 2018/2019 e 3.624 em 2023/2024. Os 4.685 de 2025/2026 são
+      mais. Mas a margem é curta: a estimativa do INSA até janeiro ia de 3.744 a 5.088 óbitos.
+    fontes: [o17, o19, o24, insa-26]
+    central: true
+    destaque: true
+  - texto: "Houve 4.685 mortes além do esperado em nove semanas, um excesso de 21%"
+    classificacao: confirmada
+    explicacao: >-
+      Os investigadores do INSA chegaram a um valor próximo com dados até ao início de fevereiro: 4.416 óbitos e um
+      excesso de 22%, entre o início de dezembro e o fim de janeiro. O valor do artigo cobre mais semanas.
+    fontes: [insa-26]
+  - texto: "O excesso coincidiu com a epidemia de gripe e com períodos de frio extremo"
+    classificacao: confirmada
+    explicacao: >-
+      O INSA descreve a mesma coincidência: gripe do tipo A, mais cedo do que o habitual, e dois períodos de frio
+      extremo. Coincidir não mostra quantas mortes se devem a cada causa.
+    fontes: [insa-26]
+  - texto: "Em 2014/2015 «houve 5.491 óbitos em excesso»"
+    classificacao: incorreta
+    explicacao: >-
+      O relatório do INSA indica 5.591, mais 100. A conclusão do artigo não muda: é preciso recuar até esse inverno
+      para encontrar um valor mais alto fora da pandemia.
+    fontes: [o15]
+  - texto: "Em 2023/2024 houve 3.624 óbitos em excesso"
+    classificacao: confirmada
+    explicacao: >-
+      É o número do relatório do INSA sobre essa época de gripe. Corresponde a 34 óbitos por 100 mil habitantes.
+    fontes: [o24]
+  - texto: "O inverno de 2015/2016 «foi o último sem mortalidade em excesso»"
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não conseguimos abrir os relatórios do INSA sobre 2015/2016 e 2019/2020, necessários para confirmar esta
+      afirmação.
+fontes:
+  - id: o17
+    entidade: "Observador"
+    titulo: "Gripe e vaga de frio terão causado 4.467 mortos na época gripal de 2016/2017"
+    data: "outubro de 2017"
+    url: https://observador.pt/2017/10/13/gripe-e-vaga-de-frio-terao-causado-4-467-mortos-na-epoca-gripal-de-20162017/
+    tipo: secundaria
+  - id: o19
+    entidade: "Observador"
+    titulo: "Mais de 3.000 pessoas terão morrido devido à gripe em Portugal no inverno passado"
+    data: "outubro de 2019"
+    url: https://observador.pt/2019/10/11/mais-de-3-000-pessoas-terao-morrido-devido-a-gripe-em-portugal-na-epoca-passada/
+    tipo: secundaria
+  - id: o24
+    entidade: "Observador"
+    titulo: "Portugal com 3.624 óbitos em excesso no período coincidente com epidemia de gripe, de acordo com o INSA"
+    data: "outubro de 2024"
+    url: https://observador.pt/2024/10/28/portugal-com-3-624-obitos-em-excesso-no-periodo-coincidente-com-epidemia-de-gripe-de-acordo-com-o-insa/
+    tipo: secundaria
+  - id: insa-26
+    entidade: "INSA, na Gaceta Sanitaria"
+    titulo: "Monitorização da mortalidade por todas as causas no inverno 2025/26 em Portugal"
+    data: "2026"
+    url: https://gacetasanitaria.org/en-congresos-xliv-reunion-anual-sociedad-espanola-190-sesion-me-utilizacao-registos-eletronicos-9369-monitorizacao-da-mortalidade-por-todas-116610-pdf
+    tipo: primaria
+  - id: o15
+    entidade: "Observador"
+    titulo: "Mais de 5.500 mortes por gripe e frio no inverno 2014/2015"
+    data: "outubro de 2015"
+    url: https://observador.pt/2015/10/06/mais-de-5-500-mortes-por-gripe-e-frio-no-inverno-20142015/
+    tipo: secundaria

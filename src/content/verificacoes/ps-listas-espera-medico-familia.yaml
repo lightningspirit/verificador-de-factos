@@ -1,0 +1,126 @@
+titulo: "Há mais de 1,6 milhões sem médico de família, mas o novo sistema de listas de espera foi adiado"
+tema: Saúde
+verificadoEm: 2026-12-31
+resumo: >-
+  José Luís Carneiro acerta no número de utentes sem médico e no aumento da espera para cirurgia. A regra que tira as
+  pequenas cirurgias da lista existe, mas o Governo diz que passam para outra lista. O sistema previsto para 1 de
+  agosto foi adiado para janeiro de 2027.
+artigo:
+  titulo: "PS acusa Governo de retirar utentes das listas de espera e pede atenção a novo sistema"
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-07-30
+  url: https://observador.pt/2026/07/30/ps-acusa-governo-de-retirar-utentes-das-listas-de-espera-e-pede-atencao-a-novo-sistema/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: "Lemos o texto completo publicado no Observador."
+dadosAte: 2026-12-31
+limites:
+  - "«A saúde está pior» é um juízo geral. Verificámos só os números que o apoiam. Outros vão no sentido contrário: há mais cirurgias e mais consultas do que em 2023."
+  - "Não avaliámos a intenção do Governo. O título relata uma acusação, e não a apresenta como facto."
+  - "Em julho de 2026 mudaram as regras de inscrição nos centros de saúde. Os dados posteriores não são comparáveis."
+  - "Os dados do SNS são provisórios e podem ser revistos. As diferenças e as percentagens são cálculos nossos."
+afirmacoes:
+  - texto: "Há «mais de 1,6 milhões de pessoas sem médico de família»"
+    classificacao: confirmada
+    explicacao: >-
+      Eram 1.672.130 em junho de 2026, ou 15,5% dos inscritos. No fim de março de 2024, antes da posse do Governo,
+      eram 1.539.222, ou 14,9%. Também há mais 346 mil utentes com médico, porque o total de inscritos cresceu.
+    fontes: [csp]
+    destaque: true
+  - texto: "Os tempos de espera aumentaram desde que o Governo tomou posse"
+    classificacao: confirmada
+    explicacao: >-
+      Nas cirurgias, sim. Em março de 2024, 75.109 pessoas esperavam há mais de 180 dias, 28% da lista. Em junho de
+      2026 eram 88.077, ou 31,6%. Nas primeiras consultas quase não mudou: 50,8% passaram o prazo no primeiro semestre
+      de 2026, contra 49,8% dois anos antes.
+    fontes: [lic, cth]
+  - texto: "No Amadora-Sintra, «cerca de 30%» dos utentes não têm médico de família"
+    classificacao: confirmada
+    explicacao: >-
+      Eram 194.681 em 582.385 inscritos em junho de 2026, ou 33,4%. Com as regras em vigor desde julho, são 29,1% dos
+      utentes que podem ter médico.
+    fontes: [csp, cspn]
+  - texto: "As pequenas cirurgias deixam de implicar a inscrição na lista de espera para cirurgia"
+    classificacao: confirmada
+    explicacao: >-
+      É o que diz a Portaria n.º 274/2026/1. A Portaria n.º 135/2026/1 cria outra lista, para procedimentos
+      terapêuticos, e o Ministério da Saúde diz que estes doentes passam para lá, com as mesmas regras. A Ordem dos
+      Médicos critica a perda de visibilidade. O Governo aceitou rever a definição.
+    fontes: [p274, p135, obs-peq, ed-peq]
+    destaque: true
+  - texto: "O novo sistema de acesso a consultas e cirurgias começa a funcionar a 1 de agosto"
+    classificacao: desatualizada
+    explicacao: >-
+      Era a data prevista quando a notícia saiu. O arranque foi depois adiado. Em outubro, a ministra da Saúde indicou
+      janeiro de 2027.
+    fontes: [dn-sinacc, ed-peq]
+  - texto: "O Governo quer tirar das listas de espera os portugueses que vivem no estrangeiro"
+    classificacao: nao-verificavel
+    explicacao: >-
+      Encontrámos essa regra para as listas de médico de família, e não para consultas e cirurgias. O artigo não
+      indica a norma a que Carneiro se refere.
+    fontes: [obs-peq]
+  - texto: "O Hospital Amadora-Sintra «precisava de ter mais 20% de recursos financeiros»"
+    classificacao: nao-verificavel
+    explicacao: >-
+      O artigo não indica a conta nem o documento de origem. Não encontrámos dados públicos que a confirmem.
+fontes:
+  - id: csp
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Utentes Inscritos em Cuidados de Saúde Primários (série até junho de 2026)"
+    data: "janeiro de 2016 a junho de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/utentes-inscritos-em-cuidados-de-saude-primarios/
+    tipo: primaria
+  - id: lic
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Inscritos em LIC dentro do TMRG (180 dias)"
+    data: "dados até outubro de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/inscritos-em-lic-dentro-do-tmrg-180-dias/
+    tipo: primaria
+  - id: cth
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Primeiras Consultas em Tempo Adequado"
+    data: "dados até outubro de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/consultas-em-tempo-real/
+    tipo: primaria
+  - id: cspn
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Inscritos em Cuidados de Saúde Primários (série desde julho de 2026)"
+    data: "dados até novembro de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/
+    tipo: primaria
+  - id: p274
+    entidade: "Diário da República"
+    titulo: "Portaria n.º 274/2026/1, de 25 de junho"
+    data: "junho de 2026"
+    url: https://diariodarepublica.pt/dr/detalhe/portaria/274-2026-1138714124
+    tipo: primaria
+  - id: p135
+    entidade: "Diário da República"
+    titulo: "Portaria n.º 135/2026/1, de 31 de março"
+    data: "março de 2026"
+    url: https://diariodarepublica.pt/dr/detalhe/portaria/135-2026-1080123525
+    tipo: primaria
+  - id: obs-peq
+    entidade: "Observador"
+    titulo: "Ministério da Saúde quer retirar pequenas cirurgias das listas de espera"
+    data: "julho de 2026"
+    url: https://observador.pt/2026/07/10/ministerio-da-saude-quer-retirar-pequenas-cirurgias-das-listas-de-espera-medicos-falam-em-artimanha-e-reducao-artificial-dos-incritos/
+    tipo: secundaria
+  - id: ed-peq
+    entidade: "Executive Digest"
+    titulo: "Ministério da Saúde vai rever definição de pequena cirurgia e chama Ordem dos Médicos para grupo de trabalho"
+    data: "2026"
+    url: https://executivedigest.sapo.pt/ministerio-da-saude-vai-rever-definicao-de-pequena-cirurgia-e-chama-ordem-dos-medicos-para-grupo-de-trabalho/
+    tipo: secundaria
+  - id: dn-sinacc
+    entidade: "SAPO"
+    titulo: "Ministra da Saúde anuncia que novo sistema de acesso a consultas e cirurgias arranca em janeiro"
+    data: "outubro de 2026"
+    url: https://sapo.pt/artigo/ministra-da-saude-anuncia-que-novo-sistema-de-acesso-a-consultas-e-cirurgias-arranca-em-janeiro-6ae49b8c767278ab51d49cd4
+    tipo: secundaria

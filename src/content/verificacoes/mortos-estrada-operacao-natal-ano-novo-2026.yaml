@@ -1,0 +1,111 @@
+titulo: "20 mortos na estrada: a conta está certa, mas o balanço oficial é de 19"
+tema: Segurança
+verificadoEm: 2026-12-31
+resumo: >-
+  O jornal conta 20 mortos entre 18 e 30 de dezembro. A soma está certa. O balanço oficial é agora de 19, porque a GNR só indica uma das duas vítimas do choque em cadeia de 18 de dezembro na A1. Os 18 mortos oficiais do artigo só iam até 29 de dezembro. A operação termina a 3 de janeiro e os números são provisórios.
+artigo:
+  titulo: "Sobe para 20 número de mortos na estrada na operação Natal e Ano Novo"
+  autor: "João Carlos Rodrigues"
+  orgao: "Correio da Manhã"
+  publicadoEm: 2026-12-31
+  url: https://www.cmjornal.pt/portugal/detalhe/sobe-para-20-numero-de-mortos-na-estrada-na-operacao-natal-e-ano-novo
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: "Texto completo lido na página do Correio da Manhã em 31 de dezembro de 2026."
+dadosAte: 2026-12-30
+limites:
+  - "A operação ainda decorre. Os dados são provisórios e contam as mortes até 30 de dezembro."
+  - "Não abrimos os comunicados da PSP. Os dados da PSP vêm de notícias que os citam."
+  - "A GNR não explica nos comunicados porque só indica uma vítima no choque em cadeia da A1. A explicação é do jornal."
+  - "Outros feridos podem ter morrido mais tarde no hospital. Os balanços que consultámos não o indicam."
+afirmacoes:
+  - texto: "Sobe para 20 o número de mortos na estrada na operação Natal e Ano Novo"
+    classificacao: confirmada
+    explicacao: >-
+      A conta do jornal está certa. Até 27 de dezembro, a ANSR indica 15 mortos. Entre 28 e 30, a GNR registou três e a PSP um. São 19 no balanço oficial. Com a segunda vítima do choque em cadeia na A1, são 20. O título não diz que o total é do jornal, mas o texto explica a diferença.
+    fontes: [ansr, gnr-natal, forcas-tres-dias, a1-dois-mortos]
+    central: true
+    destaque: true
+  - texto: "Oficialmente há 18 mortes, sem incluir o óbito de São Brás de Alportel"
+    classificacao: desatualizada
+    explicacao: >-
+      Estava certo: eram 15 mortos até 27 de dezembro e três nos dias 28 e 29. O balanço seguinte, até 30 de dezembro, já inclui este óbito. O total oficial passou para 19.
+    fontes: [ansr, rtp-18, forcas-tres-dias]
+  - texto: "A GNR não contabiliza uma das duas vítimas do acidente na A1, no dia 18"
+    classificacao: confirmada
+    explicacao: >-
+      O comunicado da GNR indica uma só vítima mortal nesta colisão de sete carros, ao quilómetro 124: um homem de 28 anos. As notícias do acidente indicam dois mortos. O jornal diz que a segunda vítima morreu a caminho do hospital. Outra notícia diz que morreu no hospital de Leiria.
+    fontes: [gnr-natal, a1-dois-mortos]
+    destaque: true
+  - texto: "Um homem de 87 anos morreu num despiste na EM1202, em São Brás de Alportel"
+    classificacao: confirmada
+    explicacao: >-
+      A GNR inclui este acidente no balanço de 28 a 30 de dezembro. Regista-o no dia 30, às 08h17. O jornal indica o alerta às 08h10 e diz que o homem estava desaparecido desde a véspera. Por isso, o despiste pode ter sido antes.
+    fontes: [gnr-tres-dias]
+  - texto: "A operação começou a 18 de dezembro, a fase Natal terminou a 27 e tudo acaba a 3 de janeiro"
+    classificacao: confirmada
+    explicacao: >-
+      A ANSR indica as mesmas datas. A fase de Natal durou dez dias, mais um do que em 2025. Uma comparação direta entre os dois anos tem de contar com esta diferença.
+    fontes: [ansr]
+  - texto: "Em dois dias, a GNR registou 379 acidentes, dois mortos, cinco feridos graves e 93 ligeiros"
+    classificacao: confirmada
+    explicacao: >-
+      São os números do comunicado da GNR para 28 e 29 de dezembro. As duas mortes foram em Vilarinho dos Freires e na Moita.
+    fontes: [gnr-dois-dias]
+  - texto: "A PSP registou 277 acidentes, um morto, um ferido grave e 100 ligeiros"
+    classificacao: confirmada
+    explicacao: >-
+      A RTP publica os mesmos números, para os mesmos dois dias. Com os da GNR, são 656 acidentes e três mortos.
+    fontes: [rtp-18]
+  - texto: "A GNR fiscalizou 17.398 condutores e detetou 4.345 contraordenações, 727 por excesso de velocidade"
+    classificacao: confirmada
+    explicacao: >-
+      Os três números são iguais aos do comunicado da GNR. Também estão certos os outros valores do artigo: 516 por falta de inspeção, 184 por falta de seguro, 123 por uso do telemóvel, 87 por falta de cinto ou cadeirinha e 70 por excesso de álcool.
+    fontes: [gnr-dois-dias]
+fontes:
+  - id: gnr-natal
+    entidade: "GNR"
+    titulo: "Operação «Natal e Ano Novo 2026/2027»: balanço intermédio de 18 a 27 de dezembro"
+    data: "28 de dezembro de 2026"
+    url: https://www.gnr.pt/noticias.aspx?linha=32959
+    tipo: primaria
+  - id: gnr-dois-dias
+    entidade: "GNR"
+    titulo: "Operação «Natal e Ano Novo 2026/2027»: dados de 28 a 29 de dezembro"
+    data: "30 de dezembro de 2026"
+    url: https://www.gnr.pt/noticias.aspx?linha=32977
+    tipo: primaria
+  - id: ansr
+    entidade: "ANSR"
+    titulo: "ANSR divulga balanço da fase de Natal e reforça sensibilização para os riscos do álcool na condução"
+    data: "dezembro de 2026"
+    url: https://ansr.pt/comunicacao/noticias/ansr-divulga-balanco-fase-natal-reforca-sensibilizacao
+    tipo: primaria
+  - id: gnr-tres-dias
+    entidade: "Diário de Notícias da Madeira"
+    titulo: "GNR regista três mortos e 564 acidentes nos primeiros três dias da operação de Natal e Ano Novo"
+    data: "31 de dezembro de 2026"
+    url: https://www.dnoticias.pt/2026/12/31/517951-gnr-regista-tres-mortos-e-564-acidentes-nos-primeiros-tres-dias-da-operacao-de-natal-e-ano-novo/
+    tipo: secundaria
+  - id: forcas-tres-dias
+    entidade: "Infocul"
+    titulo: "Operações de Ano Novo registam quatro mortos e 984 acidentes em três dias"
+    data: "31 de dezembro de 2026"
+    url: https://infocul.pt/operacoes-de-ano-novo-registam-quatro-mortos-e-984-acidentes-em-tres-dias/
+    tipo: secundaria
+  - id: rtp-18
+    entidade: "RTP"
+    titulo: "Sobe para 18 número de mortos nas estradas na operação Natal e Ano Novo"
+    data: "30 de dezembro de 2026"
+    url: https://www.rtp.pt/noticias/pais/sobe-para-18-numero-de-mortos-nas-estradas-na-operacao-natal-e-ano-novo_n1788525
+    tipo: secundaria
+  - id: a1-dois-mortos
+    entidade: "SAPO"
+    titulo: "Acidente em cadeia na A1 provoca dois mortos e sete feridos junto a Fátima"
+    data: "19 de dezembro de 2026"
+    url: https://sapo.pt/artigo/acidente-em-cadeia-na-a1-provoca-dois-mortos-e-sete-feridos-junto-a-fatima-6b268363b87d6f3c0575eba4
+    tipo: secundaria

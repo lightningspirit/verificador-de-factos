@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calcularIndice, descreverContagem, type Classificacao } from '../src/lib/indice';
+import { calcularIndice, itensContagem, type Classificacao } from '../src/lib/indice';
 
 const lista = (o: Partial<Record<Classificacao, number>>) =>
   Object.entries(o).flatMap(([classificacao, n]) => Array.from({ length: n! }, () => ({ classificacao: classificacao as Classificacao })));
@@ -37,7 +37,9 @@ describe('calcularIndice', () => {
 });
 
 it('descreve a contagem no singular e no plural', () => {
-  expect(descreverContagem(calcularIndice(lista({ confirmada: 2, incorreta: 1, 'nao-verificavel': 2 })).contagem)).toBe(
-    '2 confirmadas, 1 incorreta, 2 não verificáveis',
-  );
+  expect(itensContagem(calcularIndice(lista({ confirmada: 2, incorreta: 1, 'nao-verificavel': 2 })).contagem)).toEqual([
+    { classificacao: 'confirmada', texto: '2 confirmadas' },
+    { classificacao: 'incorreta', texto: '1 incorreta' },
+    { classificacao: 'nao-verificavel', texto: '2 não verificáveis' },
+  ]);
 });

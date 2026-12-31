@@ -1,0 +1,6 @@
+---
+import { itensContagem, type Classificacao } from '../lib/indice';
+interface Props { contagem: Record<Classificacao, number> }
+const itens = itensContagem(Astro.props.contagem);
+---
+<ul class="contagem">{itens.map((i) => <li class={i.classificacao}>{i.texto}</li>)}</ul>

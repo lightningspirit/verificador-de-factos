@@ -15,7 +15,8 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 3. Verifica cada uma, com fontes primárias primeiro. Abre cada fonte que citas. Recalcula percentagens e somas. Compara o mesmo período e a mesma série. Indica dados provisórios.
 4. Cria `src/content/verificacoes/<id>.yaml`. O nome do ficheiro é o link público: minúsculas, algarismos e hífenes. Usa um ficheiro existente como modelo. O formato está em `src/lib/esquema.ts`.
 5. Em `modelo`, põe o nome e o identificador exato do modelo que fez a verificação. Se não o sabes, repete a verificação. Não adivinhes.
-6. Corre `npm test` e `npm run build`. Abre um pull request em rascunho, uma verificação por pull request. Só o Vitor aprova e faz merge.
+6. Se o site do artigo ainda não tem ícone, junta o favicon oficial em `src/assets/favicons/<domínio sem www>.png`, de preferência com 48 px ou mais. É opcional: sem ficheiro, a página não mostra ícone.
+7. Corre `npm test` e `npm run build`. Abre um pull request em rascunho, uma verificação por pull request. Só o Vitor aprova e faz merge.
 
 ## Regras de conteúdo
 
@@ -30,4 +31,4 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 
 ## Design
 
-Preto, branco, cinzentos e linhas de 1 px. Sem cor de destaque. O CSP em `public/_headers` não aceita scripts nem estilos em linha.
+Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, e `--acento` para temas, links e foco. O índice não tem cor. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 no texto e 3:1 nos quadrados, nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha.

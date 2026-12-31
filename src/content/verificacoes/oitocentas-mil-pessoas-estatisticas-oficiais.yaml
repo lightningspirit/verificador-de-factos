@@ -1,0 +1,125 @@
+titulo: Não há «mais 800 mil pessoas» fora das estatísticas oficiais. A revisão do INE já as contou
+tema: Sociedade
+verificadoEm: 2026-12-31
+resumo: >-
+  O INE corrigiu a população em junho de 2026, quatro meses antes desta declaração. A maior diferença face aos números
+  antigos é de 638 mil pessoas, e não 800 mil. O ministro também erra ao atribuir toda a despesa adicional de 2026 ao
+  investimento: a despesa de capital explica 41%. Os números da dívida e dos impostos conferem com o Orçamento.
+artigo:
+  titulo: Miranda Sarmento admite “olhar para o tema das derramas estaduais” em 2028
+  autor: Mariana Bandeira
+  orgao: ECO
+  publicadoEm: 2026-10-21
+  url: https://eco.sapo.pt/2026/10/21/miranda-sarmento-admite-olhar-o-tema-das-derramas-estaduais-em-2028/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no ECO.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações do ministro que o artigo cita. Não vimos a gravação da conferência.
+  - O título do artigo relata uma intenção para 2028. Não é uma afirmação factual que se possa verificar agora.
+  - O ministro não indicou a origem dos 800 mil. A comparação com o crescimento desde 2021 é uma hipótese nossa.
+  - Os números do emprego e do PIB ainda usam a população antiga. O INE só os revê em fevereiro e março de 2027. Não avaliámos a previsão de uma grande revisão do PIB.
+  - Os valores de 2026 são estimativas e os de 2027 são previsões do Ministério das Finanças.
+  - Não avaliámos as frases sobre as exportações, a refinaria de Sines e o emprego.
+afirmacoes:
+  - texto: Teremos «mais 800 mil pessoas do que as estatísticas oficiais»
+    classificacao: incorreta
+    explicacao: >-
+      A estatística oficial já indicava 11.424.031 residentes desde 22 de junho. Face à série antiga, a diferença é de
+      637.587 pessoas em 2024, o último ano com as duas séries. O número de 800 mil é próximo de outro valor: a população
+      cresceu 824.914 entre 2021 e 2025. Mas esse crescimento está nas estatísticas. A AIMA também não mostra uma
+      população escondida: conta 1.585.854 estrangeiros, e o INE estima 1.597.539.
+    fontes: [ine-nota, eco-ine, cnn-ine, aima-2025]
+    destaque: true
+  - texto: O Orçamento para 2027 indica mais 6,2 mil milhões de despesa em 2026 do que estava inscrito
+    classificacao: confirmada
+    explicacao: >-
+      A proposta de outubro de 2025 previa uma despesa total de 140.245 milhões de euros em 2026. A de outubro de 2026
+      estima 146.472 milhões. São mais 6.227 milhões.
+    fontes: [cfp-2026, cfp-2027]
+  - texto: «Esta diferença é despesa de capital (investimento)», por causa do PRR e das tempestades
+    classificacao: enganadora
+    explicacao: >-
+      A despesa de capital sobe 2.575 milhões, ou 41% da diferença. A maior parte, 3.559 milhões, é despesa corrente
+      sem juros. O PRR e as tempestades são causas reais, e parte dos apoios é despesa corrente. Mas a diferença não é
+      só investimento.
+    fontes: [cfp-2026, cfp-2027, gov-audicao]
+    destaque: true
+  - texto: A dívida pública desce de cerca de 93% em 2024 para 87% este ano e 84,5% em 2027
+    classificacao: confirmada
+    explicacao: >-
+      O Eurostat indica 93,0% do PIB em 2024. O Governo estima 87,5% em 2026 e 84,5% em 2027. O valor de 2026 está
+      arredondado para baixo.
+    fontes: [eurostat-divida, cfp-2027]
+  - texto: O peso dos impostos desce até 23,8% do PIB
+    classificacao: confirmada
+    explicacao: >-
+      É a previsão para 2027. Em 2025 eram 24,4%. Mas o valor só conta os impostos. Com as contribuições para a
+      Segurança Social, a carga fiscal fica estável, em 35%.
+    fontes: [cfp-2027]
+  - texto: O investimento público fica acima da depreciação do capital público em 2027
+    classificacao: confirmada
+    explicacao: >-
+      O Governo prevê 9.687 milhões de investimento em 2027. A depreciação foi de 7.534 milhões em 2025, o último ano
+      conhecido. A inversão não começou em 2025: o investimento já superava a depreciação, por pouco, em 2023.
+    fontes: [cfp-2027, eurostat-investimento]
+fontes:
+  - id: ine-nota
+    entidade: INE
+    titulo: Nota metodológica sobre as estimativas de população residente de 2025 e a revisão de 2021 a 2024
+    data: 22 de junho de 2026
+    url: https://www.ine.pt/xurl/doc/799459958
+    tipo: primaria
+  - id: aima-2025
+    entidade: AIMA
+    titulo: Relatório de Migrações e Asilo 2025
+    data: setembro de 2026
+    url: https://aima.gov.pt/docs/Relatorio_de_Migracoes_e_Asilo_2025.pdf
+    tipo: primaria
+  - id: cfp-2027
+    entidade: Conselho das Finanças Públicas
+    titulo: Análise da Proposta de Orçamento do Estado para 2027
+    data: outubro de 2026
+    url: https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp-rel-08-2026_poe2027%5B1%5D.pdf
+    tipo: primaria
+  - id: cfp-2026
+    entidade: Conselho das Finanças Públicas
+    titulo: Análise da Proposta de Orçamento do Estado para 2026
+    data: outubro de 2025
+    url: https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp-rel-08-2025_poe2026.pdf
+    tipo: primaria
+  - id: eurostat-divida
+    entidade: Eurostat
+    titulo: Dívida pública em percentagem do PIB, Portugal (gov_10dd_edpt1)
+    data: atualização de 21 de outubro de 2026
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=PT&sector=S13&unit=PC_GDP&sinceTimePeriod=2022&na_item=GD
+    tipo: primaria
+  - id: eurostat-investimento
+    entidade: Eurostat
+    titulo: Investimento e consumo de capital fixo das administrações públicas, Portugal (gov_10a_main)
+    data: atualização de 21 de outubro de 2026
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_main?geo=PT&sector=S13&unit=MIO_EUR&na_item=P51G&na_item=P51C&sinceTimePeriod=2018
+    tipo: primaria
+  - id: gov-audicao
+    entidade: Governo de Portugal
+    titulo: OE2027 prevê alívio no IRS e investimento para enfrentar fenómenos climáticos extremos
+    data: novembro de 2026
+    url: https://portugal.gov.pt/pt/gc25/comunicacao/noticias/oe2027-preve-alivio-no-irs-e-investimento-para-enfrentar-fenomenos-climaticos-extremos
+    tipo: primaria
+  - id: eco-ine
+    entidade: ECO
+    titulo: População residente em Portugal atinge 11,4 milhões. Estrangeiros representam 14% do total
+    data: 22 de junho de 2026
+    url: https://eco.sapo.pt/2026/06/22/populacao-residente-em-portugal-atinge-114-milhoes-estrangeiros-representam-14-do-total/
+    tipo: secundaria
+  - id: cnn-ine
+    entidade: CNN Portugal
+    titulo: Portugal tem 11,4 milhões de habitantes. INE revê número após contabilizar 1,6 milhões de estrangeiros
+    data: 22 de junho de 2026
+    url: https://cnnportugal.iol.pt/populacao-em-portugal/ine/ine-reve-populacao-em-portugal-para-11-4-milhoes-apos-contabilizar-1-6-milhoes-de-estrangeiros/20260622/6a39128bd34edcee7c658f8c
+    tipo: secundaria

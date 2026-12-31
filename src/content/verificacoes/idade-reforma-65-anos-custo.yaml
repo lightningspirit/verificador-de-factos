@@ -1,0 +1,93 @@
+titulo: Reforma aos 65 anos custa 2,6 mil milhões por ano? O Governo não mostrou as contas
+tema: Segurança Social
+verificadoEm: 2026-12-31
+resumo: >-
+  A ministra do Trabalho diz que baixar a idade da reforma para 65 anos custa 2,6 mil milhões por ano. Não encontrámos o
+  cálculo publicado. Os 0,9% do PIB também não correspondem à economia atual: seriam 0,8%. Já os 2,1 mil milhões do
+  congelamento da idade coincidem com a conta da UTAO.
+artigo:
+  titulo: Governo estima que baixar idade da reforma custaria 2,6 mil milhões e anteciparia défice em cinco anos
+  autor: Isabel Patrício
+  orgao: ECO
+  publicadoEm: 2026-12-15
+  url: https://eco.sapo.pt/2026/12/15/governo-estima-que-baixar-idade-da-reforma-custaria-26-mil-milhoes-e-anteciparia-defice-em-cinco-anos/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações da ministra que o artigo cita. O artigo atribui-as corretamente.
+  - A afirmação principal não é verificável e não conta para o índice. Só três afirmações contam. É uma base pequena.
+  - Não encontrar o cálculo não prova que o valor esteja errado. Pode existir e não estar publicado.
+  - Não verificámos a queda da taxa de substituição em 2065, também citada no artigo.
+  - Não avaliámos se a idade da reforma deve descer. É uma opção política.
+afirmacoes:
+  - texto: Baixar a idade da reforma para 65 anos ou 40 de descontos tem «um impacto direto anual de 2,6 mil milhões»
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos o cálculo nem os pressupostos. A UTAO só estudou outra proposta, a de manter a idade nos 66 anos e
+      9 meses. Sobre a descida gradual para 65 anos ou 40 de descontos, escreveu que «não é quantificável».
+    fontes: [utao, rtp]
+    central: true
+    destaque: true
+  - texto: Os 2,6 mil milhões são «0,9% do PIB»
+    classificacao: desatualizada
+    explicacao: >-
+      Com o PIB que o Governo prevê para 2026, 325,5 mil milhões, são 0,8%. Com o de 2027, são 0,76%. A conta só dá 0,9%
+      com o PIB de 2024, de 291,2 mil milhões.
+    fontes: [oe2027]
+  - texto: A medida antecipa em cinco anos o défice da Segurança Social e esgota o fundo de reserva em 2055
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos esta simulação publicada. O relatório oficial prevê os primeiros défices no início da década de 2040 e
+      um fundo que não se esgota até 2070. Nenhum dos cenários publicados testa uma descida da idade da reforma.
+    fontes: [eic]
+  - texto: Congelar a idade nos 66 anos e 9 meses custa 2,1 mil milhões em cinco anos, em linha com a UTAO
+    classificacao: confirmada
+    explicacao: >-
+      A UTAO calcula 2.058 milhões entre 2027 e 2031 nos saldos da Segurança Social e da Caixa Geral de Aposentações. No
+      conjunto das contas públicas, o custo é menor: 1.534 milhões. A UTAO avisa que é um limite superior e um exercício
+      ilustrativo.
+    fontes: [utao]
+    destaque: true
+  - texto: A idade da reforma chega aos 67 anos em 2028
+    classificacao: confirmada
+    explicacao: >-
+      Na data do artigo era uma previsão. A portaria publicada a 23 de dezembro confirmou-a. Em 2027, a idade é de 66 anos e
+      11 meses.
+    fontes: [eco-idade]
+fontes:
+  - id: utao
+    entidade: Unidade Técnica de Apoio Orçamental (UTAO)
+    titulo: Relatório n.º 24/2026, impacto orçamental da proposta de alteração 2594C
+    data: novembro de 2026
+    url: "https://app.parlamento.pt/webutils/docs/doc.pdf?Inline=true&fich=UTAO-Rel-24-2026-PA-2594C.pdf&path=oizFJIE8ygP7ZwcEmE7ZYjQAM9VzdPJPXYByYUmM%2FJ4C7KhRS5RwZCPNuPw4yfxB%2Fe8vpbB%2FxJyCpKvol2cJT%2BcqzqIIucNk6MidkFh2GALwzmJQoT2qLiiwdMFye55JX%2FM804pcKX%2FABMyKwrPQzDL6gJ1s2qolD61ZTW%2FbhOJfyprqZktnTQ2LjF2mLlQjyAupc%2F97hi86bo3oKQdc9q7gBPphpgzf9vEm3x2tTAlcLSFe92V%2FJ2zoQnXdlEyZpJX9NtrlEiY76X3G%2FvZVgztTyP049bsf0pNypGwrfnn6xXQePhJW9ovvNSElc8ezOLhwOlo%2FiSgR%2FnvW4Q9YzSPjzEU0Y0VgjVQ3TXjc29lt3LyFsgEfdWMCFczClRfINTKP%2BiUehmyffs9YBnKtj6%2FntS%2FbR0CqinSN%2F%2B3b3SmmkGKbKfwnIVh8sW%2BOJC8l1BygHY9dNytBZrqMMZPHkEfY6gpDUAOeBjloFfeUoFY7sFuBqN%2B5YZ97r0bubHQnLMmb9PSYhvVWj87vEq2qDmdMYM%2BcYmookgiUdRRezKcIuHZoe8bIx2CKJRb%2Fzyjnrso9ZxarW06SKhiNf%2FrD06UB6B5%2B8QXvjEtcq4G5O2M=&utm_"
+    tipo: primaria
+  - id: oe2027
+    entidade: Ministério das Finanças
+    titulo: Relatório do Orçamento do Estado para 2027 (quadro 3.4, PIB nominal)
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc19_Relatorio.pdf
+    tipo: primaria
+  - id: eic
+    entidade: Ministério das Finanças
+    titulo: Orçamento do Estado para 2027, relatório sobre a sustentabilidade da Segurança Social
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc20_Relatorio_ElementosInformativosEComplementares.pdf
+    tipo: primaria
+  - id: rtp
+    entidade: RTP
+    titulo: Sistema de pensões «não garante uma proteção adequada aos portugueses», diz ministra do Trabalho
+    data: 15 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/economia/sistema-de-pensoes-nao-garante-uma-protecao-adequada-aos-portugueses-diz-ministra-do-trabalho_n1785688
+    tipo: secundaria
+  - id: eco-idade
+    entidade: ECO
+    titulo: Está confirmado. Idade da reforma sobe para 67 anos em 2028
+    data: 23 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/23/esta-confirmado-idade-da-reforma-sobe-para-67-anos-em-2028/
+    tipo: secundaria

@@ -1,0 +1,109 @@
+titulo: O IRS subiu mais do que os salários em 2025, mas ficou no máximo com um quinto do aumento
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  Os salários brutos subiram 7,7 mil milhões de euros em 2025. O IRS subiu 1,6 mil milhões, e esse valor inclui pensões e rendas. O
+  Fisco não foi, por isso, o maior beneficiário. Mas o IRS cresceu 8,8%, mais do que os salários (7,1%), e rendeu muito mais do que o
+  previsto. Os 1.700 milhões citados são só impostos diretos: no total, a receita de impostos subiu 4.814 milhões.
+artigo:
+  titulo: '"O grande beneficiário do aumento dos salários de 2025 foi o Fisco"'
+  autor: Ana Teresa Banha
+  orgao: Notícias ao Minuto
+  publicadoEm: 2026-03-29
+  url: https://www.noticiasaominuto.com/politica/2964178/o-grande-beneficiario-do-aumento-dos-salario-de-2025-foi-o-fisco
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo do artigo. Não vimos o comentário na SIC Notícias.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de João Cotrim de Figueiredo que o artigo cita. O título é uma citação dele.
+  - O IRS inclui o imposto sobre pensões, rendas e outros rendimentos. Não há um valor oficial só para os aumentos de salário. O nosso cálculo dá o máximo possível.
+  - Os dados do IRS vêm em duas séries. A execução orçamental regista mais 1.565 milhões e as contas nacionais mais 1.552 milhões. Não as misturámos na mesma conta.
+  - O cálculo não inclui as contribuições para a Segurança Social, que o artigo não refere.
+  - Não avaliámos a qualidade do emprego criado. O artigo não indica dados nem um critério.
+afirmacoes:
+  - texto: «O grande beneficiário do aumento dos salários de 2025» foi «o Fisco»
+    classificacao: enganadora
+    explicacao: >-
+      Os salários brutos subiram de 108,0 para 115,7 mil milhões, mais 7.662 milhões. A receita do IRS subiu 1.552 milhões, no máximo
+      20% desse valor. A maior parte do aumento ficou com os trabalhadores. É verdade que o IRS cresceu mais depressa: 8,8%, contra 7,1% nos salários.
+    fontes: [eurostat-salarios, eurostat-impostos]
+    central: true
+    destaque: true
+  - texto: «Os portugueses pagaram mais 1.700 milhões de euros de impostos o ano passado»
+    classificacao: enganadora
+    explicacao: >-
+      Esse é o aumento dos impostos diretos: 1.762 milhões, dos quais 1.565 milhões em IRS. Com os impostos indiretos, a receita
+      subiu 4.814 milhões, de 67.883 para 72.697 milhões, mais 7,1%.
+    fontes: [sintese2025]
+    destaque: true
+  - texto: A carga fiscal devia ficar em 34,8% do PIB e «acabou por ficar nos 35,4%»
+    classificacao: desatualizada
+    explicacao: >-
+      O valor de 34,8% era a estimativa do Governo em outubro de 2025. O Instituto Nacional de Estatística apurou 35,4% em março de 2026 e
+      reviu o número para 35,3% em setembro.
+    fontes: [eco-previsao, eco-carga]
+  - texto: A receita do IRS «era suposto ser de 16.600 milhões» e será «cerca de 18 mil milhões»
+    classificacao: confirmada
+    explicacao: >-
+      O Orçamento de 2025 previa 16.610 milhões. A execução ficou em 18.584 milhões. A diferença é de quase 2 mil milhões, maior do que
+      o artigo sugere.
+    fontes: [observador-irs, sintese2025]
+  - texto: As pessoas pagaram mais impostos em 2025 do que em 2024
+    classificacao: confirmada
+    explicacao: >-
+      A receita do IRS subiu 9,2% e a de todos os impostos 7,1%. Isto não significa taxas mais altas: a receita também sobe com mais
+      emprego, mais salários e mais consumo.
+    fontes: [sintese2025]
+  - texto: O excedente de 2025 foi de 0,7% do PIB
+    classificacao: confirmada
+    explicacao: >-
+      O saldo das administrações públicas foi positivo em 2.045 milhões de euros, ou 0,7% do PIB.
+    fontes: [eurostat-saldo]
+fontes:
+  - id: eurostat-salarios
+    entidade: Eurostat
+    titulo: Contas nacionais, ordenados e salários, Portugal (nama_10_gdp, D11)
+    data: '2026'
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-impostos
+    entidade: Eurostat
+    titulo: Impostos por tipo, imposto sobre o rendimento das famílias, Portugal (gov_10a_taxag, D51A_C1)
+    data: '2026'
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-saldo
+    entidade: Eurostat
+    titulo: Saldo das administrações públicas, Portugal (gov_10dd_edpt1)
+    data: outubro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+    tipo: primaria
+  - id: sintese2025
+    entidade: Entidade Orçamental
+    titulo: Síntese da Execução Orçamental de dezembro de 2025 (quadros 13 e 14)
+    data: janeiro de 2026
+    url: https://www.eo.gov.pt/execucaoorcamental/SintesedaExecucaoOrcamentalMensal/2026/janeiro/0126-SinteseExecucaoOrcamental_dezembro2025.pdf
+    tipo: primaria
+  - id: observador-irs
+    entidade: Observador
+    titulo: Governo prevê cobrar menos mil milhões em IRS
+    data: 10 de outubro de 2024
+    url: https://observador.pt/2024/10/10/governo-preve-cobrar-menos-mil-milhoes-de-euros-em-irs-em-2025-escaloes-atualizados-em-46/
+    tipo: secundaria
+  - id: eco-previsao
+    entidade: ECO
+    titulo: Governo prevê redução da carga fiscal para 34,7% em 2026
+    data: 9 de outubro de 2025
+    url: https://eco.sapo.pt/2025/10/09/governo-preve-reducao-da-carga-fiscal-para-347-em-2026/
+    tipo: secundaria
+  - id: eco-carga
+    entidade: ECO
+    titulo: Carga fiscal aumentou para 35,3% do PIB em 2025
+    data: 23 de setembro de 2026
+    url: https://eco.sapo.pt/2026/09/23/carga-fiscal-aumentou-para-353-do-pib-em-2025/
+    tipo: secundaria

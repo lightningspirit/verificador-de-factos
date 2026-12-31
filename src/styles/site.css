@@ -49,6 +49,25 @@ button:hover, button[aria-pressed='true'] { border-color: var(--tinta); }
 .menu a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
 .menu a:hover, .menu a[aria-current] { text-decoration: underline; }
 
+/* Interruptor do tema: o círculo fica sobre o sol ou sobre a lua. */
+#tema { display: grid; place-items: center; min-width: 58px; padding: 0; border: 0; }
+.calha {
+  position: relative; display: grid; grid-template-columns: 1fr 1fr; place-items: center;
+  width: 58px; height: 30px; border: 1px solid var(--suave); border-radius: 15px;
+}
+#tema:hover .calha { border-color: var(--tinta); }
+.calha::before {
+  content: ''; position: absolute; top: 2px; left: 2px; width: 24px; height: 24px;
+  border: 1px solid transparent; border-radius: 50%; background: var(--tinta) border-box; transition: transform 0.15s;
+}
+#tema[aria-checked='true'] .calha::before { transform: translateX(28px); }
+.calha svg {
+  position: relative; width: 16px; height: 16px; fill: none; stroke: var(--suave);
+  stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+#tema[aria-checked='false'] svg:first-child, #tema[aria-checked='true'] svg:last-child { stroke: var(--fundo); }
+@media (prefers-reduced-motion: reduce) { .calha::before { transition: none; } }
+
 /* Blocos comuns */
 .seccao { border-top: 1px solid var(--tinta); padding-top: 20px; }
 .seccao > h2, .resumo h2 { font-size: 15px; font-weight: 700; margin-bottom: 16px; }

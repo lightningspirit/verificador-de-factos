@@ -2,10 +2,10 @@ titulo: É exagero dizer que a falha da Microsoft parou a maior parte das organi
 tema: Cibersegurança
 verificadoEm: 2026-12-31
 resumo: >-
-  O artigo cita um especialista que diz que a falha da Microsoft deixou a maior parte das organizações em Portugal
-  sem conseguir funcionar. É enganador: a falha afetou o email e outras ferramentas, mas o Estado, os hospitais e vários
-  transportes continuaram a funcionar. Os outros factos que foi possível verificar conferem. O título é fiel à
-  entrevista, mas transforma um risco numa certeza.
+  O título diz que o ritmo de ataques vai aumentar, mas o especialista entrevistado fala só de um risco. O artigo cita
+  também a frase de que a falha da Microsoft deixou a maior parte das organizações em Portugal sem conseguir
+  funcionar. É enganador: o Estado, os hospitais e vários transportes continuaram a funcionar. Os outros factos que
+  foi possível verificar conferem.
 artigo:
   titulo: Cibersegurança “nunca foi prioridade” em Portugal e ritmo de ataques vai aumentar
   autor: Executive Digest com Lusa
@@ -31,12 +31,12 @@ pessoas:
     data: 2026-12-31
 afirmacoes:
   - texto: Cibersegurança «nunca foi prioridade» em Portugal e ritmo de ataques vai aumentar
-    classificacao: confirmada
+    classificacao: enganadora
     explicacao: >-
-      O título resume a entrevista e a citação está bem atribuída a Luís Antunes. Mas o entrevistado fala do «risco» de
-      os ataques serem mais recorrentes, não de uma certeza. «Nunca foi prioridade» é a opinião dele. No papel, o Estado
-      disse o contrário: em 2015, a primeira estratégia nacional para o ciberespaço pedia que a segurança fosse
-      «considerada como uma prioridade nacional».
+      O título vai além da entrevista. Luís Antunes diz que «há o risco» de os ataques se tornarem mais recorrentes. Não
+      diz que é certo. A primeira parte está bem citada, mas é a opinião dele. No papel, o Estado disse o contrário: em
+      2015, a primeira estratégia nacional para o ciberespaço pedia que a segurança fosse «considerada como uma
+      prioridade nacional».
     fontes: [eco-lusa, rcm-2015]
     central: true
     destaque: true

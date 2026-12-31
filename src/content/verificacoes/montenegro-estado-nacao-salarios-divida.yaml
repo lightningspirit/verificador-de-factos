@@ -1,0 +1,77 @@
+titulo: "Salários líquidos subiram quase 15% em dois anos, mas a inflação levou cerca de um terço"
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  No debate do Estado da Nação, o primeiro-ministro destacou os salários, os excedentes e a dívida abaixo de 90% do PIB. Os dois primeiros pontos estão certos. Descontada a inflação, a subida dos salários é de cerca de 9%. A dívida fechou 2025 abaixo de 90%, mas voltou a passar esse valor no início de 2026. O custo das medidas de PS e Chega não tem estimativa independente conhecida.
+artigo:
+  titulo: "Estado da Nação. Montenegro culpa Chega e PS por travarem baixa de IRS. Oposição acusa Governo de falhar nas crises"
+  autor: Salomé Pinto
+  orgao: ECO
+  publicadoEm: 2026-07-16
+  url: https://eco.sapo.pt/2026/07/16/estado-da-nacao-montenegro-culpa-chega-e-ps-por-travarem-baixa-de-irs-oposicao-acusa-governo-de-falhar-nas-crises/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o artigo completo. Não vimos o vídeo do debate.
+dadosAte: 2026-12-31
+limites:
+  - "O índice avalia afirmações do primeiro-ministro no debate de 16 de julho de 2026. Não avalia o trabalho do jornal, que as cita."
+  - "Só três afirmações contam para o índice. É uma base pequena."
+  - "Os salários são médias do INE para trabalhadores por conta de outrem. Não mostram a situação de cada pessoa."
+  - "Os valores de 2025 e 2026 do saldo e da dívida ainda podem ser revistos."
+  - "Não verificámos os 2.000 milhões de euros de IRS «devolvidos» às famílias."
+afirmacoes:
+  - texto: "Os salários líquidos cresceram «quase 15% em dois anos»"
+    classificacao: confirmada
+    explicacao: >-
+      O salário médio líquido passou de 1.178 euros no segundo trimestre de 2024 para 1.348 no segundo trimestre de 2026: mais 14,4%. Entre os primeiros trimestres, a subida é de 16,9%. São valores nominais. No mesmo período, do segundo trimestre de 2024 ao de 2026, os preços subiram 5,2%. O ganho real foi de cerca de 9%.
+    fontes: [ine, ihpc]
+    destaque: true
+  - texto: "Portugal tem excedentes orçamentais"
+    classificacao: confirmada
+    explicacao: >-
+      O saldo foi positivo em 2024 e em 2025: 0,7% do PIB em cada ano. O excedente já existia em 2023, com 1,1%, antes de este primeiro-ministro tomar posse.
+    fontes: [eurostat-divida]
+  - texto: "A dívida pública desceu para menos de 90% do PIB"
+    classificacao: desatualizada
+    explicacao: >-
+      É verdade para o fim de 2025: 89,2% do PIB, contra 93,0% um ano antes. Mas a dívida voltou a subir. O Eurostat publicou 91% para o primeiro trimestre de 2026, cinco dias depois do debate. A Comissão Europeia prevê 86,5% no fim de 2026.
+    fontes: [eurostat-divida, div-t1, ce]
+  - texto: "As medidas aprovadas por PS e Chega custam entre 1.200 e 1.300 milhões de euros por ano, de forma permanente"
+    classificacao: nao-verificavel
+    explicacao: >-
+      É uma conta do Governo. O artigo não mostra as parcelas. Não encontrámos uma estimativa independente do total que permita confirmar ou desmentir o valor.
+fontes:
+  - id: ine
+    entidade: INE
+    titulo: "Rendimento médio mensal líquido da população empregada por conta de outrem (indicador 0012134)"
+    data: "4 de novembro de 2026"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0012134&Dim1=T&lang=PT
+    tipo: primaria
+  - id: ihpc
+    entidade: Eurostat
+    titulo: "Índice harmonizado de preços no consumidor, Portugal (prc_hicp_minr)"
+    data: "17 de dezembro de 2026"
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-divida
+    entidade: Eurostat
+    titulo: "Saldo orçamental e dívida pública, em percentagem do PIB (gov_10dd_edpt1)"
+    data: "21 de outubro de 2026"
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+    tipo: primaria
+  - id: div-t1
+    entidade: Observador / Agência Lusa
+    titulo: "Dívida pública no primeiro trimestre de 2026, dados do Eurostat"
+    data: "21 de julho de 2026"
+    url: https://observador.pt/2026/07/21/divida-publica-da-zona-euro-sobe-para-889-do-pib-no-1-o-trimestre-portugal-tem-quinta-mais-alta-da-ue-91/
+    tipo: secundaria
+  - id: ce
+    entidade: Comissão Europeia
+    titulo: "Previsões económicas do outono de 2026"
+    data: "17 de novembro de 2026"
+    url: https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf
+    tipo: primaria

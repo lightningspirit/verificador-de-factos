@@ -1,0 +1,108 @@
+titulo: Os 84% que usam IA no trabalho são trabalhadores de escritório, não «os portugueses»
+tema: Inteligência Artificial
+verificadoEm: 2026-12-31
+resumo: >-
+  O inquérito só ouviu 502 trabalhadores de escritório em Portugal. Não representa os portugueses, nem todos os
+  trabalhadores. Segundo o Eurostat, 42,9% das pessoas empregadas usaram IA generativa no trabalho em 2026. Em toda
+  a população dos 16 aos 74 anos, foram 30,7%. Os outros números conferem com o comunicado do estudo.
+artigo:
+  titulo: 84% dos portugueses já usam Inteligência Artificial no trabalho
+  autor: Fátima Castro
+  orgao: ECO
+  publicadoEm: 2026-08-26
+  url: https://eco.sapo.pt/2026/08/26/84-dos-portugueses-ja-usam-inteligencia-artificial-no-trabalho/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Lemos os comunicados da Cegid de 2025 e de 2026. Não encontrámos o relatório completo com as perguntas e as tabelas.
+  - A Cegid vende software de gestão com IA e encomendou o estudo. Isso não invalida os resultados, mas é informação útil para o leitor.
+  - O Eurostat mede IA generativa usada nos últimos três meses. O comunicado da Cegid fala em ferramentas de IA, sem indicar o período. As duas medidas não são iguais.
+  - Os dados de 2026 do Eurostat e do INE saíram depois do artigo. Os de 2025 já existiam e davam 27,6% das pessoas empregadas.
+  - As opiniões do responsável da Cegid e as declarações de Bill Gates não contam para o índice.
+afirmacoes:
+  - texto: 84% dos portugueses já usam Inteligência Artificial no trabalho
+    classificacao: enganadora
+    explicacao: >-
+      O valor existe, mas só se refere a trabalhadores de escritório. Foram inquiridos 502 em Portugal. Segundo o
+      Eurostat, 30,7% da população dos 16 aos 74 anos usou IA generativa no trabalho em 2026. Um estudo da OCDE, com
+      adultos a partir dos 18 anos, indica cerca de 28%. O artigo só explica a amostra no penúltimo parágrafo.
+    fontes: [cegid-2026, eurostat-ia, eco-ocde]
+    central: true
+    destaque: true
+  - texto: A maioria dos trabalhadores portugueses já recorre à Inteligência Artificial no trabalho
+    classificacao: incorreta
+    explicacao: >-
+      O inquérito não permite esta conclusão, porque só inclui trabalhadores de escritório. Nos dados do Eurostat
+      para 2026, 42,9% das pessoas empregadas em Portugal usaram IA generativa para fins profissionais. É menos de
+      metade. Em 2025 eram 27,6%.
+    fontes: [eurostat-ia, cegid-2026]
+    destaque: true
+  - texto: A utilização subiu 19 pontos percentuais face a 2025
+    classificacao: confirmada
+    explicacao: >-
+      A conta está certa: de 65% para 84%. As duas edições ouviram trabalhadores de escritório, com amostras
+      semelhantes (507 e 502). A subida é maior do que a margem de erro, de até 4,5 pontos.
+    fontes: [cegid-2026, cegid-2025]
+    destaque: true
+  - texto: O valor português está acima dos registados em Espanha, França e Alemanha
+    classificacao: confirmada
+    explicacao: O comunicado diz o mesmo, mas não publica os valores dos outros três países.
+    fontes: [cegid-2026]
+  - texto: 44% usam IA com frequência para apoiar decisões importantes, e 57% entre os 18 e os 29 anos
+    classificacao: confirmada
+    explicacao: >-
+      Os valores são os do comunicado e referem-se a trabalhadores de escritório. O grupo dos 18 aos 29 anos é só uma
+      parte dos 502 inquiridos, por isso a margem de erro é maior.
+    fontes: [cegid-2026]
+  - texto: Na Administração Pública, 53% consultam regularmente ferramentas de IA para apoiar decisões
+    classificacao: confirmada
+    explicacao: É o valor mais alto entre os setores analisados. O comunicado não diz quantas pessoas deste setor responderam.
+    fontes: [cegid-2026]
+  - texto: 41% dizem que a IA está integrada na empresa, mas só 6% dizem que está totalmente integrada
+    classificacao: confirmada
+    explicacao: Os dois valores estão no comunicado. Os 41% juntam a integração total e a parcial.
+    fontes: [cegid-2026]
+  - texto: 69% usam ferramentas de IA externas sem informar o empregador, e 77% na Administração Pública
+    classificacao: confirmada
+    explicacao: Os valores são os do comunicado, tal como os 63% do comércio.
+    fontes: [cegid-2026]
+  - texto: 76% têm sentimentos positivos sobre a IA no trabalho, contra 59% em 2025
+    classificacao: confirmada
+    explicacao: >-
+      A subida é de 17 pontos percentuais, como diz o artigo. A preocupação desceu de 28% para 23%.
+    fontes: [cegid-2026]
+  - texto: Foram inquiridas 2.006 pessoas em quatro países, 502 das quais em Portugal
+    classificacao: confirmada
+    explicacao: A soma está certa (500, 501, 502 e 503). O questionário foi feito online, de 22 de maio a 4 de junho de 2026.
+    fontes: [cegid-2026]
+fontes:
+  - id: cegid-2026
+    entidade: Cegid/OpinionWay
+    titulo: 'Portugal acelera na IA: 84% dos portugueses já utilizam a tecnologia no trabalho'
+    data: 26 de agosto de 2026
+    url: https://www.cegid.com/ib/wp-content/uploads/sites/3/2026/09/PR-estudo-ia-cegid-opinion-way.pdf
+    tipo: primaria
+  - id: cegid-2025
+    entidade: Cegid/OpinionWay
+    titulo: 'IA nas empresas: portugueses entre os mais curiosos e confiantes da Europa'
+    data: 29 de outubro de 2025
+    url: https://www.cegid.com/ib/wp-content/uploads/sites/3/2025/10/PR_Cegid_Estudo_Adocao-IA_PT.pdf
+    tipo: primaria
+  - id: eurostat-ia
+    entidade: Eurostat
+    titulo: Individuals - use of generative AI tools (isoc_ai_iaiu)
+    data: 17 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en
+    tipo: primaria
+  - id: eco-ocde
+    entidade: ECO
+    titulo: Só 6% dos adultos utilizam inteligência artificial diariamente para trabalhar
+    data: 11 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/11/so-6-dos-adultos-utilizam-inteligencia-artificial-diariamente-para-trabalhar/
+    tipo: secundaria

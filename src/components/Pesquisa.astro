@@ -1,0 +1,12 @@
+---
+interface Props { grande?: boolean; pagina?: boolean }
+const { grande = false, pagina = false } = Astro.props;
+---
+<search class:list={['pesquisa', { grande: grande || pagina }]}>
+  <form data-pesquisa={pagina ? 'pagina' : 'painel'}>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5.5 5.5" /></svg>
+    <input type="search" name="q" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-label="Pesquisar verificações e afirmações" placeholder={grande || pagina ? 'Pesquise uma afirmação, um tema ou um jornal' : 'Pesquisar'} />
+    <button type="submit">Pesquisar</button>
+  </form>
+  {!pagina && <><p class="so-leitor" role="status"></p><div class="painel" hidden></div></>}
+</search>

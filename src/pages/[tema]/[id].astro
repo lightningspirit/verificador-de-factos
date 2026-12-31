@@ -1,12 +1,12 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Aviso from '../../components/Aviso.astro';
+import Calculo from '../../components/Calculo.astro';
 import Indice from '../../components/Indice.astro';
 import Classe from '../../components/Classe.astro';
 import Contagem from '../../components/Contagem.astro';
 import { SITE } from '../../config';
 import { favicon } from '../../lib/favicons';
-import { INDICE_MAXIMO, ROTULOS, numero } from '../../lib/indice';
 import { slugTema } from '../../lib/temas';
 import { dataISO, dataLonga, todas } from '../../lib/verificacoes';
 export async function getStaticPaths() {
@@ -68,6 +68,11 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
       </ol>
     </section>
 
+    <section class="calculo" id="calculo">
+      <h2>Como se calcula o índice</h2>
+      <Calculo afirmacoes={d.afirmacoes} resultado={r} />
+    </section>
+
     <div class="colunas">
       <section class="seccao">
         <h2>Ficha da verificação</h2>
@@ -80,19 +85,8 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
           <div><dt>Revisão da página</dt><dd>{d.correcoes.length + 1}</dd></div>
         </dl>
       </section>
-      <section class="seccao" id="calculo">
-        <h2>Como se calcula o índice</h2>
-        <div class="texto">
-          <p>Cada afirmação verificável vale entre 0 e 1 ponto: confirmada 1, desatualizada 2/3, enganadora 1/3, incorreta 0.</p>
-          {r.exato !== null
-            ? <p>{numero(r.pontos)} pontos em {r.verificaveis} possíveis. Em {INDICE_MAXIMO}, dá {numero(r.exato, 1)}. {r.limitado && r.limite ? `Uma afirmação central é ${ROTULOS[r.limite.classificacao][0].toLowerCase()}, por isso o índice não passa de ${r.limite.maximo}. ` : ''}{r.indice !== null && `O índice é ${numero(r.indice)}.`}</p>
-            : <p>Só {r.verificaveis} de {r.total} afirmações são verificáveis. Abaixo de metade, a página não mostra índice.</p>}
-          <p class="nota">O índice mede as afirmações factuais. Não avalia opiniões nem orientação política.</p>
-        </div>
-      </section>
+      <section class="seccao"><h2>Limites</h2><div class="texto"><ul>{d.limites.map((l) => <li>{l}</li>)}</ul></div></section>
     </div>
-
-    <section class="seccao"><h2>Limites</h2><div class="texto"><ul>{d.limites.map((l) => <li>{l}</li>)}</ul></div></section>
 
     <section class="seccao">
       <h2>Fontes</h2>

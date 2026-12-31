@@ -1,5 +1,4 @@
-import { CLASSIFICACOES, INDICE_MAXIMO, calcularIndice, numero, segmentos, type Classificacao } from '../lib/indice';
-import { TERCOS_POR_CLASSE, fracao } from '../lib/metodo';
+import { CLASSIFICACOES, INDICE_MAXIMO, calcularIndice, fracao, numero, pontosDe, segmentos, type Classificacao } from '../lib/indice';
 
 // Percurso: escolher uma afirmação no diagrama
 const percurso = document.querySelector<HTMLElement>('[data-percurso]');
@@ -57,27 +56,27 @@ if (calc) {
       linha.querySelector('output')!.textContent = String(contagem[c]);
       linha.querySelector<HTMLButtonElement>('[data-soma="-1"]')!.disabled = contagem[c] === 0;
       linha.querySelector<HTMLButtonElement>('[data-soma="1"]')!.disabled = contagem[c] === MAXIMO;
-      const t = TERCOS_POR_CLASSE[c];
-      linha.querySelector('[data-parcela]')!.textContent = c === 'nao-verificavel' ? 'não conta' : `× ${fracao(t)} = ${fracao(t * contagem[c])}`;
+      const p = pontosDe(c);
+      linha.querySelector('[data-parcela]')!.textContent = c === 'nao-verificavel' ? 'não conta' : `× ${fracao(p)} = ${fracao(p * contagem[c])}`;
     }
     radios.forEach((x) => (x.checked = x.value === central));
     $('[data-com-indice]').hidden = r.indice === null;
     $('[data-sem-indice]').hidden = r.indice !== null;
-    if (r.indice === null || r.exato === null) {
+    if (r.indice === null || r.exato === null || r.arredondado === null) {
       $('[data-conta]').textContent = `${r.verificaveis} de ${r.total} afirmações são verificáveis.`;
       $('[data-regra]').textContent = r.total ? 'Com menos de metade, a página não mostra índice.' : 'Junte afirmações para calcular.';
       return;
     }
-    const antes = Math.round(r.exato * 2) / 2;
+    const antes = r.arredondado;
     $('[data-indice]').textContent = numero(r.indice);
     const cheios = segmentos(r.indice);
     const perdidos = segmentos(antes);
     calc.querySelectorAll('.segmentos i').forEach((s, i) => {
       s.className = cheios[i] !== 'vazio' ? cheios[i] : perdidos[i] !== 'vazio' ? `perdido ${perdidos[i]}` : 'vazio';
     });
-    const soma = fracao(Math.round(r.pontos * 3));
+    const soma = fracao(r.pontos);
     const exato = numero(r.exato);
-    $('[data-conta]').textContent = `${soma.includes('+') || soma.includes('/') ? `(${soma})` : soma} ÷ ${r.verificaveis} × ${INDICE_MAXIMO} ${Math.abs(r.exato * 100 - Math.round(r.exato * 100)) < 1e-9 ? '=' : '≈'} ${exato}. O meio ponto mais próximo é ${numero(antes)}.`;
+    $('[data-conta]').textContent = `${soma.includes('/') ? `(${soma})` : soma} ÷ ${r.verificaveis} × ${INDICE_MAXIMO} ${Math.abs(r.exato * 100 - Math.round(r.exato * 100)) < 1e-9 ? '=' : '≈'} ${exato}. O meio ponto mais próximo é ${numero(antes)}.`;
     $('[data-regra]').textContent = r.limite
       ? `O título ou a tese é ${r.limite.classificacao === 'incorreta' ? 'incorreto' : 'enganador'}: o índice não passa de ${r.limite.maximo}.${r.limitado ? ` Desce de ${numero(antes)} para ${numero(r.indice)}.` : ' Aqui, o limite não altera o resultado.'}`
       : 'O título e a tese não têm erro: não há limite.';

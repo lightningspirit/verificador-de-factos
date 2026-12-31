@@ -1,9 +1,8 @@
 ---
 import Classe from '../Classe.astro';
 import Indice from '../Indice.astro';
-import { CLASSIFICACOES, INDICE_MAXIMO, ROTULOS, numero } from '../../lib/indice';
+import { CLASSIFICACOES, INDICE_MAXIMO, ROTULOS, fracao, numero, pontosDe } from '../../lib/indice';
 import type { Item } from '../../lib/verificacoes';
-import { TERCOS_POR_CLASSE, fracao } from '../../lib/metodo';
 const { item } = Astro.props as { item: Item };
 const { data: d, resultado: r } = item;
 const ALTURA = 440;
@@ -45,7 +44,7 @@ const fonte = (id: string) => d.fontes.find((f) => f.id === id)!;
     <ul class="faixas">
       {faixas.map(({ c, itens }) => (
         <li>
-          <div><Classe valor={c} /><span class="nota">{c === 'nao-verificavel' ? 'não conta' : `${itens.length} × ${fracao(TERCOS_POR_CLASSE[c])} = ${fracao(TERCOS_POR_CLASSE[c] * itens.length)}`}</span></div>
+          <div><Classe valor={c} /><span class="nota">{c === 'nao-verificavel' ? 'não conta' : `${itens.length} × ${fracao(pontosDe(c))} = ${fracao(pontosDe(c) * itens.length)}`}</span></div>
           <div class="quadrados">
             {itens.map(({ a, i }) => <a class:list={[c, { ativa: i === inicial }]} href={`${item.href}#afirmacao-${i + 1}`} data-afirmacao={i} aria-label={`Afirmação ${i + 1}, ${ROTULOS[c][0].toLowerCase()}: ${a.texto}`}>{i + 1}</a>)}
           </div>
@@ -59,7 +58,7 @@ const fonte = (id: string) => d.fontes.find((f) => f.id === id)!;
     </svg>
     <div class="chegada">
       <Indice valor={r.indice} grande />
-      <p class="nota">({fracao(Math.round(r.pontos * 3))}) pontos ÷ {r.verificaveis} verificáveis × {INDICE_MAXIMO} = {numero(r.exato!)}. O meio ponto mais próximo é {numero(r.indice!)}.</p>
+      <p class="nota">({fracao(r.pontos)}) pontos ÷ {r.verificaveis} verificáveis × {INDICE_MAXIMO} = {numero(r.exato!)}. O meio ponto mais próximo é {numero(r.indice!)}.</p>
     </div>
   </div>
   <div class="detalhe">

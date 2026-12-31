@@ -28,12 +28,14 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - `tema` é a categoria e a base do link. Usa um tema que já exista, com a mesma grafia, e cria outro só se nenhum servir. Não o mudes depois de publicar: o link `/<tema>/<id>/` deixa de funcionar.
 - `/verificacoes/<id>/` redireciona sempre para o artigo. O build cria `_redirects`. Os guardados do leitor usam este link.
 - O índice é calculado e arredondado ao meio ponto mais próximo. Não o escrevas no ficheiro.
+- A pesquisa atualiza-se sozinha no build. O que se pesquisa está em `src/lib/pesquisa.ts`. O texto do leitor não pode ir para o servidor: fica depois do `#` no link.
 - Um erro comunicado por um leitor é uma pista, não uma prova. Confirma-o nas fontes antes de corrigir.
 - Não escrevas nos ficheiros, commits ou pull requests nomes, emails ou links internos de quem trabalha no projeto.
 - Omite no nosso texto o nome de pessoas privadas. O título e o link do artigo original ficam como foram publicados.
 - Para corrigir uma página publicada, altera o ficheiro e acrescenta uma entrada em `correcoes`. Não mudes o nome do ficheiro.
+- A página do método usa exemplos de quatro verificações, indicadas em `src/pages/metodo.astro`. O build falha se uma delas sair ou se um exemplo mudar de classificação: escolhe então outro exemplo.
 - Se mudares os pontos ou as classificações, atualiza `src/pages/metodo.astro` e `VERSAO_METODO`.
 
 ## Design
 
-Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, `--acento` para temas, links e foco, e `--aviso` para o aviso de artigo com mais de um ano, sempre com ícone e texto. `--marcador` é só para o traço de marcador em «Em resumo», com o texto escuro (`--marcador-texto`) nos dois modos. O índice não tem cor. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 no texto e 3:1 nos quadrados, nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha.
+Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, `--acento` para temas, links e foco, e `--aviso` para o aviso de artigo com mais de um ano, sempre com ícone e texto. `--marcador` é só para o traço de marcador em «Em resumo», com o texto escuro (`--marcador-texto`) nos dois modos. O índice não tem cor. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 no texto e 3:1 nos quadrados, nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha. O `'wasm-unsafe-eval'` é só para o Pagefind.

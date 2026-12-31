@@ -52,30 +52,30 @@ const exemplos = [
     </section>
 
     <div class="seccao regras">
-<section>
-<h2>Regras de verificação</h2>
-<ul>
-  <li>As fontes primárias têm prioridade, como o INE ou o relatório original. Cada página indica se a fonte é primária ou secundária.</li>
-  <li>As percentagens e as somas são recalculadas.</li>
-  <li>As comparações têm de usar o mesmo período e a mesma série de dados.</li>
-  <li>A página diz se um valor é provisório ou revisto.</li>
-  <li>Se o artigo não foi lido na íntegra, a página diz isso.</li>
-</ul>
-</section>
-<section>
-<h2>Artigos originais</h2>
-    <p>O site não copia os artigos. Mostra o título, o autor, a data, o link e as afirmações verificadas, em citação curta ou resumidas.</p>
-    <p>As listas seguem a data de publicação do artigo original, do mais recente para o mais antigo. Se o artigo tiver mais de um ano, a página mostra um aviso. O aviso não altera o índice.</p>
-</section>
-<section>
-<h2 id="correcoes">Correções</h2>
-    <p>Um modelo de IA pode errar. Cada correção fica registada na página, com a data e a descrição.</p>
-    {SITE.contacto ? <p>Para comunicar um erro, <a href={SITE.contacto}>abra um pedido no GitHub</a>. Precisa de uma conta no GitHub e o pedido fica público.</p> : <p class="nota">O contacto para comunicar erros ainda não está definido.</p>}
-</section>
-<section>
-<h2>Privacidade</h2>
-    <p>O site não tem contas, cookies nem estatísticas. As verificações guardadas e a escolha do modo claro ou escuro ficam só no seu browser.</p>
-</section>
+      <section>
+        <h2>Regras de verificação</h2>
+        <ul>
+          <li>As fontes primárias têm prioridade, como o INE ou o relatório original. Cada página indica se a fonte é primária ou secundária.</li>
+          <li>As percentagens e as somas são recalculadas.</li>
+          <li>As comparações têm de usar o mesmo período e a mesma série de dados.</li>
+          <li>A página diz se um valor é provisório ou revisto.</li>
+          <li>Se o artigo não foi lido na íntegra, a página diz isso.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Artigos originais</h2>
+        <p>O site não copia os artigos. Mostra o título, o autor, a data, o link e as afirmações verificadas, em citação curta ou resumidas.</p>
+        <p>As listas seguem a data de publicação do artigo original, do mais recente para o mais antigo. Se o artigo tiver mais de um ano, a página mostra um aviso. O aviso não altera o índice.</p>
+      </section>
+      <section>
+        <h2 id="correcoes">Correções</h2>
+        <p>Um modelo de IA pode errar. Cada correção fica registada na página, com a data e a descrição.</p>
+        {SITE.contacto ? <p>Para comunicar um erro, <a href={SITE.contacto}>abra um pedido no GitHub</a>. Precisa de uma conta no GitHub e o pedido fica público.</p> : <p class="nota">O contacto para comunicar erros ainda não está definido.</p>}
+      </section>
+      <section>
+        <h2>Privacidade</h2>
+        <p>O site não tem contas, cookies nem estatísticas. As verificações guardadas e a escolha do modo claro ou escuro ficam só no seu browser. A pesquisa também corre no browser: o que escreve não é enviado para o servidor.</p>
+      </section>
     </div>
     <p class="nota">Versão {VERSAO_METODO} do método</p>
   </div>

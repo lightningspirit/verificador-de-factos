@@ -17,6 +17,9 @@ const TERCOS: Record<Exclude<Classificacao, 'nao-verificavel'>, number> = {
   incorreta: 0,
 };
 
+/** Pontos de uma afirmação. Uma não verificável não conta. */
+export const pontosDe = (c: Classificacao) => (c === 'nao-verificavel' ? 0 : TERCOS[c] / 3);
+
 export const INDICE_MAXIMO = 9;
 export const LIMITE_CENTRAL_INCORRETA = 4;
 export const LIMITE_CENTRAL_ENGANADORA = 6;
@@ -30,6 +33,8 @@ export interface Resultado {
   /** null quando menos de metade das afirmações é verificável. */
   indice: number | null;
   exato: number | null;
+  /** Ao meio ponto, antes de aplicar o limite. */
+  arredondado: number | null;
   pontos: number;
   verificaveis: number;
   total: number;
@@ -50,7 +55,7 @@ export function calcularIndice(afirmacoes: readonly Avaliavel[]): Resultado {
   const verificaveis = total - contagem['nao-verificavel'];
   const base = { pontos: tercos / 3, verificaveis, total, contagem };
   if (verificaveis === 0 || verificaveis * 2 < total) {
-    return { ...base, indice: null, exato: null, limitado: false, limite: null };
+    return { ...base, indice: null, exato: null, arredondado: null, limitado: false, limite: null };
   }
   const exato = (tercos * INDICE_MAXIMO) / (3 * verificaveis);
   // Ao meio ponto mais próximo. A meio de dois valores, para cima.
@@ -62,7 +67,7 @@ export function calcularIndice(afirmacoes: readonly Avaliavel[]): Resultado {
       ? { classificacao: 'enganadora', maximo: LIMITE_CENTRAL_ENGANADORA }
       : null;
   const indice = limite ? Math.min(arredondado, limite.maximo) : arredondado;
-  return { ...base, indice, exato, limitado: indice < arredondado, limite };
+  return { ...base, indice, exato, arredondado, limitado: indice < arredondado, limite };
 }
 
 /** Um segmento por ponto da escala. O meio ponto enche metade de um segmento. */
@@ -80,3 +85,30 @@ export function itensContagem(contagem: Record<Classificacao, number>) {
 
 export const numero = (n: number, casas = 2) =>
   n.toLocaleString('pt-PT', { maximumFractionDigits: casas });
+
+/** Pontos em terços, sem arredondar: «5 + 2/3», «1/3», «4». */
+export function fracao(pontos: number) {
+  const tercos = Math.round(pontos * 3);
+  const inteiro = Math.floor(tercos / 3);
+  const resto = tercos % 3;
+  if (resto === 0) return `${inteiro}`;
+  return inteiro === 0 ? `${resto}/3` : `${inteiro} + ${resto}/3`;
+}
+
+export interface LinhaCalculo {
+  classificacao: Classificacao;
+  /** Número de cada afirmação na página, a partir de 1. */
+  numeros: number[];
+  /** Pontos por afirmação e pontos da linha. null quando não conta. */
+  parcela: { valor: number; pontos: number } | null;
+}
+
+/** Uma linha por classificação presente. */
+export function linhasCalculo(afirmacoes: readonly Avaliavel[]): LinhaCalculo[] {
+  return CLASSIFICACOES.map((classificacao) => {
+    const numeros = afirmacoes.flatMap((a, i) => (a.classificacao === classificacao ? [i + 1] : []));
+    if (classificacao === 'nao-verificavel') return { classificacao, numeros, parcela: null };
+    const tercos = TERCOS[classificacao];
+    return { classificacao, numeros, parcela: { valor: tercos / 3, pontos: (tercos * numeros.length) / 3 } };
+  }).filter((l) => l.numeros.length > 0);
+}

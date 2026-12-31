@@ -1,0 +1,107 @@
+titulo: Fundo das pensões português foi o terceiro que mais cresceu na OCDE, não o terceiro maior
+tema: Segurança Social
+verificadoEm: 2026-12-31
+resumo: >-
+  O artigo de opinião troca crescimento por tamanho. Em 2025, o fundo português foi o terceiro que mais cresceu na
+  OCDE, mas é o nono em percentagem do PIB. A reserva cobre mais de dois anos de pensões só do sistema previdencial,
+  sem a Caixa Geral de Aposentações. O valor do fundo, por si só, não prova que as pensões são sustentáveis.
+artigo:
+  titulo: Os (neo)liberais e o dinheiro das pensões dos outros
+  autor: João Oliveira
+  orgao: Diário de Notícias
+  publicadoEm: 2026-11-10
+  url: https://www.dn.pt/opiniao-dn/os-neoliberais-e-o-dinheiro-das-penses-dos-outros
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do Diário de Notícias em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - É um artigo de opinião. Verificámos só os factos. As críticas a partidos, a políticas e a intenções não foram avaliadas.
+  - Não confirmámos o valor de 48,73 mil milhões de euros no final de julho de 2026 numa fonte oficial. O último valor que confirmámos é de 49,3 mil milhões no final de junho.
+  - A OCDE mostra a posição de cada país em gráficos, sem tabela. As posições resultam da leitura desses gráficos.
+  - Os 18,7 meses são um cálculo nosso, com a despesa mensal de 2025. Com as pensões de 2026, o valor seria menor.
+afirmacoes:
+  - texto: A situação do fundo mostra que não há razão nenhuma para alarme quanto à sustentabilidade
+    classificacao: enganadora
+    explicacao: >-
+      O Governo prevê que o fundo não se esgote até 2070. Mas o mesmo relatório prevê défices desde o início da década
+      de 2040 e avisa que há pressão financeira. Também não inclui a Caixa Geral de Aposentações (CGA). Em 2024, o Tribunal
+      de Contas estimou ativos suficientes no sistema previdencial, mas não nos dois sistemas juntos.
+    fontes: [eic, tc]
+    central: true
+    destaque: true
+  - texto: Portugal ocupou em 2025 o 3.º lugar dos países da OCDE com maiores fundos públicos de reserva para pensões
+    classificacao: incorreta
+    explicacao: >-
+      O terceiro lugar é no crescimento em 2025, de 16,9%, atrás de Espanha e da Coreia do Sul. Em percentagem do PIB,
+      o fundo português é o nono. A Coreia do Sul passa os 50% e Portugal fica abaixo dos 15%. O maior fundo em valor
+      é o dos Estados Unidos. A OCDE tem 38 países, não 41.
+    fontes: [ocde, eic]
+    destaque: true
+  - texto: O fundo cresceu 6,1 mil milhões de euros em 2025 e atingiu 42 mil milhões
+    classificacao: confirmada
+    explicacao: >-
+      O valor exato é de 41.947 milhões, mais 6.068,5 milhões num ano. Destes, 4.000 milhões vieram dos excedentes da
+      Segurança Social e 1.534 milhões da valorização da carteira. Encontrámos os valores em euros nos relatórios
+      portugueses, não no da OCDE.
+    fontes: [gt, eic]
+  - texto: Com 48,73 mil milhões, o sistema público tem dinheiro para mais de dois anos de pensões em Portugal
+    classificacao: enganadora
+    explicacao: >-
+      A conta dos dois anos só inclui as pensões do sistema previdencial. No final de 2025, o fundo cobria 24,8 meses
+      dessas pensões, mas 16,1 meses com as da CGA. Com 48,73 mil milhões e a despesa de 2025, seriam cerca de 18,7
+      meses.
+    fontes: [eic, gt, eco-fundo]
+    destaque: true
+  - texto: A comissária responsável pela União da Poupança e dos Investimentos foi indicada pelo Governo PSD/CDS
+    classificacao: confirmada
+    explicacao: >-
+      O primeiro-ministro anunciou a escolha em 28 de agosto de 2024. A comissária defende mais pensões complementares
+      e diz que os sistemas públicos «continuarão a ser a base da proteção social».
+    fontes: [gov-comissaria, rtp-comissaria]
+fontes:
+  - id: ocde
+    entidade: OCDE
+    titulo: OECD Pensions Outlook 2026 (figuras 1.2 e 1.3)
+    data: novembro de 2026
+    url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/oecd-pensions-outlook-2026_534da97b/a51aa775-en.pdf
+    tipo: primaria
+  - id: eic
+    entidade: Ministério das Finanças
+    titulo: Orçamento do Estado para 2027, Elementos Informativos e Complementares (capítulo 2)
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc20_Relatorio_ElementosInformativosEComplementares.pdf
+    tipo: primaria
+  - id: gt
+    entidade: Grupo de Trabalho para a Reforma da Segurança Social
+    titulo: 'Reformar as Pensões em Portugal: relatório final (capítulo 3)'
+    data: junho de 2026
+    url: https://www.dgcp.mtsss.gov.pt/documents/10182/331337/Relatorio_Final_GT_Reforma_Seg_Social_Jun_2026.pdf/1e42612d-c6c0-4232-89df-810c44af07ef
+    tipo: primaria
+  - id: tc
+    entidade: Tribunal de Contas
+    titulo: Auditoria ao Relatório sobre a Sustentabilidade Financeira da Segurança Social (relatório 17/2024)
+    data: dezembro de 2024
+    url: https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2024/rel017-2024-2s.pdf
+    tipo: primaria
+  - id: gov-comissaria
+    entidade: Governo de Portugal
+    titulo: Indicação da Comissária Europeia, declaração do primeiro-ministro
+    data: 28 de agosto de 2024
+    url: https://portugal.gov.pt/gc24/comunicacao/noticias/portugal-indica-maria-luis-albuquerque-para-a-comissao-europeia
+    tipo: primaria
+  - id: eco-fundo
+    entidade: ECO
+    titulo: Almofada das pensões chega aos 58,5 mil milhões em 2027 e continuará a crescer até 2070
+    data: 8 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/08/almofada-das-pensoes-chega-aos-585-mil-milhoes-em-2027-e-continuara-a-crescer-ate-2070/
+    tipo: secundaria
+  - id: rtp-comissaria
+    entidade: RTP
+    titulo: Maria Luís Albuquerque defende reforço das pensões complementares
+    url: https://www.rtp.pt/noticias/economia/maria-luis-albuquerque-defende-reforco-das-pensoes-complementares_n1720090
+    tipo: secundaria

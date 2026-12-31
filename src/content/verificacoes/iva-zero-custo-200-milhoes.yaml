@@ -1,0 +1,106 @@
+titulo: IVA zero custou 323 milhões em 2023 nas contas finais, não cerca de 600 milhões
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  O ministro das Finanças diz que o IVA zero custou cerca de 600 milhões em 2023 e que 200 milhões por trimestre é um valor
+  conservador. As contas finais do Estado registam 323 milhões em oito meses e meio, ou cerca de 112 milhões por trimestre.
+  Os 600 milhões anunciados em 2023 incluíam apoios aos agricultores.
+artigo:
+  titulo: Miranda Sarmento alega que estimativa de 200 milhões para IVA zero «até é conservadora»
+  autor: Joana Abrantes Gomes
+  orgao: ECO
+  publicadoEm: 2026-12-10
+  url: https://eco.sapo.pt/2026/12/10/miranda-sarmento-alega-que-estimativa-de-200-milhoes-para-iva-zero-ate-e-conservadora/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações do ministro que o artigo cita. O artigo atribui-as corretamente.
+  - O custo do IVA zero é sempre uma estimativa. As empresas não declaram o valor de cada isenção em separado.
+  - As fontes oficiais diferem. A síntese de dezembro de 2023 estimava 521 milhões. A Conta Geral do Estado, posterior, baixou o valor. Usámos a mais recente.
+  - Os valores por trimestre são cálculos nossos, com 91 dias por trimestre. O custo em 2027 depende da lista de alimentos, que não existia à data do artigo.
+  - Não avaliámos se o IVA zero é uma boa medida. É uma opção política.
+afirmacoes:
+  - texto: A estimativa de 200 milhões de euros por trimestre para o IVA zero «até é conservadora»
+    classificacao: enganadora
+    explicacao: >-
+      O valor aproxima-se das primeiras estimativas de 2023, entre 184 e 194 milhões por trimestre. Mas as contas finais
+      apontam para 112 milhões. Mesmo com a subida de 10% nos preços dos alimentos, seriam cerca de 123 milhões. Face a esses
+      dados, 200 milhões é um valor alto, não conservador.
+    fontes: [cge2023, cge2024, sintese2023, observador, eurostat]
+    central: true
+    destaque: true
+  - texto: Em 2023, a medida custou, «em nove meses, cerca de 600 milhões»
+    classificacao: incorreta
+    explicacao: >-
+      A Conta Geral do Estado regista 265,9 milhões em 2023 e mais 57,1 milhões em 2024. São 323 milhões, de 18 de abril de
+      2023 a 4 de janeiro de 2024. Os 600 milhões foram o custo anunciado do pacote, com os apoios à produção agrícola. Só em
+      imposto, a estimativa mais alta do Governo de então foi de 550 milhões.
+    fontes: [cge2023, cge2024, governo2023, observador]
+    destaque: true
+  - texto: Os preços dos alimentos aumentaram entre 2023 e 2026
+    classificacao: confirmada
+    explicacao: >-
+      Em novembro de 2026, os preços dos alimentos estavam 9,9% acima da média de abril a dezembro de 2023, o período do IVA
+      zero. Com preços mais altos, a isenção custa mais.
+    fontes: [eurostat]
+  - texto: O IVA zero foi aplicado pela primeira vez em 2023, pelo Governo de António Costa
+    classificacao: confirmada
+    explicacao: >-
+      A isenção começou a 18 de abril de 2023 e abrangeu 46 tipos de alimentos. Foi prolongada até ao fim do ano e terminou a 4
+      de janeiro de 2024.
+    fontes: [governo2023b, eco-lista]
+fontes:
+  - id: cge2023
+    entidade: Ministério das Finanças
+    titulo: Conta Geral do Estado de 2023, volume I, tomo I (quadros 2.3 e 3.5)
+    data: '2024'
+    url: https://www.eo.gov.pt/politicaorcamental/ContaGeraldoEstado/2023/CGE_2023_vol1tomo01.pdf
+    tipo: primaria
+  - id: cge2024
+    entidade: Ministério das Finanças
+    titulo: Conta Geral do Estado de 2024, relatório
+    data: '2025'
+    url: https://www.eo.gov.pt/politicaorcamental/ContaGeraldoEstado/01_CGE2024_Relatorio_AnaliseGlobal_ContaSS.pdf
+    tipo: primaria
+  - id: sintese2023
+    entidade: Direção-Geral do Orçamento
+    titulo: Síntese da Execução Orçamental de dezembro de 2023 (quadro 22, valor estimado)
+    data: janeiro de 2024
+    url: https://www.eo.gov.pt/execucaoorcamental/SintesedaExecucaoOrcamentalMensal/2024/janeiro/0124-SinteseExecucaoOrcamental_dezembro2023.pdf
+    tipo: primaria
+  - id: governo2023
+    entidade: Governo de Portugal
+    titulo: Assinado pacto para a redução e estabilização de preços dos bens alimentares
+    data: 27 de março de 2023
+    url: https://portugal.gov.pt/gc23/comunicacao/noticias/assinado-pacto-para-a-reducao-e-estabilizacao-de-precos-dos-bens-alimentares
+    tipo: primaria
+  - id: governo2023b
+    entidade: Governo de Portugal
+    titulo: IVA Zero no cabaz de alimentos vai continuar até final do ano
+    data: 7 de setembro de 2023
+    url: https://portugal.gov.pt/gc23/comunicacao/noticias/iva-zero-no-cabaz-de-alimentos-vai-continuar-ate-final-do-ano
+    tipo: primaria
+  - id: eurostat
+    entidade: Eurostat
+    titulo: Índice harmonizado de preços no consumidor, alimentos, Portugal (prc_hicp_minr, CP011)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en
+    tipo: primaria
+  - id: observador
+    entidade: Observador
+    titulo: Prolongar IVA zero até ao fim do ano vai custar 140 milhões de euros
+    data: 3 de agosto de 2023
+    url: https://observador.pt/2023/08/03/prolongar-iva-zero-ate-ao-fim-do-ano-vai-custar-140-milhoes-de-euros/
+    tipo: secundaria
+  - id: eco-lista
+    entidade: ECO
+    titulo: Melão incluído, melancia de fora. Veja a lista dos alimentos com «IVA zero» que o Chega quer recuperar
+    data: 27 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/27/melao-incluido-melancia-de-fora-veja-a-lista-dos-alimentos-com-iva-zero-que-o-chega-quer-recuperar/
+    tipo: secundaria

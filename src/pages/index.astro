@@ -6,44 +6,33 @@ import { SITE } from '../config';
 import { descreverContagem } from '../lib/indice';
 import { dataLonga, todas } from '../lib/verificacoes';
 const lista = await todas();
-const [principal, ...resto] = lista;
-const laterais = resto.slice(0, 2);
-const arquivo = resto.slice(2);
+const EM_DESTAQUE = 8; // número par, para preencher as duas colunas
+const destaques = lista.slice(0, EM_DESTAQUE);
+const arquivo = lista.slice(EM_DESTAQUE);
 const afirmacoes = lista
   .flatMap((v) => v.data.afirmacoes.map((a, i) => ({ ...a, href: `${v.href}#afirmacao-${i + 1}`, orgao: v.data.artigo.orgao })))
   .filter((a) => a.destaque)
   .slice(0, 9);
 const origem = (v: (typeof lista)[number]) => `${v.data.tema} · ${v.data.artigo.orgao}, ${dataLonga(v.data.artigo.publicadoEm)}`;
+// Mantém cada número junto da sua classificação na mudança de linha.
+const contagem = (v: (typeof lista)[number]) => descreverContagem(v.resultado.contagem).replace(/ (?=\D)/g, '\u00a0');
+// Separa as palavras com hífen («confirma-se»), que não devem partir no título.
+const partes = (titulo: string) => titulo.split(/(\S+-\S+)/);
 ---
-<Base capa descricao={SITE.lema} nota={principal && `Última verificação: ${dataLonga(principal.data.verificadoEm)}`}>
-  <div class="topo">
-    {principal ? (
+<Base capa descricao={SITE.lema} nota={destaques[0] && `Última verificação: ${dataLonga(destaques[0].data.verificadoEm)}`}>
+  {destaques.length === 0 && <p class="sem-verificacoes">Ainda não há verificações publicadas.</p>}
+  <div class="destaques">
+    {destaques.map((v) => (
       <article class="destaque">
-        <p class="nota">{origem(principal)}</p>
-        <h1><a href={principal.href}>{principal.data.titulo}</a></h1>
-        <p class="lead">{principal.data.resumo}</p>
+        <p class="nota">{origem(v)}</p>
+        <h2><a href={v.href}>{partes(v.data.titulo).map((t, i) => (i % 2 ? <span class="junto">{t}</span> : t))}</a></h2>
+        <p class="lead">{v.data.resumo}</p>
         <div class="medida">
-          <Indice valor={principal.resultado.indice} />
-          <p class="nota">{descreverContagem(principal.resultado.contagem)}</p>
+          <Indice valor={v.resultado.indice} />
+          <p class="nota">{contagem(v)}</p>
         </div>
       </article>
-    ) : <p class="destaque">Ainda não há verificações publicadas.</p>}
-    <div class="lateral">
-      {laterais.map((v) => (
-        <article class="breve">
-          <p class="nota">{origem(v)}</p>
-          <h2><a href={v.href}>{v.data.titulo}</a></h2>
-          <p>{v.data.resumo}</p>
-          <p class="nota">{v.resultado.indice === null ? 'Sem índice' : `Índice ${v.resultado.indice} de 9`} · {descreverContagem(v.resultado.contagem)}</p>
-        </article>
-      ))}
-      <section class="seccao" data-guardados="5">
-        <h2>Guardados neste browser</h2>
-        <p class="nota vazio">Ainda não guardou verificações. A lista fica só neste browser.</p>
-        <ul class="lista"></ul>
-        <a class="toque nota" href="/guardados/">Ver e exportar</a>
-      </section>
-    </div>
+    ))}
   </div>
   <section class="seccao" id="afirmacoes">
     <h2>Afirmações verificadas</h2>
@@ -58,10 +47,18 @@ const origem = (v: (typeof lista)[number]) => `${v.data.tema} · ${v.data.artigo
       ))}
     </div>
   </section>
-  {arquivo.length > 0 && (
-    <section class="seccao" id="arquivo">
-      <h2>Verificações anteriores</h2>
-      <ul class="lista">{arquivo.map((v) => <li><a href={v.href}>{v.data.titulo}</a><span class="nota">{origem(v)}</span></li>)}</ul>
+  <div class="fim">
+    {arquivo.length > 0 && (
+      <section class="seccao" id="arquivo">
+        <h2>Verificações anteriores</h2>
+        <ul class="lista">{arquivo.map((v) => <li><a href={v.href}>{v.data.titulo}</a><span class="nota">{origem(v)}</span></li>)}</ul>
+      </section>
+    )}
+    <section class="seccao" data-guardados="5">
+      <h2>Guardados neste browser</h2>
+      <p class="nota vazio">Ainda não guardou verificações. A lista fica só neste browser.</p>
+      <ul class="lista"></ul>
+      <a class="toque nota" href="/guardados/">Ver e exportar</a>
     </section>
-  )}
+  </div>
 </Base>

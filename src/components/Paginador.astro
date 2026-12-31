@@ -1,10 +1,10 @@
 ---
 import { hrefPagina, numeros } from '../lib/paginas';
-interface Props { atual: number; total: number; base: string }
-const { atual, total, base } = Astro.props;
+interface Props { atual: number; total: number; base: string; rotulo?: string }
+const { atual, total, base, rotulo = 'Páginas de artigos' } = Astro.props;
 ---
 {total > 1 && (
-  <nav class="paginador" aria-label="Páginas de artigos">
+  <nav class="paginador" aria-label={rotulo}>
     {atual > 1 && <a class="recentes" rel="prev" href={hrefPagina(base, atual - 1)}><span aria-hidden="true">←</span> Mais recentes</a>}
     <ol>
       {numeros(atual, total).map((n) => (

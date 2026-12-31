@@ -16,7 +16,7 @@ export function paginar<T>(lista: readonly T[], tamanho = POR_PAGINA): Pagina<T>
   }));
 }
 
-/** A página 1 é a própria lista: `/` ou `/<tema>/`. */
+/** A página 1 é a própria lista: `/noticias/`, `/afirmacoes/` ou `/<tema>/`. */
 export const hrefPagina = (base: string, n: number) => (n === 1 ? base : `${base}pagina/${n}/`);
 
 /** Primeira, última, atual e vizinhas. `null` marca páginas omitidas. */

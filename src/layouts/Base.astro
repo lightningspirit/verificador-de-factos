@@ -5,11 +5,11 @@ import '../styles/site.css';
 import Marca from '../components/Marca.astro';
 import Pesquisa from '../components/Pesquisa.astro';
 import { SITE } from '../config';
-interface Props { titulo?: string; descricao: string; capa?: boolean; nota?: string; tipo?: string; semBarra?: boolean; noticias?: boolean }
-const { titulo, descricao, capa = false, nota, tipo = 'website', semBarra = false, noticias = false } = Astro.props;
+interface Props { titulo?: string; descricao: string; capa?: boolean; nota?: string; tipo?: string; semBarra?: boolean; seccao?: string }
+const { titulo, descricao, capa = false, nota, tipo = 'website', semBarra = false, seccao } = Astro.props;
 const completo = titulo ? `${titulo} · ${SITE.nome}` : SITE.nome;
 const url = new URL(Astro.url.pathname, Astro.site);
-const menu = [['/', 'Notícias'], ['/#afirmacoes', 'Afirmações'], ['/guardados/', 'Guardados'], ['/metodo/', 'Método']];
+const menu = [['/noticias/', 'Notícias'], ['/afirmacoes/', 'Afirmações'], ['/guardados/', 'Guardados'], ['/metodo/', 'Método']];
 ---
 <!doctype html>
 <html lang="pt-PT">
@@ -45,7 +45,7 @@ const menu = [['/', 'Notícias'], ['/#afirmacoes', 'Afirmações'], ['/guardados
         </div>
         {capa && <div class="capa"><h1><a class="nome" href="/"><Marca />{SITE.nome}</a></h1><p class="nota">{SITE.lema}</p><Pesquisa grande /></div>}
         <nav class:list={['menu', { centro: capa }]} aria-label="Principal">
-          {menu.map(([href, rotulo]) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : noticias && href === '/' ? 'true' : undefined}>{rotulo}</a>)}
+          {menu.map(([href, rotulo]) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : seccao === href ? 'true' : undefined}>{rotulo}</a>)}
         </nav>
       </header>
       <main id="conteudo"><slot /></main>

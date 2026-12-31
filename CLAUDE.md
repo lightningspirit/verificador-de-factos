@@ -24,7 +24,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - Nunca indiques orientação política, nem no texto nem nos dados.
 - Não copies o artigo. Usa o link e citações curtas.
 - `central: true` só para o título ou a tese do artigo. Se estiver incorreta, limita o índice a 4. Se for enganadora, limita a 6.
-- `destaque: true` mostra a afirmação na homepage. Usa poucas por artigo.
+- `destaque: true` mostra a afirmação em `/afirmacoes/`. As nove primeiras aparecem também na homepage. Usa poucas por artigo.
 - `tema` é a categoria e a base do link. Usa um tema que já exista, com a mesma grafia, e cria outro só se nenhum servir. Não o mudes depois de publicar: o link `/<tema>/<id>/` deixa de funcionar.
 - `/verificacoes/<id>/` redireciona sempre para o artigo. O build cria `_redirects`. Os guardados do leitor usam este link.
 - O índice é calculado e arredondado ao meio ponto mais próximo. Não o escrevas no ficheiro.

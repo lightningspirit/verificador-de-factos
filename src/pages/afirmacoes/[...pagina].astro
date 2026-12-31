@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import Afirmacoes from '../../components/Afirmacoes.astro';
+import Paginador from '../../components/Paginador.astro';
+import { paginar } from '../../lib/paginas';
+import { afirmacoesEmDestaque, todas } from '../../lib/verificacoes';
+export async function getStaticPaths() {
+  // 12 preenche linhas de duas, três ou quatro colunas.
+  return paginar(afirmacoesEmDestaque(await todas()), 12).map((p) => ({ params: { pagina: p.atual === 1 ? undefined : `pagina/${p.atual}` }, props: { p } }));
+}
+const { p } = Astro.props;
+const seguinte = p.atual > 1;
+---
+<Base seccao="/afirmacoes/" titulo={seguinte ? `Afirmações, página ${p.atual}` : 'Afirmações'} descricao={`Afirmações comparadas com as fontes${seguinte ? `, página ${p.atual} de ${p.total}` : ''}.`}>
+  <h1 class="titulo-categoria">Afirmações {seguinte && <span class="nota">Página {p.atual} de {p.total}</span>}</h1>
+  <div class="lista-afirmacoes"><Afirmacoes lista={p.itens} titulo="h2" /></div>
+  <Paginador atual={p.atual} total={p.total} base="/afirmacoes/" rotulo="Páginas de afirmações" />
+</Base>

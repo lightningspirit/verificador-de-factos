@@ -13,8 +13,8 @@ it('não cria uma página vazia no fim, e uma lista vazia tem uma página', () =
   expect(paginar([], 2)).toEqual([{ atual: 1, total: 1, itens: [] }]);
 });
 it('a página 1 usa o endereço da própria lista', () => {
-  expect(hrefPagina('/', 1)).toBe('/');
-  expect(hrefPagina('/', 2)).toBe('/pagina/2/');
+  expect(hrefPagina('/noticias/', 1)).toBe('/noticias/');
+  expect(hrefPagina('/noticias/', 2)).toBe('/noticias/pagina/2/');
   expect(hrefPagina('/habitacao/', 3)).toBe('/habitacao/pagina/3/');
 });
 it('omite as páginas distantes, mas nunca uma só', () => {

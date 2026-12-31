@@ -1,0 +1,110 @@
+titulo: Há mais trabalhadores pobres do que em qualquer ano desde 2003, mas a taxa já foi mais alta
+tema: Sociedade
+verificadoEm: 2026-12-31
+resumo: >-
+  O número é recorde, mas a percentagem não. Em 2025, 11,0% de quem trabalhava estava em risco de pobreza. A taxa foi mais alta em
+  2003, 2004, 2005, 2007 e 2020. Hoje há mais gente a trabalhar, e o INE usa novas estimativas da população, que aumentam o número
+  de pessoas. A subida num só ano, de 8,6% para 11,0%, é a maior da série. Só lemos o início do artigo.
+artigo:
+  titulo: 'Número de trabalhadores pobres em Portugal é o maior do século: “Estamos perante um retrocesso”'
+  autor: Expresso
+  orgao: Expresso
+  publicadoEm: 2026-12-30
+  url: https://expresso.pt/sociedade/2026-12-30-numero-de-trabalhadores-pobres-em-portugal-e-o-maior-do-seculo-estamos-perante-um-retrocesso-7420a7ee
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: parcial
+  nota: Lemos só o título, a entrada e o primeiro parágrafo, que está incompleto. O resto do artigo pode já dar parte do contexto que indicamos.
+dadosAte: 2026-12-31
+limites:
+  - A verificação cobre só o início do artigo. Não avalia o resto do texto nem os gráficos.
+  - Os 617 mil e os 142 mil não aparecem no destaque do INE nem no Excel que o acompanha. Comparámo-los com contas nossas, feitas com percentagens arredondadas.
+  - Os dados do INE resultam do inquérito de 2026, sobre os rendimentos de 2025. O primeiro inquérito desta série foi feito em 2004, sobre os rendimentos de 2003. Não verificámos os anos de 2001 e 2002.
+  - O INE usa agora novas estimativas da população e pede cuidado ao comparar o número de pessoas com o de edições anteriores. As percentagens quase não mudam.
+  - Estar em risco de pobreza é ter um rendimento abaixo de 60% da mediana nacional. Mede a distância para os outros, e não só a falta de dinheiro.
+  - «Estamos perante um retrocesso» é uma opinião. Não a classificámos.
+afirmacoes:
+  - texto: O número de trabalhadores pobres em Portugal é o maior do século
+    classificacao: confirmada
+    explicacao: >-
+      Os 617 mil de 2025 superam o valor mais alto que calculámos para os anos anteriores, cerca de 597 mil em 2003. Mas a taxa não é
+      recorde. Foi de 12,4% em 2003, 11,9% em 2004, 11,2% em 2005, 11,8% em 2007 e 11,2% em 2020, contra 11,0% em 2025. A diferença
+      entre os dois números é pequena e depende das novas estimativas da população. Com as antigas, seriam cerca de 570 mil em 2025,
+      abaixo de 2003.
+    fontes: [ine-taxa, ine-pobreza, eurostat-numero, eurostat-distribuicao, eurostat-emprego]
+    central: true
+    destaque: true
+  - texto: Há 617 mil pessoas que trabalham e são pobres
+    classificacao: confirmada
+    explicacao: >-
+      O valor é compatível com os dados públicos. Pelas nossas contas, com a população total, a parte de adultos empregados e a taxa de
+      11,0%, são cerca de 600 mil. O INE conta quem trabalhou na maior parte do ano, por conta de outrem ou por conta própria.
+    fontes: [ine-pobreza, eurostat-numero, eurostat-distribuicao]
+  - texto: «Vivem com menos de 778 euros por mês»
+    classificacao: confirmada
+    explicacao: >-
+      É o limiar do INE para 2025, 9 340 euros por ano. Não é o salário. É o rendimento líquido de toda a família, com apoios sociais,
+      dividido por um número ajustado de pessoas. Um casal com dois filhos menores de 14 anos está abaixo do limiar se tiver menos de
+      cerca de 1 634 euros por mês.
+    fontes: [ine-pobreza]
+  - texto: Esta realidade nunca se tinha agravado tanto de um ano para o outro
+    classificacao: confirmada
+    explicacao: >-
+      A taxa subiu 2,4 pontos percentuais, de 8,6% em 2024 para 11,0% em 2025. É a maior subida anual desde 2003. A segunda maior foi de
+      2,1 pontos, entre 2006 e 2007. O valor de 2024 era o mais baixo da série.
+    fontes: [ine-taxa]
+    destaque: true
+  - texto: São mais 142 mil pessoas do que no ano anterior
+    classificacao: confirmada
+    explicacao: >-
+      A subida de 8,6% para 11,0% corresponde a cerca de 135 mil pessoas, se o número de empregados for igual nos dois anos. Com mais
+      empregados em 2025, os 142 mil são compatíveis. O valor não se pode obter com o número antes publicado para 2024, 439 mil, que
+      usa as estimativas antigas da população.
+    fontes: [ine-taxa, eurostat-emprego]
+  - texto: A taxa de 11% é uma das mais elevadas da UE
+    classificacao: confirmada
+    explicacao: >-
+      Os outros países ainda não têm dados do inquérito de 2026 no Eurostat. Face aos do inquérito de 2025, 11,0% seria o terceiro valor
+      mais alto dos 27, depois da Bulgária (11,5%) e de Espanha (11,2%). A média da UE era de 8,3%. No mesmo inquérito de 2025, Portugal
+      tinha 8,6% e estava em 12.º lugar.
+    fontes: [eurostat-taxa, ine-taxa]
+fontes:
+  - id: ine-pobreza
+    entidade: INE
+    titulo: Rendimento e Condições de Vida 2026
+    data: 10 de dezembro de 2026
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=834521616&att_display=n&att_download=y
+    tipo: primaria
+  - id: ine-taxa
+    entidade: INE
+    titulo: Taxa de risco de pobreza da população com 18 e mais anos, por condição perante o trabalho, 2003 a 2025 (indicador 0004211)
+    data: dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0004211&contexto=bd&selTab=tab2
+    tipo: primaria
+  - id: eurostat-taxa
+    entidade: Eurostat
+    titulo: Risco de pobreza de quem trabalha, 18 e mais anos, por país (ilc_iw01)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/ilc_iw01/default/table
+    tipo: primaria
+  - id: eurostat-numero
+    entidade: Eurostat
+    titulo: Pessoas em risco de pobreza, por idade e sexo (ilc_li02)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table
+    tipo: primaria
+  - id: eurostat-distribuicao
+    entidade: Eurostat
+    titulo: Distribuição da população com 18 e mais anos, por condição perante o trabalho (ilc_lvhl02)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/ilc_lvhl02/default/table
+    tipo: primaria
+  - id: eurostat-emprego
+    entidade: Eurostat
+    titulo: Risco de pobreza por condição perante o trabalho, em número de pessoas, desde o inquérito de 2015 (ilc_li04)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/ilc_li04/default/table
+    tipo: primaria

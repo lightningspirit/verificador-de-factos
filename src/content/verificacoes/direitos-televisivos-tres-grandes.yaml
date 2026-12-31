@@ -15,7 +15,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Texto e tabelas lidos na página do SAPO em 30 de dezembro de 2026.
@@ -104,8 +104,9 @@ afirmacoes:
   - texto: Pedro Brinca estima 105 milhões por época se os compradores não venderem pacotes de telecomunicações
     classificacao: confirmada
     explicacao: >-
-      O estudo é de 22 de dezembro de 2026 e considera este o cenário mais provável. Nesse caso, os três grandes
-      perderiam 79 a 84 milhões por ano. A condição sobre os pacotes só foi vista em resultados de pesquisa.
+      O estudo é de 22 de dezembro de 2026 e considera este o cenário mais provável, com direitos avaliados em 105
+      milhões. Nesse caso, os três grandes perderiam 79 a 84 milhões por ano. A notícia que abrimos não indica a
+      condição sobre os pacotes.
     fontes: [24noticias-brinca]
   - texto: Nas últimas cinco épocas, os direitos subiram menos de 4% em Inglaterra, Espanha e Alemanha
     classificacao: confirmada
@@ -126,9 +127,9 @@ afirmacoes:
   - texto: O contrato subiu de 80 para 135 milhões nos Países Baixos e desceu de 103 para 84,2 milhões na Bélgica
     classificacao: confirmada
     explicacao: >-
-      Os valores atuais e a descida belga estão confirmados. Os 80 milhões neerlandeses só foram vistos em resultados
-      de pesquisa.
-    fontes: [observador-guerra, sportcal]
+      Os valores atuais e a descida belga estão confirmados. Nos Países Baixos, os clubes recebiam em média cerca
+      de 80 milhões de euros por ano no contrato anterior.
+    fontes: [observador-guerra, sportcal, nltimes]
 fontes:
   - id: artigo
     entidade: SAPO/Bola na Rede
@@ -220,6 +221,16 @@ fontes:
     data: 20 de dezembro de 2024
     url: https://www.sportcal.com/media/dazn-keeps-belgian-pro-league-rights-on-lower-terms/
     tipo: secundaria
+  - id: nltimes
+    entidade: NL Times
+    titulo: ESPN secures Eredivisie rights until 2030 for €750 million
+    data: 14 de setembro de 2023
+    url: https://nltimes.nl/2023/09/14/espn-secures-eredivisie-rights-2030-eu750-million
+    tipo: secundaria
 correcoes:
   - data: 2026-12-31
     descricao: O índice passou de 9 para 8,5. O método 1.2 arredonda ao meio ponto mais próximo, em vez do número inteiro. As classificações não mudaram.
+  - data: 2026-12-31
+    descricao: >-
+      Abrimos uma fonte para os 80 milhões do contrato neerlandês anterior. Indicámos que a condição do estudo
+      sobre os pacotes não está na notícia que lemos. As classificações e o índice não mudaram.

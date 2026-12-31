@@ -1,9 +1,9 @@
 titulo: Os grandes números da habitação estão certos, mas quatro afirmações falham
 tema: Habitação
-verificadoEm: 2026-12-30
+verificadoEm: 2026-12-31
 resumo: >-
-  O artigo é fiável nos números estruturais. Falha num total de casas e na data das «1.400 casas».
-  Também induz em erro sobre os fundos imobiliários e sobre a retoma da construção. A tese mantém-se:
+  O artigo é fiável nos números estruturais. Falha na data das «1.400 casas». Induz em erro sobre os
+  fundos imobiliários, a retoma da construção e o aumento de estrangeiros. A tese mantém-se:
   construiu-se muito pouco durante uma década e meia.
 artigo:
   titulo: Portugal tem muitas casas, Portugal tem poucas casas
@@ -12,62 +12,60 @@ artigo:
   publicadoEm: 2026-10-23
   url: https://sapo.pt/artigo/portugal-tem-muitas-casas-portugal-tem-poucas-casas-6ada5c87b89f6b4d329115cc
 modelo:
-  nome: Claude Opus 5.6
-  id: claude-opus-5-6
-versaoMetodo: '1.2'
+  nome: Claude Fable 5.2
+  id: claude-fable-5-2
+versaoMetodo: '1.3'
 acesso:
-  tipo: parcial
-  nota: O SAPO bloqueia o acesso automático. As afirmações vêm de excertos lidos em outubro de 2026.
-dadosAte: 2026-12-30
+  tipo: integral
+  nota: Lemos o texto completo em 31 de dezembro de 2026. Os gráficos são imagens e não foram verificados.
+dadosAte: 2026-12-31
 limites:
-  - Os gráficos e os parágrafos fora dos excertos não foram verificados. O texto das afirmações está resumido.
-  - Os dados do INE sobre casas concluídas entre 2021 e 2025 ainda são provisórios.
-  - Algumas afirmações foram confirmadas em notícias sobre dados do INE, e não na tabela original.
+  - Os gráficos do artigo não foram verificados.
+  - Algumas afirmações foram confirmadas em notícias sobre dados oficiais, e não na tabela original.
+  - O INE reviu em 2026 a população de 2021 a 2024. Os valores por município mudaram muito.
 afirmacoes:
+  - texto: Frase de António Costa em 2015 sobre proteger a classe média na habitação
+    classificacao: nao-verificavel
+    explicacao: >-
+      Uma pesquisa mostra a frase em notícias de 19 de maio de 2015, sobre a lei das rendas. Não conseguimos
+      abrir essas páginas.
   - texto: Em 2015 só foram construídas 7.148 casas
     classificacao: confirmada
-    explicacao: É o valor da série do INE e o mais baixo desde 2000.
-    fontes: [pordata-fogos]
+    explicacao: >-
+      É o valor do INE para casas concluídas em construções novas para habitação familiar. É o mais baixo
+      da série.
+    fontes: [ine-fogos]
     destaque: true
   - texto: Isso é cerca de 10% do ritmo de dez anos antes
     classificacao: confirmada
     explicacao: Em 2005 concluíram-se 76.123 casas. O valor de 2015 é 9,4% desse total.
-    fontes: [pordata-fogos]
+    fontes: [ine-fogos]
   - texto: Nos cinco anos antes de 2015 produziram-se 109.720 casas
-    classificacao: incorreta
-    explicacao: A soma de 2010 a 2014 é 102.572. A de 2011 a 2015 é 74.278.
-    fontes: [pordata-fogos]
-    destaque: true
-  - texto: Em 2025 a construção «inverteu o ciclo ao fim de 11 anos»
-    classificacao: enganadora
-    explicacao: As casas concluídas aumentam todos os anos desde 2016. Em 2025 registou-se o valor mais alto desde 2010.
-    fontes: [pordata-fogos]
-    destaque: true
-  - texto: Mais de 26 mil casas entraram no mercado em 2025
-    classificacao: desatualizada
-    explicacao: O valor mais recente do INE é 27.301. Ainda é provisório.
-    fontes: [pordata-fogos]
-    destaque: true
-  - texto: Outras 42 mil casas foram licenciadas em 2025
     classificacao: confirmada
-    explicacao: O INE conta 42.066 casas licenciadas em construção nova para habitação familiar.
-    fontes: [idealista-licencas]
+    explicacao: >-
+      O valor exato é 102.572, a soma de 2010 a 2014. O artigo indica mais 7%. A conclusão é a mesma.
+    fontes: [ine-fogos]
+  - texto: Só em 2002 fizeram-se 125.708 casas
+    classificacao: confirmada
+    explicacao: É o valor do INE para 2002 e o mais alto desde 1995.
+    fontes: [ine-fogos]
   - texto: António Costa prometeu habitação para todos até 2024 e 26 mil casas
     classificacao: confirmada
     explicacao: >-
       A meta foi apresentada em 2018, para os 50 anos do 25 de Abril. Destinava-se a famílias em carência habitacional.
     fontes: [poligrafo-1400]
-  - texto: Nos 50 anos do 25 de Abril havia apenas 1.400 casas construídas
-    classificacao: incorreta
-    explicacao: >-
-      O número é de setembro de 2023, não de abril de 2024. Em novembro de 2023 já havia 2.100 casas entregues.
-    fontes: [poligrafo-1400, negocios-2100]
-    destaque: true
   - texto: A habitação pública representa 2% do total
     classificacao: confirmada
     explicacao: >-
       São 123.053 casas em 2021, cerca de 2% de todos os alojamentos. Se contarmos só as residências habituais, são 3%.
     fontes: [eco-publica, housing-europe]
+  - texto: Nos 50 anos do 25 de Abril havia apenas 1.400 casas construídas
+    classificacao: incorreta
+    explicacao: >-
+      O número é de setembro de 2023, não de abril de 2024. Em novembro de 2023 já havia 2.100 casas
+      entregues, mais 50%.
+    fontes: [poligrafo-1400, negocios-2100]
+    destaque: true
   - texto: O pacote Mais Habitação foi apresentado em fevereiro de 2023
     classificacao: confirmada
     explicacao: O Governo apresentou-o em 16 de fevereiro de 2023.
@@ -75,8 +73,45 @@ afirmacoes:
   - texto: Depois do pacote, 20% dos senhorios venderam casas e 20% subiram rendas
     classificacao: confirmada
     explicacao: >-
-      São os resultados de um inquérito da associação de proprietários, com 770 respostas. Não representam todos os senhorios.
+      O artigo indica a origem: um inquérito da associação de proprietários aos seus associados, com 770
+      respostas. Não representa todos os senhorios.
     fontes: [dv-alp]
+  - texto: Em 2025 a construção «inverteu o ciclo ao fim de 11 anos»
+    classificacao: enganadora
+    explicacao: As casas concluídas aumentam todos os anos desde 2016. Em 2025 registou-se o valor mais alto desde 2010.
+    fontes: [ine-fogos]
+    destaque: true
+  - texto: Mais de 26 mil casas entraram no mercado em 2025
+    classificacao: desatualizada
+    explicacao: O INE atualizou o valor em julho de 2026, antes do artigo. São 27.301 casas.
+    fontes: [ine-fogos]
+    destaque: true
+  - texto: Outras 42 mil casas foram licenciadas em 2025
+    classificacao: confirmada
+    explicacao: O INE conta 42.066 casas licenciadas em construção nova para habitação familiar.
+    fontes: [idealista-licencas]
+  - texto: Um presidente de câmara acabou com a EPUL em 2012 e disse que a missão estava esgotada
+    classificacao: confirmada
+    explicacao: >-
+      O presidente da Câmara de Lisboa da altura, António Costa, anunciou a proposta em 28 de novembro de
+      2012. Disse que a função essencial da empresa «foi esgotada». As palavras do artigo são um pouco diferentes.
+    fontes: [dn-epul]
+  - texto: Os vistos gold imobiliários trouxeram 6 mil milhões de euros
+    classificacao: confirmada
+    explicacao: >-
+      Entre outubro de 2012 e janeiro de 2023, a compra de imóveis somou cerca de 6 mil milhões de euros
+      e 10.668 vistos. O mínimo era 500 mil euros, ou 350 mil euros para reabilitação.
+    fontes: [rtp-vistos]
+  - texto: Desapareceram 37 mil construtoras
+    classificacao: nao-verificavel
+    explicacao: >-
+      O número aparece em notícias de 2018, para uma década de crise. Não encontrámos a fonte original
+      nem dados oficiais com o mesmo total.
+  - texto: O custo da mão de obra na construção sobe 8% ao ano desde 2022
+    classificacao: confirmada
+    explicacao: >-
+      O índice do INE subiu 8,2% em 2024 e 7,7% em 2025. Não abrimos a publicação com os valores de 2022 e de 2023.
+    fontes: [rtp-custos]
   - texto: O alojamento local pesa menos do que a habitação pública
     classificacao: nao-verificavel
     explicacao: >-
@@ -88,16 +123,25 @@ afirmacoes:
     fontes: [rtp-municipios]
   - texto: A Área Metropolitana de Lisboa tem mais de 3 milhões de pessoas
     classificacao: confirmada
-    explicacao: A estimativa do INE para 2025 é 3.352.939. Consultámos este valor numa fonte secundária.
-    fontes: [wikipedia-aml]
+    explicacao: A estimativa do INE para 2023 é 3.263.393.
+    fontes: [ine-populacao]
   - texto: A Área Metropolitana do Porto está perto dos 2 milhões
     classificacao: confirmada
-    explicacao: A estimativa do INE para 2025 é 1.861.727.
-    fontes: [pordata-amp]
-  - texto: Um em cada quatro agregados tem uma só pessoa
-    classificacao: confirmada
-    explicacao: Nos Censos 2021 eram 24,8%.
-    fontes: [barlavento-censos]
+    explicacao: A estimativa do INE para 2023 é 1.835.421.
+    fontes: [ine-populacao]
+  - texto: Lisboa cresceu 8,72%, o Porto 12%, Sintra 12,34% e Loures 13,79% «nos últimos anos»
+    classificacao: nao-verificavel
+    explicacao: >-
+      O artigo não indica o período. Na série do INE, os aumentos de 2018 a 2023 e de 2021 a 2023 são outros.
+      Lisboa, por exemplo, tem mais 18% e mais 8,3%.
+    fontes: [ine-populacao]
+  - texto: Os estrangeiros residentes aumentaram mais de 1 milhão em quatro anos
+    classificacao: enganadora
+    explicacao: >-
+      O INE conta mais 849.384 estrangeiros entre 2021 e 2025. O aumento é muito grande, mas o artigo
+      indica mais 18% do que o valor oficial.
+    fontes: [rtp-populacao]
+    destaque: true
   - texto: Os fundos representam menos de 7% do imobiliário de rendimento
     classificacao: enganadora
     explicacao: >-
@@ -105,18 +149,50 @@ afirmacoes:
       no arrendamento dos fundos, não o peso dos fundos no mercado.
     fontes: [idealista-fundos]
     destaque: true
-  - texto: Frase atribuída a António Costa em 2015 sobre habitação
-    classificacao: nao-verificavel
-    explicacao: A citação não aparece nos excertos a que tivemos acesso.
   - texto: A maioria dos senhorios tem entre uma e três casas
     classificacao: nao-verificavel
     explicacao: Não encontrámos uma fonte oficial com esta distribuição.
+  - texto: Um em cada quatro agregados tem uma só pessoa
+    classificacao: confirmada
+    explicacao: Nos Censos 2021 eram 24,8%.
+    fontes: [barlavento-censos]
 fontes:
-  - id: pordata-fogos
-    entidade: INE/PORDATA
+  - id: ine-fogos
+    entidade: INE
     titulo: Fogos concluídos em construções novas para habitação familiar
-    url: https://www.pordata.pt/portugal/fogos+concluidos+em+construcoes+novas+para+habitacao+familiar+total+e+por+tipologia+do+fogo-189
+    data: atualizado em 17 de julho de 2026
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000076&Dim1=S7A2002,S7A2005,S7A2010,S7A2011,S7A2012,S7A2013,S7A2014,S7A2015,S7A2016,S7A2025&Dim2=PT&Dim3=T&lang=PT
     tipo: primaria
+  - id: ine-populacao
+    entidade: INE
+    titulo: População residente por local de residência, estimativas anuais
+    data: atualizado em 17 de julho de 2026
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0008273&Dim3=T&Dim4=T&lang=PT
+    tipo: primaria
+  - id: rtp-populacao
+    entidade: RTP
+    titulo: População residente em Portugal atinge 11,4 milhões, 14% são estrangeiros
+    data: '2026'
+    url: https://www.rtp.pt/noticias/pais/populacao-residente-em-portugal-atinge-114-milhoes-14-sao-estrangeiros_n1748664
+    tipo: secundaria
+  - id: rtp-vistos
+    entidade: RTP
+    titulo: Portugal atribuiu 11.628 vistos gold em 10 anos, a maioria para aquisição de casa
+    data: '2023'
+    url: https://www.rtp.pt/noticias/economia/portugal-atribuiu-11628-vistos-gold-em-10-anos-a-maioria-para-aquisicao-de-casa_n1467702
+    tipo: secundaria
+  - id: rtp-custos
+    entidade: RTP
+    titulo: Custos de construção de habitação nova aceleram subida para 4% em 2025
+    data: fevereiro de 2026
+    url: https://www.rtp.pt/noticias/economia/custos-de-construcao-de-habitacao-nova-aceleram-subida-para-4-em-2025_n1717532
+    tipo: secundaria
+  - id: dn-epul
+    entidade: Diário de Notícias
+    titulo: PSD Lisboa concorda com extinção da EPUL mas critica reintegração de funcionários
+    data: 28 de novembro de 2012
+    url: https://www.dn.pt/arquivo/diario-de-noticias/psd-lisboa-concorda-com-extincao-da-epul-mas-critica-reintegracao-de-funcionarios.html
+    tipo: secundaria
   - id: idealista-licencas
     entidade: idealista/news
     titulo: Casas licenciadas em máximos de 2011
@@ -165,16 +241,6 @@ fontes:
     data: 28 de julho de 2021
     url: https://www.rtp.pt/noticias/pais/cerca-de-50-da-populacao-residente-em-portugal-concentra-se-em-31-dos-308-municipios_n1338610
     tipo: secundaria
-  - id: wikipedia-aml
-    entidade: Wikipedia
-    titulo: Lisbon metropolitan area, com dados do INE
-    url: https://en.wikipedia.org/wiki/Lisbon_metropolitan_area
-    tipo: secundaria
-  - id: pordata-amp
-    entidade: INE/PORDATA
-    titulo: Quadro-resumo da Área Metropolitana do Porto
-    url: https://www.pordata.pt/en/municipalities/summary+table/area+metropolitana+do+porto+(nuts+iii)-828757
-    tipo: primaria
   - id: barlavento-censos
     entidade: Barlavento
     titulo: Censos 2021, Portugal tem menos residentes e população envelhecida
@@ -186,3 +252,9 @@ fontes:
     data: 22 de abril de 2025
     url: https://www.idealista.pt/news/node/69342
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      Refizemos a verificação com o texto completo do artigo e com as tabelas do INE. Juntámos sete
+      afirmações. «109.720 casas» passou de incorreta a confirmada, pela regra nova dos números (desvio de 7%).
+      O índice passou de 7 para 7,5.

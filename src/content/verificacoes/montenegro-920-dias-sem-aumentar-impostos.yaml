@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos as entradas do direto do Observador sobre o debate. Não vimos o vídeo.
@@ -27,6 +27,7 @@ limites:
   - Não verificámos os 5,2 mil milhões de euros «devolvidos» nem a subida de 15% dos rendimentos, também referidos no debate.
 afirmacoes:
   - texto: São «920 dias sem um único imposto a aumentar»
+    autor: Luís Montenegro
     classificacao: incorreta
     explicacao: >-
       A taxa de carbono subiu em agosto e duas vezes em setembro de 2024, até 81 euros por tonelada. Em dezembro de 2025, o imposto
@@ -38,18 +39,21 @@ afirmacoes:
     central: true
     destaque: true
   - texto: O Governo tomou posse há 920 dias
+    autor: Luís Montenegro
     classificacao: confirmada
     explicacao: >-
       O primeiro Governo de Luís Montenegro tomou posse a 2 de abril de 2024. São 920 dias até 9 de outubro de 2026. O período
       inclui dois governos.
     fontes: [posse]
   - texto: A receita do imposto sobre os combustíveis vai crescer em 2027 porque desceu em 2026
+    autor: Luís Montenegro
     classificacao: confirmada
     explicacao: >-
       O Orçamento prevê 3.796 milhões em 2027, mais 5,2% do que os 3.610 milhões estimados para 2026. Até novembro de 2026, a receita
       caiu 4,1%, em parte por causa do desconto temporário. O relatório do Orçamento justifica a subida com o aumento do consumo.
     fontes: [oe2027, sintese]
   - texto: Em 2022, a taxa de inflação era o triplo da atual
+    autor: Luís Montenegro
     classificacao: confirmada
     explicacao: >-
       É uma aproximação. A inflação média foi de 8,1% em 2022 e de 2,9% entre janeiro e setembro de 2026, ou 2,7 vezes mais. Face
@@ -122,3 +126,8 @@ fontes:
     data: setembro de 2024
     url: https://24noticias.sapo.pt/atualidade/artigos/nova-atualizacao-da-taxa-de-carbono-anula-descida-do-preco-dos-combustiveis
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 4). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado pela RTP. Não vimos o vídeo da entrevista.
@@ -27,14 +27,17 @@ limites:
   - Não avaliámos se o Estado deve ter uma companhia aérea. É uma opção política.
 afirmacoes:
   - texto: A despesa pública «irá subir mais nestes quatro anos do que nos oito anos de António Costa»
+    autor: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: >-
       De 2015 a 2023, a despesa subiu 27,0 mil milhões, de 86,7 para 113,6. De 2023 a 2027, sobe 29,4 mil milhões, para 143,1. Em
       percentagem é o contrário: 31% em oito anos e 26% em quatro, embora o ritmo anual seja agora maior. Os valores não descontam a inflação. Face ao
       PIB, a despesa desceu de 48,3% para 42,0% com Costa e volta a 42,0% em 2027.
     fontes: [eurostat-despesa, oe2027]
+    central: true
     destaque: true
   - texto: «Os lucros da TAP não são nada extraordinários» face aos de outras companhias
+    autor: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: >-
       Em 2025, a TAP lucrou 4,1 milhões, cerca de 0,1% das receitas. A Lufthansa lucrou 3,4%, a Air France-KLM cerca de 5% e a IAG 3.342 milhões. O lucro da TAP foi
@@ -42,17 +45,20 @@ afirmacoes:
     fontes: [eco-lucro, lufthansa, ed-iag, ed-afklm]
     destaque: true
   - texto: Há «uma oferta total de 2.500 milhões de euros» pela TAP
+    autor: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: >-
       São 1.201 milhões por até 49,9% e 1.351 milhões pelo resto, num total de 2.552 milhões. Destes, 488 milhões são ações da Lufthansa.
       A proposta para a segunda parte não é vinculativa.
     fontes: [eco-proposta]
   - texto: A TAP não tem valor para «compensar tudo aquilo que foi lá injetado»
+    autor: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: >-
       O Estado pôs 3.344 milhões na TAP, segundo as contas do ECO. A oferta total fica 792 milhões abaixo, sem contar com a inflação.
     fontes: [eco-proposta]
   - texto: A Iniciativa Liberal defende há muito tempo a privatização da TAP
+    autor: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: >-
       Em janeiro de 2020, o partido já propunha privatizar a TAP, a Caixa Geral de Depósitos e a RTP. A proposta voltou no programa

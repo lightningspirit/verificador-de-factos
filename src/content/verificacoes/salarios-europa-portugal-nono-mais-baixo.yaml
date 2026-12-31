@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: parcial
   nota: Artigo lido em 31 de dezembro de 2026 com uma ferramenta que extrai os dados e citações curtas. Não vimos os gráficos.
@@ -68,3 +68,8 @@ fontes:
     data: 6 de novembro de 2026
     url: https://eco.sapo.pt/2026/11/06/portugal-tem-o-nono-salario-medio-mais-baixo-da-ue-para-empregos-a-tempo-inteiro/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 9). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

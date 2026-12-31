@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo do artigo. Não vimos o comentário na SIC Notícias.
@@ -26,6 +26,7 @@ limites:
   - Não avaliámos se o excedente é «saudável» nem se o Orçamento tem «falta de ambição». São opiniões.
 afirmacoes:
   - texto: O investimento «cai em 2027 no Orçamento 31%, portanto só sobra o consumo»
+    autor: João Cotrim de Figueiredo
     classificacao: enganadora
     explicacao: >-
       A queda de 31% é só do investimento público, de 14.035 para 9.687 milhões, porque o PRR acaba. O investimento total da
@@ -34,12 +35,14 @@ afirmacoes:
     fontes: [oe2027]
     destaque: true
   - texto: A carga fiscal «fica em 30% do PIB»
+    autor: João Cotrim de Figueiredo
     classificacao: incorreta
     explicacao: >-
       A previsão é de 35% do PIB: 23,8% em impostos e 11,2% em contribuições sociais. O Conselho das Finanças Públicas indica o mesmo
       valor. A outra parte da ideia está certa: a carga fiscal quase não muda face a 2026.
     fontes: [oe2027, cfp]
   - texto: Devemos «quase mais 90 mil milhões de euros hoje do que devíamos em 2001»
+    autor: João Cotrim de Figueiredo
     classificacao: incorreta
     explicacao: >-
       A dívida pública era de 77,9 mil milhões em 2001 e de 275,1 mil milhões no fim de 2025. A diferença é de 197 mil milhões. Com a
@@ -48,30 +51,35 @@ afirmacoes:
     fontes: [eurostat-divida, oe2027]
     destaque: true
   - texto: «Vamos para o quarto ano seguido de superavit se cumprirmos este Orçamento»
+    autor: João Cotrim de Figueiredo
     classificacao: desatualizada
     explicacao: >-
       A proposta de outubro previa um excedente de 0,1% do PIB. Depois das alterações no Parlamento, o Ministério das Finanças passou a
       prever um défice de 0,2%, ou 525 milhões de euros. O primeiro-ministro diz que o vai evitar.
     fontes: [oe2027, eco-aprovado]
   - texto: O excedente só existe porque há um saldo positivo na Segurança Social
+    autor: João Cotrim de Figueiredo
     classificacao: confirmada
     explicacao: >-
       Na proposta, a administração central tem um défice de 9,4 mil milhões e a Segurança Social um excedente de 8,9 mil milhões. O
       artigo cita um valor mais baixo, sete mil milhões, mas a conclusão é a mesma.
     fontes: [cfp]
   - texto: A despesa passa «de 45%» do PIB em 2026 «para 42%» em 2027 porque acaba a execução do PRR
+    autor: João Cotrim de Figueiredo
     classificacao: confirmada
     explicacao: >-
       A despesa desce de 146,5 para 143,1 mil milhões de euros. Sem os 11,1 mil milhões do PRR em 2026, subiria 5,7%, de 41,6% para 42,0% do
       PIB.
     fontes: [oe2027]
   - texto: Os impostos diretos perdem peso e os indiretos ganham, «nomeadamente dois ligados ao automóvel»
+    autor: João Cotrim de Figueiredo
     classificacao: confirmada
     explicacao: >-
       A receita dos impostos diretos sobe 2,0% e a dos indiretos 4,1%. O imposto sobre os combustíveis sobe 5,2%, o imposto sobre
       veículos 4,7% e o imposto de circulação 3,9%. Em percentagem do PIB, porém, os indiretos também descem, de 14,4% para 14,3%.
     fontes: [oe2027]
   - texto: As mudanças no IRS em 2027 já estavam negociadas ou resultam da lei
+    autor: João Cotrim de Figueiredo
     classificacao: confirmada
     explicacao: >-
       Os escalões sobem 3,88% pela fórmula do artigo 68.º-B do Código do IRS. O relatório do Orçamento conta esta atualização e a da
@@ -79,11 +87,13 @@ afirmacoes:
       novo limite do mínimo de existência, de 121 milhões, aparece como medida nova.
     fontes: [oe2027, eco-irs, je-irs]
   - texto: A dívida «vai chegar quase a 300 mil milhões»
+    autor: João Cotrim de Figueiredo
     classificacao: confirmada
     explicacao: >-
       A previsão é de 84,5% do PIB em 2027. Com o PIB previsto, são cerca de 288 mil milhões de euros.
     fontes: [oe2027]
   - texto: Em 2027 «ainda vamos gastar oito mil milhões e tal de euros em juros»
+    autor: João Cotrim de Figueiredo
     classificacao: confirmada
     explicacao: A proposta prevê 8.217 milhões de euros em juros, mais 23,2% do que em 2026.
     fontes: [oe2027]

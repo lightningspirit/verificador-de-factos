@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no ECO.
@@ -28,6 +28,7 @@ limites:
   - Não avaliámos as frases sobre as exportações, a refinaria de Sines e o emprego.
 afirmacoes:
   - texto: Teremos «mais 800 mil pessoas do que as estatísticas oficiais»
+    autor: Joaquim Miranda Sarmento
     classificacao: incorreta
     explicacao: >-
       A estatística oficial já indicava 11.424.031 residentes desde 22 de junho. Face à série antiga, a diferença é de
@@ -35,14 +36,17 @@ afirmacoes:
       cresceu 824.914 entre 2021 e 2025. Mas esse crescimento está nas estatísticas. A AIMA também não mostra uma
       população escondida: conta 1.585.854 estrangeiros, e o INE estima 1.597.539.
     fontes: [ine-nota, eco-ine, cnn-ine, aima-2025]
+    central: true
     destaque: true
   - texto: O Orçamento para 2027 indica mais 6,2 mil milhões de despesa em 2026 do que estava inscrito
+    autor: Joaquim Miranda Sarmento
     classificacao: confirmada
     explicacao: >-
       A proposta de outubro de 2025 previa uma despesa total de 140.245 milhões de euros em 2026. A de outubro de 2026
       estima 146.472 milhões. São mais 6.227 milhões.
     fontes: [cfp-2026, cfp-2027]
   - texto: «Esta diferença é despesa de capital (investimento)», por causa do PRR e das tempestades
+    autor: Joaquim Miranda Sarmento
     classificacao: enganadora
     explicacao: >-
       A despesa de capital sobe 2.575 milhões, ou 41% da diferença. A maior parte, 3.559 milhões, é despesa corrente
@@ -51,18 +55,21 @@ afirmacoes:
     fontes: [cfp-2026, cfp-2027, gov-audicao]
     destaque: true
   - texto: A dívida pública desce de cerca de 93% em 2024 para 87% este ano e 84,5% em 2027
+    autor: Joaquim Miranda Sarmento
     classificacao: confirmada
     explicacao: >-
       O Eurostat indica 93,0% do PIB em 2024. O Governo estima 87,5% em 2026 e 84,5% em 2027. O valor de 2026 está
       arredondado para baixo.
     fontes: [eurostat-divida, cfp-2027]
   - texto: O peso dos impostos desce até 23,8% do PIB
+    autor: Joaquim Miranda Sarmento
     classificacao: confirmada
     explicacao: >-
       É a previsão para 2027. Em 2025 eram 24,4%. Mas o valor só conta os impostos. Com as contribuições para a
       Segurança Social, a carga fiscal fica estável, em 35%.
     fontes: [cfp-2027]
   - texto: O investimento público fica acima da depreciação do capital público em 2027
+    autor: Joaquim Miranda Sarmento
     classificacao: confirmada
     explicacao: >-
       O Governo prevê 9.687 milhões de investimento em 2027. A depreciação foi de 7.534 milhões em 2025, o último ano
@@ -123,3 +130,8 @@ fontes:
     data: 22 de junho de 2026
     url: https://cnnportugal.iol.pt/populacao-em-portugal/ine/ine-reve-populacao-em-portugal-para-11-4-milhoes-apos-contabilizar-1-6-milhoes-de-estrangeiros/20260622/6a39128bd34edcee7c658f8c
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A frase dos «800 mil» dá o título a esta página, está incorreta e passa a limitar o índice a 4. As
+      classificações não mudaram. O índice passou de 6,5 para 4.

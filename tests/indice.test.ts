@@ -11,22 +11,33 @@ describe('calcularIndice', () => {
     expect(r).toMatchObject({ indice: 6, verificaveis: 17, total: 19, limitado: false });
   });
   it('dá os extremos 0 e 9', () => {
-    expect(calcularIndice(lista({ confirmada: 3 })).indice).toBe(9);
-    expect(calcularIndice(lista({ incorreta: 3 })).indice).toBe(0);
+    expect(calcularIndice(lista({ confirmada: 5 })).indice).toBe(9);
+    expect(calcularIndice(lista({ incorreta: 5 })).indice).toBe(0);
   });
   it('arredonda ao meio ponto mais próximo', () => {
-    expect(calcularIndice(lista({ confirmada: 1, incorreta: 1 })).indice).toBe(4.5); // 4,5
+    expect(calcularIndice(lista({ confirmada: 3, incorreta: 3 })).indice).toBe(4.5); // 4,5
     expect(calcularIndice(lista({ confirmada: 8, enganadora: 1 })).indice).toBe(8.5); // 8,33
     expect(calcularIndice(lista({ confirmada: 6, incorreta: 1 })).indice).toBe(7.5); // 7,71
   });
   it('arredonda para cima quando fica a meio de dois valores', () => {
-    expect(calcularIndice(lista({ confirmada: 3, incorreta: 1 })).indice).toBe(7); // 6,75
-    expect(calcularIndice(lista({ confirmada: 1, incorreta: 3 })).indice).toBe(2.5); // 2,25
+    expect(calcularIndice(lista({ confirmada: 6, incorreta: 2 })).indice).toBe(7); // 6,75
+    expect(calcularIndice(lista({ confirmada: 2, incorreta: 6 })).indice).toBe(2.5); // 2,25
   });
   it('não dá índice abaixo de metade, mas dá com exatamente metade', () => {
-    expect(calcularIndice(lista({ confirmada: 1, 'nao-verificavel': 2 })).indice).toBeNull();
-    expect(calcularIndice(lista({ confirmada: 1, 'nao-verificavel': 1 })).indice).toBe(9);
+    expect(calcularIndice(lista({ confirmada: 5, 'nao-verificavel': 6 }))).toMatchObject({ indice: null, semIndice: 'metade' });
+    expect(calcularIndice(lista({ confirmada: 5, 'nao-verificavel': 5 }))).toMatchObject({ indice: 9, semIndice: null });
     expect(calcularIndice([]).indice).toBeNull();
+  });
+  it('não dá índice com menos de cinco afirmações verificáveis', () => {
+    expect(calcularIndice(lista({ confirmada: 4, 'nao-verificavel': 1 }))).toMatchObject({ indice: null, semIndice: 'poucas', verificaveis: 4 });
+    expect(calcularIndice(lista({ confirmada: 4, incorreta: 1 })).indice).toBe(7);
+  });
+  it('não dá índice quando as afirmações são de mais de uma pessoa', () => {
+    const de = (autor?: string) => ({ classificacao: 'confirmada' as const, autor });
+    expect(calcularIndice([de('A'), de('A'), de('A'), de('A'), de('B')])).toMatchObject({ indice: null, semIndice: 'autores' });
+    expect(calcularIndice([de('A'), de('A'), de('A'), de('A'), de()])).toMatchObject({ indice: null, semIndice: 'autores' });
+    expect(calcularIndice(Array.from({ length: 5 }, () => de('A'))).indice).toBe(9);
+    expect(calcularIndice(Array.from({ length: 5 }, () => de())).indice).toBe(9);
   });
   it('limita a 4 quando uma afirmação central está incorreta', () => {
     const r = calcularIndice([...lista({ confirmada: 9 }), { classificacao: 'incorreta', central: true }]);

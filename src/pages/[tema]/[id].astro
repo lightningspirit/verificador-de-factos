@@ -36,7 +36,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
       </div>
       <aside aria-label="Índice e artigo original">
         <div class="pilha">
-          <Indice valor={r.indice} grande />
+          <Indice valor={r.indice} motivo={r.semIndice} grande />
           <Contagem contagem={r.contagem} />
           <p class="nota">{r.verificaveis} das {r.total} afirmações puderam ser verificadas.{naoVerificaveis > 0 && ' As restantes não contam para o índice.'} <a href="#calculo">Ver o cálculo</a></p>
         </div>
@@ -60,7 +60,8 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
             <h3>{i + 1}. {a.texto}</h3>
             <div>
               <p>{a.explicacao}</p>
-              {a.central && <p class="nota">Afirmação central do artigo.</p>}
+              {a.autor && <p class="nota">Afirmação de {a.autor}.</p>}
+              {a.central && <p class="nota">{a.autor ? 'Afirmação principal desta verificação.' : 'Afirmação central do artigo.'}</p>}
               {a.fontes.length > 0 && <p class="nota">{a.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {a.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#fonte-${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>}
             </div>
           </li>

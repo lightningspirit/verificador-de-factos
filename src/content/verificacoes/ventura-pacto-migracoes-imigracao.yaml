@@ -15,7 +15,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Observador.
@@ -27,14 +27,17 @@ limites:
 - O pacto pode ter efeitos no futuro. Ainda não há dados para os medir.
 afirmacoes:
 - texto: O Pacto para as Migrações e Asilo «levou a que viessem de todas as partes do mundo imigrantes para a União Europeia»
+  autor: André Ventura
   classificacao: incorreta
   explicacao: >-
     O pacto foi votado em abril de 2024 e só se aplica desde 12 de junho de 2026, 17 dias antes desta declaração. O aumento de que André Ventura
     falava é anterior: entre 2021 e 2025, a população estrangeira em Portugal cresceu 849 384 pessoas. Uma regra que ainda não se aplicava não
     pode ser a causa.
   fontes: [nm-pacto, ine-populacao]
+  central: true
   destaque: true
 - texto: O pacto foi aprovado «com os votos contra do Chega», mas com o voto favorável dos partidos associados ao PS e ao PSD
+  autor: André Ventura
   classificacao: enganadora
   explicacao: >-
     A parte sobre o PS e o PSD está certa no essencial. No regulamento principal, os seis eurodeputados do PSD e do CDS-PP que votaram foram a
@@ -42,12 +45,14 @@ afirmacoes:
     que estava ligado, o ID, teve 47 votos contra e uma abstenção.
   fontes: [htv]
 - texto: «Quem aprovou o Orçamento do Estado? Foi o PS. Quem aprovou a Prestação Social Única? Foi o PS»
+  autor: André Ventura
   classificacao: enganadora
   explicacao: >-
     O PS permitiu a aprovação, mas não votou a favor. Absteve-se na votação final do Orçamento para 2026 e na da Prestação Social Única. Os votos
     a favor foram do PSD e do CDS-PP. O Chega votou contra os dois diplomas. No segundo caso, houve um acordo do PS com o PSD e o CDS-PP.
   fontes: [eco-oe2026, lusa-psu]
 - texto: «Quem chumbou a revisão do pacote laboral? Não foi o PS, foi o Chega»
+  autor: André Ventura
   classificacao: enganadora
   explicacao: >-
     Os dois votaram contra, em 19 de junho de 2026, tal como outros partidos. O voto do Chega foi decisivo: PSD, CDS-PP e IL, que votaram a favor,
@@ -113,3 +118,8 @@ fontes:
   data: '2026'
   url: https://www.tribunalconstitucional.pt/tc/imprensa0200-bd9300.html
   tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 4,5). O método 1.3 não calcula o índice quando as afirmações são de mais
+      de uma pessoa. As classificações não mudaram.

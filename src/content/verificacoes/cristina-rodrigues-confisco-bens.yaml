@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo da notícia e a transcrição oficial do debate, de onde vêm as citações.
@@ -26,24 +26,29 @@ limites:
 - O valor da Comissão Europeia é de 2022 e é uma estimativa. «Retrocesso» é uma opinião.
 afirmacoes:
 - texto: A não recuperação dos ativos do crime «custa cerca de 140 milhões de euros, no seio da União Europeia»
+  autor: Cristina Rodrigues
   classificacao: incorreta
   explicacao: >-
     A ordem de grandeza está errada. A Comissão Europeia indica mais de 139 mil milhões de euros por ano, cerca de mil vezes mais. O valor também
     mede outra coisa: são as receitas dos grupos criminosos, e não o que fica por recuperar. Segundo a Comissão, só 1% dos bens do crime é confiscado.
   fontes: [dar, comissao]
+  central: true
   destaque: true
 - texto: «O Governo, em vez de aumentar o prazo [de prescrição], ainda reduz esse prazo»
+  autor: Cristina Rodrigues
   classificacao: nao-verificavel
   explicacao: >-
     Não conseguimos confirmar qual era o prazo anterior. No mesmo debate, o PSD disse que a lei não previa nenhum para este processo e que a proposta
     criava dois, de 10 e 15 anos. A ministra confirmou apenas que não quis aumentar o prazo.
   fontes: [dar]
 - texto: O Conselho Superior do Ministério Público diz que o artigo 6.º-A «não transpõe o artigo 14.º da Diretiva»
+  autor: Cristina Rodrigues
   classificacao: nao-verificavel
   explicacao: >-
     A citação está na transcrição do debate, mas não encontrámos o parecer para a confirmar.
   fontes: [dar]
 - texto: «O Chega não vai inviabilizar a proposta»
+  autor: Cristina Rodrigues
   classificacao: confirmada
   explicacao: >-
     O Chega absteve-se na votação de 13 de fevereiro de 2026. Na votação final, votou a favor, com o PSD e o CDS-PP. A exigência de prazos mais
@@ -79,3 +84,8 @@ fontes:
   data: 28 de julho de 2026
   url: https://files.diariodarepublica.pt/1s/2026/07/14400/0000300033.pdf
   tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 6). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

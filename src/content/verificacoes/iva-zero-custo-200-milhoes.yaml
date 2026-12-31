@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
@@ -27,6 +27,7 @@ limites:
   - Não avaliámos se o IVA zero é uma boa medida. É uma opção política.
 afirmacoes:
   - texto: A estimativa de 200 milhões de euros por trimestre para o IVA zero «até é conservadora»
+    autor: Joaquim Miranda Sarmento
     classificacao: enganadora
     explicacao: >-
       O valor aproxima-se das primeiras estimativas de 2023, entre 184 e 194 milhões por trimestre. Mas as contas finais
@@ -36,20 +37,25 @@ afirmacoes:
     central: true
     destaque: true
   - texto: Em 2023, a medida custou, «em nove meses, cerca de 600 milhões»
-    classificacao: incorreta
+    autor: Joaquim Miranda Sarmento
+    classificacao: enganadora
     explicacao: >-
-      A Conta Geral do Estado regista 265,9 milhões em 2023 e mais 57,1 milhões em 2024. São 323 milhões, de 18 de abril de
-      2023 a 4 de janeiro de 2024. Os 600 milhões foram o custo anunciado do pacote, com os apoios à produção agrícola. Só em
-      imposto, a estimativa mais alta do Governo de então foi de 550 milhões.
+      O valor existe, mas mede outra coisa: foi o custo anunciado do pacote, com os apoios à produção agrícola. A
+      Conta Geral do Estado regista 265,9 milhões em 2023 e mais 57,1 milhões em 2024. São 323 milhões, de 18 de
+      abril de 2023 a 4 de janeiro de 2024. Só em imposto, a estimativa mais alta do Governo de então foi de 550
+      milhões.
     fontes: [cge2023, cge2024, governo2023, observador]
+    central: true
     destaque: true
   - texto: Os preços dos alimentos aumentaram entre 2023 e 2026
+    autor: Joaquim Miranda Sarmento
     classificacao: confirmada
     explicacao: >-
       Em novembro de 2026, os preços dos alimentos estavam 9,9% acima da média de abril a dezembro de 2023, o período do IVA
       zero. Com preços mais altos, a isenção custa mais.
     fontes: [eurostat]
   - texto: O IVA zero foi aplicado pela primeira vez em 2023, pelo Governo de António Costa
+    autor: Joaquim Miranda Sarmento
     classificacao: confirmada
     explicacao: >-
       A isenção começou a 18 de abril de 2023 e abrangeu 46 tipos de alimentos. Foi prolongada até ao fim do ano e terminou a 4
@@ -104,3 +110,9 @@ fontes:
     data: 27 de novembro de 2026
     url: https://eco.sapo.pt/2026/11/27/melao-incluido-melancia-de-fora-veja-a-lista-dos-alimentos-com-iva-zero-que-o-chega-quer-recuperar/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      «Cerca de 600 milhões» passou de incorreta a enganadora: o valor foi anunciado em 2023, mas para o pacote
+      completo. A página deixou de ter índice (era 5,5): o método 1.3 exige pelo menos cinco afirmações
+      verificáveis.

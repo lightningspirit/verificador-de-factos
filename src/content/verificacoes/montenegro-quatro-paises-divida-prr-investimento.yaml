@@ -12,7 +12,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o artigo completo. Não vimos o vídeo do debate.
@@ -24,22 +24,27 @@ limites:
   - "Não verificámos os 5.200 milhões de impostos «devolvidos», os 1.300 milhões de apoio nos combustíveis nem a opinião sobre o IVA zero."
 afirmacoes:
   - texto: "«Só quatro países da Europa» crescem acima da média, têm contas equilibradas e «descem dívida abaixo da média da UE»: Portugal, Dinamarca, Chipre e Irlanda"
+    autor: Luís Montenegro
     classificacao: incorreta
     explicacao: >-
       Portugal cresce mais do que a UE (2,3% contra 1,4%, em 2026) e tem um excedente previsto de 0,1% do PIB. Mas a dívida prevista é de 86,5% do PIB, acima dos 83,9% da UE. Só fica abaixo da média da zona euro (89,6%). A Comissão prevê que passe para baixo da média da UE em 2027, e o próprio Governo o disse em novembro. A Irlanda também falha: a previsão para 2026 é uma queda do PIB de 0,4%. Se bastasse a dívida descer, a Grécia também entrava na lista: cresce 1,8%, tem excedente e a dívida desce.
     fontes: [ce, eurostat-divida, governo-ce]
+    central: true
     destaque: true
   - texto: "O PRR foi executado «dentro do prazo», com «execução a 100%»"
+    autor: Luís Montenegro
     classificacao: confirmada
     explicacao: >-
       Portugal cumpriu os 379 marcos e metas da versão final. Bruxelas aprovou o último pedido a 20 de novembro e pagou-o a 22 de dezembro, já depois do debate. O total recebido é de 21.905 milhões de euros. A execução a 100% mede os compromissos com Bruxelas. A 16 de dezembro, os beneficiários tinham recebido 16.293 milhões. Dos 138 investimentos analisados pela comissão de acompanhamento, 43 estavam operacionais.
     fontes: [prr, eco-prr, obs-cna]
   - texto: "Portugal não perdeu «nenhum cêntimo» do PRR"
+    autor: Luís Montenegro
     classificacao: enganadora
     explicacao: >-
-      Portugal recebeu tudo o que estava na versão final do plano. Mas essa versão é mais pequena. Em novembro de 2023, o PRR valia 22.210 milhões de euros e tinha 463 marcos e metas. Acabou com 21.905 milhões e 379 marcos, depois de sete reprogramações. São cerca de 300 milhões a menos.
+      Portugal recebeu tudo o que estava na versão final do plano. Mas essa versão é mais pequena. Em novembro de 2023, o PRR valia 22.216 milhões de euros e tinha 463 marcos e metas. Acabou com 21.905 milhões e 379 marcos, depois de sete reprogramações. São cerca de 300 milhões a menos.
     fontes: [prr, eco-cna]
   - texto: "Portugal registou o melhor ano de investimento estrangeiro"
+    autor: Luís Montenegro
     classificacao: enganadora
     explicacao: >-
       O Governo refere-se aos contratos assinados com a AICEP. Em 2025, tiveram o maior valor desde a Autoeuropa. O investimento direto estrangeiro total, medido pelo Banco de Portugal, desceu 34,9% nesse ano: de 13.071 para 8.510 milhões de euros.
@@ -99,3 +104,8 @@ fontes:
     data: "27 de fevereiro de 2026"
     url: https://observador.pt/2026/02/27/investimento-direto-estrangeiro-em-portugal-cai-349-em-2025-para-8-510-milhoes-de-euros/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 4). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram. Corrigimos o valor do PRR em novembro de 2023 para 22.216 milhões.

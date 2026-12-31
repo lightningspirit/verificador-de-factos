@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Jornal Económico.
@@ -27,25 +27,30 @@ limites:
   - A proposta para os restantes 50,1% da TAP não é vinculativa e precisa de aprovação.
 afirmacoes:
   - texto: «Nos termos deles, nós vamos recuperar o investimento que foi feito na TAP»
+    autor: Pedro Nuno Santos
     classificacao: enganadora
     explicacao: >-
       O Estado pôs 3.344 milhões de euros na TAP. A venda decidida, de 49,9%, vale 1.201 milhões, ou 36%. Com a segunda fase, que não está decidida,
       o total sobe para 2.552 milhões, ou 76%, e inclui 488 milhões em ações da Lufthansa. O resto depende de dividendos e da subida dessas ações.
       É o cenário do Governo, não um resultado garantido.
     fontes: [eco-proposta]
+    central: true
     destaque: true
   - texto: «Luís Montenegro disse que era um crime político e financeiro»
+    autor: Pedro Nuno Santos
     classificacao: confirmada
     explicacao: >-
       Disse-o em 1 de outubro de 2022, em Montemor-o-Velho: «Foi um crime político e financeiro, que tem custos». Voltou a acusar o Governo de
       «crime político e crime financeiro» em outubro de 2023. Falava da forma como o Governo conduziu todo o processo da TAP.
     fontes: [observador-2022, eco-2023]
   - texto: Luís Montenegro disse «que era impossível algum dia recuperar o investimento»
+    autor: Pedro Nuno Santos
     classificacao: nao-verificavel
     explicacao: >-
       Não encontrámos esta frase nem uma equivalente nas declarações de Luís Montenegro que consultámos. Isso não prova que não a tenha dito.
     fontes: []
   - texto: A venda «só existiu porque […] houve um Governo que resgatou e salvou a TAP»
+    autor: Pedro Nuno Santos
     classificacao: confirmada
     explicacao: >-
       Em 2021, a Comissão Europeia concluiu que, sem o auxílio, a TAP não conseguiria pagar as dívidas, teria de pedir a insolvência e deixaria
@@ -83,3 +88,8 @@ fontes:
     data: dezembro de 2021
     url: https://ec.europa.eu/competition/state_aid/cases1/202207/SA_60165_C036DE7E-0000-C67F-9BD8-F585BE03EBD8_300_1.pdf
     tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 7,5). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

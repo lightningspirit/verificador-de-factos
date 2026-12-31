@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo na CNN Portugal. Não vimos o comentário em vídeo.
@@ -27,14 +27,17 @@ limites:
   - Não avaliámos o efeito da política do Governo na descida, nem as consequências de deportações para a economia.
 afirmacoes:
   - texto: Em 2025 entraram menos 35% de estrangeiros em Portugal
+    autor: Paulo Portas
     classificacao: enganadora
     explicacao: >-
       A queda de 35,6% é de todos os imigrantes, de 394.904 para 254.253. Destes, 89.659 tinham nacionalidade portuguesa em
       2025. Os estrangeiros passaram de 304.386 para 164.594, menos 45,9%. O sentido está certo, mas a queda de
       estrangeiros foi maior.
     fontes: [eco-imigracao, eurostat-entradas]
+    central: true
     destaque: true
   - texto: As saídas de estrangeiros foram superiores às saídas de portugueses
+    autor: Paulo Portas
     classificacao: confirmada
     explicacao: >-
       Em 2025 saíram 95.369 estrangeiros e 84.579 portugueses. Mas não é uma novidade de 2025. Em 2024 já tinham saído
@@ -42,11 +45,13 @@ afirmacoes:
     fontes: [dn-saidas, eurostat-saidas]
     destaque: true
   - texto: A população não desceu
+    autor: Paulo Portas
     classificacao: confirmada
     explicacao: >-
       Aumentou 36.809 pessoas em 2025, para 11.424.031. O número de residentes estrangeiros também subiu, em 59.113.
     fontes: [eco-ine]
   - texto: Portugal tem uma média de idades de 47 anos
+    autor: Paulo Portas
     classificacao: desatualizada
     explicacao: >-
       A idade mediana era de 47,3 anos em 2024, na série antiga do INE. A revisão de junho de 2026 contou mais imigrantes,
@@ -54,6 +59,7 @@ afirmacoes:
       calculada por nós com dados do Eurostat, é de cerca de 45 anos.
     fontes: [cnn-mediana, eco-ine, eurostat-idades]
   - texto: As manifestações de interesse «eram um papelinho e nada mais»
+    autor: Paulo Portas
     classificacao: enganadora
     explicacao: >-
       O regime era pouco exigente, mas não bastava um papel. Pedia trabalho ou, pelo menos, uma promessa de contrato.

@@ -12,7 +12,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o artigo completo. Não ouvimos as declarações.
@@ -24,23 +24,27 @@ limites:
   - "Não encontrámos o número de pessoas com pensão abaixo de 500 euros que também recebem CSI."
 afirmacoes:
   - texto: "Mais de um milhão de reformados e pensionistas recebe menos de 500 euros"
+    autor: Paulo Raimundo
     classificacao: confirmada
     explicacao: >-
       No fim de 2024, 986,2 mil pensionistas de velhice da Segurança Social recebiam menos de 500 euros por mês, segundo a CGTP, com dados do Ministério do Trabalho. São 51,2% do total. O número não inclui as pensões de invalidez e de sobrevivência. O Banco de Portugal confirma a escala: metade dos pensionistas de velhice do regime geral recebia menos de 462 euros.
     fontes: [cgtp, bdp]
     destaque: true
   - texto: "O aumento do CSI chega a 200 mil pessoas e deixa 800 mil de fora"
+    autor: Paulo Raimundo
     classificacao: desatualizada
     explicacao: >-
       O CSI tinha 208 mil beneficiários em dezembro de 2024, mas já eram 229 mil em julho de 2025 e cerca de 233 mil em setembro. Com estes dados, ficavam de fora cerca de 770 mil pessoas. É uma conta aproximada. Nem todas teriam direito ao apoio, porque o CSI depende do rendimento total.
     fontes: [cfp-csi, csi]
     central: true
   - texto: "PSD, CDS, Chega e IL deram uma «borla fiscal» de 2.000 milhões de euros a 19 grupos económicos, com a descida do IRC"
+    autor: Paulo Raimundo
     classificacao: incorreta
     explicacao: >-
       A lei desce a taxa geral de IRC de 20% para 17% até 2028, para todas as empresas a que se aplica. Também desce a taxa das pequenas e médias empresas. O Governo estima um custo de cerca de 300 milhões de euros por cada ponto. São 900 milhões por ano em 2028 e 1.800 milhões somados em três anos, para todas as empresas. As maiores empresas ganham mais em valor, mas não recebem tudo.
     fontes: [irc-lei, irc]
   - texto: "Os benefícios fiscais do Orçamento chegavam para aumentar todos os reformados em 70 euros"
+    autor: Paulo Raimundo
     classificacao: confirmada
     explicacao: >-
       A conta está certa. O Orçamento de 2025 previa 16.681 milhões de euros de despesa fiscal. Mais 70 euros em 14 meses para 2,5 milhões de pensionistas de velhice custam cerca de 2.450 milhões por ano. Mas 60,5% dessa despesa fiscal é IVA, quase toda por taxas reduzidas e intermédias, que baixam o preço de bens de consumo.
@@ -88,3 +92,8 @@ fontes:
     data: "10 de outubro de 2024"
     url: https://executivedigest.sapo.pt/oe2025-despesa-fiscal-do-estado-devera-subir-32-para-mais-de-16-680-me/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 6). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

@@ -15,7 +15,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: parcial
   nota: Lemos o título e o texto da página. Não vimos o vídeo da entrevista.
@@ -28,13 +28,16 @@ limites:
   - Os números são de pessoas com nacionalidade estrangeira. Quem nasceu no estrangeiro e tem nacionalidade portuguesa não está incluído.
 afirmacoes:
   - texto: «Cerca de um milhão de imigrantes em seis anos»
+    autor: Pedro Nuno Santos
     classificacao: confirmada
     explicacao: >-
       Em 1 de janeiro de 2019 havia 441.863 residentes com nacionalidade estrangeira. Em 1 de janeiro de 2025 havia 1.538.376. A diferença é de
       1.096.513 pessoas. O total mais do que triplicou. A diferença já desconta quem saiu, quem morreu e quem passou a ter nacionalidade portuguesa.
     fontes: [eurostat]
+    central: true
     destaque: true
   - texto: Pedro Nuno Santos «foi muito criticado quando defendeu o fim da figura da manifestação de interesse»
+    autor: Pedro Nuno Santos
     classificacao: confirmada
     explicacao: >-
       Em janeiro de 2025, disse numa entrevista ao Expresso que nem tudo tinha sido bem feito na imigração e recusou recuperar a manifestação
@@ -60,3 +63,8 @@ fontes:
     data: janeiro de 2025
     url: https://www.rtp.pt/noticias/politica/isabel-moreira-diz-que-posicoes-de-pedro-nuno-santos-sobre-imigracao-sao-estranhas-ao-ps_n1629779
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 9). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

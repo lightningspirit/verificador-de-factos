@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no ECO. Não ouvimos o discurso.
@@ -26,14 +26,17 @@ limites:
   - Não avaliámos as opiniões sobre o Governo, o Parlamento ou a escolha de Alcochete.
 afirmacoes:
   - texto: «A preços de hoje, vamos gastar 12 ou 13 ou 14 mil milhões de euros, que não temos, para fazer um aeroporto»
+    autor: Pedro Passos Coelho
     classificacao: enganadora
     explicacao: >-
       A estimativa da ANA para o aeroporto é de 7,9 a 8,9 mil milhões, a preços de 2024. Com os 3,5 mil milhões da terceira
       travessia do Tejo, chega a 11,4 a 12,4 mil milhões. Faltam os 250 km de estradas novas, ainda sem custo. Mas a travessia também serve a
       linha Lisboa-Madrid. O plano é pagar o aeroporto com taxas aeroportuárias, e só os acessos com dinheiro público.
     fontes: [eco-falta-saber, eco-ana, eco-centeno]
+    central: true
     destaque: true
   - texto: O atual aeroporto e um complementar davam «e sobrava, na altura, para os próximos 25 a 30 anos»
+    autor: Pedro Passos Coelho
     classificacao: enganadora
     explicacao: >-
       A Comissão Técnica Independente estudou a Portela com o Montijo. No cenário base, a solução esgotava em 2038. Mesmo com a
@@ -41,12 +44,14 @@ afirmacoes:
     fontes: [eco-localizacoes]
     destaque: true
   - texto: O PS e o Chega aprovaram alterações ao Orçamento do Estado para 2027 contra a vontade do Governo
+    autor: Pedro Passos Coelho
     classificacao: confirmada
     explicacao: >-
       Três medidas propostas pelo PS passaram com o apoio do Chega: o IVA zero em alimentos essenciais, a passagem de suplementos das
       pensões a aumentos permanentes e o fim de um benefício fiscal ao arrendamento. O Governo contesta-as.
     fontes: [eco-oe]
   - texto: A economia portuguesa está a crescer
+    autor: Pedro Passos Coelho
     classificacao: confirmada
     explicacao: >-
       No terceiro trimestre de 2026, o PIB subiu 2,4% em termos reais face ao mesmo trimestre de 2025. Tinha subido 2,4% no primeiro e
@@ -89,3 +94,8 @@ fontes:
     data: atualizado a 23 de dezembro de 2026
     url: https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en
     tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 6). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

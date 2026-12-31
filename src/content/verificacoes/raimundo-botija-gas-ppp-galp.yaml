@@ -12,7 +12,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o artigo completo. Não ouvimos o discurso.
@@ -24,32 +24,39 @@ limites:
   - "Não avaliamos se o Estado podia obrigar a Galp a baixar os preços."
 afirmacoes:
   - texto: "Uma botija de gás vende-se em Portugal por 37 a 40 euros e em Espanha por 16 euros"
+    autor: Paulo Raimundo
     classificacao: enganadora
     explicacao: >-
       A diferença é real, mas menor. Em agosto de 2026, a botija de butano de 13 kg tinha um preço médio anunciado de 35,96 euros. Tinha sido de 37,31 em maio. Em Espanha, o máximo desde 21 de julho era de 1,1757 euros por quilo sem impostos. Com IVA de 21%, uma botija de 12,5 kg fica perto de 18 euros. Por quilo, o preço português era quase o dobro.
     fontes: [erse, boe]
+    central: true
     destaque: true
   - texto: "As parcerias público-privadas custam 1.500 milhões de euros"
+    autor: Paulo Raimundo
     classificacao: confirmada
     explicacao: >-
       O Orçamento para 2026 prevê encargos líquidos de 1.489 milhões de euros, já descontadas as receitas. As rodovias são a maior parte: 950 milhões.
     fontes: [oe2026]
   - texto: "O Estado dá 1.900 milhões de euros em benefícios aos residentes não habituais"
+    autor: Paulo Raimundo
     classificacao: confirmada
     explicacao: >-
       A ordem de grandeza está certa. O benefício valeu 1.741 milhões de euros em 2024 e 2.099 milhões em 2025. É imposto que o Estado não cobra, não uma despesa paga. Não há garantia de que o cobrasse sem o regime.
     fontes: [cge, tc-rnh]
   - texto: "O Estado tem 8% do capital da Galp"
+    autor: Paulo Raimundo
     classificacao: confirmada
     explicacao: >-
       A Parpública, empresa do Estado, tem 8,2% da Galp. É o segundo maior acionista. O maior é a Amorim Energia, com 36,7%.
     fontes: [galp]
   - texto: "Os combustíveis continuam a aumentar «todas as semanas»"
+    autor: Paulo Raimundo
     classificacao: enganadora
     explicacao: >-
       A tendência era de subida: o gasóleo passou de uma média de 1,907 euros por litro em julho para 2,029 em agosto. Mas não foi todas as semanas. A 10 de agosto, doze dias antes do discurso, estava prevista uma descida para menos de 2 euros.
     fontes: [comb-mes, comb-semana]
   - texto: "O Orçamento transfere metade da verba do SNS para o setor privado"
+    autor: Paulo Raimundo
     classificacao: enganadora
     explicacao: >-
       Cerca de metade da despesa do SNS são compras de bens e serviços, mas incluem medicamentos e material clínico. Em 2025, os serviços de saúde comprados fora foram 4.258 milhões de euros, 25% da despesa total.

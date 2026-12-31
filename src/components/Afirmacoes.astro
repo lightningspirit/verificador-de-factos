@@ -10,7 +10,7 @@ const { lista, titulo: Titulo = 'h3' } = Astro.props;
       <Classe valor={a.classificacao} />
       <Titulo><a href={a.href}>{a.texto}</a></Titulo>
       <p>{a.explicacao}</p>
-      <p class="nota">{a.orgao}</p>
+      <p class="nota">{a.autor && `${a.autor}, `}{a.orgao}</p>
     </article>
   ))}
 </div>

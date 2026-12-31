@@ -14,23 +14,26 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Executive Digest.
 dadosAte: 2026-12-31
 limites:
   - O índice avalia as afirmações de Rui Tavares no congresso do Livre e uma informação da notícia. Não avalia opiniões, como «ideias desumanas».
-  - Uma das quatro afirmações é uma questão jurídica em aberto. Não conta para o índice.
+  - >-
+      Uma das três afirmações é uma questão jurídica em aberto. Não classificámos a frase sobre a «moeda de
+      troca», que é uma opinião.
   - Em 30 de dezembro de 2026, o Chega disse que voltou a entregar o projeto. O prazo de 30 dias só começa se o presidente da Assembleia da República
     o admitir.
   - A votação da reforma laboral é a de 19 de junho de 2026. Não verificámos propostas posteriores.
 afirmacoes:
   - texto: O processo de revisão começa «já a violar a letra e o espírito da Constituição»
+    autor: Rui Tavares
     classificacao: nao-verificavel
     explicacao: >-
       É uma interpretação jurídica em disputa. A Constituição diz que, apresentado um projeto, os outros têm de ser entregues em 30 dias. O presidente
-      da Assembleia entende que o prazo só conta depois de um projeto ser admitido, e o do Chega não o foi. A esquerda contestou esta decisão.
+      da Assembleia entende que o prazo só conta depois de um projeto ser admitido, e o do Chega não o foi. Vários partidos contestaram esta decisão.
       Não encontrámos decisão do Tribunal Constitucional.
     fontes: [constituicao, eco-prazo, observador-chega]
   - texto: A entrega de projetos de revisão constitucional está suspensa até dezembro, a pedido do PSD e do Chega
@@ -39,14 +42,8 @@ afirmacoes:
       Os dois partidos entregaram um requerimento conjunto em junho de 2026, com prazo até 30 de dezembro. O presidente da Assembleia devolveu
       ao Chega o projeto que este tinha entregado em 7 de maio.
     fontes: [eco-prazo]
-  - texto: Se os constituintes quisessem usar a revisão como «moeda de troca», «tinham estabelecido prazos diferentes»
-    classificacao: confirmada
-    explicacao: >-
-      O que se pode verificar é o prazo, e ele existe. O artigo 285.º, n.º 2, diz que, apresentado um projeto de revisão, «quaisquer outros terão
-      de ser apresentados no prazo de trinta dias». O texto não prevê a suspensão desse prazo. Também não diz quanto tempo pode demorar a admissão
-      do primeiro projeto.
-    fontes: [constituicao]
   - texto: «Derrotámos o pacote laboral»
+    autor: Rui Tavares
     classificacao: enganadora
     explicacao: >-
       A proposta foi rejeitada no Parlamento em 19 de junho de 2026, e o Livre votou contra. Mas o voto do Chega foi decisivo. PSD, CDS-PP e IL,
@@ -83,3 +80,8 @@ fontes:
     data: maio de 2025
     url: https://www.eleicoes.mai.gov.pt/legislativas2025/resultados/globais
     tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      Retirámos a afirmação sobre a «moeda de troca», que é uma opinião. A página deixou de ter índice (era 7): o
+      método 1.3 exige pelo menos cinco afirmações verificáveis.

@@ -15,7 +15,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Texto completo lido na página do ECO em 31 de dezembro de 2026, na versão atualizada às 17h41 do dia da greve.
@@ -25,8 +25,17 @@ limites:
   - Estes dados vêm do que as empresas declaram no Relatório Único. A resposta é obrigatória, mas pode haver greves por declarar.
   - Os dados não incluem a Administração Pública, os Açores e a Madeira. Não encontrámos um número oficial de grevistas nesses casos.
   - O número da greve geral é uma conta nossa. O ministério publica o total do ano (121 379) e o peso da greve geral (49,3%).
-  - Este artigo dá a mesma atenção às contas dos sindicatos e às do Governo. O índice avalia as afirmações citadas, não o trabalho do jornal.
+  - >-
+      Este artigo dá a mesma atenção às contas dos sindicatos e às do Governo. O título atribui cada número a quem
+      o disse.
 afirmacoes:
+  - texto: A CGTP e a UGT contaram três milhões em greve, e Luís Montenegro falou numa minoria
+    classificacao: confirmada
+    explicacao: >-
+      É o que diz o título, e está certo. As centrais sindicais indicaram mais de três milhões de grevistas, e o
+      primeiro-ministro disse que foi uma minoria. O título não apresenta nenhum dos números como certo.
+    fontes: [artigo]
+    central: true
   - texto: Mais de três milhões de trabalhadores aderiram à greve geral
     classificacao: incorreta
     explicacao: >-
@@ -35,7 +44,6 @@ afirmacoes:
       de 826 mil. Para chegar a três milhões, faltariam mais de dois milhões de grevistas nas empresas e nas regiões
       autónomas. Os sindicatos disseram que a estimativa usava dados da noite e da manhã, mas não mostraram as contas.
     fontes: [dgcp-sintese, dgaep-eco]
-    central: true
     destaque: true
   - texto: Quem fez greve foi uma minoria dos trabalhadores
     classificacao: confirmada
@@ -43,7 +51,6 @@ afirmacoes:
       Portugal tinha cerca de 4,56 milhões de trabalhadores por conta de outrem em 2025. Mesmo no cálculo mais alto,
       com todo o Estado em greve, os grevistas seriam cerca de 18%.
     fontes: [dgcp-sintese, dgaep-eco, eurostat-emprego]
-    central: true
   - texto: No setor privado e social, há relatos de adesões entre 0% e 10%
     classificacao: confirmada
     explicacao: >-
@@ -84,3 +91,14 @@ fontes:
     data: 18 de dezembro de 2026
     url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10_e/default/table?lang=en
     tipo: primaria
+  - id: artigo
+    entidade: ECO
+    titulo: CGTP e UGT contam três milhões de trabalhadores em greve. “Uma minoria”, diz Montenegro
+    url: https://eco.sapo.pt/2025/12/11/cgtp-ve-greve-geral-com-impacto-enormissimo-governo-desvaloriza/
+    tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A afirmação central passou a ser o título do jornal, que atribui bem os números. Antes, a página tinha
+      índice 4 por causa do número dos sindicatos, que o jornal cita sem o dar como certo. A página deixou de ter
+      índice: o método 1.3 exige pelo menos cinco afirmações verificáveis.

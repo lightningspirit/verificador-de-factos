@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado na CNN Portugal. Não vimos o vídeo do comentário.
@@ -26,20 +26,24 @@ limites:
   - Não avaliámos as opiniões sobre a venda, sobre a TAP ser uma «low-cost» ou sobre a devolução do dinheiro.
 afirmacoes:
   - texto: O Governo de António Costa teve um decreto-lei «que previa já os 100%»
+    autor: Miguel Sousa Tavares
     classificacao: enganadora
     explicacao: >-
       O decreto de setembro de 2023 permitia vender qualquer percentagem a partir de 51%, incluindo 100%. Não decidia a venda
       total. O ministro das Finanças de então disse que não estava definido se seriam «51%», «60%, 80% ou 100%». Admitiu até
       que o Estado mantivesse uma participação.
     fontes: [presidencia, eco-dez-pontos, eco-mudou]
+    central: true
     destaque: true
   - texto: O Presidente Marcelo Rebelo de Sousa não assinou esse decreto-lei
+    autor: Miguel Sousa Tavares
     classificacao: confirmada
     explicacao: >-
       Devolveu-o ao Governo a 27 de outubro de 2023, sem promulgação. Pediu clareza sobre o papel do Estado depois da venda, a
       compra e venda de ativos antes da privatização e a transparência do processo. Não recusou a privatização em si.
     fontes: [presidencia]
   - texto: Com a venda total, o Estado fica com 5% da Lufthansa e os respetivos dividendos
+    autor: Miguel Sousa Tavares
     classificacao: confirmada
     explicacao: >-
       É o que consta da proposta da Lufthansa para os restantes 50,1% da TAP: 863 milhões de euros em dinheiro e cerca de 5% do
@@ -70,3 +74,8 @@ fontes:
     data: 14 de outubro de 2026
     url: https://eco.sapo.pt/2026/10/14/lufthansa-quer-chegar-a-100-da-tap-por-mais-1-351-milhoes-governo-ve-recuperacao-da-injecao-do-estado/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 7). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

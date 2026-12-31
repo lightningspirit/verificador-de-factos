@@ -4,7 +4,7 @@ verificadoEm: 2026-12-31
 resumo: >-
   O artigo de opinião troca crescimento por tamanho. Em 2025, o fundo português foi o terceiro que mais cresceu na
   OCDE, mas é o nono em percentagem do PIB. A reserva cobre mais de dois anos de pensões só do sistema previdencial,
-  sem a Caixa Geral de Aposentações. O valor do fundo, por si só, não prova que as pensões são sustentáveis.
+  sem a Caixa Geral de Aposentações.
 artigo:
   titulo: Os (neo)liberais e o dinheiro das pensões dos outros
   autor: João Oliveira
@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Texto completo lido na página do Diário de Notícias em 31 de dezembro de 2026.
@@ -24,16 +24,9 @@ limites:
   - Não confirmámos o valor de 48,73 mil milhões de euros no final de julho de 2026 numa fonte oficial. O último valor que confirmámos é de 49,3 mil milhões no final de junho.
   - A OCDE mostra a posição de cada país em gráficos, sem tabela. As posições resultam da leitura desses gráficos.
   - Os 18,7 meses são um cálculo nosso, com a despesa mensal de 2025. Com as pensões de 2026, o valor seria menor.
+  - >-
+      Não classificámos a frase de que não há razão para alarme com a sustentabilidade. É uma opinião.
 afirmacoes:
-  - texto: A situação do fundo mostra que não há razão nenhuma para alarme quanto à sustentabilidade
-    classificacao: enganadora
-    explicacao: >-
-      O Governo prevê que o fundo não se esgote até 2070. Mas o mesmo relatório prevê défices desde o início da década
-      de 2040 e avisa que há pressão financeira. Também não inclui a Caixa Geral de Aposentações (CGA). Em 2024, o Tribunal
-      de Contas estimou ativos suficientes no sistema previdencial, mas não nos dois sistemas juntos.
-    fontes: [eic, tc]
-    central: true
-    destaque: true
   - texto: Portugal ocupou em 2025 o 3.º lugar dos países da OCDE com maiores fundos públicos de reserva para pensões
     classificacao: incorreta
     explicacao: >-
@@ -82,12 +75,6 @@ fontes:
     data: junho de 2026
     url: https://www.dgcp.mtsss.gov.pt/documents/10182/331337/Relatorio_Final_GT_Reforma_Seg_Social_Jun_2026.pdf/1e42612d-c6c0-4232-89df-810c44af07ef
     tipo: primaria
-  - id: tc
-    entidade: Tribunal de Contas
-    titulo: Auditoria ao Relatório sobre a Sustentabilidade Financeira da Segurança Social (relatório 17/2024)
-    data: dezembro de 2024
-    url: https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2024/rel017-2024-2s.pdf
-    tipo: primaria
   - id: gov-comissaria
     entidade: Governo de Portugal
     titulo: Indicação da Comissária Europeia, declaração do primeiro-ministro
@@ -105,3 +92,8 @@ fontes:
     titulo: Maria Luís Albuquerque defende reforço das pensões complementares
     url: https://www.rtp.pt/noticias/economia/maria-luis-albuquerque-defende-reforco-das-pensoes-complementares_n1720090
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      Retirámos a afirmação sobre a sustentabilidade, que é uma opinião. A página deixou de ter índice (era 5): o
+      método 1.3 exige pelo menos cinco afirmações verificáveis.

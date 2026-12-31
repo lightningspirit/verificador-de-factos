@@ -1,4 +1,4 @@
-import { CLASSIFICACOES, INDICE_MAXIMO, calcularIndice, fracao, numero, pontosDe, segmentos, type Classificacao } from '../lib/indice';
+import { CLASSIFICACOES, INDICE_MAXIMO, MOTIVOS, calcularIndice, fracao, numero, pontosDe, segmentos, type Classificacao } from '../lib/indice';
 
 // Percurso: escolher uma afirmação no diagrama
 const percurso = document.querySelector<HTMLElement>('[data-percurso]');
@@ -64,7 +64,7 @@ if (calc) {
     $('[data-sem-indice]').hidden = r.indice !== null;
     if (r.indice === null || r.exato === null || r.arredondado === null) {
       $('[data-conta]').textContent = `${r.verificaveis} de ${r.total} afirmações são verificáveis.`;
-      $('[data-regra]').textContent = r.total ? 'Com menos de metade, a página não mostra índice.' : 'Junte afirmações para calcular.';
+      $('[data-regra]').textContent = r.total ? `${MOTIVOS[r.semIndice ?? 'metade']} A página não mostra índice.` : 'Junte afirmações para calcular.';
       return;
     }
     const antes = r.arredondado;

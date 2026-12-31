@@ -3,7 +3,7 @@ tema: Economia
 verificadoEm: 2026-12-31
 resumo: >-
   Cotrim de Figueiredo diz que o IVA zero «não mexeu nos preços». Um estudo publicado pelo Banco de Portugal concluiu o contrário: 99% da
-  descida do imposto chegou aos consumidores. O aumento das propinas não seria de 14 ou 15 euros por mês, mas de 16 a 20 euros por ano.
+  descida do imposto chegou aos consumidores. O aumento das propinas não seria de 14 ou 15 euros por mês, mas de cerca de 20 euros por ano.
   Estão certas a conta sobre as rendas de 2.300 euros e a previsão de que o Orçamento perderia o excedente.
 artigo:
   titulo: '"É um desespero. O país está a tornar-se totalmente ingovernável"'
@@ -22,7 +22,7 @@ dadosAte: 2026-12-31
 limites:
   - O índice avalia as afirmações de João Cotrim de Figueiredo que o artigo cita. O título é uma opinião e não conta para o índice.
   - Não vimos o vídeo. Um número pode ter sido mal transcrito no artigo, sobretudo «por mês» na frase sobre as propinas.
-  - O aumento das propinas é um cálculo nosso, com uma inflação de 2,3% a 2,9% sobre 697 euros, o máximo nas licenciaturas. Os mestrados e doutoramentos podem ter valores mais altos.
+  - O aumento das propinas é um cálculo nosso, com 697 euros, o máximo nas licenciaturas, e uma inflação média perto de 3%. A proposta usava a inflação de 2026 sem habitação, que ainda não é final. Os mestrados e doutoramentos podem ter valores mais altos.
   - Não avaliámos o custo de «cinco milhões» do congelamento. Não encontrámos o cálculo oficial.
   - Não avaliámos as previsões sobre o efeito nas rendas nem se as medidas são boas ou más.
 afirmacoes:
@@ -37,9 +37,10 @@ afirmacoes:
   - texto: No congelamento das propinas, «estamos a falar de 14 ou 15 euros por mês»
     classificacao: incorreta
     explicacao: >-
-      O Governo queria subir as propinas ao ritmo da inflação. Sobre o máximo de 697 euros por ano, seriam 16 a 20 euros por ano. O
-      Governo falou em menos de dois euros por mês. O valor citado aproxima-se do aumento anual, não do mensal.
-    fontes: [ed-propinas, ed-valor]
+      O Governo queria subir as propinas ao ritmo da inflação. Em novembro, a inflação média de 12 meses era de 3,0%. Sobre o máximo
+      de 697 euros por ano, são cerca de 20 euros por ano. O Governo falou em menos de dois euros por mês. O valor citado aproxima-se
+      do aumento anual, não do mensal.
+    fontes: [ed-propinas, ed-valor, eurostat-precos]
     destaque: true
   - texto: O IVA zero «é regressiva»; «quem tem mais dinheiro, gasta mais, beneficia mais»
     classificacao: enganadora
@@ -61,9 +62,9 @@ afirmacoes:
   - texto: O ministro das Finanças estima que o IVA zero custe «cerca de 200 milhões» por trimestre
     classificacao: confirmada
     explicacao: >-
-      O ministro usou esse valor. A estimativa parece alta: em 2023, a Conta Geral do Estado registou 265,9 milhões em oito meses
-      e meio.
-    fontes: [eco-ministro, cge2023]
+      O ministro defendeu esse valor. A estimativa parece alta: a Conta Geral do Estado registou 323 milhões em oito meses e meio,
+      entre 2023 e o início de 2024. São cerca de 112 milhões por trimestre.
+    fontes: [eco-ministro, cge2023, cge2024]
   - texto: Sem o IRS de 10%, um senhorio tem de cobrar 2.760 euros para receber o que recebe hoje com 2.300
     classificacao: confirmada
     explicacao: >-
@@ -131,6 +132,18 @@ fontes:
     titulo: Conta Geral do Estado de 2023, volume I, tomo I (quadros 2.3 e 3.5)
     data: '2024'
     url: https://www.eo.gov.pt/politicaorcamental/ContaGeraldoEstado/2023/CGE_2023_vol1tomo01.pdf
+    tipo: primaria
+  - id: cge2024
+    entidade: Ministério das Finanças
+    titulo: Conta Geral do Estado de 2024, relatório
+    data: '2025'
+    url: https://www.eo.gov.pt/politicaorcamental/ContaGeraldoEstado/01_CGE2024_Relatorio_AnaliseGlobal_ContaSS.pdf
+    tipo: primaria
+  - id: eurostat-precos
+    entidade: Eurostat
+    titulo: Índice harmonizado de preços no consumidor, Portugal, média de 12 meses (prc_hicp_minr)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en
     tipo: primaria
   - id: eco-senhorios
     entidade: ECO

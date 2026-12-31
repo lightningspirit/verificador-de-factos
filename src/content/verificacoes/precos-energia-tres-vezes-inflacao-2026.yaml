@@ -1,0 +1,196 @@
+titulo: "Energia subiu três vezes mais do que a inflação em 2026, mas não explica a maior parte da subida dos preços"
+tema: Energia
+verificadoEm: 2026-12-31
+resumo: >-
+  O título está certo: em média, a energia subiu 9,54% e os preços em geral 3,06%, segundo a estimativa do INE. Três frases do texto induzem em erro. Por Ormuz passa cerca de um quinto do petróleo consumido no mundo, não um quarto. Os combustíveis explicam a aceleração dos preços, mas não a maior parte da subida. Os alimentos não transformados chegaram a subir 7,45%, e não pouco mais de 4%.
+artigo:
+  titulo: "Preços da energia subiram três vezes mais do que a inflação em 2026"
+  autor: "Diogo Mendo Fernandes"
+  orgao: "ECO"
+  publicadoEm: 2026-12-31
+  url: https://eco.sapo.pt/2026/12/31/precos-da-energia-subiram-tres-vezes-mais-do-que-a-inflacao-em-2026/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: "Texto completo e gráficos lidos na página do ECO em 31 de dezembro de 2026."
+dadosAte: 2026-12-30
+limites:
+  - "Os valores de dezembro e a média de 2026 são provisórios. O INE publica os dados definitivos em 13 de janeiro de 2027."
+  - "O peso da energia na subida dos preços é o nosso cálculo, com as médias de 12 meses do INE até novembro."
+  - "O site do Banco de Portugal recusou o acesso automático. Não lemos o boletim económico de dezembro."
+  - "As previsões do Banco de Portugal para 2027 e para os anos seguintes não foram classificadas."
+afirmacoes:
+  - texto: "Os preços da energia subiram três vezes mais do que a inflação em 2026"
+    classificacao: confirmada
+    explicacao: >-
+      A média de 2026 foi de 9,54% na energia e de 3,06% no total, ou seja, 3,1 vezes mais. A comparação usa o mesmo período e a mesma série. Em 2025, a energia tinha descido 0,23% em média.
+    fontes: [ine-dezembro, ine-media-2025]
+    central: true
+    destaque: true
+  - texto: "O índice dos produtos energéticos cresceu, em média, 9,54%, e o índice de preços no consumidor 3,1%"
+    classificacao: confirmada
+    explicacao: >-
+      O artigo apresenta os valores como cálculos do jornal. Os dois estão também no quadro da estimativa rápida do INE, como variação média dos últimos 12 meses.
+    fontes: [ine-dezembro]
+  - texto: "Pelo estreito de Ormuz passa cerca de um quarto do crude consumido a nível mundial"
+    classificacao: enganadora
+    explicacao: >-
+      A proporção de um quarto refere-se ao petróleo transportado por mar. Em relação ao consumo mundial, é cerca de um quinto. São os dados da agência de energia dos Estados Unidos para 2024 e o início de 2025, antes da guerra, e incluem produtos refinados.
+    fontes: [eia]
+    destaque: true
+  - texto: "Os combustíveis chegaram a estar na bomba acima dos 2 euros por litro"
+    classificacao: confirmada
+    explicacao: >-
+      O gasóleo chegou a 2,21 euros em 21 de setembro e a gasolina 95 a 2,11 euros em 12 de outubro. São preços médios semanais, com impostos.
+    fontes: [boletim-petrolifero]
+  - texto: "A inflação da energia teve dois dígitos em abril e maio, abrandou em junho e julho e chegou a 17,4% em outubro"
+    classificacao: confirmada
+    explicacao: >-
+      Foi de 11,68% em abril, 13,14% em maio, 9,12% em junho e 8,67% em julho. Voltou a acelerar em agosto, para 12,20%, e chegou a 17,38% em outubro.
+    fontes: [ine-abril, ine-maio, ine-junho, ine-julho, ine-agosto, ine-novembro]
+  - texto: "A inflação média de 2026 é a mais elevada em Portugal desde 2023. Em 2025, os preços subiram 2,3%"
+    classificacao: confirmada
+    explicacao: >-
+      A média foi de 4,31% em 2023, 2,34% em 2025 e 3,06% em 2026. O último valor é provisório.
+    fontes: [ine-dezembro, ine-media-2023, ine-media-2025]
+  - texto: "Os preços dos combustíveis foram os principais impulsionadores da subida generalizada dos preços"
+    classificacao: enganadora
+    explicacao: >-
+      Explicam quase toda a aceleração face a 2025, mas não a maior parte da subida. Sem energia, os preços subiram 2,66% em média nos 12 meses até novembro. Com energia, subiram 2,99%. Pelas nossas contas, toda a energia vale cerca de um sexto da subida. Os serviços, que subiram 3,80%, valem mais de metade.
+    fontes: [ine-media-novembro, ine-media-2025]
+    destaque: true
+  - texto: "A inflação atingiu 3,8% em outubro, um máximo desde maio de 2023"
+    classificacao: confirmada
+    explicacao: >-
+      Foi de 3,80% em outubro de 2026 e de 3,98% em maio de 2023. Entre as duas datas, o valor mais alto foi o de agosto de 2023, com 3,7%.
+    fontes: [ine-novembro, ine-maio-2023, ine-agosto-2023]
+  - texto: "Em dezembro, a inflação abrandou para 3%, o valor mais baixo desde março"
+    classificacao: confirmada
+    explicacao: >-
+      Foi de 2,97% em dezembro e de 2,71% em março. Em julho, também arredondava para 3,0%, mas era de 3,04%. O INE atribui o abrandamento aos combustíveis e aos alimentos não transformados.
+    fontes: [ine-dezembro, ine-marco, ine-julho]
+  - texto: "Em dezembro, a energia abrandou para 11,8%, os alimentos não transformados para 3,2% e a inflação subjacente para 2,3%"
+    classificacao: confirmada
+    explicacao: >-
+      São os valores da estimativa do INE. Em novembro, eram 14,3%, 4,4% e 2,5%.
+    fontes: [ine-dezembro]
+  - texto: "O preço dos alimentos não transformados chegou a aumentar mais de 4% este ano, longe dos valores da energia"
+    classificacao: enganadora
+    explicacao: >-
+      O máximo foi quase o dobro: 7,45% em abril. A média do ano foi de 4,91%. Em janeiro e fevereiro, estes alimentos subiram mais do que a energia, que ainda descia.
+    fontes: [ine-dezembro, ine-janeiro, ine-fevereiro, ine-abril]
+  - texto: "A inflação subjacente subiu de 1,8% em janeiro para 2,8% em outubro"
+    classificacao: confirmada
+    explicacao: >-
+      Foi de 1,80% em janeiro e de 2,79% em outubro. Este indicador exclui a energia e os alimentos não transformados.
+    fontes: [ine-janeiro, ine-novembro]
+  - texto: "O Banco de Portugal descreve uma transmissão «quase completa» da subida dos refinados aos preços na bomba"
+    classificacao: nao-verificavel
+    explicacao: >-
+      A frase é citada do boletim económico de dezembro, que não conseguimos abrir.
+fontes:
+  - id: ine-dezembro
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de Preços no Consumidor, estimativa rápida de dezembro de 2026"
+    data: "30 de dezembro de 2026"
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571324&DESTAQUESmodo=2
+    tipo: primaria
+  - id: ine-novembro
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de Preços no Consumidor, estimativa rápida de novembro de 2026"
+    data: "novembro de 2026"
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=831502642&att_display=n&att_download=y
+    tipo: primaria
+  - id: ine-janeiro
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, taxa homóloga por agregados especiais, janeiro de 2026"
+    data: "janeiro de 2026"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202601
+    tipo: primaria
+  - id: ine-fevereiro
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, taxa homóloga por agregados especiais, fevereiro de 2026"
+    data: "fevereiro de 2026"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202602
+    tipo: primaria
+  - id: ine-marco
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, taxa homóloga por agregados especiais, março de 2026"
+    data: "março de 2026"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202603
+    tipo: primaria
+  - id: ine-abril
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, taxa homóloga por agregados especiais, abril de 2026"
+    data: "abril de 2026"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202604
+    tipo: primaria
+  - id: ine-maio
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, taxa homóloga por agregados especiais, maio de 2026"
+    data: "maio de 2026"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202605
+    tipo: primaria
+  - id: ine-junho
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, taxa homóloga por agregados especiais, junho de 2026"
+    data: "junho de 2026"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202606
+    tipo: primaria
+  - id: ine-julho
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, taxa homóloga por agregados especiais, julho de 2026"
+    data: "julho de 2026"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202607
+    tipo: primaria
+  - id: ine-agosto
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, taxa homóloga por agregados especiais, agosto de 2026"
+    data: "agosto de 2026"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202608
+    tipo: primaria
+  - id: ine-maio-2023
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, taxa homóloga por agregados especiais, maio de 2023"
+    data: "maio de 2023"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202305
+    tipo: primaria
+  - id: ine-agosto-2023
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, taxa homóloga por agregados especiais, agosto de 2023"
+    data: "agosto de 2023"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202308
+    tipo: primaria
+  - id: ine-media-2023
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, variação média de 12 meses por agregados especiais, dezembro de 2023"
+    data: "dezembro de 2023"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014650&lang=PT&Dim1=S3A202312
+    tipo: primaria
+  - id: ine-media-2025
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, variação média de 12 meses por agregados especiais, dezembro de 2025"
+    data: "dezembro de 2025"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014650&lang=PT&Dim1=S3A202512
+    tipo: primaria
+  - id: ine-media-novembro
+    entidade: "Instituto Nacional de Estatística"
+    titulo: "Índice de preços no consumidor, variação média de 12 meses por agregados especiais, novembro de 2026"
+    data: "novembro de 2026"
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014650&lang=PT&Dim1=S3A202611
+    tipo: primaria
+  - id: eia
+    entidade: "U.S. Energy Information Administration"
+    titulo: "Amid regional conflict, the Strait of Hormuz remains critical oil chokepoint"
+    data: "junho de 2025"
+    url: https://www.eia.gov/todayinenergy/detail.php?id=65504
+    tipo: primaria
+  - id: boletim-petrolifero
+    entidade: "Comissão Europeia"
+    titulo: "Weekly Oil Bulletin, histórico de preços com impostos"
+    data: "28 de dezembro de 2026"
+    url: https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en
+    tipo: primaria

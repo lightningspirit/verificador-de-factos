@@ -1,0 +1,101 @@
+titulo: "Estrangeiros nos centros de saúde são mesmo 1,1 milhões, e a Segurança Social não os desmente"
+tema: Saúde
+verificadoEm: 2026-12-31
+resumo: >-
+  Os dados do SNS confirmam mais de 1,1 milhões de estrangeiros inscritos e 45% sem médico de família. José Luís
+  Carneiro diz que os números da Segurança Social são «completamente opostos», mas esses contam só quem desconta. As
+  duas contas medem grupos diferentes e podem estar certas ao mesmo tempo.
+artigo:
+  titulo: "José Luís Carneiro duvida de número de estrangeiros inscritos nos centros de saúde. \"Governo tem muita habilidade em distrair atenções\""
+  autor: Miguel Pinheiro Correia
+  orgao: Observador
+  publicadoEm: 2026-12-14
+  url: https://observador.pt/2026/12/14/jose-luis-carneiro-duvida-de-numero-de-estrangeiros-inscritos-nos-centros-de-saude-governo-tem-muita-habilidade-em-distrair-atencoes/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: "Lemos o texto completo no Observador e a notícia do mesmo dia com os números."
+dadosAte: 2026-12-31
+limites:
+  - "O índice junta números do Observador e afirmações de José Luís Carneiro. O jornal relata a dúvida do líder do PS, não a apoia."
+  - "Os dados por nacionalidade começam em julho de 2026. Para os anos anteriores só há números de outras fontes, que podem usar regras diferentes."
+  - "Estes dados contam a nacionalidade. Não mostram há quanto tempo a pessoa vive em Portugal nem quantas vezes usa o SNS."
+  - "O SNS avisa, através da ACSS, que as diferenças entre grupos não provam um tratamento diferente. As percentagens são cálculos nossos."
+afirmacoes:
+  - texto: "Os estrangeiros inscritos nos centros de saúde passaram os 1,1 milhões em outubro"
+    classificacao: confirmada
+    explicacao: >-
+      Eram 1.114.223 no fim de outubro, segundo os dados atuais do portal. O valor foi ligeiramente revisto. Em
+      novembro subiu para 1.125.925. É menos do que os 1,6 milhões de residentes estrangeiros que o INE estima.
+    fontes: [cspn, rtp-pop]
+    destaque: true
+  - texto: "45% dos estrangeiros não têm médico de família"
+    classificacao: confirmada
+    explicacao: >-
+      São 491.479 em 1.094.356 que podem ter médico, ou 44,9%. Entre os portugueses são 9,3%. Em número, há mais
+      portugueses sem médico: 887.275.
+    fontes: [cspn, obs-rec]
+  - texto: "Os números de estrangeiros na Segurança Social são «completamente opostos a esses»"
+    classificacao: enganadora
+    explicacao: >-
+      Em setembro, 914.492 estrangeiros descontaram, menos 17 mil do que em agosto. Nos centros de saúde o número
+      subiu. Mas a Segurança Social conta aqui só quem descontou nesse mês. Os centros de saúde contam também
+      crianças, reformados e quem não trabalha. Uma conta não desmente a outra.
+    fontes: [obs-ss, cspn]
+    destaque: true
+  - texto: "Os números por nacionalidade passaram a estar disponíveis a partir de setembro"
+    classificacao: confirmada
+    explicacao: >-
+      O Observador confirma a data de publicação. A série do portal começa com dados de julho de 2026.
+    fontes: [cspn, obs-rec]
+  - texto: "O programa Voltar a Casa, proposto pelo PS, foi «promulgado em lei a 10 de agosto»"
+    classificacao: confirmada
+    explicacao: >-
+      A Lei n.º 43/2026 foi publicada a 10 de agosto e partiu de um projeto do PS. A promulgação foi a 3 de agosto. O
+      artigo não diz que a lei só produz efeitos com o próximo Orçamento do Estado, em 2027.
+    fontes: [lei43, cm-casa]
+  - texto: "Há respostas sociais para idosos «a encerrar» por falta de financiamento do Estado"
+    classificacao: nao-verificavel
+    explicacao: >-
+      O artigo não indica quantas fecharam, onde, nem a fonte. Não encontrámos dados que liguem os fechos ao valor
+      pago pelo Estado.
+fontes:
+  - id: cspn
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Inscritos em Cuidados de Saúde Primários (série desde julho de 2026)"
+    data: "dados até novembro de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/
+    tipo: primaria
+  - id: rtp-pop
+    entidade: "RTP"
+    titulo: "População residente em Portugal atinge 11,4 milhões. 14% são estrangeiros"
+    data: "2026"
+    url: https://www.rtp.pt/noticias/pais/populacao-residente-em-portugal-atinge-114-milhoes-14-sao-estrangeiros_n1748664
+    tipo: secundaria
+  - id: obs-rec
+    entidade: "Observador"
+    titulo: "Número de estrangeiros nos centros de saúde atinge novo recorde, com 1,1 milhões de inscritos"
+    data: "dezembro de 2026"
+    url: https://observador.pt/2026/12/14/numero-de-estrangeiros-nos-centros-de-saude-atinge-novo-recorde-com-11-milhoes-de-inscritos-mas-ha-zonas-onde-80-nao-tem-medico/
+    tipo: secundaria
+  - id: obs-ss
+    entidade: "Observador"
+    titulo: "Mais de 17 mil estrangeiros deixaram de descontar para a Segurança Social num só mês"
+    data: "dezembro de 2026"
+    url: https://observador.pt/2026/12/07/mais-de-17-mil-estrangeiros-deixaram-de-descontar-para-a-seguranca-social-num-so-mes/
+    tipo: secundaria
+  - id: lei43
+    entidade: "Diário da República"
+    titulo: "Lei n.º 43/2026, de 10 de agosto"
+    data: "agosto de 2026"
+    url: https://diariodarepublica.pt/dr/detalhe/lei/43-2026-1155101792
+    tipo: primaria
+  - id: cm-casa
+    entidade: "Correio da Manhã"
+    titulo: "Promulgado programa «Voltar a Casa» para responder a internamentos sociais nos hospitais"
+    data: "agosto de 2026"
+    url: https://www.cmjornal.pt/sociedade/detalhe/promulgado-programa-voltar-a-casa-para-responder-a-internamentos-sociais-nos-hospitais
+    tipo: secundaria

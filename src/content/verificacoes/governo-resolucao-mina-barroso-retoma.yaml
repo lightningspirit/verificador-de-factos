@@ -25,6 +25,8 @@ limites:
   - Não avaliámos as previsões de emprego, investimento e fixação de população.
   - Não encontrámos uma decisão final do tribunal sobre esta servidão nem sobre as razões da resolução.
   - Os baldios dizem que a resolução ignora denúncias de corte de vegetação fora do período autorizado. A Savannah nega. Não encontrámos uma decisão das autoridades.
+pessoas:
+  - nome: Ministério do Ambiente e Energia
 afirmacoes:
   - texto: A resolução do Ministério permite retomar os trabalhos suspensos pela providência cautelar
     classificacao: confirmada

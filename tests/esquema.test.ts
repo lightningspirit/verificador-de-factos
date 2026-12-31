@@ -36,3 +36,14 @@ it('recusa um tema sem endereço ou com o endereço de uma página do site', () 
     const a = base(); a.tema = tema; expect(mensagens(a)).toContain('Escolha outro tema');
   }
 });
+it('exige que quem disse a afirmação esteja em pessoas, e só uma vez', () => {
+  const a = base(); a.afirmacoes[0].citado = 'Ana'; expect(mensagens(a)).toContain('não está em pessoas');
+  a.pessoas = [{ nome: 'Ana', cargo: 'deputada', data: '2026-12-10' }]; expect(mensagens(a)).toBe('');
+  a.afirmacoes[0].autor = 'Ana'; expect(mensagens(a)).toContain('não os dois');
+  const b = base(); b.pessoas = [{ nome: 'Ana' }]; expect(mensagens(b)).toContain('não é autor');
+});
+it('recusa o partido no cargo', () => {
+  const com = (cargo: string) => { const v = base(); v.afirmacoes[0].autor = 'Ana'; v.pessoas = [{ nome: 'Ana', cargo }]; return mensagens(v); };
+  for (const c of ['deputada do PS', 'presidente do Chega', 'líder do CDS-PP', 'deputada (Livre)']) expect(com(c)).toContain('sem o partido');
+  for (const c of ['deputada', 'secretário-geral da UGT', 'antigo governador do Banco de Portugal']) expect(com(c)).toBe('');
+});

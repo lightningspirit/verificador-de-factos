@@ -33,8 +33,13 @@ limites:
   - >-
       Não classificámos a previsão de que haverá «cada vez mais crimes violentos», nem a frase de que o partido
       «está a crescer». São uma previsão e uma opinião.
+pessoas:
+  - nome: André Ventura
+    cargo: deputado
+    data: 2026-12-17
 afirmacoes:
   - texto: Entra «toda a gente, sem sabermos» se «têm cadastro ou se não têm»
+    citado: André Ventura
     classificacao: enganadora
     explicacao: >-
       A lei manda recusar o visto de residência ou de estada temporária a quem foi condenado por um crime punível em
@@ -50,6 +55,7 @@ afirmacoes:
       mulher com dores num joelho, assistida no local.
     fontes: [observador-assalto]
   - texto: Os responsáveis pelo assalto são brasileiros
+    citado: André Ventura
     classificacao: confirmada
     explicacao: >-
       Está confirmado para o detido, de 22 anos. O outro suspeito também é estrangeiro, mas as notícias que lemos
@@ -67,12 +73,14 @@ afirmacoes:
       confirmou à Lusa a queixa ao Tribunal Constitucional.
     fontes: [observador-nunes, rtp-nunes]
   - texto: O Chega bloqueou alterações às leis laborais
+    citado: André Ventura
     classificacao: confirmada
     explicacao: >-
       O partido votou contra a proposta do Governo, que foi rejeitada em junho de 2026. Outros partidos também
       votaram contra. Não avaliámos se a proposta permitiria «mais despedimentos».
     fontes: [noticias24-laboral]
   - texto: Os responsáveis são «um grupo organizado de criminosos»
+    citado: André Ventura
     classificacao: nao-verificavel
     explicacao: >-
       As autoridades investigam uma ligação ao Primeiro Comando da Capital, uma organização criminosa brasileira.

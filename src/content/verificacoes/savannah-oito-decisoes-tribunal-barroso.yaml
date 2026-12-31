@@ -25,6 +25,9 @@ limites:
   - Não lemos as sentenças. Usámos o resumo de cada processo feito pela própria Savannah, que é parte interessada.
   - Não encontrámos informação pública sobre um recurso contra a decisão do contrato.
   - Não avaliámos se a mina deve avançar.
+pessoas:
+  - nome: Savannah Resources
+    data: 2025-10-21
 afirmacoes:
   - texto: É a «oitava decisão judicial consecutiva favorável à Savannah, num total de oito»
     autor: Savannah Resources

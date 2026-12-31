@@ -25,6 +25,10 @@ limites:
   - O nosso cálculo usa 5% do grupo após a emissão de novas ações (63,1 milhões de ações), 0,33 euros por ação e 13 dividendos, de 2028 a 2040. Não inclui impostos.
   - A proposta para os restantes 50,1% não é vinculativa e depende de aprovação no Parlamento.
   - Não encontrámos publicado o cálculo completo dos assessores do Governo. Usámos o resumo feito pelo ECO.
+pessoas:
+  - nome: Luís Montenegro
+    cargo: primeiro-ministro
+    data: 2026-12-07
 afirmacoes:
   - texto: «Até 2040, grosso modo, podemos, efetivamente, recuperar os mais de 3.200 milhões de euros»
     autor: Luís Montenegro

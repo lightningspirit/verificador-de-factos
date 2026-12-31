@@ -24,6 +24,10 @@ limites:
   - Não vimos a gravação do debate parlamentar. Usámos as notícias da CNN Portugal e do Observador sobre o que o ministro disse.
   - O artigo não diz que indicador apoia a palavra «recordista». Outro indicador pode dar outro resultado.
   - «Todo o pequeno comércio fechou», sobre o Porto, é uma forma de expressão. Não a classificámos.
+pessoas:
+  - nome: Catarina Martins
+    cargo: candidata presidencial
+    data: 2026-01-11
 afirmacoes:
   - texto: O ministro das Finanças disse que 1.000 euros por mês são uma renda baixa
     autor: Catarina Martins

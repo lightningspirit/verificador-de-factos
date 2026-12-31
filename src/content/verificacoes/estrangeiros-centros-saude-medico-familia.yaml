@@ -24,6 +24,10 @@ limites:
   - "Os dados por nacionalidade começam em julho de 2026. Para os anos anteriores só há números de outras fontes, que podem usar regras diferentes."
   - "Estes dados contam a nacionalidade. Não mostram há quanto tempo a pessoa vive em Portugal nem quantas vezes usa o SNS."
   - "O SNS avisa, através da ACSS, que as diferenças entre grupos não provam um tratamento diferente. As percentagens são cálculos nossos."
+pessoas:
+  - nome: José Luís Carneiro
+    cargo: deputado
+    data: 2026-12-14
 afirmacoes:
   - texto: "Os estrangeiros inscritos nos centros de saúde passaram os 1,1 milhões em outubro"
     classificacao: confirmada
@@ -39,6 +43,7 @@ afirmacoes:
       portugueses sem médico: 887.275.
     fontes: [cspn, obs-rec]
   - texto: "Os números de estrangeiros na Segurança Social são «completamente opostos a esses»"
+    citado: José Luís Carneiro
     classificacao: enganadora
     explicacao: >-
       Em setembro, 914.492 estrangeiros descontaram, menos 17 mil do que em agosto. Nos centros de saúde o número
@@ -58,6 +63,7 @@ afirmacoes:
       artigo não diz que a lei só produz efeitos com o próximo Orçamento do Estado, em 2027.
     fontes: [lei43, cm-casa]
   - texto: "Há respostas sociais para idosos «a encerrar» por falta de financiamento do Estado"
+    citado: José Luís Carneiro
     classificacao: nao-verificavel
     explicacao: >-
       O artigo não indica quantas fecharam, onde, nem a fonte. Não encontrámos dados que liguem os fechos ao valor

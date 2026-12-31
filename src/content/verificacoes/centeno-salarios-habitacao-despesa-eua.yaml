@@ -26,6 +26,10 @@ limites:
   - O Eurostat não separa aqui o setor privado. Retirámos a administração pública, a educação e a saúde do total. É uma aproximação, porque há empresas privadas nestas áreas.
   - Os dados de outubro dos Estados Unidos saíram depois da conferência. Não sabemos que fonte o orador usou.
   - As opiniões sobre a habitação, a imigração e as políticas dos Estados Unidos não contam para o índice.
+pessoas:
+  - nome: Mário Centeno
+    cargo: antigo governador do Banco de Portugal
+    data: 2026-11-04
 afirmacoes:
   - texto: Os salários em Portugal duplicaram nos últimos dez anos
     autor: Mário Centeno

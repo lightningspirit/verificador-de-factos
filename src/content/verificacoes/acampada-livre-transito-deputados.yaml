@@ -27,8 +27,13 @@ limites:
   - Não lemos a sentença sobre a tenda no Rossio. Usámos notícias que a citam.
   - Não encontrámos uma decisão do Tribunal Constitucional sobre o recurso dessa sentença.
   - Esta página não é aconselhamento jurídico.
+pessoas:
+  - nome: Fabian Figueiredo
+    cargo: deputado
+    data: 2026-12-13
 afirmacoes:
   - texto: '«A norma não abre exceções» ao livre trânsito dos deputados'
+    citado: Fabian Figueiredo
     classificacao: enganadora
     explicacao: >-
       O texto da lei não tem uma lista de exceções, mas o direito tem condições. Em 1983, o Conselho Consultivo da
@@ -38,24 +43,28 @@ afirmacoes:
     fontes: [estatuto, pgr-1983]
     destaque: true
   - texto: Para ter livre trânsito, «basta identificar-se como Deputado»
+    citado: Fabian Figueiredo
     classificacao: enganadora
     explicacao: >-
       A lei é mais exigente: o livre trânsito depende da «exibição do cartão especial de identificação». O artigo
       diz que o deputado se identificou, mas não diz se mostrou o cartão.
     fontes: [estatuto]
   - texto: O Estatuto dos Deputados reconhece a «livre circulação em locais públicos de acesso condicionado»
+    citado: Fabian Figueiredo
     classificacao: confirmada
     explicacao: >-
       É o artigo 15.º, n.º 3, alínea b). A Constituição também garante aos deputados o contacto com os eleitores
       (artigo 155.º, n.º 1) e obriga as entidades públicas a cooperar com eles, nos termos da lei (n.º 3).
     fontes: [estatuto, constituicao]
   - texto: Uma praça vedada pela polícia é, «por definição», um local público de acesso condicionado
+    citado: Fabian Figueiredo
     classificacao: nao-verificavel
     explicacao: >-
       É uma interpretação jurídica. O Estatuto dos Deputados não define «acesso condicionado», e não encontrámos
       uma decisão de um tribunal sobre um caso igual.
     fontes: [estatuto]
   - texto: O impedimento «viola de forma flagrante a Constituição e a lei»
+    citado: Fabian Figueiredo
     classificacao: nao-verificavel
     explicacao: >-
       É a posição do deputado. O caso foi enviado a uma comissão parlamentar, e não encontrámos uma conclusão nem
@@ -63,6 +72,7 @@ afirmacoes:
       e que respeitou a legalidade e a proporcionalidade. Referia-se à retirada das tendas, horas antes.
     fontes: [observador, sapo]
   - texto: A vedação restringe «a liberdade de circulação e o direito de reunião e de manifestação»
+    citado: Fabian Figueiredo
     classificacao: confirmada
     explicacao: >-
       A vedação limitou os dois direitos, que são de todos os cidadãos (artigos 44.º e 45.º da Constituição).
@@ -89,12 +99,14 @@ afirmacoes:
       Outros eleitos, jornalistas e advogadas também foram travados. Vários entraram mais tarde.
     fontes: [observador-especial, cnn]
   - texto: «Só passavam os hóspedes de um hotel situado na praça»
+    citado: Fabian Figueiredo
     classificacao: confirmada
     explicacao: >-
       A CNN Portugal confirmou que, nessa altura, só os turistas do hotel tinham autorização para passar. A regra
       mudou durante a tarde. A PSP invocou a segurança e a vontade de evitar novas tendas.
     fontes: [cnn, observador-especial]
   - texto: Os agentes cumpriam uma ordem do presidente da Câmara
+    citado: Fabian Figueiredo
     classificacao: nao-verificavel
     explicacao: >-
       O deputado diz que os agentes lhe deram esta resposta. A PSP disse que a Câmara determinou a interdição do

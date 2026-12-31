@@ -25,6 +25,10 @@ limites:
   - Os dados do IRS vêm em duas séries. A execução orçamental regista mais 1.565 milhões e as contas nacionais mais 1.552 milhões. Não as misturámos na mesma conta.
   - O cálculo não inclui as contribuições para a Segurança Social, que o artigo não refere.
   - Não avaliámos a qualidade do emprego criado. O artigo não indica dados nem um critério.
+pessoas:
+  - nome: João Cotrim de Figueiredo
+    cargo: eurodeputado
+    data: 2026-03-29
 afirmacoes:
   - texto: «O grande beneficiário do aumento dos salários de 2025» foi «o Fisco»
     autor: João Cotrim de Figueiredo

@@ -25,6 +25,14 @@ limites:
   - O artigo atribui as declarações à BBC. Não encontrámos essa notícia da BBC.
   - A situação está em curso e os dados podem mudar.
   - A imagem do artigo foi gerada por IA. A legenda indica-o.
+pessoas:
+  - nome: Donald Trump
+    cargo: presidente dos Estados Unidos
+    data: 2026-12-29
+  - nome: Miguel Díaz-Canel
+    cargo: presidente de Cuba
+  - nome: António Guterres
+    cargo: secretário-geral da ONU
 afirmacoes:
   - texto: Trump sugere que armas cubanas têm origem iraniana
     classificacao: enganadora
@@ -36,6 +44,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: 'Alegação de Trump: parte das armas pode ter vindo do Irão'
+    citado: Donald Trump
     classificacao: nao-verificavel
     explicacao: >-
       Trump não apresentou provas. Um relatório do Departamento de Estado, de julho, refere drones iranianos,
@@ -44,12 +53,14 @@ afirmacoes:
     fontes: [itv, cnn-brasil, axios]
     destaque: true
   - texto: 'Alegação de Trump: Cuba preparava drones de ataque'
+    citado: Donald Trump
     classificacao: nao-verificavel
     explicacao: >-
       Trump disse-o e comparou a tecnologia com a usada na Ucrânia. Cuba nega ter armamento ofensivo para
       atacar os EUA. Especialistas ouvidos pela Al Jazeera dizem que não foram mostradas provas dessa capacidade.
     fontes: [transcricao-cimeira, cronica-uno, aljazeera]
   - texto: Trump disse que algumas armas têm «tecnologia antiga», mas são muito fortes
+    citado: Donald Trump
     classificacao: confirmada
     explicacao: A frase está certa, mas incompleta. Trump disse também que outras eram de tecnologia nova.
     fontes: [transcricao-cimeira]
@@ -58,10 +69,12 @@ afirmacoes:
     explicacao: Falou em 29 de dezembro, em Mar-a-Lago, numa reunião com líderes da América Latina.
     fontes: [transcricao-cimeira, itv]
   - texto: Trump considerou inaceitável que Cuba tenha estas armas, por se aliar a adversários dos EUA
+    citado: Donald Trump
     classificacao: confirmada
     explicacao: A transcrição tem as duas ideias, na mesma parte do discurso.
     fontes: [transcricao-cimeira]
   - texto: Trump alertou que as armas podem ser vendidas ou passadas a cartéis
+    citado: Donald Trump
     classificacao: confirmada
     explicacao: A frase consta da transcrição. É um aviso sobre um risco, não o relato de uma venda.
     fontes: [transcricao-cimeira]
@@ -80,6 +93,7 @@ afirmacoes:
     explicacao: A AFP cita a frase «a much more powerful and severe attack», de 28 de dezembro.
     fontes: [afp-ewn]
   - texto: Díaz-Canel disse que Cuba não adquiriu nem desenvolveu armas ofensivas contra os EUA, nem o fará
+    citado: Miguel Díaz-Canel
     classificacao: confirmada
     explicacao: Publicou a frase na rede X em 28 de dezembro.
     fontes: [cronica-uno]
@@ -88,10 +102,12 @@ afirmacoes:
     explicacao: A sessão foi em 29 de dezembro.
     fontes: [kaieteur, itv]
   - texto: Guterres condenou os ataques «como uma violação do direito internacional»
+    citado: António Guterres
     classificacao: confirmada
     explicacao: Disse-o em 28 de dezembro e repetiu-o no Conselho de Segurança no dia seguinte.
     fontes: [onu-transcricao, kaieteur]
   - texto: Guterres pediu contenção e que as partes evitem novas ações militares
+    citado: António Guterres
     classificacao: confirmada
     explicacao: O apelo consta da notícia oficial da ONU de 28 de dezembro.
     fontes: [onu]

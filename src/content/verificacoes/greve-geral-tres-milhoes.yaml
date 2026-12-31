@@ -28,6 +28,19 @@ limites:
   - >-
       Este artigo dá a mesma atenção às contas dos sindicatos e às do Governo. O título atribui cada número a quem
       o disse.
+pessoas:
+  - nome: Tiago Oliveira
+    cargo: secretário-geral da CGTP
+    data: 2025-12-11
+  - nome: Luís Montenegro
+    cargo: primeiro-ministro
+    data: 2025-12-11
+  - nome: António Leitão Amaro
+    cargo: ministro da Presidência
+    data: 2025-12-11
+  - nome: Mário Mourão
+    cargo: secretário-geral da UGT
+    data: 2025-12-11
 afirmacoes:
   - texto: A CGTP e a UGT contaram três milhões em greve, e Luís Montenegro falou numa minoria
     classificacao: confirmada
@@ -37,6 +50,7 @@ afirmacoes:
     fontes: [artigo]
     central: true
   - texto: Mais de três milhões de trabalhadores aderiram à greve geral
+    citado: Tiago Oliveira
     classificacao: incorreta
     explicacao: >-
       A greve geral representou 49,3% dos 121 379 grevistas de 2025 no Continente, sem a Administração Pública. São
@@ -46,12 +60,14 @@ afirmacoes:
     fontes: [dgcp-sintese, dgaep-eco]
     destaque: true
   - texto: Quem fez greve foi uma minoria dos trabalhadores
+    citado: Luís Montenegro
     classificacao: confirmada
     explicacao: >-
       Portugal tinha cerca de 4,56 milhões de trabalhadores por conta de outrem em 2025. Mesmo no cálculo mais alto,
       com todo o Estado em greve, os grevistas seriam cerca de 18%.
     fontes: [dgcp-sintese, dgaep-eco, eurostat-emprego]
   - texto: No setor privado e social, há relatos de adesões entre 0% e 10%
+    citado: António Leitão Amaro
     classificacao: confirmada
     explicacao: >-
       Como valor geral, está de acordo com os dados oficiais. Os cerca de 60 mil grevistas são perto de 1,8% dos 3,3
@@ -59,12 +75,14 @@ afirmacoes:
       números para a função pública.
     fontes: [dgcp-sintese, dgcp-quadros]
   - texto: A greve geral foi uma das maiores de sempre
+    citado: Tiago Oliveira
     classificacao: nao-verificavel
     explicacao: >-
       Não encontrámos uma série oficial que permita comparar todas as greves gerais. Em 2025, o número anual de
       grevistas subiu 84% face a 2024, por causa desta greve. Isso não chega para a comparar com as mais antigas.
     fontes: [dgcp-sintese]
   - texto: A adesão passou de 80% na justiça e na saúde
+    citado: Mário Mourão
     classificacao: nao-verificavel
     explicacao: É uma indicação da UGT. Os dados oficiais não incluem a Administração Pública, e o Governo não divulgou números para este setor.
 fontes:

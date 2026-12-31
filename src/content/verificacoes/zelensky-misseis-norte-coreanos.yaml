@@ -26,6 +26,10 @@ limites:
   - Os balanços são provisórios e podem mudar.
   - As mensagens de Zelensky foram lidas em órgãos ucranianos que as citam. O site da presidência recusou o acesso.
   - Não verificámos se Bélgorod, Briansk e Kursk foram as regiões mais afetadas por ataques ucranianos.
+pessoas:
+  - nome: Volodymyr Zelensky
+    cargo: presidente da Ucrânia
+    data: 2026-12-30
 afirmacoes:
   - texto: O número de mortos em Lgov aumentou para 15
     classificacao: desatualizada
@@ -41,6 +45,7 @@ afirmacoes:
       de 2025. Em maio, Kiev mantinha que ainda tinha forças em partes da região.
     fontes: [mt-libertada, mt-cintura]
   - texto: 'Alegação de Zelensky: os mísseis balísticos eram de fabrico norte-coreano'
+    citado: Volodymyr Zelensky
     classificacao: nao-verificavel
     explicacao: >-
       Nas mensagens citadas, Zelensky não apresentou provas. A Força Aérea ucraniana registou 15 mísseis
@@ -54,6 +59,7 @@ afirmacoes:
     fontes: [lb, unn]
     central: true
   - texto: Até ao meio-dia, a Ucrânia abateu 42 dos 44 mísseis de cruzeiro e vários mísseis balísticos
+    citado: Volodymyr Zelensky
     classificacao: confirmada
     explicacao: >-
       É o que Zelensky disse. Até às 11:30, a Força Aérea contava 38 de 40 mísseis de cruzeiro abatidos.
@@ -61,6 +67,7 @@ afirmacoes:
     fontes: [lb, zmina]
     destaque: true
   - texto: Em menos de 24 horas houve 15 mísseis balísticos, mais de 40 de cruzeiro e 350 drones, 280 deles a jato
+    citado: Volodymyr Zelensky
     classificacao: confirmada
     explicacao: Zelensky deu estes números depois de falar com Macron. A Força Aérea indica 15, 40, 350 e 280.
     fontes: [uatv, zmina]
@@ -79,12 +86,14 @@ afirmacoes:
     explicacao: A lista coincide com a de Zelensky. A operadora Ukrenergo também refere cortes nestas regiões.
     fontes: [lb, noticias24]
   - texto: Zelensky disse que é importante cumprir os acordos sobre intercetores de defesa antiaérea
+    citado: Volodymyr Zelensky
     classificacao: confirmada
     explicacao: >-
       A frase consta da mensagem. O atraso já tinha sido denunciado: em 16 de dezembro, Zelensky falou de
       mísseis por entregar, com verbas já atribuídas por parceiros europeus.
     fontes: [unn, lb-atrasos]
   - texto: Zelensky disse que os russos provocam apagões «durante os cessar-fogos» porque desprezam a diplomacia
+    citado: Volodymyr Zelensky
     classificacao: confirmada
     explicacao: >-
       A citação é fiel. Falta contexto: o ataque foi antes da trégua de Ano Novo, que começava às 21:00 de

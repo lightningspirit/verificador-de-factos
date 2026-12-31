@@ -1,0 +1,10 @@
+---
+import { dataISO, dataLonga, type Pessoa } from '../lib/verificacoes';
+interface Props { pessoa?: Pessoa; orgao: string; publicadoEm: Date; curta?: boolean }
+const { pessoa, orgao, publicadoEm, curta } = Astro.props;
+// Nas listas, a data é sempre a do artigo. Na página, é a da declaração, se for conhecida.
+const quando = !curta && pessoa ? pessoa.data : publicadoEm;
+---
+<p class="nota autoria">
+  {pessoa && <><strong>{pessoa.nome}</strong>{pessoa.cargo && `, ${pessoa.cargo}`}</>}{pessoa && curta && <br />}{curta ? orgao : !pessoa && `Texto do artigo (${orgao})`}{quando && <>, <time datetime={dataISO(quando)}>{dataLonga(quando)}</time></>}
+</p>

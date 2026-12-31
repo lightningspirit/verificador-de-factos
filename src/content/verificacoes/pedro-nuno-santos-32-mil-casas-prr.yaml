@@ -27,6 +27,11 @@ limites:
   - Uma obra pode começar antes de o financiamento ser aprovado. Por isso, o número de casas em obra em abril de 2024 pode ser diferente do número
     de casas financiadas.
   - 'Não classificámos «o maior programa de construção pública de há décadas»: depende do que se conta, e a maior parte das casas são reabilitações.'
+pessoas:
+  - nome: Pedro Nuno Santos
+    cargo: antigo ministro das Infraestruturas
+  - nome: Luís Montenegro
+    cargo: primeiro-ministro
 afirmacoes:
   - texto: «Quando a AD toma posse, a maioria dessas casas estava em obra»
     autor: Pedro Nuno Santos

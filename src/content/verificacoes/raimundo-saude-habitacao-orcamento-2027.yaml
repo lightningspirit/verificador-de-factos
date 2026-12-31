@@ -22,6 +22,10 @@ limites:
   - "Usámos a proposta de Orçamento conhecida nessa data. O Parlamento alterou-a depois."
   - "Não encontrámos a origem dos 7%. O artigo não a indica."
   - "Não avaliamos a acusação de «desmantelamento do SNS», que é uma opinião."
+pessoas:
+  - nome: Paulo Raimundo
+    cargo: deputado
+    data: 2026-10-30
 afirmacoes:
   - texto: O Orçamento prevê um corte no investimento na saúde
     autor: Paulo Raimundo

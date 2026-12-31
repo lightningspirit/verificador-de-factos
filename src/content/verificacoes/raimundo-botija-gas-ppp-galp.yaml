@@ -22,6 +22,10 @@ limites:
   - "O preço da botija em Portugal é a média dos preços anunciados. A entrega em casa e a zona podem alterar o valor."
   - "O preço espanhol é um máximo fixado pelo Estado para as botijas mais comuns. Em Portugal, o preço é livre. As botijas têm tamanhos diferentes: 13 kg cá e 12,5 kg em Espanha."
   - "Não avaliamos se o Estado podia obrigar a Galp a baixar os preços."
+pessoas:
+  - nome: Paulo Raimundo
+    cargo: deputado
+    data: 2026-08-22
 afirmacoes:
   - texto: "Uma botija de gás vende-se em Portugal por 37 a 40 euros e em Espanha por 16 euros"
     autor: Paulo Raimundo

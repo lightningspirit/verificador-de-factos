@@ -25,6 +25,10 @@ limites:
   - Verificámos o imposto sobre os combustíveis. Basta uma subida para a frase não estar certa, por isso não analisámos todos os outros impostos.
   - Outros impostos desceram no mesmo período, como o IRS e o IRC. Não calculámos o efeito total.
   - Não verificámos os 5,2 mil milhões de euros «devolvidos» nem a subida de 15% dos rendimentos, também referidos no debate.
+pessoas:
+  - nome: Luís Montenegro
+    cargo: primeiro-ministro
+    data: 2026-10-09
 afirmacoes:
   - texto: São «920 dias sem um único imposto a aumentar»
     autor: Luís Montenegro

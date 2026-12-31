@@ -26,6 +26,10 @@ limites:
   - O «impacto brutal» é uma opinião. Não a classificámos.
   - O Eurostat assinala uma quebra de série em 2022. Parte da subida pode vir da mudança na forma de contar.
   - Os números são de pessoas com nacionalidade estrangeira. Quem nasceu no estrangeiro e tem nacionalidade portuguesa não está incluído.
+pessoas:
+  - nome: Pedro Nuno Santos
+    cargo: antigo ministro das Infraestruturas
+    data: 2026-12-03
 afirmacoes:
   - texto: «Cerca de um milhão de imigrantes em seis anos»
     autor: Pedro Nuno Santos

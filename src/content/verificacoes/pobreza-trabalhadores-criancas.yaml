@@ -25,8 +25,15 @@ limites:
   - Estar em risco de pobreza significa viver com menos de 778 euros por mês por adulto equivalente. O limiar sobe quando o rendimento mediano sobe. Mede a distância para os outros, e não só a falta de dinheiro.
   - O INE usa agora novas estimativas da população. As percentagens quase não mudam, mas o número de pessoas deve ser comparado com cuidado.
   - Os dados mostram o aumento. Não mostram, só por si, a causa nem o responsável.
+pessoas:
+  - nome: Paulo Raimundo
+    cargo: deputado
+    data: 2026-12-10
+  - nome: André Ventura
+    cargo: deputado
+    data: 2026-12-10
 afirmacoes:
-  - texto: «A pobreza aumenta» para «os que trabalham» (Paulo Raimundo)
+  - texto: «A pobreza aumenta» para «os que trabalham»
     autor: Paulo Raimundo
     classificacao: confirmada
     explicacao: >-
@@ -34,7 +41,7 @@ afirmacoes:
       subida na população total. Entre os reformados, desceu de 16,4% para 15,7%.
     fontes: [ine-pobreza]
     destaque: true
-  - texto: A pobreza aumenta para «as crianças» (Paulo Raimundo)
+  - texto: A pobreza aumenta para «as crianças»
     autor: Paulo Raimundo
     classificacao: confirmada
     explicacao: >-
@@ -42,14 +49,14 @@ afirmacoes:
       com dois adultos e três ou mais crianças, passou de 26,7% para 37,4%.
     fontes: [ine-pobreza]
     destaque: true
-  - texto: Aumentou o número de pessoas em risco de pobreza no país (André Ventura)
+  - texto: Aumentou o número de pessoas em risco de pobreza no país
     autor: André Ventura
     classificacao: confirmada
     explicacao: >-
       Eram 1,9 milhões de pessoas em 2025, ou 16,6% da população. Em 2024, eram 1,8 milhões, ou 15,4%, já com as novas estimativas da
       população. A taxa de 2025 continua abaixo da de 2020, que foi de 18,4%.
     fontes: [ine-pobreza]
-  - texto: Em Portugal «tem de se trabalhar cada vez mais para ganhar menos» (André Ventura)
+  - texto: Em Portugal «tem de se trabalhar cada vez mais para ganhar menos»
     autor: André Ventura
     classificacao: enganadora
     explicacao: >-

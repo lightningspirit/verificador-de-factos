@@ -10,7 +10,8 @@ const v = {
     resumo: 'O total é outro.',
     tema: 'Habitação',
     artigo: { titulo: 'Casas a mais', orgao: 'Jornal', publicadoEm: new Date('2026-12-30') },
-    afirmacoes: [{ texto: 'Há 10 casas', explicacao: 'O INE conta 8.', classificacao: 'nao-verificavel' as const }],
+    pessoas: [{ nome: 'Ana Silva' }],
+    afirmacoes: [{ texto: 'Há 10 casas', citado: 'Ana Silva', explicacao: 'O INE conta 8.', classificacao: 'nao-verificavel' as const }],
   },
 };
 
@@ -22,6 +23,7 @@ it('cria um registo para a verificação e um para cada afirmação', () => {
   expect(afirmacao).toMatchObject({
     url: '/habitacao/casas/#afirmacao-1',
     titulo: 'Há 10 casas',
+    conteudo: 'Há 10 casas. Ana Silva. O INE conta 8.',
     filtros: { tipo: 'afirmacao', artigo: 'O número está errado', classificacao: 'Não verificável' },
   });
 });

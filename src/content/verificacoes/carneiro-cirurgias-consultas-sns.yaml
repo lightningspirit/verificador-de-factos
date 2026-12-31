@@ -24,6 +24,13 @@ limites:
   - "As frases são as que a RTP escreveu. Não as comparámos com a transcrição do Parlamento."
   - "Os dados do SNS são provisórios e podem ser revistos. As diferenças e as percentagens são cálculos nossos."
   - "Os dados de cirurgias são de operações programadas em hospitais do SNS. As urgentes quase não mudaram."
+pessoas:
+  - nome: José Luís Carneiro
+    cargo: deputado
+    data: 2026-10-09
+  - nome: Luís Montenegro
+    cargo: primeiro-ministro
+    data: 2026-10-09
 afirmacoes:
   - texto: "Em sete meses, «há menos 24 mil cirurgias»"
     autor: José Luís Carneiro

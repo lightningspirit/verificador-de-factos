@@ -24,8 +24,13 @@ limites:
   a lei em vigor.
 - O erro nos prazos está no texto da notícia. Não sabemos se Cristina Rodrigues usou esses números.
 - Não verificámos a contagem das normas em que o Tribunal Constitucional deu razão ao PS.
+pessoas:
+  - nome: Cristina Rodrigues
+    cargo: deputada
+    data: 2026-03-31
 afirmacoes:
 - texto: «Vamos ficar com uma lei pior do que a que tínhamos», sobre as condenações que impedem a nacionalidade
+  citado: Cristina Rodrigues
   classificacao: confirmada
   explicacao: >-
     Neste ponto, a proposta era menos exigente. A lei em vigor afastava quem tivesse uma pena de prisão de 3 anos ou mais, por qualquer crime.

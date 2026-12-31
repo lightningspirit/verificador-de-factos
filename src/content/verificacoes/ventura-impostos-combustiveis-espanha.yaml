@@ -23,8 +23,13 @@ limites:
 - Os preços são médias nacionais semanais comunicadas à Comissão Europeia. Não incluem descontos de cada posto.
 - Que baixar impostos seja «a única forma» de reduzir o impacto é uma opinião. Não a classificámos.
 - Não classificámos a frase da notícia sobre o desconto espanhol no gasóleo. Não abrimos o diploma espanhol.
+pessoas:
+  - nome: André Ventura
+    cargo: deputado
+    data: 2026-09-28
 afirmacoes:
 - texto: «Espanha não tem o petróleo mais barato que nós, Espanha tem é menos impostos do que nós nos combustíveis»
+  citado: André Ventura
   classificacao: confirmada
   explicacao: >-
     Em 28 de setembro de 2026, sem impostos, a gasolina 95 custava 1,180 euros por litro em Espanha e 1,123 em Portugal. O gasóleo custava 1,420
@@ -33,12 +38,14 @@ afirmacoes:
   fontes: [boletim]
   destaque: true
 - texto: Em 2022, com Luís Montenegro na oposição, «os combustíveis estavam mais baixos do que estão hoje»
+  citado: André Ventura
   classificacao: confirmada
   explicacao: >-
     Luís Montenegro passou a liderar o PSD no verão de 2022. De 4 de julho até ao fim desse ano, o preço semanal mais alto foi de 2,084 euros
     na gasolina e 1,993 no gasóleo. Em 28 de setembro de 2026, eram 2,099 e 2,186. São preços nominais, sem descontar a inflação.
   fontes: [boletim]
 - texto: Luís Montenegro disse em 2022 que era preciso baixar já os impostos dos combustíveis
+  citado: André Ventura
   classificacao: confirmada
   explicacao: >-
     Luís Montenegro pediu uma descida temporária do IVA da energia para 6%, incluindo os combustíveis: «Faça-o transitoriamente, mas faça-o agora».

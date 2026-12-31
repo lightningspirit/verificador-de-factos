@@ -28,6 +28,9 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - Números: desvio até 10%, ou arredondamento normal, é confirmada, com o valor exato na explicação. Acima de 20%, ou com outra conclusão, é incorreta. Entre os dois, é enganadora. Se o número existe numa fonte identificada, mas mede outro grupo, período ou medida, é enganadora.
 - Não classifiques opiniões nem previsões. Indica-as em `limites`.
 - `autor` (opcional) é quem fez a afirmação. Usa-o nas páginas sobre declarações, em todas as afirmações que sabes de quem são. Deixa-o vazio nos factos da notícia e nas verificações de artigos.
+- `citado` (opcional) é a pessoa que um artigo cita, ou o político que assina um artigo de opinião. Só serve para mostrar o nome: não muda o índice. Usa-o só se o artigo atribui a frase a essa pessoa. Sem `autor` nem `citado`, a página mostra «Texto do artigo» e o jornal.
+- `pessoas` tem uma entrada por cada nome usado em `autor` ou `citado`: `nome`, `cargo` à data da declaração e `data` da declaração. Se não sabes o dia, deixa `data` vazia. Não uses a data do artigo.
+- Nenhum político aparece com o partido: usa o cargo público, como «deputado», e não o cargo no partido. A regra é igual para todos.
 - A página não tem índice com menos de cinco afirmações verificáveis, ou se as afirmações não têm todas o mesmo `autor`. Não juntes afirmações fracas só para chegar a cinco.
 - `destaque: true` mostra a afirmação em `/afirmacoes/`. As nove primeiras aparecem também na homepage. Usa poucas por artigo.
 - `tema` é a categoria e a base do link. Usa um tema que já exista, com a mesma grafia, e cria outro só se nenhum servir. Não o mudes depois de publicar: o link `/<tema>/<id>/` deixa de funcionar.

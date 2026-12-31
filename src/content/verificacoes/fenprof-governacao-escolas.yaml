@@ -24,6 +24,10 @@ limites:
   - Não avaliámos as opiniões da Fenprof, como a de que o professor passa a «mero funcionário».
   - A lei da Madeira foi lida na versão de 2006. Não encontrámos alterações posteriores às regras de eleição, mas não consultámos todo o Jornal Oficial.
   - Quatro afirmações dependem só da Fenprof ou de um texto que não é público. Não contam para o índice.
+pessoas:
+  - nome: Francisco Gonçalves
+    cargo: secretário-geral da Fenprof
+    data: 2026-12-30
 afirmacoes:
   - texto: O Conselho de Ministros aprovou, no dia 21, um decreto-lei que estabelece um novo regime
     classificacao: enganadora
@@ -48,6 +52,7 @@ afirmacoes:
     fontes: [fenprof-comunicado, fenprof-posicao]
     central: true
   - texto: A comunidade escolar escolhe entre dois candidatos a diretor, «previamente nomeados»
+    citado: Francisco Gonçalves
     classificacao: confirmada
     explicacao: >-
       O Conselho Geral seleciona dois candidatos, depois de uma apresentação pública. A seguir, votam
@@ -66,6 +71,7 @@ afirmacoes:
     explicacao: A Fenprof confirma a data, 30 de dezembro, o local e a série de três conferências.
     fontes: [fenprof-comunicado]
   - texto: A proposta prevê a «escolha uninominal dos membros do Conselho Geral»
+    citado: Francisco Gonçalves
     classificacao: nao-verificavel
     explicacao: >-
       O texto da proposta não é público. Um resumo da apresentação, publicado num blogue de educação, fala em

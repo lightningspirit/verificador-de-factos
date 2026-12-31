@@ -21,6 +21,10 @@ limites:
   - "O índice avalia as afirmações do primeiro-ministro a 22 de maio de 2026. Não avalia o trabalho do jornal, que as cita."
   - "A comparação da OCDE só inclui os países com dados disponíveis. Mede o rendimento real das famílias por pessoa, não os salários."
   - "Os dados do PIB português de 2026 são provisórios."
+pessoas:
+  - nome: Luís Montenegro
+    cargo: primeiro-ministro
+    data: 2026-05-22
 afirmacoes:
   - texto: "A economia portuguesa cresce mais do que a média da União Europeia"
     autor: Luís Montenegro

@@ -28,8 +28,13 @@ limites:
   - Os dados do INE são de 31 de dezembro de 2025 e os de nascidos no estrangeiro são provisórios. Não há ainda um total oficial para 2026.
   - Não encontrámos dados nacionais recentes sobre a nacionalidade de quem vive em habitação pública.
   - Não avaliámos opiniões, como a de que Portugal «tem imigrantes a mais», nem a proposta de remigração.
+pessoas:
+  - nome: Francisco Gomes
+    cargo: deputado
+    data: 2026-12-16
 afirmacoes:
   - texto: Existem «dois milhões de imigrantes» em Portugal
+    citado: Francisco Gomes
     classificacao: incorreta
     explicacao: >-
       O INE estima 1.597.539 residentes de nacionalidade estrangeira no fim de 2025, 14% da população. Dois
@@ -40,6 +45,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: «Não há casa para os jovens», trabalhadores, famílias e idosos, «mas há casas para paquistaneses, nepaleses, indianos e bengaleses»
+    citado: Francisco Gomes
     classificacao: enganadora
     explicacao: >-
       A lei do arrendamento apoiado admite portugueses e estrangeiros com título válido de permanência, nas
@@ -49,6 +55,7 @@ afirmacoes:
     fontes: [tribunal-constitucional, governo-prr]
     destaque: true
   - texto: O aumento da imigração aconteceu com governos do PS
+    citado: Francisco Gomes
     classificacao: confirmada
     explicacao: >-
       O deputado responsabilizou o PS. A responsabilidade política é opinião, mas a cronologia confirma-se. Os residentes estrangeiros passaram de 360.961, em janeiro
@@ -57,6 +64,7 @@ afirmacoes:
       série tem uma quebra em 2022, e as causas não são só políticas. «Descontrolada» é uma opinião.
     fontes: [eurostat-nacionalidade, eco-ine]
   - texto: A empresa pública que ia construir 3.600 casas «agora tem as Finanças à perna»
+    citado: Francisco Gomes
     classificacao: confirmada
     explicacao: >-
       A Construção Pública tinha em carteira 3.606 casas, com conclusão prevista até 2028. Foi alvo de um processo
@@ -68,6 +76,7 @@ afirmacoes:
     explicacao: O debate setorial foi a 16 de dezembro, na véspera da publicação do artigo.
     fontes: [observador-debate]
   - texto: Das 3.600 casas previstas, a empresa «só constrói 50»
+    citado: Francisco Gomes
     classificacao: nao-verificavel
     explicacao: >-
       Não encontrámos a origem do número 50. A execução é de facto baixa: em 2025, a empresa gastou 3,7 dos 249,1
@@ -75,6 +84,7 @@ afirmacoes:
     fontes: [cnn-construcao, construir]
     destaque: true
   - texto: O aumento da população estrangeira, sem mais casas, agrava as dificuldades de acesso à habitação
+    citado: Francisco Gomes
     classificacao: nao-verificavel
     explicacao: >-
       É plausível, mas o peso da imigração não está assente. O economista Abel Mateus atribui-lhe 41% da subida

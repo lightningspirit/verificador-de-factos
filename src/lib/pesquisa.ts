@@ -1,3 +1,4 @@
+import { quemDisse, type Pessoa } from './autoria.ts';
 import { ROTULOS, numero, type Classificacao } from './indice.ts';
 
 /** Um resultado possível: a verificação inteira ou uma das suas afirmações. */
@@ -17,7 +18,8 @@ interface Verificacao {
     resumo: string;
     tema: string;
     artigo: { titulo: string; orgao: string; publicadoEm: Date };
-    afirmacoes: readonly { texto: string; explicacao: string; classificacao: Classificacao }[];
+    pessoas?: readonly Pessoa[];
+    afirmacoes: readonly { autor?: string; citado?: string; texto: string; explicacao: string; classificacao: Classificacao }[];
   };
 }
 
@@ -35,7 +37,7 @@ export function registos({ href, resultado, data: d }: Verificacao): Registo[] {
     ...d.afirmacoes.map((a, i) => ({
       url: `${href}#afirmacao-${i + 1}`,
       titulo: a.texto,
-      conteudo: `${semPonto(a.texto)}. ${a.explicacao}`,
+      conteudo: [semPonto(a.texto), quemDisse(d, a)?.nome, a.explicacao].filter(Boolean).join('. '),
       filtros: { ...comum, tipo: 'afirmacao', artigo: d.titulo, classificacao: ROTULOS[a.classificacao][0] },
     })),
   ];

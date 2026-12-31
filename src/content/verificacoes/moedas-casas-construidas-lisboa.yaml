@@ -25,8 +25,16 @@ limites:
   - Lemos a versão da Carta Municipal de Habitação que foi a consulta pública em outubro de 2023. Não lemos a versão final, aprovada em 2024. O PS diz que os gráficos sobre construção foram eliminados ou corrigidos nessa versão.
   - Mesmo com 294 casas, a década anterior teve pouca construção municipal. A Carta diz que foi a que menos contribuiu para o parque municipal em 100 anos.
   - Não avaliámos a diferença de fundos europeus entre os dois períodos, nem os projetos futuros.
+pessoas:
+  - nome: Carlos Moedas
+    cargo: presidente da Câmara de Lisboa
+    data: 2026-10-20
+  - nome: Carla Rothes
+    cargo: deputada municipal
+    data: 2026-10-20
 afirmacoes:
   - texto: Desde 2021, foram construídas de raiz 1.243 habitações municipais, 36% das 3.444 entregues
+    citado: Carlos Moedas
     classificacao: nao-verificavel
     explicacao: >-
       A conta está certa, mas o número vem só do presidente da Câmara. Não encontrámos uma lista pública das casas nem das datas de
@@ -36,6 +44,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: Segundo a Carta Municipal da Habitação, foram construídas de raiz 155 casas entre 2011 e 2021
+    citado: Carlos Moedas
     classificacao: enganadora
     explicacao: >-
       O número está na Carta de 2023, mas vem dos Censos e só conta casas de residência habitual. A Carta pede prudência na leitura.
@@ -45,32 +54,38 @@ afirmacoes:
     fontes: [carta-2023, eco-carta, lpp-carta]
     destaque: true
   - texto: Foram entregues 3.444 chaves de casas municipais nos últimos cinco anos
+    citado: Carlos Moedas
     classificacao: confirmada
     explicacao: >-
       É coerente com o relatório da Câmara, que indicava 3.365 chaves até ao fim de agosto de 2026. Uma chave entregue não é
       sempre uma casa nova. Pode ser uma casa reabilitada ou uma casa que mudou de inquilino.
     fontes: [informacao-escrita]
-  - texto: "PS: a diferença entre os dois períodos é de apenas 60 casas entregues"
+  - texto: "A diferença entre os dois períodos é de apenas 60 casas entregues"
+    citado: Carla Rothes
     classificacao: nao-verificavel
     explicacao: >-
       O artigo não indica o período nem o que o PS conta como casa entregue. Não encontrámos um documento com esta comparação.
   - texto: Entre 2008 e 2021, a Câmara vendeu 599 milhões de euros em imobiliário
+    citado: Carlos Moedas
     classificacao: nao-verificavel
     explicacao: >-
       Moedas repetiu o número em novembro, mas não encontrámos as contas que o confirmem.
     fontes: [cm-hasta]
   - texto: A Câmara recebeu 286 milhões de euros pelos terrenos do aeroporto
+    citado: Carlos Moedas
     classificacao: confirmada
     explicacao: >-
       É o valor do acordo entre o Governo e a Câmara, então presidida por António Costa.
     fontes: [observador-aeroporto]
   - texto: O projeto do Vale de Santo António tem 48 hectares e mais de 2.400 casas
+    citado: Carlos Moedas
     classificacao: confirmada
     explicacao: >-
       O plano aprovado na Assembleia Municipal em janeiro de 2025 prevê 2.400 casas em 48 hectares. São casas previstas, e não
       construídas.
     fontes: [eco-beato]
   - texto: Há projetos para mais de 2.000 casas no Vale de Chelas e 1.300 em Marvila
+    citado: Carlos Moedas
     classificacao: nao-verificavel
     explicacao: Não encontrámos um documento público com estas áreas e estes números de casas.
 fontes:

@@ -1,0 +1,83 @@
+titulo: Inflação de 1,7% nos EUA não existe nos dados oficiais, como diz a CNN
+tema: Internacional
+verificadoEm: 2026-12-31
+resumo: >-
+  Donald Trump disse que a inflação foi de 1,7% nos últimos três meses e de 19% com Joe Biden. A CNN considerou os dois valores
+  falsos, e os dados oficiais dão-lhe razão. A inflação foi de 3,4% em julho e em agosto e de 3,7% em setembro. O pico com Biden foi de 9,1%. Refizemos as
+  contas com os índices oficiais e todas conferem.
+artigo:
+  titulo: A Casa Branca já nem sequer tenta explicar os números fictícios de inflação apresentados por Trump
+  autor: Daniel Dale
+  orgao: CNN Portugal
+  publicadoEm: 2026-10-16
+  url: https://cnnportugal.iol.pt/donald-trump/economia/a-casa-branca-ja-nem-sequer-tenta-explicar-os-numeros-ficticios-de-inflacao-apresentados-por-trump/20261016/6ad1f5d3d34e9a786e75c835
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado na CNN Portugal.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia o artigo da CNN, e não as frases de Donald Trump. O artigo já é uma verificação de factos. Aqui, repetimos as contas com os dados originais.
+  - Usámos os índices de preços no consumidor do Bureau of Labor Statistics, o instituto oficial dos EUA. As percentagens são cálculos nossos.
+  - Não verificámos os valores do índice PCE, outra medida da inflação, nem o máximo histórico de 23,7%. Também não ouvimos os discursos.
+  - Não avaliámos a intenção de Donald Trump. O artigo diz que ele mente. Os dados só mostram que os números estão errados.
+afirmacoes:
+  - texto: A inflação homóloga foi muito superior a «1,7%», com 3,7% em setembro, 3,4% em agosto e 3,4% em julho
+    classificacao: confirmada
+    explicacao: >-
+      Os três valores conferem. Nenhum mês de 2026 com dados ficou perto de 1,7%. O mais baixo foi janeiro, com 2,4%. Em novembro, já depois
+      do artigo, a inflação era de 3,7%.
+    fontes: [bls-indice]
+    central: true
+    destaque: true
+  - texto: O pico da inflação com Biden foi de 9,1%, em junho de 2022, e não «19%»
+    classificacao: confirmada
+    explicacao: O índice subiu 9,1% entre junho de 2021 e junho de 2022.
+    fontes: [bls-indice]
+    destaque: true
+  - texto: Os preços subiram 21,4% nos quatro anos de Biden e 5,4% nos primeiros 20 meses de Trump
+    classificacao: confirmada
+    explicacao: >-
+      Os dois valores conferem, de janeiro de 2021 a janeiro de 2025 e daí a setembro de 2026, com dados corrigidos dos efeitos da época do ano. Sem essa correção,
+      a subida com Trump é de 6,1%. Os períodos têm durações diferentes e não se devem comparar diretamente.
+    fontes: [bls-indice, bls-corrigido]
+  - texto: Os preços aumentaram 1,1% no conjunto dos últimos três meses
+    classificacao: confirmada
+    explicacao: Entre junho e setembro de 2026, o índice corrigido dos efeitos da época do ano subiu 1,1%. Também não são 1,7%.
+    fontes: [bls-corrigido]
+  - texto: A inflação sem alimentos nem energia saltou para uma taxa anualizada de 3,4% em três meses, acima dos 2% anteriores
+    classificacao: confirmada
+    explicacao: >-
+      Entre junho e setembro, este índice subiu 0,84%, o que equivale a 3,4% ao ano. Entre maio e agosto, tinha subido 0,49%, ou 2,0% ao ano.
+    fontes: [bls-subjacente]
+  - texto: Trump não herdou a pior inflação da história, porque era de 2,9% em dezembro de 2024 e de 3% em janeiro de 2025
+    classificacao: confirmada
+    explicacao: Os dois valores conferem. Estão muito abaixo dos 14,8% de março de 1980, com Jimmy Carter.
+    fontes: [bls-indice]
+    destaque: true
+  - texto: A subida dos preços com Biden foi inferior a metade da registada no mandato de Carter
+    classificacao: confirmada
+    explicacao: Foram 21,4% com Biden e 48,7% com Carter, entre janeiro de 1977 e janeiro de 1981. Metade seriam 24,4%.
+    fontes: [bls-indice]
+fontes:
+  - id: bls-indice
+    entidade: Bureau of Labor Statistics
+    titulo: Índice de preços no consumidor, todos os produtos, sem correção sazonal (CUUR0000SA0)
+    data: dezembro de 2026
+    url: https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SA0
+    tipo: primaria
+  - id: bls-corrigido
+    entidade: Bureau of Labor Statistics
+    titulo: Índice de preços no consumidor, todos os produtos, com correção sazonal (CUSR0000SA0)
+    data: dezembro de 2026
+    url: https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SA0
+    tipo: primaria
+  - id: bls-subjacente
+    entidade: Bureau of Labor Statistics
+    titulo: Índice de preços no consumidor sem alimentos nem energia, com correção sazonal (CUSR0000SA0L1E)
+    data: dezembro de 2026
+    url: https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SA0L1E
+    tipo: primaria

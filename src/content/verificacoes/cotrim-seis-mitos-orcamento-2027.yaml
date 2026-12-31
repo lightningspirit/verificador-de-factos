@@ -42,8 +42,9 @@ afirmacoes:
   - texto: Devemos «quase mais 90 mil milhões de euros hoje do que devíamos em 2001»
     classificacao: incorreta
     explicacao: >-
-      A dívida pública era de 77,9 mil milhões em 2001 e de 275,1 mil milhões no fim de 2025. A diferença é de 197 mil milhões. O valor
-      de 90 mil milhões aproxima-se da diferença face a 2011, quando a dívida era de 201 mil milhões. Pode ser um lapso no ano.
+      A dívida pública era de 77,9 mil milhões em 2001 e de 275,1 mil milhões no fim de 2025. A diferença é de 197 mil milhões. Com a
+      previsão para 2026, cerca de 285 mil milhões, passa de 200 mil milhões. O valor de 90 mil milhões aproxima-se da diferença face a
+      2011, quando a dívida era de 201 mil milhões: 74 mil milhões em 2025 e 84 mil milhões em 2026. Pode ser um lapso no ano.
     fontes: [eurostat-divida, oe2027]
     destaque: true
   - texto: «Vamos para o quarto ano seguido de superavit se cumprirmos este Orçamento»
@@ -73,9 +74,10 @@ afirmacoes:
   - texto: As mudanças no IRS em 2027 já estavam negociadas ou resultam da lei
     classificacao: confirmada
     explicacao: >-
-      Os escalões sobem 3,88% pela fórmula do artigo 68.º-B do Código do IRS. As taxas não mudam. O mínimo de existência e a dedução
-      específica também são atualizados por regras que já existiam.
-    fontes: [eco-irs, je-irs]
+      Os escalões sobem 3,88% pela fórmula do artigo 68.º-B do Código do IRS. O relatório do Orçamento conta esta atualização e a da
+      dedução específica como medidas que já vinham de trás. A última descida de taxas é de setembro de 2026, antes da proposta. Só o
+      novo limite do mínimo de existência, de 121 milhões, aparece como medida nova.
+    fontes: [oe2027, eco-irs, je-irs]
   - texto: A dívida «vai chegar quase a 300 mil milhões»
     classificacao: confirmada
     explicacao: >-

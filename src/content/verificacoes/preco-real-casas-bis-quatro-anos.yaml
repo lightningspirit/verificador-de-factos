@@ -1,0 +1,91 @@
+titulo: Preço real das casas subiu mesmo 41,5% em quatro anos, a maior subida entre 57 países
+tema: Habitação
+verificadoEm: 2026-12-31
+resumo: >-
+  Os números do artigo batem com os dados do BIS, que recalculámos. Portugal teve a maior subida real entre os 57 países com
+  dados. A média mundial desce, mas isso não quer dizer que as casas estejam mais baratas em todo o lado: os preços reais
+  subiram em 34 dos 57 países.
+artigo:
+  titulo: Preço real das casas sobe 41,5% em Portugal em quatro anos
+  autor: ECO
+  orgao: ECO
+  publicadoEm: 2026-12-26
+  url: https://eco.sapo.pt/2026/12/26/preco-real-das-casas-sobe-415-em-portugal-em-quatro-anos/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo e o gráfico do artigo.
+dadosAte: 2026-12-31
+limites:
+  - Usámos o ficheiro completo do BIS disponível em 31 de dezembro de 2026. O BIS revê estes dados.
+  - Os índices de cada país usam métodos nacionais diferentes. A comparação entre países é aproximada.
+  - O preço real desconta a inflação. Não mede se os salários acompanharam a subida.
+  - Os 57 países são os que têm dados no BIS para os dois trimestres. Não são todos os países do mundo.
+afirmacoes:
+  - texto: O preço real das casas em Portugal subiu 41,5% entre o segundo trimestre de 2022 e o de 2026
+    classificacao: confirmada
+    explicacao: >-
+      O índice real do BIS dá exatamente 41,5%. Sem descontar a inflação, o índice do Eurostat subiu 60% no mesmo período.
+    fontes: [bis-dados, eurostat-trimestral]
+    central: true
+    destaque: true
+  - texto: No mesmo período, os preços reais caíram 4,1% na Zona Euro e 5,7% no mundo
+    classificacao: confirmada
+    explicacao: >-
+      São os valores do BIS. A média mundial pesa cada país pela sua economia, e a China e os Estados Unidos contam muito.
+      Em 34 dos 57 países os preços reais subiram.
+    fontes: [bis-dados, bis-nota]
+  - texto: Portugal teve a maior subida entre os mercados do BIS, à frente da Macedónia do Norte (36,8%) e da Bulgária (36,4%)
+    classificacao: confirmada
+    explicacao: Ordenámos os 57 países com dados. A ordem e os três valores estão certos.
+    fontes: [bis-dados]
+  - texto: Os preços reais subiram 25,9% em Espanha e desceram 19,6% na Alemanha e 13,3% em França
+    classificacao: confirmada
+    explicacao: Os três valores estão certos, para os mesmos quatro anos.
+    fontes: [bis-dados]
+  - texto: O mundo teve 16 trimestres seguidos de quedas homólogas. Portugal teve 16 trimestres de subidas
+    classificacao: confirmada
+    explicacao: >-
+      A série mundial desce em todos os trimestres desde o terceiro de 2022. A portuguesa sobe em todos eles.
+    fontes: [bis-dados, bis-nota]
+  - texto: É o mais longo período de queda dos preços mundiais desde o início dos registos, em 2008
+    classificacao: confirmada
+    explicacao: >-
+      A série mundial de variações anuais começa no fim de 2008. O período de queda mais longo antes deste durou cinco trimestres.
+    fontes: [bis-dados]
+  - texto: Num ano, os preços reais subiram 12,8% em Portugal e 1% na Zona Euro, e caíram 1,5% no mundo
+    classificacao: confirmada
+    explicacao: >-
+      Os valores estão certos nos dados atuais. A nota do BIS de 26 de novembro indicava uma queda mundial de 1,7%,
+      entretanto revista.
+    fontes: [bis-dados, bis-nota]
+  - texto: Sem descontar a inflação, a subida anual foi de 16,5% em Portugal, 4% na Zona Euro e 2% no mundo
+    classificacao: confirmada
+    explicacao: Os três valores estão certos. O Eurostat também indica 16,5% para Portugal.
+    fontes: [bis-dados, eurostat-trimestral]
+  - texto: Num ano, os preços reais caíram 7% na China e 2,4% nos Estados Unidos
+    classificacao: confirmada
+    explicacao: Os dois valores estão certos, no segundo trimestre de 2026.
+    fontes: [bis-dados]
+fontes:
+  - id: bis-dados
+    entidade: Banco de Pagamentos Internacionais (BIS)
+    titulo: Selected residential property prices, ficheiro completo
+    data: dados até ao segundo trimestre de 2026
+    url: https://data.bis.org/static/bulk/WS_SPP_csv_flat.zip
+    tipo: primaria
+  - id: bis-nota
+    entidade: Banco de Pagamentos Internacionais (BIS)
+    titulo: BIS residential property price statistics, Q2 2026
+    data: 26 de novembro de 2026
+    url: https://www.bis.org/publications/bis-residential-property-price-statistics-q2-2026
+    tipo: primaria
+  - id: eurostat-trimestral
+    entidade: Eurostat
+    titulo: House price index, quarterly data (prc_hpi_q)
+    data: outubro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_q/default/table?lang=en
+    tipo: primaria

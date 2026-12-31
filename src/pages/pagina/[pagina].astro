@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 }
 const { p } = Astro.props;
 ---
-<Base titulo={`Notícias, página ${p.atual}`} descricao={`Verificações de factos anteriores, página ${p.atual} de ${p.total}.`}>
+<Base noticias titulo={`Notícias, página ${p.atual}`} descricao={`Verificações de factos anteriores, página ${p.atual} de ${p.total}.`}>
   <Categorias />
   <h1 class="titulo-categoria">Notícias <span class="nota">Página {p.atual} de {p.total}</span></h1>
   <Destaques lista={p.itens} />

@@ -1,4 +1,4 @@
-titulo: O IRS subiu mais do que os salários em 2025, mas ficou no máximo com um quinto do aumento
+titulo: O IRS subiu mais do que os salários em 2025, mas ficou com cerca de um quinto do aumento, no máximo
 tema: Economia
 verificadoEm: 2026-12-31
 resumo: >-
@@ -29,8 +29,8 @@ afirmacoes:
   - texto: «O grande beneficiário do aumento dos salários de 2025» foi «o Fisco»
     classificacao: enganadora
     explicacao: >-
-      Os salários brutos subiram de 108,0 para 115,7 mil milhões, mais 7.662 milhões. A receita do IRS subiu 1.552 milhões, no máximo
-      20% desse valor. A maior parte do aumento ficou com os trabalhadores. É verdade que o IRS cresceu mais depressa: 8,8%, contra 7,1% nos salários.
+      Os salários brutos subiram de 108,0 para 115,7 mil milhões, mais 7.662 milhões. A receita do IRS subiu 1.552 milhões, o equivalente a
+      20% desse valor, e nem toda vem de salários. A maior parte do aumento ficou com os trabalhadores. É verdade que o IRS cresceu mais depressa: 8,8%, contra 7,1% nos salários.
     fontes: [eurostat-salarios, eurostat-impostos]
     central: true
     destaque: true

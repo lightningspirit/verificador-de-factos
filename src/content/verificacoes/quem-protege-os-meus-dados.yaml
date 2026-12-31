@@ -1,0 +1,190 @@
+titulo: Jogos Santa Casa avisaram os utilizadores do ataque, ao contrário do que diz o artigo
+tema: Cibersegurança
+verificadoEm: 2026-12-31
+resumo: >-
+  O artigo de opinião diz que os utilizadores dos Jogos Santa Casa não foram avisados do acesso aos seus dados. É
+  incorreto: a Santa Casa comunicou que enviou um email a todos os apostadores registados. Sobre a EPAL, não
+  encontrámos confirmação nem desmentido. Os outros números, datas e referências à lei conferem.
+artigo:
+  titulo: Eu protejo as minhas contas. Mas quem protege os meus dados?...
+  autor: Rui Martins
+  orgao: SAPO
+  publicadoEm: 2026-12-28
+  url: https://sapo.pt/artigo/eu-protejo-as-minhas-contas-mas-quem-protege-os-meus-dados-6b328efba27590ca0e1c1fe8
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do SAPO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - É um artigo de opinião. Verificámos só os factos. Os conselhos, as cinco propostas e a tese sobre quem deve proteger os dados não foram avaliados.
+  - O site da EPAL recusou o nosso acesso. Só consultámos notícias com os comunicados da empresa.
+  - A informação sobre o email dos Jogos Santa Casa vem do comunicado da própria entidade. Não vimos o email.
+  - Lemos o comunicado de imprensa do Tribunal de Justiça da União Europeia, não o texto integral do acórdão.
+  - O artigo propõe que a CNPD publique dados anuais sobre fugas. O relatório de 2025 já indica as notificações (472), as que vieram de entidades públicas (115) e o total de coimas (2).
+afirmacoes:
+  - texto: Nos Jogos Santa Casa, os utilizadores não foram avisados de acessos ilegítimos aos seus dados
+    classificacao: incorreta
+    explicacao: >-
+      Em 12 de dezembro, a Santa Casa comunicou que «foi enviado um e-mail a todos os apostadores registados no
+      Portal», com o sucedido e os procedimentos a adotar. A notícia saiu 16 dias antes do artigo. O comunicado
+      público não diz quantas pessoas foram afetadas nem que dados foram expostos.
+    fontes: [rtp-jsc, sapo-jsc]
+    destaque: true
+  - texto: Na EPAL, os utilizadores não foram avisados de acessos ilegítimos aos seus dados
+    classificacao: nao-verificavel
+    explicacao: >-
+      Em 10 de dezembro, a EPAL confirmou publicamente o acesso a dados de clientes e trabalhadores e disse que
+      ainda avaliava a extensão. Não encontrámos prova de um aviso individual aos clientes, nem prova de que não
+      tenha existido.
+    fontes: [observador-epal, ed-epal]
+  - texto: Entre 25 de setembro e 8 de outubro, um atacante com um agente de IA decifrou 170 328 registos de utilizadores
+    classificacao: confirmada
+    explicacao: >-
+      As datas e o número são da análise da Modat, feita com o CERT.PT. A campanha visou quatro organismos públicos
+      e uma empresa de alojamento. Os 170.328 registos são de um só organismo e incluem nomes, emails, telefones,
+      números de identificação e palavras-passe.
+    fontes: [modat, modat-nota]
+    destaque: true
+  - texto: As palavras-passe estavam guardadas de uma forma que permitia recuperá-las
+    classificacao: confirmada
+    explicacao: >-
+      A Modat refere uma cifra reversível. Neste caso, o comprimento da palavra-passe não a protege. A norma do NIST
+      exige outro método: guardar só um resumo criptográfico (hash) com sal.
+    fontes: [modat, modat-nota, nist]
+  - texto: Nunca soubemos que entidade estatal foi, nem se o acesso foi resolvido
+    classificacao: confirmada
+    explicacao: >-
+      A análise não identifica as entidades e não diz se o problema ficou resolvido. Mas indica que o CERT.PT
+      coordenou a resposta, avisou as organizações antes da publicação e recomendou medidas de precaução.
+    fontes: [modat, modat-nota]
+  - texto: O CERT.PT registou 5797 incidentes este ano até 14 de dezembro, cerca de 50% mais do que em todo o ano de 2025
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025 foram 3.864, o que dá mais 50,0%. As duas contagens excluem a deteção automática, um pormenor que o
+      artigo omite. Com ela, o total de 2025 foi de 61.798. O valor de 2026 é provisório.
+    fontes: [observador-cncs, rasi]
+    destaque: true
+  - texto: A categoria mais frequente continua a ser a engenharia social
+    classificacao: confirmada
+    explicacao: >-
+      É o que o Centro Nacional de Cibersegurança respondeu à Lusa. A resposta exclui a deteção automática.
+      Com ela, a categoria mais frequente em 2025 foi o comprometimento de contas, com 47.953 casos.
+    fontes: [observador-cncs, rasi]
+  - texto: As passkeys e as chaves FIDO2 resistem a sites falsos, e a agência norte-americana de cibersegurança recomenda-as
+    classificacao: confirmada
+    explicacao: >-
+      A CISA apela às organizações para que adotem o FIDO, porque bloqueia a entrada quando a vítima é levada a um
+      site falso. Diz também que qualquer autenticação de dois fatores é melhor do que nenhuma.
+    fontes: [cisa]
+  - texto: A norma do NIST exige 15 caracteres quando a palavra-passe é a única proteção e proíbe trocas periódicas obrigatórias
+    classificacao: confirmada
+    explicacao: >-
+      As duas regras estão na norma SP 800-63B-4. A troca só é obrigatória se houver sinais de que a palavra-passe
+      foi exposta. É uma norma norte-americana, não uma obrigação legal em Portugal.
+    fontes: [nist]
+  - texto: O RGPD obriga a avisar as pessoas se o risco for elevado e dá direito a indemnização por danos
+    classificacao: confirmada
+    explicacao: >-
+      O artigo 34.º exige o aviso «sem demora injustificada», com exceções. O artigo 82.º prevê a indemnização por
+      danos materiais ou imateriais causados por uma violação do regulamento.
+    fontes: [rgpd]
+  - texto: Em dezembro de 2023, o Tribunal de Justiça da UE decidiu que o receio de uso abusivo dos dados pode ser um dano indemnizável
+    classificacao: confirmada
+    explicacao: >-
+      É o acórdão de 14 de dezembro de 2023, no processo C-340/21, sobre a autoridade fiscal da Bulgária. Cabe à
+      entidade provar que as medidas de segurança eram adequadas. O ataque, por si só, não prova que não eram.
+    fontes: [tjue]
+  - texto: As entidades públicas puderam pedir dispensa de coimas durante três anos, prazo que acabou em agosto de 2022
+    classificacao: confirmada
+    explicacao: >-
+      É o artigo 44.º da Lei n.º 58/2019, em vigor desde 9 de agosto de 2019. Em 2025, a CNPD aplicou uma coima a
+      uma entidade da administração local.
+    fontes: [lei58, cnpd]
+fontes:
+  - id: modat
+    entidade: Modat e CERT.PT
+    titulo: How an AI Agent Broke Into Portugal's Public Sector With Old Tricks
+    data: 14 de dezembro de 2026
+    url: https://modat.io/blog/when-the-attacker-is-an-ai-agent/
+    tipo: primaria
+  - id: modat-nota
+    entidade: Modat
+    titulo: Nota sobre a análise conjunta com o Centro Nacional de Cibersegurança
+    data: 14 de dezembro de 2026
+    url: https://modat.io/blog/ai-agent-intrusion-campaign/
+    tipo: primaria
+  - id: nist
+    entidade: NIST
+    titulo: SP 800-63B-4, requisitos para palavras-passe
+    url: https://pages.nist.gov/800-63-4/sp800-63b/authenticators/
+    tipo: primaria
+  - id: cisa
+    entidade: CISA
+    titulo: More than a Password
+    url: https://www.cisa.gov/MFA
+    tipo: primaria
+  - id: rgpd
+    entidade: Procuradoria-Geral Regional de Lisboa
+    titulo: Regulamento (UE) 2016/679 (RGPD), artigos 34.º e 82.º
+    data: 27 de abril de 2016
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=2961&tabela=leis
+    tipo: primaria
+  - id: tjue
+    entidade: Tribunal de Justiça da União Europeia
+    titulo: Comunicado de imprensa n.º 191/23, processo C-340/21
+    data: 14 de dezembro de 2023
+    url: https://curia.europa.eu/jcms/upload/docs/application/pdf/2023-12/cp230191pt.pdf
+    tipo: primaria
+  - id: lei58
+    entidade: Procuradoria-Geral Regional de Lisboa
+    titulo: Lei n.º 58/2019, artigos 44.º e 68.º
+    data: 8 de agosto de 2019
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=3118&tabela=leis
+    tipo: primaria
+  - id: cnpd
+    entidade: Comissão Nacional de Proteção de Dados
+    titulo: Relatório de Atividades 2025
+    data: 24 de março de 2026
+    url: https://www.cnpd.pt/media/v50frkwy/relatorio-atividades-de-2025.pdf
+    tipo: primaria
+  - id: rasi
+    entidade: Sistema de Segurança Interna
+    titulo: Relatório Anual de Segurança Interna 2025, páginas 11 e 135
+    data: '2026'
+    url: https://www.ssi.gov.pt/publicacoes/rasi/RASI2025.pdf
+    tipo: primaria
+  - id: rtp-jsc
+    entidade: RTP
+    titulo: Dados de «pequena fração» de apostadores foram expostos no ciberataque aos Jogos Santa Casa
+    data: 12 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/pais/dados-de-pequena-fracao-de-apostadores-foram-expostos-no-ciberataque-aos-jogos-santa-casa_n1785027
+    tipo: secundaria
+  - id: sapo-jsc
+    entidade: Diário de Notícias da Madeira, no SAPO
+    titulo: Ciberataque aos Jogos Santa Casa expôs dados de «pequena fração» de apostadores
+    data: 12 de dezembro de 2026
+    url: https://sapo.pt/artigo/ciberataque-aos-jogos-santa-casa-expos-dados-de-pequena-fracao-de-apostadores-6b1d13734ded98ad675cde87
+    tipo: secundaria
+  - id: observador-epal
+    entidade: Observador/Lusa
+    titulo: Ciberataque à EPAL acedeu a dados de trabalhadores e clientes
+    data: 10 de dezembro de 2026
+    url: https://observador.pt/2026/12/10/ciberataque-a-epal-acedeu-a-dados-de-trabalhadores-e-clientes-empresa-apresentou-queixa-crime/
+    tipo: secundaria
+  - id: ed-epal
+    entidade: Executive Digest/Lusa
+    titulo: EPAL confirma que hackers acederam a dados pessoais de clientes e trabalhadores
+    data: 10 de dezembro de 2026
+    url: https://executivedigest.sapo.pt/ataque-informatico-a-epal-acede-a-dados-de-trabalhadores-e-clientes-empresa/
+    tipo: secundaria
+  - id: observador-cncs
+    entidade: Observador/Lusa
+    titulo: Portugal sofreu 5.797 ciberataques em 2026, mais 50% do que em 2025
+    data: 18 de dezembro de 2026
+    url: https://observador.pt/2026/12/18/portugal-sofreu-5-797-ciberataques-em-2026-mais-50-do-que-em-2025-ia-facilita-ataques-e-encurta-margem-de-resposta
+    tipo: secundaria
+correcoes: []

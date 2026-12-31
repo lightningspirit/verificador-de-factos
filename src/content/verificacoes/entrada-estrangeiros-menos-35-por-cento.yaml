@@ -1,0 +1,111 @@
+titulo: A queda de 35% em 2025 é de toda a imigração. A entrada de estrangeiros caiu 46%
+tema: Imigração
+verificadoEm: 2026-12-31
+resumo: >-
+  Paulo Portas usou o número certo para o grupo errado. A imigração total caiu 35,6% em 2025, mas esse valor inclui
+  portugueses que regressaram. Só com estrangeiros, a queda foi de cerca de 46%. A idade de 47 anos vem da série antiga
+  do INE: a mediana atual é de 45,8. Está certo que saíram mais estrangeiros do que portugueses.
+artigo:
+  titulo: '"Deportação ou remigração? Só se as pessoas estiverem zucas": Paulo Portas defende política migratória do Governo'
+  autor: Redação CNN Portugal
+  orgao: CNN Portugal
+  publicadoEm: 2026-12-20
+  url: https://cnnportugal.iol.pt/paulo-portas/politica-migratoria/paulo-portas-deportacao-ou-remigracao-so-se-as-pessoas-estiverem-zucas-portas-defende-politica-migratoria-do-governo/20261220/6b28504d0cf22114c912bb94
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo na CNN Portugal. Não vimos o comentário em vídeo.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações do comentador que o artigo cita. O título é uma opinião e não foi avaliado.
+  - Os dados de 2025 por nacionalidade vêm do ECO e do Diário de Notícias, que citam o INE. O Eurostat ainda só tem dados até 2024.
+  - A queda de 46% é um cálculo nosso. Junta números de 2025 do INE e de 2024 do Eurostat, que usam os mesmos totais.
+  - As entradas contam quem vem residir por um ano ou mais. Não são o mesmo que o número de residentes, que subiu em 2025.
+  - Não avaliámos o efeito da política do Governo na descida, nem as consequências de deportações para a economia.
+afirmacoes:
+  - texto: Em 2025 entraram menos 35% de estrangeiros em Portugal
+    classificacao: enganadora
+    explicacao: >-
+      A queda de 35,6% é de todos os imigrantes, de 394.904 para 254.253. Destes, 89.659 tinham nacionalidade portuguesa em
+      2025. Os estrangeiros passaram de 304.386 para 164.594, menos 45,9%. O sentido está certo, mas a queda de
+      estrangeiros foi maior.
+    fontes: [eco-imigracao, eurostat-entradas]
+    destaque: true
+  - texto: As saídas de estrangeiros foram superiores às saídas de portugueses
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025 saíram 95.369 estrangeiros e 84.579 portugueses. Mas não é uma novidade de 2025. Em 2024 já tinham saído
+      98.817 estrangeiros e 90.052 portugueses.
+    fontes: [dn-saidas, eurostat-saidas]
+    destaque: true
+  - texto: A população não desceu
+    classificacao: confirmada
+    explicacao: >-
+      Aumentou 36.809 pessoas em 2025, para 11.424.031. O número de residentes estrangeiros também subiu, em 59.113.
+    fontes: [eco-ine]
+  - texto: Portugal tem uma média de idades de 47 anos
+    classificacao: desatualizada
+    explicacao: >-
+      A idade mediana era de 47,3 anos em 2024, na série antiga do INE. A revisão de junho de 2026 contou mais imigrantes,
+      que são mais novos, e a mediana passou a 45,8 anos em 2025. A mediana divide a população em duas metades. A média,
+      calculada por nós com dados do Eurostat, é de cerca de 45 anos.
+    fontes: [cnn-mediana, eco-ine, eurostat-idades]
+  - texto: As manifestações de interesse «eram um papelinho e nada mais»
+    classificacao: enganadora
+    explicacao: >-
+      O regime era pouco exigente, mas não bastava um papel. Pedia trabalho ou, pelo menos, uma promessa de contrato.
+      Quem não provava a entrada legal precisava de 12 meses de situação regularizada na Segurança Social. O próprio
+      decreto que acabou com o regime, em junho de 2024, descreve estas condições.
+    fontes: [dl-37a]
+fontes:
+  - id: eurostat-entradas
+    entidade: Eurostat
+    titulo: Imigração por nacionalidade, Portugal (migr_imm1ctz)
+    data: atualização de 28 de novembro de 2026
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_imm1ctz?geo=PT&sex=T&age=TOTAL&agedef=COMPLET&unit=NR&sinceTimePeriod=2018&citizen=FOR_STLS&citizen=NAT&citizen=TOTAL
+    tipo: primaria
+  - id: eurostat-saidas
+    entidade: Eurostat
+    titulo: Emigração por nacionalidade, Portugal (migr_emi1ctz)
+    data: atualização de 28 de novembro de 2026
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_emi1ctz?geo=PT&sex=T&age=TOTAL&agedef=COMPLET&unit=NR&sinceTimePeriod=2018&citizen=FOR_STLS&citizen=NAT&citizen=TOTAL
+    tipo: primaria
+  - id: eurostat-idades
+    entidade: Eurostat
+    titulo: População a 1 de janeiro por idade, Portugal (demo_pjan)
+    data: atualização de 10 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?geo=PT&sex=T&sinceTimePeriod=2024
+    tipo: primaria
+  - id: dl-37a
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 37-A/2024, que revogou as manifestações de interesse
+    data: 3 de junho de 2024
+    url: https://portugal2030.pt/wp-content/uploads/sites/3/2024/06/dl37a_2024.pdf
+    tipo: primaria
+  - id: eco-imigracao
+    entidade: ECO
+    titulo: Imigração abrandou mais de 30% o ano passado, mas população aumentou
+    data: 18 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/18/imigracao-abrandou-mais-de-30-o-ano-passado-mas-populacao-aumentou/
+    tipo: secundaria
+  - id: dn-saidas
+    entidade: Diário de Notícias, no SAPO
+    titulo: No final de 2025, Portugal tinha 2,3 milhões de residentes nascidos no estrangeiro
+    data: 18 de dezembro de 2026
+    url: https://sapo.pt/artigo/no-final-de-2025-portugal-tinha-2-3-milhoes-de-residentes-nascidos-no-estrangeiro-mais-de-20-da-populacao-6b253294b87d6f3c0556e435
+    tipo: secundaria
+  - id: eco-ine
+    entidade: ECO
+    titulo: População residente em Portugal atinge 11,4 milhões. Estrangeiros representam 14% do total
+    data: 22 de junho de 2026
+    url: https://eco.sapo.pt/2026/06/22/populacao-residente-em-portugal-atinge-114-milhoes-estrangeiros-representam-14-do-total/
+    tipo: secundaria
+  - id: cnn-mediana
+    entidade: CNN Portugal
+    titulo: População em Portugal aumenta pelo sexto ano, mas há mais idosos do que nunca
+    data: 18 de junho de 2025
+    url: https://cnnportugal.iol.pt/portugal/ine/populacao-em-portugal-aumenta-pelo-sexto-ano-mas-ha-mais-idosos-do-que-nunca/20250618/6852a35dd34ef72ee44753db
+    tipo: secundaria

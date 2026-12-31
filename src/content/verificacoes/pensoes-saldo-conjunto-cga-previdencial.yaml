@@ -1,0 +1,102 @@
+titulo: Juntas, a Segurança Social e a CGA têm défice nas pensões, mas a série só começa em 2014
+tema: Segurança Social
+verificadoEm: 2026-12-31
+resumo: >-
+  O coordenador do estudo sobre as pensões cita bem quase todos os números do relatório. O saldo conjunto dos dois
+  sistemas foi negativo em todos os anos entre 2014 e 2025. Mas o relatório não prova que «sempre» foi assim. Também
+  não diz que o Orçamento do Estado paga toda a despesa da Caixa Geral de Aposentações: há descontos até 2056.
+artigo:
+  titulo: Leitura isolada da Segurança Social e CGA "é ilusória e incorreta"
+  autor: Lusa
+  orgao: RTP
+  publicadoEm: 2026-08-18
+  url: https://www.rtp.pt/noticias/economia/leitura-isolada-da-seguranca-social-e-cga-e-ilusoria-e-incorreta_n1760125
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página da RTP em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - As afirmações são do coordenador do grupo de trabalho. Comparámo-las com o relatório do próprio grupo e com fontes independentes, quando existem.
+  - Os saldos conjuntos são cálculos do grupo de trabalho. Não os refizemos a partir das contas de cada ano.
+  - As palavras «ilusória» e «fragiliza» são juízos e não foram classificadas. As propostas de reforma também não.
+  - As projeções da Caixa Geral de Aposentações são a preços correntes, com a inflação futura incluída.
+afirmacoes:
+  - texto: Analisar só o sistema previdencial dá uma leitura incompleta. A análise correta é conjunta
+    classificacao: confirmada
+    explicacao: >-
+      O Tribunal de Contas concluiu o mesmo em 2024: o relatório oficial não é completo, porque deixa de fora a Caixa
+      Geral de Aposentações (CGA). Recomendou uma projeção dos dois sistemas. O Conselho Económico e Social também
+      nota que o relatório de 2027 não avalia todo o sistema público de pensões.
+    fontes: [tc, ces, gt]
+    central: true
+    destaque: true
+  - texto: O saldo conjunto é negativo em todos os anos analisados e, corrigido, foi de -1.944 milhões em 2025
+    classificacao: confirmada
+    explicacao: >-
+      A tabela 3.7 do relatório mostra défices em todos os anos de 2014 a 2025. Em 2025, o excedente previdencial foi
+      de 5.468 milhões e o défice da CGA de 6.962 milhões: -1.494 milhões. Os -1.944 milhões incluem mais 450 milhões
+      de pensões antecipadas. O saldo conjunto melhorou desde 2014, quando era de -4.893 milhões.
+    fontes: [gt]
+    destaque: true
+  - texto: O saldo conjunto dos sistemas contributivos sempre foi negativo em Portugal
+    classificacao: nao-verificavel
+    explicacao: >-
+      A série do relatório tem 12 anos, de 2014 a 2025. O próprio relatório só fala da «década em análise». Não
+      encontrámos uma série mais antiga, calculada da mesma forma, que confirme ou negue a palavra «sempre».
+    fontes: [gt]
+  - texto: As contribuições de novos funcionários públicos são 11% do total e somam 26.500 milhões desde 2006
+    classificacao: confirmada
+    explicacao: >-
+      O relatório indica 11,1% das contribuições de 2025 e 26.576,2 milhões de euros entre 2006 e 2025. Desde 2006, os
+      novos trabalhadores do Estado descontam para a Segurança Social e não para a CGA.
+    fontes: [gt, tc]
+  - texto: Capitalizadas, essas contribuições valeriam hoje 34 mil milhões, cerca de 82% do fundo de reserva
+    classificacao: confirmada
+    explicacao: >-
+      O relatório calcula 34.286,6 milhões, ou 81,7% do fundo no final de 2025. É uma simulação: supõe que todo o
+      dinheiro tinha sido guardado e que rendia o mesmo que o fundo.
+    fontes: [gt]
+  - texto: Sem este efeito, não teria havido a maior parte dos excedentes do sistema previdencial
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025, 71,2% do excedente resulta de dois efeitos somados: os descontos dos novos funcionários públicos e as
+      pensões antecipadas pagas por outro sistema. Sem eles, só há excedentes desde 2022. Mas os descontos são
+      dinheiro recebido. As pensões correspondentes é que só se pagam mais tarde.
+    fontes: [gt]
+  - texto: As pensões da CGA vão atingir um pico entre 2045 e 2050, de cerca de 20 mil milhões de euros
+    classificacao: enganadora
+    explicacao: >-
+      O valor está certo, a data não. O relatório indica um máximo de 20.058 milhões em 2044 e uma descida a partir
+      daí. O pico de 2045 é o das transferências do Orçamento do Estado, com 17.426 milhões. São preços correntes, com
+      a inflação futura incluída.
+    fontes: [gt]
+  - texto: Até 2110 haverá despesa na CGA, que terá de ser toda financiada pelo Orçamento do Estado
+    classificacao: enganadora
+    explicacao: >-
+      O relatório prevê despesa até cerca de 2110. Mas a CGA ainda recebe descontos dos seus subscritores, que só
+      acabam em 2056. Em 2025, os descontos pagaram cerca de 34% das pensões e o Orçamento do Estado cerca de 59%.
+    fontes: [gt]
+    destaque: true
+fontes:
+  - id: gt
+    entidade: Grupo de Trabalho para a Reforma da Segurança Social
+    titulo: 'Reformar as Pensões em Portugal: relatório final (capítulos 2 e 3)'
+    data: junho de 2026
+    url: https://www.dgcp.mtsss.gov.pt/documents/10182/331337/Relatorio_Final_GT_Reforma_Seg_Social_Jun_2026.pdf/1e42612d-c6c0-4232-89df-810c44af07ef
+    tipo: primaria
+  - id: tc
+    entidade: Tribunal de Contas
+    titulo: Auditoria ao Relatório sobre a Sustentabilidade Financeira da Segurança Social (relatório 17/2024)
+    data: dezembro de 2024
+    url: https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2024/rel017-2024-2s.pdf
+    tipo: primaria
+  - id: ces
+    entidade: Conselho Económico e Social
+    titulo: Parecer sobre a Proposta de Orçamento do Estado para 2027
+    data: 3 de novembro de 2026
+    url: https://ces.pt/wp-content/uploads/2026/11/Parecer-OE2027.pdf
+    tipo: primaria

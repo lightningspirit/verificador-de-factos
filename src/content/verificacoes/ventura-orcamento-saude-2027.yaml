@@ -1,0 +1,133 @@
+titulo: A despesa prevista para a saúde desce em 2027, mas a queda vem do fim do PRR
+tema: Saúde
+verificadoEm: 2026-12-31
+resumo: >-
+  André Ventura tem razão: a proposta de Orçamento para 2027 prevê menos despesa total e menos investimento na saúde. É a primeira descida nas
+  propostas que comparámos, de 2016 a 2027. Falta o contexto: sem o dinheiro do PRR, a despesa sobe 3%, e as transferências para o SNS crescem
+  4%. As críticas às propostas do PS partem de factos corretos. O PS queria pagar a descida do ISP com a suspensão de um corte no IRC.
+artigo:
+  titulo: 'OE2027: Ventura critica desinvestimento na saúde e "hipocrisia" do PS'
+  autor: João Barros
+  orgao: Jornal Económico
+  publicadoEm: 2026-11-18
+  url: https://jornaleconomico.sapo.pt/noticias/oe2027-ventura-critica-desinvestimento-na-saude-e-hipocrisia-do-ps/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Jornal Económico. Não lemos a transcrição do debate.
+dadosAte: 2026-12-31
+limites:
+- Os valores são da proposta de Orçamento, e não da despesa final.
+- A comparação com anos anteriores começa em 2016. Não abrimos uma fonte com o valor de 2015, o primeiro orçamento depois da troika.
+- O termo de comparação varia. A maioria dos anos compara-se com a execução estimada do ano anterior. Em 2017, 2018 e 2020, a fonte compara com
+  o valor orçamentado.
+- 'Não classificámos a frase atribuída ao ministro Castro Almeida sobre mortes no SNS: não encontrámos a declaração original. «Hipocrisia» e «fraude»
+  são opiniões.'
+afirmacoes:
+- texto: A proposta de Orçamento para 2027 traz um desinvestimento na saúde
+  classificacao: confirmada
+  explicacao: >-
+    A despesa total consolidada desce de 18 126 para 17 858 milhões de euros, ou menos 1,5% do que o estimado para 2026. O investimento cai cerca
+    de um terço, de 1 022 para 678 milhões. Falta contexto: a queda vem do fim do PRR. Sem ele, a despesa sobe 3,0%, segundo o Conselho Económico
+    e Social, e as transferências para o SNS crescem 4%.
+  fontes: [cnn-saude, ces, sapo-sns]
+  central: true
+  destaque: true
+- texto: É a primeira vez desde a troika que tal acontece
+  classificacao: confirmada
+  explicacao: >-
+    As propostas de Orçamento de 2016 a 2026 previam todas mais despesa na saúde. O aumento menor foi o de 2026, com 1,5%, e o maior, face ao
+    ano anterior estimado, o de 2025, com cerca de 9%. A de 2027 é a primeira com uma descida. Não verificámos a proposta de 2015.
+  fontes: [cnn-saude, observador-oe2026, sapo-oe2020, sapo-oe2019, observador-oe2018, observador-oe2017, rtp-oe2016]
+- texto: Na proposta do PS, a descida do ISP «é financiada via IRC, que não baixa como o Governo planeava»
+  classificacao: confirmada
+  explicacao: >-
+    A proposta do PS compensava a descida do ISP com a suspensão da redução do IRC já prevista. Não era uma subida do imposto: a taxa deixava
+    de descer.
+  fontes: [observador-isp]
+- texto: Na proposta do PS, o IVA zero nos alimentos dependia do fim do regime das «rendas moderadas»
+  classificacao: confirmada
+  explicacao: >-
+    O PS propôs pagar o IVA zero no cabaz de bens essenciais com o fim do benefício fiscal das rendas moderadas. O Chega acabou por votar a favor
+    desta proposta, no dia seguinte a esta declaração.
+  fontes: [sapo-votacoes]
+- texto: Os contratos de crédito à habitação posteriores a 2011 não permitem deduzir juros no IRS
+  classificacao: confirmada
+  explicacao: >-
+    O Código do IRS só aceita a dedução dos juros de contratos celebrados até 31 de dezembro de 2011, com um limite de 296 euros.
+  fontes: [cirs]
+fontes:
+- id: cnn-saude
+  entidade: CNN Portugal
+  titulo: Cortes na saúde eram "esperados" com fim do PRR
+  data: 8 de outubro de 2026
+  url: https://cnnportugal.iol.pt/oe2027/oe-2027/cortes-na-saude-eram-esperados-com-fim-do-prr-mas-a-questao-mantem-se-que-garantidas-temos-que-aquilo-que-e-dito-este-ano-vai-ser-cumprido-no-proximo/20261008/6ac7d4bfd34e53c759c759b5
+  tipo: secundaria
+- id: ces
+  entidade: Conselho Económico e Social
+  titulo: Parecer sobre a proposta de Orçamento do Estado para 2027
+  data: novembro de 2026
+  url: https://ces.pt/wp-content/uploads/2026/11/Parecer-OE2027.pdf
+  tipo: primaria
+- id: sapo-sns
+  entidade: SAPO
+  titulo: 'Orçamento da Saúde 2027: mais dinheiro para o SNS, mas especialistas alertam para riscos'
+  data: 24 de novembro de 2026
+  url: https://sapo.pt/artigo/orcamento-da-saude-2027-mais-dinheiro-para-o-sns-mas-especialistas-alertam-para-riscos-6b0537a35fe32317ae180516
+  tipo: secundaria
+- id: observador-oe2026
+  entidade: Observador
+  titulo: Gastar mais 40% nas PPP e flexibilizar modelos de trabalho no SNS. O Orçamento na Saúde, com despesa a subir apenas 1,5%
+  data: 9 de outubro de 2025
+  url: https://observador.pt/2025/10/09/gastar-mais-40-nas-ppp-de-saude-e-flexibilizar-modelos-de-trabalho-no-sns-o-orcamento-na-saude-com-despesa-a-subir-apenas-15/
+  tipo: secundaria
+- id: sapo-oe2020
+  entidade: 24notícias
+  titulo: 'OE2020: Governo quer criar novo modelo de governação do Serviço Nacional de Saúde'
+  data: 17 de dezembro de 2019
+  url: https://24noticias.sapo.pt/economia/artigos/oe2020-governo-quer-criar-novo-modelo-de-governacao-do-servico-nacional-de-saude
+  tipo: secundaria
+- id: sapo-oe2019
+  entidade: 24notícias
+  titulo: 'OE2019: Saúde terá mais 523 milhões de euros face ao ano anterior'
+  data: 16 de outubro de 2018
+  url: https://24noticias.sapo.pt/economia/artigos/oe2019-saude-tera-mais-523-milhoes-de-euros-face-ao-ano-anterior
+  tipo: secundaria
+- id: observador-oe2018
+  entidade: Observador
+  titulo: 'Guia para desmontar o Orçamento: em 12 ministérios, qual é que ganha mais 75%?'
+  data: 14 de outubro de 2017
+  url: https://observador.pt/2017/10/14/guia-para-perceber-o-oe-em-12-ministerios-qual-e-que-aumenta-75/
+  tipo: secundaria
+- id: observador-oe2017
+  entidade: Observador
+  titulo: Saúde. Mais 350 milhões, três novos hospitais e aumentos nas horas extra. E as dívidas?
+  data: 15 de outubro de 2016
+  url: https://observador.pt/2016/10/15/saude-mais-350-milhoes-tres-novos-hospitais-e-aumentos-nas-horas-extra-e-as-dividas/
+  tipo: secundaria
+- id: rtp-oe2016
+  entidade: RTP
+  titulo: 'Orçamento do Estado apresentado: o filme da conferência de imprensa'
+  data: 5 de fevereiro de 2016
+  url: https://www.rtp.pt/noticias/economia/orcamento-do-estado-apresentado-o-filme-da-conferencia-de-imprensa_e893921
+  tipo: secundaria
+- id: observador-isp
+  entidade: Observador
+  titulo: Descida do ISP à custa do IRC afasta Chega
+  data: 17 de novembro de 2026
+  url: https://observador.pt/2026/11/17/descida-do-isp-a-custa-do-irc-afasta-chega/
+  tipo: secundaria
+- id: sapo-votacoes
+  entidade: SAPO
+  titulo: 'OE2027: O que foi votado e aprovado na especialidade'
+  data: novembro de 2026
+  url: https://sapo.pt/artigo/oe2027-o-que-foi-votado-e-aprovado-na-especialidade-6aff47d1d249e24572e9a8c2
+  tipo: secundaria
+- id: cirs
+  entidade: Autoridade Tributária e Aduaneira
+  titulo: Código do IRS, artigo 78.º-E
+  url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78e.aspx
+  tipo: primaria

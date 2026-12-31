@@ -24,7 +24,6 @@ limites:
   - Não classificámos as opiniões sobre o negócio, como «oportunidade única» ou proposta «muito boa».
   - Não classificámos a frase sobre a «quarta maior companhia aérea do mundo», porque não conseguimos abrir uma comparação internacional de receitas.
   - A proposta da Lufthansa e o contrato assinado não são públicos na íntegra. Usámos documentos oficiais e notícias que os descrevem.
-  - Dois artigos do ECO são para assinantes. Lemos só a parte aberta.
 pessoas:
   - nome: Miguel Pinto Luz
     cargo: ministro das Infraestruturas e Habitação
@@ -65,10 +64,10 @@ afirmacoes:
   - texto: Lufthansa prepara compra de 100% da TAP em 2027
     classificacao: confirmada
     explicacao: >-
-      A Lufthansa confirmou contactos com os partidos para chegar à maioria do capital. Segundo o ECO, quer fechar a segunda fase nos próximos três
-      meses. Mas 2027 é a data desejada para assinar o acordo, como o artigo explica no texto. A conclusão da compra depende
-      das autorizações e pode ficar para depois.
-    fontes: [eco-17dez, eco-25nov]
+      A Lufthansa disse à RTP que apresentou uma proposta, embora não vinculativa, e que fala com os partidos sobre a «eventual aquisição de uma
+      participação maioritária». Mas 2027 é a data desejada para assinar o acordo, segundo fontes do jornal, como o artigo explica no
+      texto. A conclusão da compra depende das autorizações e pode ficar para depois.
+    fontes: [rtp-lufthansa]
     central: true
   - texto: A Lufthansa venceu a primeira fase com 1.201 milhões por até 49,9%, e o acordo foi assinado a 3 de novembro
     classificacao: confirmada
@@ -112,9 +111,9 @@ afirmacoes:
   - texto: Bruxelas ainda não recebeu a notificação oficial da entrada da Lufthansa na TAP
     classificacao: confirmada
     explicacao: >-
-      A Comissão Europeia disse-o a 10 de dezembro, e não encontrámos notícia de uma notificação posterior. Mas a Lufthansa indicou em novembro que já tinha
-      iniciado a pré-notificação, a fase de contactos prévios. Prevê a notificação formal em 2027.
-    fontes: [eco-10dez, eco-25nov]
+      A Comissão Europeia disse-o a 10 de dezembro, e não encontrámos notícia de uma notificação posterior. Mas a Lufthansa diz que já
+      iniciou a pré-notificação, a fase de contactos prévios. Prevê a notificação formal em 2027.
+    fontes: [eco-10dez, rtp-lufthansa]
 fontes:
   - id: caderno
     entidade: Diário da República
@@ -140,11 +139,11 @@ fontes:
     data: 14 de outubro de 2026
     url: https://eco.sapo.pt/2026/10/14/lufthansa-paga-1-201-milhoes-e-vence-privatizacao-da-tap/
     tipo: secundaria
-  - id: eco-25nov
-    entidade: ECO
-    titulo: Lufthansa em contacto com partidos para chegar a 100% da TAP
-    data: 25 de novembro de 2026
-    url: https://eco.sapo.pt/2026/11/25/lufthansa-em-contacto-com-partidos-para-chegar-a-100-da-tap/
+  - id: rtp-lufthansa
+    entidade: RTP
+    titulo: Lufthansa saúda perspetiva de “privatização” total da TAP e espera “oportunidades adicionais”
+    data: 7 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/economia/lufthansa-sauda-perspetiva-de-privatizacao-total-da-tap-e-espera-oportunidades-adicionais_n1783941
     tipo: secundaria
   - id: eco-9dez
     entidade: ECO
@@ -175,10 +174,4 @@ fontes:
     titulo: Pinto Luz pede aos partidos que clarifiquem posição sobre venda de 100% da TAP
     data: 16 de dezembro de 2026
     url: https://eco.sapo.pt/2026/12/16/pinto-luz-pede-que-partidos-clarifiquem-posicao-sobre-venda-de-100-da-tap-ha-um-caminho-que-tem-de-ser-decidido/
-    tipo: secundaria
-  - id: eco-17dez
-    entidade: ECO
-    titulo: Lufthansa fica com 49,9% da TAP mesmo que não possa chegar aos 100%
-    data: 17 de dezembro de 2026
-    url: https://eco.sapo.pt/2026/12/17/lufthansa-fica-com-499-da-tap-mesmo-que-nao-possa-chegar-aos-100/
     tipo: secundaria

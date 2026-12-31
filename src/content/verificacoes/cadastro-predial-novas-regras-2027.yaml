@@ -1,0 +1,164 @@
+titulo: Cadastro predial tem normas novas em janeiro, mas muitas regras já existiam e já eram obrigatórias
+tema: Território
+verificadoEm: 2026-12-31
+resumo: >-
+  As datas e o diploma estão certos: as novas normas entram em vigor a 1 de janeiro de 2027. Mas já havia normas
+  obrigatórias desde janeiro de 2024, e as regras para muros e estradas são quase iguais. O artigo omite que identificar
+  um terreno num balcão BUPi é pago desde outubro. Dois pontos seguem a versão antiga das normas, não a nova.
+artigo:
+  titulo: Cadastro predial vai mudar. Vêm aí novas regras para medir e delimitar terreno
+  autor: Filipa Ambrósio de Sousa
+  orgao: ECO
+  publicadoEm: 2026-12-30
+  url: https://eco.sapo.pt/2026/12/30/cadastro-predial-vai-mudar-vem-ai-novas-regras-para-medir-e-delimitar-terreno/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Comparámos as regras de delimitação, de demarcação e de qualidade das versões 1.0 e 2.0. Não comparámos os documentos linha a linha.
+  - O artigo cita entre aspas o objetivo das normas, sem indicar a origem. Não encontrámos essa frase no aviso nem nas normas. O sentido é compatível com o ponto 1.1 das normas.
+  - A lei foi lida nas versões consolidadas do Diário da República, que não têm valor legal.
+  - Esta página não é aconselhamento jurídico.
+afirmacoes:
+  - texto: A partir de janeiro, o cadastro predial «passa a ter de cumprir um conjunto de regras obrigatórias»
+    classificacao: enganadora
+    explicacao: >-
+      A frase sugere que a obrigação é nova. As normas anteriores já eram «de cumprimento obrigatório» desde 1 de janeiro
+      de 2024. O que muda é a versão: a 2.0 substitui a 1.0. O artigo refere mais à frente a revogação das regras
+      anteriores, mas não diz que já eram obrigatórias.
+    fontes: [aviso-2023, netcp-2]
+    destaque: true
+  - texto: No BUPi, «os proprietários podem identificar gratuitamente os seus terrenos rústicos e mistos»
+    classificacao: enganadora
+    explicacao: >-
+      Só é grátis para quem faz tudo online, sem apoio técnico. Desde 1 de outubro de 2026, a identificação num balcão BUPi
+      custa 15 euros por terreno, ou 10 euros a partir do décimo. A gratuitidade geral terminou a 30 de setembro. O próprio ECO
+      noticiou esta mudança em novembro.
+    fontes: [lei-65-2019, bupi-faq, eco-bupi]
+    destaque: true
+  - texto: A qualidade da informação assenta em três aspetos, dados completos, «consistência lógica» e precisão da localização
+    classificacao: desatualizada
+    explicacao: >-
+      São os três parâmetros da versão 1.0. A versão 2.0 tem cinco: junta a consistência temática e cadastral e a atualidade
+      dos dados.
+    fontes: [netcp-1, netcp-2]
+    destaque: true
+  - texto: Os limites podem ser assinalados por «marcos, pedras, marcas ou inscrições»
+    classificacao: desatualizada
+    explicacao: >-
+      É a lista da versão 1.0. A versão 2.0 indica só marcos, marcas e inscrições. A pedra continua a ser aceite como material
+      dos marcos.
+    fontes: [netcp-1, netcp-2]
+  - texto: Vêm aí novas regras para medir e delimitar terrenos
+    classificacao: confirmada
+    explicacao: >-
+      Há um novo documento, que substitui o anterior. Mas a mudança é menor do que o título pode sugerir. O erro médio
+      máximo mantém-se em 40 centímetros, e as regras para taludes, estradas, valas e muros são quase iguais.
+    fontes: [aviso-2026, netcp-1, netcp-2]
+    central: true
+  - texto: As normas foram aprovadas por despacho de 11 de dezembro e publicadas em Diário da República a 21 de dezembro
+    classificacao: confirmada
+    explicacao: É o Aviso n.º 31188/2026/2, da Direção-Geral do Território.
+    fontes: [aviso-2026]
+  - texto: Entram em vigor a 1 de janeiro de 2027 e são obrigatórias na execução, integração e atualização do cadastro
+    classificacao: confirmada
+    explicacao: >-
+      O artigo omite uma exceção: em regra, as operações iniciadas antes dessa data seguem as normas anteriores. Os terrenos
+      que já estão na Carta Cadastral não são reavaliados.
+    fontes: [aviso-2026, netcp-2]
+    destaque: true
+  - texto: É revogado o despacho de 17 de novembro de 2023, que estabelecia as regras anteriores
+    classificacao: confirmada
+    explicacao: A revogação produz efeitos na data em que as novas normas entram em vigor.
+    fontes: [aviso-2026, aviso-2023]
+  - texto: As normas têm regras próprias para linhas de água, estradas e caminhos de ferro, conforme o tipo e o declive
+    classificacao: confirmada
+    explicacao: >-
+      Estão nos pontos 6.4.2 a 6.4.6. Não são uma novidade: a versão 1.0, de 2021, já fazia as mesmas distinções.
+    fontes: [netcp-2, netcp-1]
+  - texto: As normas dizem como representar muros e vedações comuns a dois terrenos ou de um só
+    classificacao: confirmada
+    explicacao: >-
+      Se o muro é comum, o limite passa pelo meio. Se é de um só terreno, passa pelo lado exterior. A regra já constava da
+      versão 1.0.
+    fontes: [netcp-2, netcp-1]
+  - texto: Quando há muros ou paredes, podem usar-se marcas ou sinais pintados nos pontos de mudança de direção
+    classificacao: confirmada
+    explicacao: >-
+      A versão 2.0 prevê marcas ou inscrições em cada esquina, quando o terreno está completamente delimitado por muros ou
+      paredes.
+    fontes: [netcp-2]
+  - texto: O BUPi é a plataforma de contacto dos cidadãos com a administração pública na identificação de terrenos
+    classificacao: confirmada
+    explicacao: O regime do cadastro predial descreve o BUPi como a plataforma de interface com o cidadão nesta matéria.
+    fontes: [rjcp]
+  - texto: A DGT é a Autoridade Nacional de Cadastro Predial e define as normas técnicas
+    classificacao: confirmada
+    explicacao: É o artigo 4.º do Decreto-Lei n.º 72/2023.
+    fontes: [rjcp]
+  - texto: Para um terreno integrar a Carta Cadastral, é necessário recorrer a um técnico habilitado
+    classificacao: confirmada
+    explicacao: >-
+      A lei exige um executante de cadastro habilitado e um termo de responsabilidade. A identificação feita no BUPi pode ser
+      aproveitada, se todos os proprietários vizinhos a validarem.
+    fontes: [rjcp, lei-78-2017]
+  - texto: A DGT vai publicar fichas técnico-jurídicas de forma progressiva e avaliar as normas todos os anos
+    classificacao: confirmada
+    explicacao: As duas medidas constam do aviso.
+    fontes: [aviso-2026]
+fontes:
+  - id: aviso-2026
+    entidade: Diário da República
+    titulo: Aviso n.º 31188/2026/2, que aprova as novas normas de cadastro predial
+    data: 21 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/aviso/31188-2026-1206154074
+    tipo: primaria
+  - id: aviso-2023
+    entidade: Diário da República
+    titulo: Aviso n.º 23752/2023, sobre as normas anteriores
+    data: 7 de dezembro de 2023
+    url: https://diariodarepublica.pt/dr/detalhe/aviso/23752-2023-225392398
+    tipo: primaria
+  - id: netcp-2
+    entidade: Direção-Geral do Território
+    titulo: Normas e Especificações Técnicas de Cadastro Predial, versão 2.0
+    data: dezembro de 2026
+    url: https://www.dgterritorio.gov.pt/sites/default/files/documentos-publicos/NETCP_v2.0.pdf
+    tipo: primaria
+  - id: netcp-1
+    entidade: Direção-Geral do Território
+    titulo: Normas e Especificações Técnicas, versão 1.0
+    data: 23 de agosto de 2021
+    url: https://www.dgterritorio.gov.pt/sites/default/files/ficheiros-cadastro/NETCP_DelimDemQD_v1_0.pdf
+    tipo: primaria
+  - id: rjcp
+    entidade: Diário da República
+    titulo: Regime jurídico do cadastro predial (Decreto-Lei n.º 72/2023), versão consolidada
+    url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2023-220186752
+    tipo: primaria
+  - id: lei-65-2019
+    entidade: Diário da República
+    titulo: Lei n.º 65/2019, artigo 14.º, versão consolidada
+    url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2019-223031868
+    tipo: primaria
+  - id: lei-78-2017
+    entidade: Diário da República
+    titulo: Lei n.º 78/2017, artigo 5.º, versão consolidada
+    url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2017-108009644
+    tipo: primaria
+  - id: bupi-faq
+    entidade: Balcão Único do Prédio
+    titulo: Perguntas frequentes, custos
+    url: https://bupi.gov.pt/pt/perguntas-frequentes
+    tipo: primaria
+  - id: eco-bupi
+    entidade: ECO
+    titulo: Notícia sobre o fim da gratuitidade do BUPi
+    data: 11 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/11/fim-da-gratuitidade-do-bupi-regularizar-um-terreno-pode-custar-250-euros/
+    tipo: secundaria

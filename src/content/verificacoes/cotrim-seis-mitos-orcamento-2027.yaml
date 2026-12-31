@@ -1,0 +1,124 @@
+titulo: Cotrim acerta no efeito do PRR, mas falha no investimento, na carga fiscal e na dívida
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  O investimento total não cai 31% em 2027: essa queda é só do investimento público. A carga fiscal prevista é de 35% do PIB, e não
+  de 30%. A dívida está cerca de 200 mil milhões acima de 2001, e não 90 mil milhões. Estão certos o efeito do PRR na despesa, os
+  juros e a origem das mudanças no IRS. O excedente previsto em outubro passou entretanto a défice.
+artigo:
+  titulo: 'Cotrim Figueiredo aponta seis "mitos" sobre o Orçamento do Estado: Quais?'
+  autor: Notícias ao Minuto
+  orgao: Notícias ao Minuto
+  publicadoEm: 2026-10-12
+  url: https://www.noticiasaominuto.com/politica/3065324/cotrim-figueiredo-aponta-seis-mitos-sobre-o-orcamento-do-estado-quais
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo do artigo. Não vimos o comentário na SIC Notícias.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de João Cotrim de Figueiredo que o artigo cita. O comentário foi feito em 11 de outubro de 2026.
+  - Não vimos o vídeo. Um número pode ter sido mal transcrito no artigo, sobretudo o ano na comparação da dívida.
+  - Os valores de 2026 e 2027 são estimativas e previsões do Governo, da proposta de outubro. O Parlamento alterou depois a proposta.
+  - Não avaliámos se o excedente é «saudável» nem se o Orçamento tem «falta de ambição». São opiniões.
+afirmacoes:
+  - texto: O investimento «cai em 2027 no Orçamento 31%, portanto só sobra o consumo»
+    classificacao: enganadora
+    explicacao: >-
+      A queda de 31% é só do investimento público, de 14.035 para 9.687 milhões, porque o PRR acaba. O investimento total da
+      economia sobe 2,0% na mesma proposta. O consumo privado sobe 2,1% e as exportações 3,1%. Sem o PRR, o investimento público
+      sobe 6,8%.
+    fontes: [oe2027]
+    destaque: true
+  - texto: A carga fiscal «fica em 30% do PIB»
+    classificacao: incorreta
+    explicacao: >-
+      A previsão é de 35% do PIB: 23,8% em impostos e 11,2% em contribuições sociais. O Conselho das Finanças Públicas indica o mesmo
+      valor. A outra parte da ideia está certa: a carga fiscal quase não muda face a 2026.
+    fontes: [oe2027, cfp]
+  - texto: Devemos «quase mais 90 mil milhões de euros hoje do que devíamos em 2001»
+    classificacao: incorreta
+    explicacao: >-
+      A dívida pública era de 77,9 mil milhões em 2001 e de 275,1 mil milhões no fim de 2025. A diferença é de 197 mil milhões. O valor
+      de 90 mil milhões aproxima-se da diferença face a 2011, quando a dívida era de 201 mil milhões. Pode ser um lapso no ano.
+    fontes: [eurostat-divida, oe2027]
+    destaque: true
+  - texto: «Vamos para o quarto ano seguido de superavit se cumprirmos este Orçamento»
+    classificacao: desatualizada
+    explicacao: >-
+      A proposta de outubro previa um excedente de 0,1% do PIB. Depois das alterações no Parlamento, o Ministério das Finanças passou a
+      prever um défice de 0,2%, ou 525 milhões de euros. O primeiro-ministro diz que o vai evitar.
+    fontes: [oe2027, eco-aprovado]
+  - texto: O excedente só existe porque há um saldo positivo na Segurança Social
+    classificacao: confirmada
+    explicacao: >-
+      Na proposta, a administração central tem um défice de 9,4 mil milhões e a Segurança Social um excedente de 8,9 mil milhões. O
+      artigo cita um valor mais baixo, sete mil milhões, mas a conclusão é a mesma.
+    fontes: [cfp]
+  - texto: A despesa passa «de 45%» do PIB em 2026 «para 42%» em 2027 porque acaba a execução do PRR
+    classificacao: confirmada
+    explicacao: >-
+      A despesa desce de 146,5 para 143,1 mil milhões de euros. Sem os 11,1 mil milhões do PRR em 2026, subiria 5,7%, de 41,6% para 42,0% do
+      PIB.
+    fontes: [oe2027]
+  - texto: Os impostos diretos perdem peso e os indiretos ganham, «nomeadamente dois ligados ao automóvel»
+    classificacao: confirmada
+    explicacao: >-
+      A receita dos impostos diretos sobe 2,0% e a dos indiretos 4,1%. O imposto sobre os combustíveis sobe 5,2%, o imposto sobre
+      veículos 4,7% e o imposto de circulação 3,9%. Em percentagem do PIB, porém, os indiretos também descem, de 14,4% para 14,3%.
+    fontes: [oe2027]
+  - texto: As mudanças no IRS em 2027 já estavam negociadas ou resultam da lei
+    classificacao: confirmada
+    explicacao: >-
+      Os escalões sobem 3,88% pela fórmula do artigo 68.º-B do Código do IRS. As taxas não mudam. O mínimo de existência e a dedução
+      específica também são atualizados por regras que já existiam.
+    fontes: [eco-irs, je-irs]
+  - texto: A dívida «vai chegar quase a 300 mil milhões»
+    classificacao: confirmada
+    explicacao: >-
+      A previsão é de 84,5% do PIB em 2027. Com o PIB previsto, são cerca de 288 mil milhões de euros.
+    fontes: [oe2027]
+  - texto: Em 2027 «ainda vamos gastar oito mil milhões e tal de euros em juros»
+    classificacao: confirmada
+    explicacao: A proposta prevê 8.217 milhões de euros em juros, mais 23,2% do que em 2026.
+    fontes: [oe2027]
+fontes:
+  - id: oe2027
+    entidade: Ministério das Finanças
+    titulo: Relatório do Orçamento do Estado para 2027
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc19_Relatorio.pdf
+    tipo: primaria
+  - id: cfp
+    entidade: Conselho das Finanças Públicas
+    titulo: Análise da Proposta de Orçamento do Estado para 2027
+    data: outubro de 2026
+    url: https://www.cfp.pt/pt/publicacoes/orcamento-do-estado/analise-da-proposta-de-orcamento-do-estado-para-2027
+    tipo: primaria
+  - id: eurostat-divida
+    entidade: Eurostat
+    titulo: Dívida pública, Portugal (gov_10dd_edpt1)
+    data: outubro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+    tipo: primaria
+  - id: eco-aprovado
+    entidade: ECO
+    titulo: Orçamento do Estado para 2027 aprovado em votação final graças à abstenção do PS
+    data: 24 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/24/orcamento-do-estado-para-2027-aprovado-em-votacao-final-gracas-a-abstencao-do-ps/
+    tipo: secundaria
+  - id: eco-irs
+    entidade: ECO
+    titulo: Escalões de IRS sobem 3,88% em 2027
+    data: 13 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/13/escaloes-de-irs-sobem-388-em-2027/
+    tipo: secundaria
+  - id: je-irs
+    entidade: Jornal Económico
+    titulo: 'OE2027: o que muda no IRS e IRC, e o que fica igual'
+    data: 16 de novembro de 2026
+    url: https://jornaleconomico.sapo.pt/noticias/oe2027-o-que-muda-no-irs-e-irc-e-o-que-fica-igual/
+    tipo: secundaria

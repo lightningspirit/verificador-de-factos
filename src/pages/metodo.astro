@@ -1,55 +1,83 @@
 ---
 import Base from '../layouts/Base.astro';
-import Classe from '../components/Classe.astro';
+import Calculadora from '../components/metodo/Calculadora.astro';
+import Percurso from '../components/metodo/Percurso.astro';
+import Perguntas from '../components/metodo/Perguntas.astro';
 import { SITE, VERSAO_METODO } from '../config';
+import { todas } from '../lib/verificacoes';
+const lista = await todas();
+const artigo = (id: string) => {
+  const v = lista.find((x) => x.id === id);
+  if (!v) throw new Error(`Método: falta a verificação de exemplo «${id}»`);
+  return v;
+};
+const exemplo = artigo('portugal-muitas-casas-poucas-casas');
+const exemplos = [
+  { rotulo: 'Preço das casas', item: artigo('precos-casas-lisboa-porto-2026') },
+  { rotulo: 'Cortes no PRR', item: artigo('habitacao-prr-corte-528-milhoes') },
+  { rotulo: 'Ciberataques', item: artigo('ciberataques-ia-2027') },
+];
 ---
 <Base titulo="Método" descricao="Como cada artigo é verificado e como se calcula o índice de rigor.">
-  <div class="prosa">
-    <h1>Método</h1>
-    <p class="nota">Versão {VERSAO_METODO}</p>
-    <p>Um modelo de IA lê o artigo, separa as afirmações factuais e compara cada uma com as fontes. Uma pessoa aprova a página antes da publicação.</p>
+  <div class="pagina metodo">
+    <header class="entrada">
+      <h1>Do artigo ao índice</h1>
+      <p class="lead">Este é o caminho de um artigo real. Escolha um quadrado para ver o que o artigo diz e o que encontrámos.</p>
+    </header>
+    <Percurso item={exemplo} />
 
-    <h2>Como se verifica</h2>
-    <ul>
-      <li>As fontes primárias têm prioridade, como o INE ou o relatório original. Cada página indica se a fonte é primária ou secundária.</li>
-      <li>As percentagens e as somas são recalculadas.</li>
-      <li>As comparações têm de usar o mesmo período e a mesma série de dados.</li>
-      <li>A página diz se um valor é provisório ou revisto.</li>
-      <li>Se o artigo não foi lido na íntegra, a página diz isso.</li>
-    </ul>
+    <section class="seccao" id="classificacoes">
+      <h2>Classificações</h2>
+      <div class="entrada">
+        <p class="titulo-metodo">Quatro perguntas dão a classificação</p>
+        <p class="lead">Incorreta: o número está errado. Enganadora: o número existe, mas não prova o que o artigo diz.</p>
+      </div>
+      <Perguntas item={exemplo} />
+      <p class="nota">Exemplos do mesmo artigo: <a href={exemplo.href}>{exemplo.data.titulo}</a>.</p>
+    </section>
 
-    <h2>Classificações</h2>
-    <div class="rolar" tabindex="0" role="region" aria-label="Classificações e pontos">
-      <table>
-        <thead><tr><th scope="col">Classificação</th><th scope="col">Significado</th><th scope="col">Pontos</th></tr></thead>
-        <tbody>
-          <tr><th scope="row"><Classe valor="confirmada" /></th><td>A fonte confirma o valor e o contexto.</td><td>1</td></tr>
-          <tr><th scope="row"><Classe valor="desatualizada" /></th><td>Estava certa, mas já há dados mais recentes.</td><td>2/3</td></tr>
-          <tr><th scope="row"><Classe valor="enganadora" /></th><td>O número existe, mas o enquadramento induz em erro.</td><td>1/3</td></tr>
-          <tr><th scope="row"><Classe valor="incorreta" /></th><td>A fonte contradiz a afirmação.</td><td>0</td></tr>
-          <tr><th scope="row"><Classe valor="nao-verificavel" /></th><td>Não há fonte suficiente, ou as fontes não são comparáveis.</td><td>Não conta</td></tr>
-        </tbody>
-      </table>
+    <section class="seccao" id="indice">
+      <h2>Índice de rigor</h2>
+      <div class="entrada">
+        <p class="titulo-metodo">Experimente o cálculo</p>
+        <p class="lead">O índice vai de 0 a 9. Somam-se os pontos, divide-se pelas afirmações verificáveis e multiplica-se por 9. O resultado é arredondado ao meio ponto mais próximo.</p>
+      </div>
+      <Calculadora exemplos={exemplos} />
+      <ul class="limites">
+        <li><strong class="serif">Máximo 6</strong> Se uma afirmação central ou o título for enganador.</li>
+        <li><strong class="serif">Máximo 4</strong> Se uma afirmação central ou o título estiver incorreto.</li>
+        <li><strong class="serif">Sem índice</strong> Se menos de metade das afirmações for verificável.</li>
+      </ul>
+      <p class="nota">Esta escala é própria deste site. Não é uma norma externa. O índice não avalia opiniões, intenções nem orientação política.</p>
+    </section>
+
+    <div class="seccao regras">
+      <section>
+        <h2>Regras de verificação</h2>
+        <ul>
+          <li>As fontes primárias têm prioridade, como o INE ou o relatório original. Cada página indica se a fonte é primária ou secundária.</li>
+          <li>As percentagens e as somas são recalculadas.</li>
+          <li>As comparações têm de usar o mesmo período e a mesma série de dados.</li>
+          <li>A página diz se um valor é provisório ou revisto.</li>
+          <li>Se o artigo não foi lido na íntegra, a página diz isso.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Artigos originais</h2>
+        <p>O site não copia os artigos. Mostra o título, o autor, a data, o link e as afirmações verificadas, em citação curta ou resumidas.</p>
+        <p>As listas seguem a data de publicação do artigo original, do mais recente para o mais antigo. Se o artigo tiver mais de um ano, a página mostra um aviso. O aviso não altera o índice.</p>
+      </section>
+      <section>
+        <h2 id="correcoes">Correções</h2>
+        <p>Um modelo de IA pode errar. Cada correção fica registada na página, com a data e a descrição.</p>
+        {SITE.contacto ? <p>Para comunicar um erro, <a href={SITE.contacto}>abra um pedido no GitHub</a>. Precisa de uma conta no GitHub e o pedido fica público.</p> : <p class="nota">O contacto para comunicar erros ainda não está definido.</p>}
+      </section>
+      <section>
+        <h2>Privacidade</h2>
+        <p>O site não tem contas, cookies nem estatísticas. As verificações guardadas e a escolha do modo claro ou escuro ficam só no seu browser. A pesquisa também corre no browser: o que escreve não é enviado para o servidor.</p>
+      </section>
     </div>
-
-    <h2>Índice de rigor</h2>
-    <p>O índice vai de 0 a 9. Somam-se os pontos, divide-se pelo número de afirmações verificáveis e multiplica-se por 9. O resultado é arredondado ao meio ponto mais próximo, por exemplo 7,5 ou 8.</p>
-    <ul>
-      <li>Se uma afirmação central ou o título estiver incorreto, o índice não passa de 4.</li>
-      <li>Se uma afirmação central ou o título for enganador, o índice não passa de 6.</li>
-      <li>Se menos de metade das afirmações for verificável, a página não mostra índice.</li>
-    </ul>
-    <p>Esta escala é própria deste site. Não é uma norma externa. O índice não avalia opiniões, intenções nem orientação política.</p>
-
-    <h2>Artigos originais</h2>
-    <p>O site não copia os artigos. Mostra o título, o autor, a data, o link e as afirmações verificadas, em citação curta ou resumidas.</p>
-    <p>As listas seguem a data de publicação do artigo original, do mais recente para o mais antigo. Se o artigo tiver mais de um ano, a página mostra um aviso. O aviso não altera o índice.</p>
-
-    <h2 id="correcoes">Correções</h2>
-    <p>Um modelo de IA pode errar. Cada correção fica registada na página, com a data e a descrição.</p>
-    {SITE.contacto ? <p>Para comunicar um erro, <a href={SITE.contacto}>abra um pedido no GitHub</a>. Precisa de uma conta no GitHub e o pedido fica público.</p> : <p class="nota">O contacto para comunicar erros ainda não está definido.</p>}
-
-    <h2>Privacidade</h2>
-    <p>O site não tem contas, cookies nem estatísticas. As verificações guardadas e a escolha do modo claro ou escuro ficam só no seu browser. A pesquisa também corre no browser: o que escreve não é enviado para o servidor.</p>
+    <p class="nota">Versão {VERSAO_METODO} do método</p>
   </div>
 </Base>
+<script>import '../scripts/metodo';</script>

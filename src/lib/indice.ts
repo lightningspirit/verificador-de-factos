@@ -17,6 +17,9 @@ const TERCOS: Record<Exclude<Classificacao, 'nao-verificavel'>, number> = {
   incorreta: 0,
 };
 
+/** Pontos de uma afirmação. Uma não verificável não conta. */
+export const pontosDe = (c: Classificacao) => (c === 'nao-verificavel' ? 0 : TERCOS[c] / 3);
+
 export const INDICE_MAXIMO = 9;
 export const LIMITE_CENTRAL_INCORRETA = 4;
 export const LIMITE_CENTRAL_ENGANADORA = 6;

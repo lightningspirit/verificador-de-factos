@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calcularIndice, fracao, itensContagem, linhasCalculo, numero, segmentos, type Classificacao } from '../src/lib/indice';
+import { calcularIndice, fracao, itensContagem, linhasCalculo, numero, pontosDe, segmentos, type Classificacao } from '../src/lib/indice';
 
 const lista = (o: Partial<Record<Classificacao, number>>) =>
   Object.entries(o).flatMap(([classificacao, n]) => Array.from({ length: n! }, () => ({ classificacao: classificacao as Classificacao })));
@@ -75,4 +75,13 @@ it('mostra as parcelas do cálculo, que somam os pontos do índice', () => {
 });
 it('guarda o valor arredondado antes do limite', () => {
   expect(calcularIndice([...lista({ confirmada: 9 }), { classificacao: 'enganadora', central: true }])).toMatchObject({ arredondado: 8.5, indice: 6 });
+});
+
+describe('pontosDe', () => {
+  it('soma o mesmo que calcularIndice', () => {
+    const l = lista({ confirmada: 11, desatualizada: 1, enganadora: 2, incorreta: 2, 'nao-verificavel': 3 });
+    const soma = l.reduce((n, a) => n + pontosDe(a.classificacao), 0);
+    expect(soma).toBeCloseTo(calcularIndice(l).pontos, 9);
+    expect(fracao(soma)).toBe('12 + 1/3');
+  });
 });

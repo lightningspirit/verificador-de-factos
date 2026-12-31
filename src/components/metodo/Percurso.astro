@@ -1,0 +1,82 @@
+---
+import Classe from '../Classe.astro';
+import Indice from '../Indice.astro';
+import { CLASSIFICACOES, INDICE_MAXIMO, ROTULOS, fracao, numero, pontosDe } from '../../lib/indice';
+import type { Item } from '../../lib/verificacoes';
+const { item } = Astro.props as { item: Item };
+const { data: d, resultado: r } = item;
+const ALTURA = 440;
+const INICIO = 142; // onde começam as linhas de texto na folha
+const passo = (ALTURA - INICIO - 12) / d.afirmacoes.length;
+const faixa = ALTURA / CLASSIFICACOES.length;
+const y = (i: number) => +(INICIO + passo * (i + 0.5)).toFixed(1);
+const maior = Math.max(...d.afirmacoes.map((a) => a.texto.length));
+const faixas = CLASSIFICACOES.map((c, f) => ({
+  c,
+  meio: faixa * (f + 0.5),
+  itens: d.afirmacoes.flatMap((a, i) => (a.classificacao === c ? [{ a, i }] : [])),
+}));
+const chegada = new Map(faixas.flatMap(({ meio, itens }) => itens.map(({ i }, k) => [i, meio + (k - (itens.length - 1) / 2) * 3] as const)));
+const inicial = d.afirmacoes.findIndex((a) => a.classificacao === 'incorreta');
+const fonte = (id: string) => d.fontes.find((f) => f.id === id)!;
+---
+<div class="percurso" data-percurso>
+  <div class="etapas">
+    <div><h3><span>1</span> Ler e separar</h3><p>Um modelo de IA lê o artigo e separa as afirmações factuais. Opiniões e previsões ficam de fora.</p></div>
+    <div><h3><span>2</span> Comparar e classificar</h3><p>Cada afirmação é comparada com as fontes, primárias primeiro. Cada quadrado é uma afirmação.</p></div>
+    <div><h3><span>3</span> Calcular e aprovar</h3><p>Os pontos dão o índice. Uma pessoa aprova a página antes da publicação.</p></div>
+  </div>
+  <div class="fluxo">
+    <div class="folha-artigo">
+      <p class="nota">{d.artigo.orgao}</p>
+      <p class="serif">{d.artigo.titulo}</p>
+      <p class="nota total">{r.total} afirmações{d.acesso.tipo === 'parcial' && ', lidas em excertos'}</p>
+      <svg viewBox={`0 0 100 ${ALTURA}`} preserveAspectRatio="none" aria-hidden="true">
+        {d.afirmacoes.map((a, i) => {
+          const fim = 8 + 78 * (0.45 + 0.55 * (a.texto.length / maior));
+          return <g class:list={['linha', a.classificacao, { ativa: i === inicial }]} data-linha={i}><rect x="8" y={y(i) - 3} width={fim - 8} height="6" /><path d={`M${fim} ${y(i)}H100`} /></g>;
+        })}
+      </svg>
+    </div>
+    <svg class="ligacoes" viewBox={`0 0 100 ${ALTURA}`} preserveAspectRatio="none" aria-hidden="true">
+      {d.afirmacoes.map((a, i) => <path class:list={['linha', a.classificacao, { ativa: i === inicial }]} data-linha={i} d={`M0 ${y(i)}C50 ${y(i)} 50 ${chegada.get(i)} 100 ${chegada.get(i)}`} />)}
+    </svg>
+    <ul class="faixas">
+      {faixas.map(({ c, itens }) => (
+        <li>
+          <div><Classe valor={c} /><span class="nota">{c === 'nao-verificavel' ? 'não conta' : `${itens.length} × ${fracao(pontosDe(c))} = ${fracao(pontosDe(c) * itens.length)}`}</span></div>
+          <div class="quadrados">
+            {itens.map(({ a, i }) => <a class:list={[c, { ativa: i === inicial }]} href={`${item.href}#afirmacao-${i + 1}`} data-afirmacao={i} aria-label={`Afirmação ${i + 1}, ${ROTULOS[c][0].toLowerCase()}: ${a.texto}`}>{i + 1}</a>)}
+          </div>
+        </li>
+      ))}
+    </ul>
+    <svg class="soma" viewBox={`0 0 100 ${ALTURA}`} preserveAspectRatio="none" aria-hidden="true">
+      {faixas.map(({ c, meio }) => c === 'nao-verificavel'
+        ? <path d={`M0 ${meio}H34M34 ${meio - 7}V${meio + 7}`} />
+        : <path d={`M0 ${meio}C50 ${meio} 50 ${ALTURA / 2} 100 ${ALTURA / 2}`} />)}
+    </svg>
+    <div class="chegada">
+      <Indice valor={r.indice} grande />
+      <p class="nota">({fracao(r.pontos)}) pontos ÷ {r.verificaveis} verificáveis × {INDICE_MAXIMO} = {numero(r.exato!)}. O meio ponto mais próximo é {numero(r.indice!)}.</p>
+    </div>
+  </div>
+  <div class="detalhe">
+    <div class="detalhe-textos" aria-live="polite">
+      {d.afirmacoes.map((a, i) => (
+        <div data-detalhe={i} hidden={i !== inicial}>
+          <p class="cabeca"><span class="nota">Afirmação {i + 1} de {r.total}</span> <Classe valor={a.classificacao} /></p>
+          <dl>
+            <div><dt>O artigo diz</dt><dd class="serif">{a.texto}</dd></div>
+            <div><dt>O que encontrámos</dt><dd>{a.explicacao}{a.fontes.length > 0 && <span class="nota fontes-curtas">{a.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {a.fontes.map((id, k) => <>{k > 0 && ', '}<a href={fonte(id).url}>{fonte(id).entidade}</a></>)}</span>}</dd></div>
+          </dl>
+        </div>
+      ))}
+    </div>
+    <div class="acoes" data-navegar hidden>
+      <button type="button" data-passo="-1">Anterior</button>
+      <button type="button" data-passo="1">Seguinte</button>
+      <a class="toque" href={item.href}>Ver a verificação completa</a>
+    </div>
+  </div>
+</div>

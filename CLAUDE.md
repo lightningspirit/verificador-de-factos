@@ -16,7 +16,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 4. Cria `src/content/verificacoes/<id>.yaml`. O link público é `/<tema>/<id>/`: o tema sem acentos e o nome do ficheiro. No nome do ficheiro, usa minúsculas, algarismos e hífenes. Usa um ficheiro existente como modelo. O formato está em `src/lib/esquema.ts`.
 5. Em `modelo`, põe o nome e o identificador exato do modelo que fez a verificação. Se não o sabes, repete a verificação. Não adivinhes.
 6. Se o site do artigo ainda não tem ícone, junta o favicon oficial em `src/assets/favicons/<domínio sem www>.png`, de preferência com 48 px ou mais. É opcional: sem ficheiro, a página não mostra ícone.
-7. Corre `npm test` e `npm run build`. Abre um pull request em rascunho, uma verificação por pull request. A descrição tem a secção «Dúvidas em aberto»: escreve «Nenhuma» ou lista cada uma, incluindo fontes ou partes do artigo que não abriste. Quando a verificação está pronta, tira o pull request de rascunho.
+7. Corre `npm test` e `npm run build`. Abre um pull request em rascunho, uma verificação por pull request. A descrição tem a secção «Dúvidas em aberto»: escreve «Nenhuma» ou lista cada uma, incluindo partes do artigo ou fontes de que depende uma classificação e que não abriste. O que não afeta nenhuma classificação vai para a secção «Limites». Quando a verificação está pronta, tira o pull request de rascunho.
 8. Não faças merge do teu pull request. Se é uma verificação nova sem dúvidas, lança um revisor independente (um subagente novo), que o revê e faz merge se passar. Todos os outros pull requests esperam pelo responsável pelo projeto. As regras estão em `docs/revisao-automatica.md`.
 
 ## Regras de conteúdo

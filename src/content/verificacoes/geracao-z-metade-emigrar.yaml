@@ -1,0 +1,76 @@
+titulo: Metade dos jovens pensou em emigrar, mas só 10,5% têm planos concretos
+tema: Sociedade
+verificadoEm: 2026-12-31
+resumo: >-
+  Os números principais conferem com o estudo. 51,4% dos jovens inquiridos pensam seriamente em emigrar, mas só 10,5%
+  têm planos concretos. Há um erro de contexto: os 41% que criticam a falta de transparência salarial não são todos os
+  trabalhadores. São os jovens empregados que procuram outro emprego. O estudo ouviu 600 pessoas num painel online.
+artigo:
+  titulo: 'Geração Z: metade dos jovens já pensou seriamente em emigrar'
+  autor: Redação
+  orgao: Líder
+  publicadoEm: 2026-11-03
+  url: https://sapo.pt/artigo/geracao-z-metade-dos-jovens-ja-pensou-seriamente-em-emigrar-6ae9b42b3a69d6d8c0610f1c
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do SAPO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Não encontrámos o relatório completo, com as perguntas e as tabelas. Comparámos o artigo com o resumo da Netsonda, que fez o estudo, e com a notícia do Jornal Económico.
+  - O estudo ouviu 600 pessoas dos 18 aos 29 anos, em Portugal Continental, em julho de 2026. A margem de erro indicada é de cerca de 5,1 pontos.
+  - As pessoas pertencem a um painel online. Não são uma amostra tirada ao acaso de todos os jovens.
+  - Os valores por região baseiam-se em grupos mais pequenos. A margem de erro é maior do que a do total.
+  - A Eurofirms encomendou o estudo e é uma empresa de recursos humanos. Isso não invalida os resultados, mas é informação útil para o leitor.
+  - Pensar em emigrar não é emigrar. O estudo não mede quantos jovens saem do país.
+afirmacoes:
+  - texto: Metade dos jovens já pensou seriamente em emigrar
+    classificacao: confirmada
+    explicacao: >-
+      São 51,4% dos inquiridos. Este valor junta 10,5% com planos concretos e 40,9% que ainda não decidiram. Outros
+      34,3% também pensaram em sair, mas preferem ficar. Só 14,3% nunca pensaram nisso.
+    fontes: [netsonda, je]
+    central: true
+    destaque: true
+  - texto: Só 10,5% têm planos concretos para emigrar
+    classificacao: confirmada
+    explicacao: A Netsonda indica o mesmo valor. É cerca de um em cada dez jovens inquiridos.
+    fontes: [netsonda, je]
+    destaque: true
+  - texto: Entre os trabalhadores, 41% apontam a falta de transparência sobre salários e condições
+    classificacao: enganadora
+    explicacao: >-
+      O valor existe, mas o grupo é mais pequeno. A Netsonda refere-se a jovens empregados que procuram uma nova
+      oportunidade. O artigo atribui o valor aos trabalhadores em geral.
+    fontes: [netsonda, je]
+  - texto: Os salários no estrangeiro são o principal motivo (66,9%), à frente da qualidade de vida (42,9%) e da habitação (18,1%)
+    classificacao: confirmada
+    explicacao: Os valores são os da Netsonda, arredondados. Referem-se só a quem já pensou em emigrar, como o artigo explica.
+    fontes: [netsonda, je]
+  - texto: No Litoral Centro, 64,5% pensaram seriamente em emigrar. No Grande Porto, foram 31,9%
+    classificacao: confirmada
+    explicacao: >-
+      Os valores conferem com o resumo da Netsonda. A diferença entre as duas regiões é grande, mas cada valor tem uma
+      margem de erro maior do que a do total.
+    fontes: [netsonda, je]
+  - texto: Na Grande Lisboa, 15,1% têm planos concretos para sair
+    classificacao: confirmada
+    explicacao: A Netsonda indica 15%. O Jornal Económico acrescenta que, no Grande Porto, são 6%.
+    fontes: [netsonda, je]
+  - texto: No Interior Norte, 25,2% veem-se a viver noutra região portuguesa no futuro
+    classificacao: nao-verificavel
+    explicacao: O valor não está no resumo da Netsonda nem na notícia do Jornal Económico. Só o relatório completo o pode confirmar.
+fontes:
+  - id: netsonda
+    entidade: Netsonda
+    titulo: Mais de metade dos jovens portugueses já ponderou emigrar para trabalhar
+    url: https://www.netsonda.pt/mais-netsonda/noticias/mais-de-metade-dos-jovens-portugueses-ja-ponderou-emigrar-para-trabalhar/
+    tipo: primaria
+  - id: je
+    entidade: Jornal Económico
+    titulo: 51% dos jovens já pensaram emigrar. Salários e habitação pesam na decisão
+    url: https://jornaleconomico.sapo.pt/noticias/51-dos-jovens-ja-pensaram-emigrar-salarios-e-habitacao-pesam-na-decisao/
+    tipo: secundaria

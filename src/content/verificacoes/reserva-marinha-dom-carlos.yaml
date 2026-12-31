@@ -1,0 +1,158 @@
+titulo: Reserva Dom Carlos tem 173 mil km², mas a rede marinha dos Açores é maior
+tema: Ambiente
+verificadoEm: 2026-12-31
+resumo: >-
+  O título dá como certo que a reserva é a maior da Europa. É uma alegação do Governo, e a rede dos Açores
+  é maior: 287 mil km². Em novembro, o próprio Governo dizia apenas «uma das maiores» do Atlântico Nordeste.
+  O Banco Gorringe também não é novidade: já era zona especial de conservação desde 2020. A promulgação,
+  os 173 mil km² e os 25% de mar protegido coincidem com as fontes oficiais.
+artigo:
+  titulo: António José Seguro promulga criação da maior reserva marinha protegida da Europa com 173 mil quilómetros quadrados
+  autor: Redação
+  orgao: Jornal Económico
+  publicadoEm: 2026-12-30
+  url: https://jornaleconomico.sapo.pt/noticias/antonio-jose-seguro-promulga-criacao-da-maior-reserva-marinha-protegida-da-europa-com-173-mil-quilometros-quadrados/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto integral lido no site do Jornal Económico, na versão das 22:58 de 30 de dezembro de 2026.
+dadosAte: 2026-12-30
+limites:
+  - Não encontrámos o decreto-lei publicado no Diário da República. As regras finais da reserva estão por confirmar.
+  - Não abrimos o comunicado do Governo sobre a promulgação. Lemos o que o artigo e o 24 Notícias citam dele.
+  - O portal Participa recusou o acesso ao relatório técnico-científico da consulta pública.
+  - A comparação com os Açores é entre uma reserva e uma rede de várias áreas. Não encontrámos uma lista oficial e atual que ordene todas as áreas marinhas protegidas da Europa.
+  - Não avaliámos as declarações dos ministros sobre os efeitos futuros da reserva.
+afirmacoes:
+  - texto: É a maior reserva marinha protegida da Europa
+    classificacao: enganadora
+    explicacao: >-
+      O título não atribui a alegação. Só o texto diz «segundo o Governo». A rede dos Açores, aprovada em 2024,
+      cobre 287 mil km², mais 114 mil do que esta reserva. É um conjunto de várias áreas: a reserva pode ser a
+      maior como área única, mas o artigo não faz essa distinção. Em janeiro, o Governo falava em «uma das maiores» da
+      União Europeia e, em novembro, em «uma das maiores» do Atlântico Nordeste.
+    fontes: [cm, consulta, blue-azores, euronews]
+    central: true
+    destaque: true
+  - texto: O Governo aprovou um diploma que classifica o Banco de Gorringe como Zona Especial de Conservação
+    classificacao: enganadora
+    explicacao: >-
+      O banco já tinha esta classificação desde março de 2020. O diploma aprovado em novembro «conclui» o
+      processo: fixa os objetivos e as medidas de conservação, que faltavam.
+    fontes: [dr-2020, cm, cnads]
+    destaque: true
+  - texto: A área alberga mais de mil espécies identificadas
+    classificacao: nao-verificavel
+    explicacao: >-
+      O despacho oficial de outubro de 2025 indica 965 espécies no complexo Madeira-Tore. O número pode ter
+      subido desde então, mas não encontrámos uma fonte oficial com a nova contagem.
+    fontes: [despacho]
+  - texto: O diploma define níveis de proteção, uma Comissão Executiva e um Conselho Estratégico
+    classificacao: nao-verificavel
+    explicacao: >-
+      O 24 Notícias dá a mesma informação, mas não encontrámos o texto final do diploma. Em março, o conselho
+      nacional do ambiente criticou o projeto por deixar para mais tarde a escolha das áreas de proteção total.
+    fontes: [noticias24, cnads]
+  - texto: O Presidente promulgou o decreto-lei que cria a Reserva Natural Marinha Rei Dom Carlos
+    classificacao: confirmada
+    explicacao: A Presidência anunciou a promulgação em 29 de dezembro de 2026.
+    fontes: [presidencia]
+  - texto: A reserva tem cerca de 173 mil quilómetros quadrados
+    classificacao: confirmada
+    explicacao: É a área indicada pelo Conselho de Ministros e na consulta pública.
+    fontes: [cm, consulta]
+  - texto: Portugal passa a ter 25% da área marinha protegida e aproxima-se da meta de 30% até 2030
+    classificacao: confirmada
+    explicacao: >-
+      É o valor oficial. Antes, eram 19%. A nossa conta dá também cerca de 25%, se usarmos só a zona económica
+      exclusiva (1,7 milhões de km²) e descontarmos o Gorringe, que já estava classificado. Com a plataforma
+      continental estendida, a base é maior e a percentagem é mais baixa. Em novembro, o Governo apontou a meta
+      de 30% para 2028.
+    fontes: [consulta, despacho, cnads, enm, cm]
+    destaque: true
+  - texto: A reserva abrange as zonas económicas do Continente e da Madeira e a plataforma além das 200 milhas
+    classificacao: confirmada
+    explicacao: >-
+      No projeto, eram cerca de 72 mil km² na zona do Continente, 56 mil na da Madeira e 44 mil na plataforma
+      continental estendida.
+    fontes: [cnads, despacho]
+  - texto: O diploma foi aprovado em Conselho de Ministros a 11 de novembro de 2026
+    classificacao: confirmada
+    explicacao: Consta do comunicado do Conselho de Ministros desse dia.
+    fontes: [cm]
+  - texto: A reserva prevê a manutenção da pesca tradicional com artes seletivas e de baixo impacto
+    classificacao: confirmada
+    explicacao: >-
+      É o que o Governo anunciou. Falta contexto: em março, o conselho nacional do ambiente avisou que o projeto
+      não restringia o palangre e que muitas das atividades permitidas não eram artesanais. Não sabemos se o
+      texto final mudou.
+    fontes: [cm, consulta, cnads]
+  - texto: O processo durou mais de um ano e incluiu estudos técnico-científicos e consulta pública
+    classificacao: confirmada
+    explicacao: >-
+      O despacho que o iniciou é de 24 de outubro de 2025. A consulta pública decorreu entre 20 de janeiro e
+      6 de março de 2026.
+    fontes: [despacho, cnads]
+fontes:
+  - id: presidencia
+    entidade: Presidência da República
+    titulo: Presidente da República promulga dois diplomas do Governo
+    data: 29 de dezembro de 2026
+    url: https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/12/presidente-da-republica-promulga-dois-diplomas-do-governo/
+    tipo: primaria
+  - id: cm
+    entidade: Governo de Portugal
+    titulo: Comunicado do Conselho de Ministros de 11 de novembro de 2026
+    data: 11 de novembro de 2026
+    url: https://portugal.gov.pt/pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-11-de-novembro-de-2026
+    tipo: primaria
+  - id: consulta
+    entidade: Governo de Portugal
+    titulo: Reserva natural marinha D. Carlos em consulta pública
+    data: 22 de janeiro de 2026
+    url: https://portugal.gov.pt/gc25/comunicacao/noticias/reserva-natural-marinha-d-carlos-em-consulta-publica
+    tipo: primaria
+  - id: despacho
+    entidade: Diário da República
+    titulo: Despacho n.º 12518/2025
+    data: 24 de outubro de 2025
+    url: https://files.diariodarepublica.pt/2s/2025/10/206000000/0008300085.pdf
+    tipo: primaria
+  - id: dr-2020
+    entidade: Diário da República
+    titulo: Decreto Regulamentar n.º 1/2020, que classifica as zonas especiais de conservação
+    data: 16 de março de 2020
+    url: https://files.dre.pt/1s/2020/03/05300/0000200036.pdf
+    tipo: primaria
+  - id: cnads
+    entidade: Conselho Nacional do Ambiente e do Desenvolvimento Sustentável
+    titulo: Recomendação sobre a criação da Reserva Natural Marinha Dom Carlos
+    data: março de 2026
+    url: https://www.cnads.pt/wp-content/uploads/2026/03/2026_CNADS-Recomendacao-sobre-a-criacao-da-Reserva-Natural-Marinha-Dom-Carlos.pdf
+    tipo: primaria
+  - id: enm
+    entidade: Diário da República
+    titulo: Estratégia Nacional para o Mar 2021-2030
+    data: 4 de junho de 2021
+    url: https://files.diariodarepublica.pt/1s/2021/06/10800/0002300062.pdf
+    tipo: primaria
+  - id: blue-azores
+    entidade: Blue Azores
+    titulo: The Azores Marine Protected Area Network
+    url: https://www.blueazores.org/azores-amp-rede
+    tipo: primaria
+  - id: euronews
+    entidade: Euronews
+    titulo: "'An achievement for the Azoreans': EU makes leap towards 30x30 with massive ocean protection project"
+    data: 22 de outubro de 2024
+    url: https://www.euronews.com/green/2024/10/22/an-achievement-for-the-azoreans-eu-makes-leap-towards-30x30-with-massive-ocean-protection-
+    tipo: secundaria
+  - id: noticias24
+    entidade: 24 Notícias
+    titulo: Portugal vai ter a maior área marinha protegida da Europa
+    data: 30 de dezembro de 2026
+    url: https://24noticias.sapo.pt/atualidade/artigos/portugal-vai-ter-a-maior-area-marinha-protegida-da-europa-presidente-da-republica-promulga-criacao-da-reserva-rei-dom-carlos
+    tipo: secundaria

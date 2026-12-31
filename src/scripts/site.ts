@@ -52,17 +52,16 @@ if (acoes) {
     estado.textContent = ok ? '' : 'O browser não permitiu guardar. Copie o link em alternativa.';
     mostrar();
   });
-  acoes.querySelectorAll<HTMLButtonElement>('[data-copiar]').forEach((b) =>
-    b.addEventListener('click', async () => {
-      const texto = b.dataset.copiar === 'link' ? location.href.split('#')[0] : `${b.dataset.copiar} ${location.href.split('#')[0]}`;
-      try {
-        await navigator.clipboard.writeText(texto);
-        estado.textContent = 'Copiado.';
-      } catch {
-        estado.textContent = `Copie este texto: ${texto}`;
-      }
-    }),
-  );
+  const copiar = $<HTMLButtonElement>('[data-copiar]')!;
+  copiar.addEventListener('click', async () => {
+    const texto = `${copiar.dataset.copiar} ${location.href.split('#')[0]}`;
+    try {
+      await navigator.clipboard.writeText(texto);
+      estado.textContent = 'Citação e link copiados.';
+    } catch {
+      estado.textContent = `Copie este texto: ${texto}`;
+    }
+  });
 }
 
 // Listas de guardados

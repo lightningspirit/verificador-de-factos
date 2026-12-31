@@ -1,0 +1,141 @@
+titulo: «Dois milhões de imigrantes» não corresponde ao número oficial de estrangeiros
+tema: Habitação
+verificadoEm: 2026-12-31
+resumo: >-
+  Portugal tinha 1,6 milhões de residentes estrangeiros no fim de 2025, e não dois milhões. O número só passa
+  os dois milhões se contarmos todos os nascidos no estrangeiro, incluindo portugueses. A lei também não dá
+  prioridade a estrangeiros na habitação pública. As 50 casas atribuídas à empresa pública não têm fonte conhecida.
+artigo:
+  titulo: Francisco Gomes associa crise da habitação à imigração e exige política de remigração
+  autor: Francisco José Cardoso
+  orgao: Diário de Notícias da Madeira, no SAPO
+  publicadoEm: 2026-12-17
+  url: https://sapo.pt/artigo/francisco-gomes-associa-crise-da-habitacao-a-imigracao-e-exige-politica-de-remigracao-6b23a55dcbea75d6edc1b92f
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.1'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no SAPO.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações do deputado que o artigo cita. O artigo atribui-as corretamente a quem as fez, mas não as confronta com dados.
+  - Não vimos a gravação do debate. As frases foram lidas só no artigo.
+  - Não conseguimos abrir o documento do INE. Os números do INE vêm do ECO e da Lusa. Os do Eurostat foram lidos na base de dados oficial.
+  - Os dados do INE são de 31 de dezembro de 2025 e os de nascidos no estrangeiro são provisórios. Não há ainda um total oficial para 2026.
+  - Não encontrámos dados nacionais recentes sobre a nacionalidade de quem vive em habitação pública.
+  - Não avaliámos opiniões, como a de que Portugal «tem imigrantes a mais», nem a proposta de remigração.
+afirmacoes:
+  - texto: Existem «dois milhões de imigrantes» em Portugal
+    classificacao: enganadora
+    explicacao: >-
+      O INE estima 1.597.539 residentes de nacionalidade estrangeira no fim de 2025, 14% da população. Dois
+      milhões são mais 25% do que isso. Há outra medida, a dos nascidos no estrangeiro, com 2.368.499 pessoas.
+      Mas essa inclui portugueses que nasceram fora do país e pessoas que já têm nacionalidade portuguesa. O
+      deputado falava de cidadãos estrangeiros e do seu retorno, por isso o primeiro número é o adequado.
+    fontes: [eco-ine, lusa-ine, eurostat-nacionalidade, eurostat-nascimento]
+    destaque: true
+  - texto: «Não há casa para os jovens», trabalhadores, famílias e idosos, «mas há casas para paquistaneses, nepaleses, indianos e bengaleses»
+    classificacao: enganadora
+    explicacao: >-
+      A lei do arrendamento apoiado admite portugueses e estrangeiros com título válido de permanência, nas
+      mesmas condições. Não dá prioridade a nenhuma nacionalidade. O Governo anunciou 31.700 casas públicas
+      concluídas com o PRR até agosto de 2026. O artigo não apresenta dados que mostrem um favorecimento, e
+      nós não os encontrámos.
+    fontes: [tribunal-constitucional, governo-prr]
+    destaque: true
+  - texto: O aumento da imigração aconteceu com governos do PS
+    classificacao: confirmada
+    explicacao: >-
+      O deputado responsabilizou o PS. A responsabilidade política é opinião, mas a cronologia confirma-se. Os residentes estrangeiros passaram de 360.961, em janeiro
+      de 2016, para 1.350.141, em janeiro de 2024, com governos do PS. São 84% do aumento registado até janeiro
+      de 2025. O regime da manifestação de interesse, que facilitou a regularização, é também desse período. A
+      série tem uma quebra em 2022, e as causas não são só políticas. «Descontrolada» é uma opinião.
+    fontes: [eurostat-nacionalidade, eco-ine]
+  - texto: A empresa pública que ia construir 3.600 casas «agora tem as Finanças à perna»
+    classificacao: confirmada
+    explicacao: >-
+      A Construção Pública tinha em carteira 3.606 casas, com conclusão prevista até 2028. Foi alvo de um processo
+      de execução fiscal e pagou impostos em 2026. O valor e a origem da dívida não são conhecidos. O prazo
+      das obras ainda não terminou.
+    fontes: [cnn-construcao, construir]
+  - texto: O debate foi no parlamento, com o ministro Miguel Pinto Luz
+    classificacao: confirmada
+    explicacao: O debate setorial foi a 16 de dezembro, na véspera da publicação do artigo.
+    fontes: [observador-debate]
+  - texto: Das 3.600 casas previstas, a empresa «só constrói 50»
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos a origem do número 50. A execução é de facto baixa: em 2025, a empresa gastou 3,7 dos 249,1
+      milhões de euros previstos para habitação, ou 1,5%. Nesse ano, assinou contratos relativos a 187 casas.
+    fontes: [cnn-construcao, construir]
+    destaque: true
+  - texto: O aumento da população estrangeira, sem mais casas, agrava as dificuldades de acesso à habitação
+    classificacao: nao-verificavel
+    explicacao: >-
+      É plausível, mas o peso da imigração não está assente. O economista Abel Mateus atribui-lhe 41% da subida
+      real dos preços na cidade de Lisboa desde 2011. O mesmo estudo aponta também a falta de construção, o
+      crédito e o turismo. É uma estimativa para Lisboa, não para o país.
+    fontes: [cnn-mateus]
+fontes:
+  - id: eurostat-nacionalidade
+    entidade: Eurostat
+    titulo: População a 1 de janeiro por nacionalidade, Portugal (migr_pop1ctz)
+    data: atualização de 10 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz?geo=PT&sex=T&age=TOTAL&unit=NR&sinceTimePeriod=2015&citizen=FOR_STLS&citizen=NAT&citizen=TOTAL
+    tipo: primaria
+  - id: eurostat-nascimento
+    entidade: Eurostat
+    titulo: População a 1 de janeiro por país de nascimento, Portugal (migr_pop3ctb)
+    data: atualização de 10 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop3ctb?geo=PT&sex=T&age=TOTAL&unit=NR&sinceTimePeriod=2019&c_birth=FOR&c_birth=NAT&c_birth=TOTAL
+    tipo: primaria
+  - id: tribunal-constitucional
+    entidade: Diário da República
+    titulo: Acórdão do Tribunal Constitucional n.º 197/2023, com o artigo 5.º da Lei n.º 81/2014
+    data: 10 de maio de 2023
+    url: https://files.dre.pt/1s/2023/05/09000/0002500056.pdf
+    tipo: primaria
+  - id: governo-prr
+    entidade: Ministério das Infraestruturas e Habitação
+    titulo: Comunicado sobre a conclusão de 31.700 casas do PRR
+    data: 1 de setembro de 2026
+    url: https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/documentos/infraestruras-e-habitacao/20260901-MIH-HABITA%C3%87AO-PRR.pdf
+    tipo: primaria
+  - id: eco-ine
+    entidade: ECO
+    titulo: População residente em Portugal atinge 11,4 milhões. Estrangeiros representam 14% do total
+    data: 22 de junho de 2026
+    url: https://eco.sapo.pt/2026/06/22/populacao-residente-em-portugal-atinge-114-milhoes-estrangeiros-representam-14-do-total/
+    tipo: secundaria
+  - id: lusa-ine
+    entidade: Lusa, via Executive Digest
+    titulo: Portugal ganhou mais 36.809 habitantes em 2025 e 20,7% nasceram no estrangeiro
+    data: 18 de dezembro de 2026
+    url: https://executivedigest.sapo.pt/portugal-ganhou-mais-36-809-habitantes-em-2025-e-207-nasceram-no-estrangeiro-ine/
+    tipo: secundaria
+  - id: cnn-construcao
+    entidade: CNN Portugal
+    titulo: Notícia sobre a execução da Construção Pública em habitação
+    data: 16 de dezembro de 2026
+    url: https://cnnportugal.iol.pt/construcao-publica/habitacao-publica/empresa-publica-com-3-600-casas-em-carteira-previa-investir-249-milhoes-em-habitacao-executou-1-5/20261216/6b1c19010cf29f111c0f68e3
+    tipo: secundaria
+  - id: construir
+    entidade: Construir, no SAPO
+    titulo: Construção Pública EPE executou 1,5% do investimento que tinha estipulado
+    data: 16 de dezembro de 2026
+    url: https://sapo.pt/artigo/construcao-publica-epe-executou-1-5-do-investimento-que-tinha-estipulado-6b22dbf8fe173f2a74bf336a
+    tipo: secundaria
+  - id: cnn-mateus
+    entidade: CNN Portugal
+    titulo: Notícia sobre o estudo «Turismo, imigração e habitação em Lisboa e no Porto»
+    data: 20 de dezembro de 2026
+    url: https://cnnportugal.iol.pt/licenciamento-camarario/alvara-camarario/lisboa-parou-de-construir-ha-18-anos-por-isso-nao-estava-preparada-para-o-surto-de-imigracao-e-continua-a-nao-estar/20261220/6b2825c20cf2c0fc744ba633
+    tipo: secundaria
+  - id: observador-debate
+    entidade: Lusa, via Observador
+    titulo: Notícia sobre o debate setorial com o ministro da Habitação
+    data: 16 de dezembro de 2026
+    url: https://observador.pt/2026/12/16/a-lei-das-rendas-nao-e-para-cair-pinto-luz-rejeita-despejos-selvagens-e-defende-proposta-como-equilibrada/
+    tipo: secundaria

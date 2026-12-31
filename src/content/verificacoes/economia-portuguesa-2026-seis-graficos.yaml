@@ -1,0 +1,250 @@
+titulo: O crescimento de 2026 não é o maior desde 2023. Quase todos os outros números estão certos
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  O artigo diz que 2026 terá o maior crescimento desde 2023, mas o INE reviu o de 2024 para 2,7%, acima dos 2,3% a 2,4%
+  previstos. Também erra ao dizer que o país cresceu em linha com a Europa: cresceu mais. Há falhas no excedente até setembro,
+  no desemprego jovem e na população ativa. Inflação, dívida e poupança estão certas.
+artigo:
+  titulo: A evolução da economia portuguesa em 2026 em seis gráficos
+  autor: Diogo Mendo Fernandes
+  orgao: ECO
+  publicadoEm: 2026-12-31
+  url: https://eco.sapo.pt/2026/12/31/a-evolucao-da-economia-portuguesa-em-2026-em-seis-graficos/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo e dados dos seis gráficos lidos em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Comparámos os dados dos gráficos com o INE e o Eurostat. Não confirmámos as médias de previsões que o ECO calculou para 2026 a 2028.
+  - O crescimento, o saldo e a dívida de 2026 são previsões. Só comparámos o artigo com o que as instituições publicaram.
+  - A inflação de dezembro e a média de 2026 são estimativas. O INE publica os valores finais em 13 de janeiro de 2027.
+  - Não classificámos as opiniões dos economistas, nem a estimativa de que o PRR contribui com 0,8 pontos para o crescimento.
+  - Não confirmámos o intervalo de previsões para a dívida (86,5% a 83,8%). Confirmámos só o valor mais baixo, do Banco de Portugal.
+afirmacoes:
+  - texto: A economia portuguesa vai crescer em 2026 ao ritmo mais rápido desde 2023
+    classificacao: desatualizada
+    explicacao: >-
+      Era assim com os dados antigos, que davam 2,2% em 2024. Em setembro, o INE reviu esse ano para 2,7%, como o próprio ECO
+      noticiou e como mostra o primeiro gráfico do artigo. Para 2026, o Governo prevê 2,3% e o Banco de Portugal 2,4%. Será mais do que os 1,9% de 2025, mas menos do que
+      em 2024.
+    fontes: [eurostat-pib, eco-pib-2024, oe2027, bdp, eco-bdp-pib]
+    destaque: true
+  - texto: A economia portuguesa tem crescido em linha com a média europeia nos últimos anos
+    classificacao: incorreta
+    explicacao: >-
+      A frase está na legenda do primeiro gráfico. Portugal cresceu mais do que a União Europeia em todos os anos desde 2022: 3,1%
+      contra 0,4% em 2023, 2,7% contra 1,4% em 2024 e 1,9% contra 1,4% em 2025. No terceiro trimestre de 2026, foram 2,4% contra
+      1,5%.
+    fontes: [eurostat-pib, eurostat-pib-trim]
+    destaque: true
+  - texto: O PIB cresceu 0,2% em cadeia nos primeiros três meses do ano
+    classificacao: confirmada
+    explicacao: >-
+      É o valor atual. A primeira estimativa, de abril, era de crescimento nulo. Seguiram-se 0,9% no segundo trimestre e 0,3% no
+      terceiro.
+    fontes: [eurostat-pib-trim]
+  - texto: A inflação acelerou até abril, abrandou até julho e atingiu em outubro 3,8%, o valor mais alto desde maio de 2023
+    classificacao: confirmada
+    explicacao: >-
+      A taxa passou de 1,9% em janeiro para 3,3% em abril, 3,0% em julho e 3,8% em outubro. Em maio de 2023 era de 4,0%. Um
+      pormenor: o valor de janeiro foi o mais baixo desde março de 2025, e não desde meados desse ano.
+    fontes: [ine-ipc-nov, ine-ipc-2023]
+  - texto: A inflação abrandou para 3% em dezembro e a média anual foi de 3,1%, acima dos 2,9% previstos pelo Governo
+    classificacao: confirmada
+    explicacao: >-
+      São os valores da estimativa rápida do INE. A previsão do Governo usa o índice harmonizado europeu, um pouco diferente. A
+      média de 2026 nesse índice também ronda 3,1%.
+    fontes: [ine-ipc-dez, oe2027, eurostat-ihpc]
+  - texto: A taxa de desemprego atingiu no segundo trimestre o valor mais baixo desde 2011 e subiu para 5,5% no terceiro
+    classificacao: confirmada
+    explicacao: >-
+      Desceu de 6,1% no primeiro trimestre para 5,3% no segundo, o mínimo da série do INE. No terceiro, havia 316,8 mil
+      desempregados, como diz o artigo.
+    fontes: [ine-emprego-t2, ine-emprego-t3]
+  - texto: Em setembro, o desemprego mensal desceu para 5,5%, o nível mais baixo desde dezembro de 2001, e em outubro subiu para 5,7%
+    classificacao: confirmada
+    explicacao: O INE indica os mesmos valores e a mesma comparação. O valor de outubro é provisório.
+    fontes: [ine-mensal]
+  - texto: No segundo trimestre, a taxa de desemprego jovem foi de 19,3% em Portugal, contra 15,5% na União Europeia
+    classificacao: enganadora
+    explicacao: >-
+      No segundo trimestre foi de 18,3%, segundo o INE e o Eurostat. Os 19,3% coincidem com a taxa mensal de outubro. O valor europeu está
+      certo. O décimo lugar também, mas com 18,3% e a par da Itália. Com 19,3%, Portugal seria o sétimo.
+    fontes: [eurostat-jovens, ine-emprego-t2, eco-outubro]
+    destaque: true
+  - texto: A população em idade ativa abrandou em outubro pelo quinto mês seguido, após um máximo de 5,681 milhões em maio
+    classificacao: enganadora
+    explicacao: >-
+      Os números são da população ativa: quem trabalha ou procura emprego. A população em idade ativa inclui também quem não
+      trabalha nem procura, e é maior. A queda durante cinco meses está certa, até 5,64 milhões em outubro. Mas são mais 29 mil
+      pessoas do que um ano antes.
+    fontes: [ine-mensal]
+  - texto: Até setembro, o excedente foi de 2,1% do PIB, acima dos 2% de 2025
+    classificacao: confirmada
+    explicacao: >-
+      É o valor do INE. Não antecipa o resultado do ano, porque o saldo costuma piorar no quarto trimestre. Em 2025, o excedente
+      anual foi de 0,7%.
+    fontes: [ine-setor, eurostat-divida]
+  - texto: O excedente até setembro corresponde a 5.016 milhões de euros
+    classificacao: incorreta
+    explicacao: >-
+      São 5.061 milhões, segundo o INE. Parece uma troca de algarismos, que já estava na notícia do ECO de 23 de dezembro. A
+      percentagem do PIB não muda.
+    fontes: [ine-setor]
+  - texto: O Governo prevê um saldo nulo em 2026 e o Banco de Portugal um excedente de 0,1%
+    classificacao: confirmada
+    explicacao: >-
+      São as previsões do Orçamento e do Boletim Económico de dezembro. Se houver excedente, será o quarto ano seguido: 1,1% em
+      2023, 0,7% em 2024 e 0,7% em 2025.
+    fontes: [oe2027, bdp, eco-bdp-divida, eurostat-divida]
+  - texto: A dívida pública desce desde o pico do primeiro trimestre de 2021 e fechou 2025 abaixo de 90%, pela primeira vez desde 2009
+    classificacao: confirmada
+    explicacao: >-
+      O pico foi de 137,5% do PIB. Em 2025 terminou em 89,2%, contra 87,6% em 2009. A descida não foi contínua: em 2026 subiu até
+      cerca de 92,5% em junho e recuou para 88,4% em setembro.
+    fontes: [eurostat-divida-trim, eurostat-divida, eco-divida]
+  - texto: O Governo espera que a dívida termine 2026 em torno de 87,5% do PIB
+    classificacao: confirmada
+    explicacao: É a previsão do relatório do Orçamento para 2027. O Banco de Portugal prevê 83,8%.
+    fontes: [oe2027, bdp, eco-bdp-divida]
+  - texto: O Banco de Portugal prevê uma dívida de 79,8% em 2027, abaixo de 80% pela primeira vez desde 2008, e de 73,7% em 2029
+    classificacao: confirmada
+    explicacao: >-
+      Os valores estão certos. Em 2008, a dívida era de 75,5%. Falta um aviso do próprio banco: a projeção exclui operações
+      previstas no Orçamento, como a compra de ativos, que somam 4 pontos do PIB em 2026 e 2027. Com elas, a descida seria menor.
+    fontes: [bdp, eco-bdp-divida, eurostat-divida]
+  - texto: A taxa de poupança das famílias caiu de 12,9% no final de 2024 para 11% em setembro de 2026
+    classificacao: confirmada
+    explicacao: >-
+      Refizemos a conta com os dados do INE e obtivemos os dois valores. São menos 1,9 euros por cada 100 de rendimento, como diz o
+      artigo. A taxa refere-se aos 12 meses terminados em cada trimestre.
+    fontes: [ine-setor]
+  - texto: A poupança desceu porque a despesa cresceu 1,5% e o rendimento disponível só 0,4%
+    classificacao: confirmada
+    explicacao: É a explicação do INE. As taxas comparam os 12 meses até setembro com os 12 meses até junho, e não com o ano anterior.
+    fontes: [ine-setor]
+fontes:
+  - id: ine-setor
+    entidade: INE
+    titulo: Contas nacionais trimestrais por setor institucional, 3.º trimestre de 2026
+    data: 23 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2
+    tipo: primaria
+  - id: ine-ipc-dez
+    entidade: INE
+    titulo: Estimativa rápida do Índice de Preços no Consumidor, dezembro de 2026
+    data: 30 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770571324&DESTAQUESmodo=2
+    tipo: primaria
+  - id: ine-ipc-nov
+    entidade: INE
+    titulo: Índice de Preços no Consumidor, novembro de 2026 (quadros com as taxas mensais desde 2025)
+    data: 14 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2
+    tipo: primaria
+  - id: ine-ipc-2023
+    entidade: INE
+    titulo: Taxa de variação homóloga do Índice de Preços no Consumidor, maio de 2023
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0014648&lang=PT&Dim1=S3A202305
+    tipo: primaria
+  - id: ine-emprego-t2
+    entidade: INE
+    titulo: Estatísticas do Emprego, 2.º trimestre de 2026
+    data: 5 de agosto de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287980&DESTAQUESmodo=2
+    tipo: primaria
+  - id: ine-emprego-t3
+    entidade: INE
+    titulo: Estatísticas do Emprego, 3.º trimestre de 2026
+    data: 4 de novembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770288004&DESTAQUESmodo=2
+    tipo: primaria
+  - id: ine-mensal
+    entidade: INE
+    titulo: Estimativas mensais de emprego e desemprego, outubro de 2026
+    data: 30 de novembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770287856&DESTAQUESmodo=2
+    tipo: primaria
+  - id: eurostat-pib
+    entidade: Eurostat
+    titulo: Crescimento anual do PIB em volume, Portugal e União Europeia (nama_10_gdp)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-pib-trim
+    entidade: Eurostat
+    titulo: Crescimento trimestral do PIB em volume, Portugal e União Europeia (namq_10_gdp)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-ihpc
+    entidade: Eurostat
+    titulo: Índice harmonizado de preços no consumidor, Portugal (prc_hicp_minr)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-jovens
+    entidade: Eurostat
+    titulo: Taxa de desemprego trimestral dos 15 aos 24 anos (une_rt_q)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/une_rt_q/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-divida
+    entidade: Eurostat
+    titulo: Saldo e dívida anuais das administrações públicas, Portugal (gov_10dd_edpt1)
+    data: outubro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-divida-trim
+    entidade: Eurostat
+    titulo: Dívida pública trimestral, Portugal (gov_10q_ggdebt)
+    data: novembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en
+    tipo: primaria
+  - id: oe2027
+    entidade: Ministério das Finanças
+    titulo: Relatório do Orçamento do Estado para 2027
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc19_Relatorio.pdf
+    tipo: primaria
+  - id: bdp
+    entidade: Banco de Portugal
+    titulo: Boletim Económico de dezembro de 2026 (quadro I.1.1 e nota 1)
+    data: 21 de dezembro de 2026
+    url: https://www.bportugal.pt/sites/default/files/documents/2026-12/be_dez2026_pt.pdf
+    tipo: primaria
+  - id: eco-pib-2024
+    entidade: ECO
+    titulo: Afinal, economia cresceu 2,7% em 2024
+    data: 23 de setembro de 2026
+    url: https://eco.sapo.pt/2026/09/23/afinal-economia-cresceu-27-em-2024/
+    tipo: secundaria
+  - id: eco-outubro
+    entidade: ECO
+    titulo: Taxa de desemprego aumenta ligeiramente entre setembro e outubro
+    data: 30 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/30/taxa-de-desemprego-aumenta-ligeiramente-entre-setembro-e-outubro/
+    tipo: secundaria
+  - id: eco-divida
+    entidade: ECO
+    titulo: Dívida pública recua para 88,4% do PIB no terceiro trimestre
+    data: 2 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/02/divida-publica-recua-para-884-do-pib-no-terceiro-trimestre/
+    tipo: secundaria
+  - id: eco-bdp-pib
+    entidade: ECO
+    titulo: Banco de Portugal revê em alta crescimento da economia neste e no próximo ano
+    data: 21 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/21/banco-de-portugal-reve-em-alta-crescimento-da-economia-neste-e-no-proximo-ano/
+    tipo: secundaria
+  - id: eco-bdp-divida
+    entidade: ECO
+    titulo: Banco de Portugal coloca rácio da dívida abaixo dos 80% do PIB já em 2027
+    data: 21 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/21/banco-de-portugal-coloca-racio-da-divida-abaixo-dos-80-do-pib-ja-em-2027/
+    tipo: secundaria

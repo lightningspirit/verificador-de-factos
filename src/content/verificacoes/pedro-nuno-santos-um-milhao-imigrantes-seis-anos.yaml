@@ -1,0 +1,62 @@
+titulo: Portugal ganhou mesmo cerca de um milhão de residentes estrangeiros em seis anos
+tema: Imigração
+verificadoEm: 2026-12-31
+resumo: >-
+  O número está certo. Entre janeiro de 2019 e janeiro de 2025, os residentes estrangeiros passaram de 441.863 para 1.538.376, mais 1,1 milhões.
+  É a variação do total de residentes, e não o número de entradas. A forma de contar mudou em 2022. Também é verdade que Pedro Nuno Santos foi
+  criticado, dentro do PS, pela posição sobre a manifestação de interesse.
+artigo:
+  titulo: 'Pedro Nuno Santos: "Cerca de um milhão de imigrantes em seis anos tem um impacto brutal que não pode ser ignorado. Não dá para assobiar
+    para o lado"'
+  autor: CNN Portugal
+  orgao: CNN Portugal
+  publicadoEm: 2026-12-03
+  url: https://cnnportugal.iol.pt/videos/pedro-nuno-santos-cerca-de-um-milhao-de-imigrantes-em-seis-anos-tem-um-impacto-brutal-que-nao-pode-ser-ignorado-nao-da-para-assobiar-para-o-lado/6b11c37e0cf294b9345ecb1c
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: parcial
+  nota: Lemos o título e o texto da página. Não vimos o vídeo da entrevista.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia só duas afirmações, as que estão no texto da página. A entrevista em vídeo pode ter outras.
+  - A página não diz a que seis anos se refere. Usámos janeiro de 2019 a janeiro de 2025, o período mais recente com dados do Eurostat.
+  - O «impacto brutal» é uma opinião. Não a classificámos.
+  - O Eurostat assinala uma quebra de série em 2022. Parte da subida pode vir da mudança na forma de contar.
+  - Os números são de pessoas com nacionalidade estrangeira. Quem nasceu no estrangeiro e tem nacionalidade portuguesa não está incluído.
+afirmacoes:
+  - texto: «Cerca de um milhão de imigrantes em seis anos»
+    classificacao: confirmada
+    explicacao: >-
+      Em 1 de janeiro de 2019 havia 441.863 residentes com nacionalidade estrangeira. Em 1 de janeiro de 2025 havia 1.538.376. A diferença é de
+      1.096.513 pessoas. O total mais do que triplicou. A diferença já desconta quem saiu, quem morreu e quem passou a ter nacionalidade portuguesa.
+    fontes: [eurostat]
+    destaque: true
+  - texto: Pedro Nuno Santos «foi muito criticado quando defendeu o fim da figura da manifestação de interesse»
+    classificacao: confirmada
+    explicacao: >-
+      Em janeiro de 2025, disse numa entrevista ao Expresso que nem tudo tinha sido bem feito na imigração e recusou recuperar a manifestação
+      de interesse. A CNN Portugal e a RTP noticiaram críticas dentro do próprio PS. O fim desta figura já tinha sido decidido pelo Governo do
+      PSD e do CDS-PP.
+    fontes: [cnn-criticas, rtp-criticas]
+fontes:
+  - id: eurostat
+    entidade: Eurostat
+    titulo: População a 1 de janeiro por nacionalidade, Portugal (migr_pop1ctz)
+    data: atualização de 10 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz?geo=PT&sex=T&age=TOTAL&unit=NR&sinceTimePeriod=2015&citizen=FOR_STLS&citizen=NAT&citizen=TOTAL
+    tipo: primaria
+  - id: cnn-criticas
+    entidade: CNN Portugal
+    titulo: 'AIMA, mercado de trabalho e residência: PS apresenta medidas para a imigração'
+    data: 31 de janeiro de 2025
+    url: https://cnnportugal.iol.pt/imigrantes/imigracao/aima-mercado-de-trabalho-e-residencia-ps-apresenta-medidas-para-a-imigracao/20250131/679d3ee0d34e3f0bae99e904
+    tipo: secundaria
+  - id: rtp-criticas
+    entidade: RTP
+    titulo: Isabel Moreira diz que posições de Pedro Nuno Santos sobre imigração são estranhas ao PS
+    data: janeiro de 2025
+    url: https://www.rtp.pt/noticias/politica/isabel-moreira-diz-que-posicoes-de-pedro-nuno-santos-sobre-imigracao-sao-estranhas-ao-ps_n1629779
+    tipo: secundaria

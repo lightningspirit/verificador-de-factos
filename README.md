@@ -18,6 +18,8 @@ npm run build    # valida o conteúdo e gera dist/
 npm run preview  # serve dist/ como na Cloudflare
 ```
 
+A pesquisa usa o [Pagefind](https://pagefind.app/), que cria o índice no fim do build. Para a experimentar, use `npm run build` e `npm run preview`: com `npm run dev` não funciona.
+
 As regras para acrescentar uma verificação estão em [CLAUDE.md](CLAUDE.md).
 
 ## Ligar à Cloudflare

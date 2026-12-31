@@ -1,5 +1,8 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
+import * as pagefind from 'pagefind';
 import { SITE } from './src/config.ts';
 import { redirecionamentos } from './src/lib/temas.ts';
 
@@ -27,8 +30,45 @@ const enderecosAntigos = {
   },
 };
 
+// O leitor pesquisa neste índice sem servidor. Os dados vêm de src/pages/pesquisa.json.ts.
+const pesquisa = {
+  name: 'pesquisa',
+  hooks: {
+    'astro:build:done': async ({ dir, logger }) => {
+      const verificar = ({ errors, ...resto }) => {
+        if (errors.length) throw new Error(`Pagefind: ${errors.join('; ')}`);
+        return resto;
+      };
+      const dados = new URL('pesquisa.json', dir);
+      const registos = JSON.parse(await readFile(dados, 'utf8'));
+      const { index } = verificar(await pagefind.createIndex({ forceLanguage: 'pt' }));
+      for (const { url, conteudo, titulo, filtros } of registos) {
+        verificar(
+          await index.addCustomRecord({
+            url,
+            content: conteudo,
+            language: 'pt',
+            meta: { title: titulo },
+            filters: Object.fromEntries(Object.entries(filtros).map(([k, v]) => [k, [v]])),
+          }),
+        );
+      }
+      const { files } = verificar(await index.getFiles());
+      // A interface é nossa: não publicamos a do Pagefind.
+      for (const { path, content } of files.filter((f) => !/pagefind-(.*ui|highlight)\./.test(f.path))) {
+        const destino = fileURLToPath(new URL(`pagefind/${path}`, dir));
+        await mkdir(dirname(destino), { recursive: true });
+        await writeFile(destino, content);
+      }
+      await pagefind.close();
+      await rm(dados);
+      logger.info(`${registos.length} registos no índice de pesquisa`);
+    },
+  },
+};
+
 export default defineConfig({
-  integrations: [naoIndexar, enderecosAntigos],
+  integrations: [naoIndexar, enderecosAntigos, pesquisa],
   site: SITE.url,
   output: 'static',
   trailingSlash: 'always',

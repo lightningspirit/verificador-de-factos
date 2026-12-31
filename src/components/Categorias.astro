@@ -8,7 +8,6 @@ const atual = (href: string) => (lugar === href ? 'page' : undefined);
 ---
 {lista.length > 0 && (
   <nav class:list={["categorias", { centro: Astro.url.pathname === "/" }]} aria-label="Categorias">
-    <a href="/" aria-current={atual('/')}>Todas</a>
     {lista.map((c) => <a href={`/${c.slug}/`} aria-current={atual(`/${c.slug}/`)}>{c.nome} <span class="nota">{c.total}</span></a>)}
   </nav>
 )}

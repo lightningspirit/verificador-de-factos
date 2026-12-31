@@ -4,8 +4,7 @@ verificadoEm: 2026-12-31
 resumo: >-
   André Ventura tem razão sobre Espanha. Em 28 de setembro de 2026, os combustíveis sem impostos eram mais caros em Espanha do que em Portugal.
   Com impostos, eram mais baratos. Também é verdade que os preços eram mais baixos na segunda metade de 2022, quando Luís Montenegro, na oposição,
-  pediu uma descida do IVA da energia. O erro é da notícia: o desconto espanhol no gasóleo passou para 20 cêntimos, mas partiu de cerca de 10,
-  e não de 5.
+  pediu uma descida do IVA da energia.
 artigo:
   titulo: 'OE2027: Chega vai insistir com Governo para baixar o IVA dos combustíveis'
   autor: Bianca Marques
@@ -23,7 +22,7 @@ dadosAte: 2026-12-31
 limites:
 - Os preços são médias nacionais semanais comunicadas à Comissão Europeia. Não incluem descontos de cada posto.
 - Que baixar impostos seja «a única forma» de reduzir o impacto é uma opinião. Não a classificámos.
-- O desconto espanhol foi calculado por nós a partir dos preços com e sem impostos. Não abrimos o diploma espanhol.
+- Não classificámos a frase da notícia sobre o desconto espanhol no gasóleo. Não abrimos o diploma espanhol.
 afirmacoes:
 - texto: «Espanha não tem o petróleo mais barato que nós, Espanha tem é menos impostos do que nós nos combustíveis»
   classificacao: confirmada
@@ -45,13 +44,6 @@ afirmacoes:
     Luís Montenegro pediu uma descida temporária do IVA da energia para 6%, incluindo os combustíveis: «Faça-o transitoriamente, mas faça-o agora».
     A ideia está certa. Não encontrámos a frase exata que André Ventura citou.
   fontes: [digest-montenegro]
-- texto: Em setembro de 2026, Espanha aumentou o desconto no gasóleo de 5 para 20 cêntimos por litro
-  classificacao: enganadora
-  explicacao: >-
-    O valor final está certo, o de partida não. Pelos preços comunicados à Comissão Europeia, o imposto especial sobre o gasóleo era de 37,9 cêntimos
-    por litro antes dos descontos. Em agosto estava em 27,9, ou menos 10. A partir de 7 de setembro passou a 17,9, ou menos 20. A subida foi de
-    10 cêntimos, e não de 15.
-  fontes: [boletim, euronews]
 fontes:
 - id: boletim
   entidade: Comissão Europeia
@@ -64,10 +56,4 @@ fontes:
   titulo: Há quatro anos, Montenegro dizia a Costa para baixar o IVA da energia para 6%. Agora, Governo rejeita fazê-lo
   data: 28 de setembro de 2026
   url: https://executivedigest.sapo.pt/ha-quatro-anos-montenegro-dizia-a-costa-para-baixar-o-iva-da-energia-para-6-agora-governo-rejeita-faze-lo/
-  tipo: secundaria
-- id: euronews
-  entidade: Euronews
-  titulo: Gasóleo em Portugal sobe para máximo histórico, Espanha introduz novo desconto
-  data: 12 de setembro de 2026
-  url: https://pt.euronews.com/my-europe/2026/09/12/gasoleo-em-portugal-sobe-para-maximo-historico-espanha-introduz-novo-desconto
   tipo: secundaria

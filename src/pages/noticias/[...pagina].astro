@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import Categorias from '../../components/Categorias.astro';
+import Destaques from '../../components/Destaques.astro';
+import Paginador from '../../components/Paginador.astro';
+import { paginar } from '../../lib/paginas';
+import { todas } from '../../lib/verificacoes';
+export async function getStaticPaths() {
+  return paginar(await todas()).map((p) => ({ params: { pagina: p.atual === 1 ? undefined : `pagina/${p.atual}` }, props: { p } }));
+}
+const { p } = Astro.props;
+const seguinte = p.atual > 1;
+---
+<Base seccao="/noticias/" titulo={seguinte ? `Notícias, página ${p.atual}` : 'Notícias'} descricao={`Todas as notícias verificadas${seguinte ? `, página ${p.atual} de ${p.total}` : ''}.`}>
+  <Categorias />
+  <h1 class="titulo-categoria">Notícias {seguinte && <span class="nota">Página {p.atual} de {p.total}</span>}</h1>
+  <Destaques lista={p.itens} />
+  <Paginador atual={p.atual} total={p.total} base="/noticias/" />
+</Base>

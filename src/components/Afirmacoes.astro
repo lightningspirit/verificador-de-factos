@@ -1,0 +1,16 @@
+---
+import Classe from './Classe.astro';
+import type { AfirmacaoEmDestaque } from '../lib/verificacoes';
+interface Props { lista: AfirmacaoEmDestaque[]; titulo?: 'h2' | 'h3' }
+const { lista, titulo: Titulo = 'h3' } = Astro.props;
+---
+<div class="grelha">
+  {lista.map((a) => (
+    <article class="cartao">
+      <Classe valor={a.classificacao} />
+      <Titulo><a href={a.href}>{a.texto}</a></Titulo>
+      <p>{a.explicacao}</p>
+      <p class="nota">{a.orgao}</p>
+    </article>
+  ))}
+</div>

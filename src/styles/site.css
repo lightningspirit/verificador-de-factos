@@ -244,6 +244,9 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .paginador .recentes { grid-column: 1; justify-self: start; }
 .paginador .anteriores { grid-column: 3; justify-self: end; }
 .fim { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 64px; margin-top: 16px; }
+.ver-todas { border-top: 1px solid var(--tinta); margin-bottom: 40px; }
+.ver-todas a, .mais { font-weight: 600; }
+.lista-afirmacoes { padding: 32px 0 16px; }
 .sem-verificacoes { padding-top: 32px; }
 @media (max-width: 800px) {
   .destaques { grid-template-columns: minmax(0, 1fr); }
@@ -257,7 +260,7 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 }
 .grelha { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); column-gap: 40px; }
 .cartao { border-top: 1px solid var(--linha); padding: 16px 0 24px; display: grid; gap: 10px; align-content: start; justify-items: start; }
-.cartao h3 { font: 600 20px/1.3 var(--serif); text-wrap: pretty; }
+.cartao :is(h2, h3) { font: 600 20px/1.3 var(--serif); text-wrap: pretty; }
 .cartao p { font-size: 15px; color: var(--suave); }
 .lista { list-style: none; padding: 0; }
 .lista li { border-top: 1px solid var(--linha); padding: 12px 0; display: grid; gap: 4px; }

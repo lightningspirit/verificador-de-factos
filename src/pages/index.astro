@@ -1,37 +1,25 @@
 ---
 import Base from '../layouts/Base.astro';
+import Afirmacoes from '../components/Afirmacoes.astro';
 import Categorias from '../components/Categorias.astro';
 import Destaques from '../components/Destaques.astro';
-import Paginador from '../components/Paginador.astro';
-import Classe from '../components/Classe.astro';
 import { SITE } from '../config';
 import { paginar } from '../lib/paginas';
-import { dataLonga, todas } from '../lib/verificacoes';
+import { afirmacoesEmDestaque, dataLonga, todas } from '../lib/verificacoes';
 const lista = await todas();
 const ultima = lista.length > 0 && new Date(Math.max(...lista.map((v) => +v.data.verificadoEm)));
 const [p] = paginar(lista);
-const afirmacoes = lista
-  .flatMap((v) => v.data.afirmacoes.map((a, i) => ({ ...a, href: `${v.href}#afirmacao-${i + 1}`, orgao: v.data.artigo.orgao })))
-  .filter((a) => a.destaque)
-  .slice(0, 9);
+const afirmacoes = afirmacoesEmDestaque(lista).slice(0, 9);
 ---
 <Base capa descricao={SITE.lema} nota={ultima ? `Última verificação: ${dataLonga(ultima)}` : undefined}>
   {lista.length === 0 && <p class="sem-verificacoes">Ainda não há verificações publicadas.</p>}
   <Categorias />
   <Destaques lista={p.itens} />
-  <Paginador atual={p.atual} total={p.total} base="/" />
-  <section class="seccao" id="afirmacoes">
+  <p class="ver-todas"><a class="toque" href="/noticias/">Todas as notícias</a></p>
+  <section class="seccao">
     <h2>Afirmações verificadas</h2>
-    <div class="grelha">
-      {afirmacoes.map((a) => (
-        <article class="cartao">
-          <Classe valor={a.classificacao} />
-          <h3><a href={a.href}>{a.texto}</a></h3>
-          <p>{a.explicacao}</p>
-          <p class="nota">{a.orgao}</p>
-        </article>
-      ))}
-    </div>
+    <Afirmacoes lista={afirmacoes} />
+    <a class="toque mais" href="/afirmacoes/">Todas as afirmações</a>
   </section>
   <div class="fim">
     <section class="seccao" data-guardados="5">

@@ -1,5 +1,5 @@
 /** Primeiro segmento de endereços que já são do site. Uma categoria não os pode usar. */
-const RESERVADOS = ['404', 'guardados', 'metodo', 'pagefind', 'pagina', 'pesquisa', 'verificacoes'];
+const RESERVADOS = ['404', 'afirmacoes', 'guardados', 'metodo', 'noticias', 'pagefind', 'pagina', 'pesquisa', 'verificacoes'];
 
 export const slugTema = (tema: string) =>
   tema
@@ -32,8 +32,10 @@ export function categorias(temas: readonly string[]): Categoria[] {
 /**
  * Conteúdo de `_redirects`: /verificacoes/<id>/ leva sempre ao endereço atual do artigo.
  * É 302 porque o destino muda se o tema do artigo mudar.
+ * As páginas seguintes da lista estavam em /pagina/<n>/ e passaram para /noticias/.
  */
 export const redirecionamentos = (paginas: readonly string[]) =>
+  '/pagina/* /noticias/pagina/:splat 302\n' +
   paginas
     .map((p) => p.split('/').filter(Boolean))
     .filter((s) => s.length === 2 && !RESERVADOS.includes(s[0]))

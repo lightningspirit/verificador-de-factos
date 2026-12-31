@@ -1,0 +1,163 @@
+titulo: "Portagens da Brisa em 2027: há subidas maiores do que os 35 cêntimos do título, como 95 na A1"
+tema: Transportes
+verificadoEm: 2026-12-31
+resumo: >-
+  O título engana. Os 35 cêntimos são a maior subida numa lista de percursos curtos e regionais, e não a maior da rede. A A1
+  entre Lisboa e Porto sobe 95 cêntimos, a A2 até ao Algarve 85 e o percurso Marateca-Caia 55. Os valores do texto batem certo
+  com as tabelas da Brisa.
+artigo:
+  titulo: "Portagens da Brisa sobem até 35 cêntimos em vários percursos: veja os novos preços"
+  autor: Executive Digest
+  orgao: Executive Digest
+  publicadoEm: 2026-12-31
+  url: https://executivedigest.sapo.pt/portagens-da-brisa-sobem-ate-35-centimos-em-varios-percursos-veja-os-novos-precos/
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: O site recusa o acesso automático. Verificámos o texto completo, enviado pelo responsável do projeto em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Não refizemos a subida média de 3,62% nem a contagem das taxas que mudam. São valores do comunicado da Brisa.
+  - Os valores são para a Classe 1. O artigo não indica os aumentos das outras classes.
+  - Não classificámos os planos de obras, de estacionamento e de carregamento elétrico.
+afirmacoes:
+  - texto: Portagens da Brisa sobem até 35 cêntimos em vários percursos
+    classificacao: enganadora
+    explicacao: >-
+      Os 35 cêntimos são a subida entre Porto e Valença, a maior de uma parte dos percursos que o artigo chama urbanos. Não são o
+      máximo. A viagem Lisboa-Porto sobe 95 cêntimos, a de Lisboa ao Algarve 85 e a de Marateca a Caia 55. O próprio texto
+      indica estes valores.
+    fontes: [brisa-2026, brisa-2027]
+    central: true
+    destaque: true
+  - texto: A subida média das portagens para ligeiros é de 3,62%, abaixo da referência de 3,84%
+    classificacao: confirmada
+    explicacao: >-
+      É o valor que a Brisa anunciou. É um cálculo da empresa, que não refizemos.
+    fontes: [24noticias, observador]
+  - texto: Das 93 taxas para ligeiros, 34 mantêm o preço de 2026, ou 37%, e 59 mudam
+    classificacao: confirmada
+    explicacao: >-
+      34 em 93 são 36,6%, e 59 em 93 são 63,4%. O número conta taxas, sem pesar o tráfego de cada uma.
+    fontes: [24noticias, observador]
+  - texto: A taxa de referência de 3,84% resulta da inflação homóloga de outubro no Continente, sem habitação, mais 0,1%
+    classificacao: confirmada
+    explicacao: >-
+      O INE indica 3,74% para o Continente em outubro. Com mais 0,1 pontos percentuais, dá 3,84%.
+    fontes: [ine-outubro, dl-87a]
+  - texto: O adicional de 0,1% está no Decreto-Lei n.º 87-A/2022, que limitou a subida das portagens em 2023
+    classificacao: confirmada
+    explicacao: >-
+      O decreto fixou a subida de 2023 em 4,9%. Também permitiu somar 0,1 pontos percentuais em cada uma das quatro atualizações
+      anuais seguintes. A de 2027 é a quarta e última.
+    fontes: [dl-87a]
+  - texto: Há taxas que sobem acima da média por não terem sido atualizadas em anos anteriores
+    classificacao: confirmada
+    explicacao: >-
+      As taxas são arredondadas para múltiplos de cinco cêntimos. Uma taxa baixa pode ficar igual vários anos e depois subir muito
+      em percentagem.
+    fontes: [brisa-taxas, 24noticias, je-2025]
+  - texto: Entre Lisboa e Porto, pela A1, a portagem sobe 95 cêntimos, para 26 euros
+    classificacao: confirmada
+    explicacao: >-
+      Entre Alverca e Grijó, o preço passa de 25,05 para 26 euros. A subida é de 3,8%.
+    fontes: [brisa-2026, brisa-2027]
+    destaque: true
+  - texto: Entre Lisboa e o Algarve, pela A2, a portagem sobe 85 cêntimos, para 24,65 euros
+    classificacao: confirmada
+    explicacao: >-
+      Entre Coina e Paderne, o preço passa de 23,80 para 24,65 euros. A subida é de 3,6%.
+    fontes: [brisa-2026, brisa-2027]
+  - texto: Entre Marateca e Caia, pela A2 e pela A6, a portagem sobe 55 cêntimos, para 15,95 euros
+    classificacao: confirmada
+    explicacao: >-
+      O preço passa de 15,40 para 15,95 euros. A subida é de 3,6%.
+    fontes: [brisa-2026, brisa-2027]
+  - texto: Na ida e volta entre Lisboa e Porto, um ligeiro paga mais 1,90 euros
+    classificacao: confirmada
+    explicacao: >-
+      São duas viagens com mais 95 cêntimos cada.
+    fontes: [brisa-2026, brisa-2027]
+  - texto: Na A5, Lisboa-Cascais continua a 1,60 euros e Lisboa-Oeiras a 40 cêntimos
+    classificacao: confirmada
+    explicacao: >-
+      Os dois preços não mudam entre as tabelas de 2026 e de 2027.
+    fontes: [brisa-2026, brisa-2027]
+  - texto: Alverca-Vila Franca de Xira II, Fogueteiro-Coina e Ermesinde-Valongo mantêm o preço
+    classificacao: confirmada
+    explicacao: >-
+      Continuam em 50, 90 e 40 cêntimos.
+    fontes: [brisa-2026, brisa-2027]
+  - texto: A CREL sobe 20 cêntimos, para 3,95 euros, e Porto-Amarante sobe 20, para 4,95
+    classificacao: confirmada
+    explicacao: >-
+      A CREL passa de 3,75 para 3,95 euros, ou mais 5,3%. Porto-Amarante passa de 4,75 para 4,95, ou mais 4,2%.
+    fontes: [brisa-2026, brisa-2027]
+  - texto: Nos restantes percursos urbanos divulgados, as subidas vão de 5 a 35 cêntimos, com o máximo entre Porto e Valença
+    classificacao: confirmada
+    explicacao: >-
+      Na A3, entre Porto e Valença, o preço passa de 10,20 para 10,55 euros. É a maior subida desta lista. O trajeto liga o Porto
+      à fronteira e não é um percurso urbano no sentido comum.
+    fontes: [brisa-2026, brisa-2027, observador]
+  - texto: Três sublanços sobem 5 cêntimos, e em Vila Franca de Xira isso equivale a 20%
+    classificacao: confirmada
+    explicacao: >-
+      Vila Franca de Xira II-I passa de 25 para 30 cêntimos, ou mais 20%. Espinho-Carvalhos passa de 70 para 75 cêntimos e
+      Maia-Santo Tirso de 1,15 para 1,20 euros.
+    fontes: [brisa-2026, brisa-2027, observador]
+  - texto: A Brisa prevê investir 68,5 milhões de euros na rede em 2027
+    classificacao: confirmada
+    explicacao: >-
+      É o valor que a empresa anunciou. É um plano, e não uma despesa já feita.
+    fontes: [24noticias, observador]
+fontes:
+  - id: brisa-2027
+    entidade: Brisa Concessão Rodoviária
+    titulo: Taxas de portagem em vigor desde 1 de janeiro de 2027
+    data: 31 de dezembro de 2026
+    url: https://www.brisaconcessao.pt/Portals/0/Documentos/TabelaEcadaTaxas_23iva_01012027_v1.pdf
+    tipo: primaria
+  - id: brisa-2026
+    entidade: Brisa Concessão Rodoviária
+    titulo: Taxas de portagem em vigor desde 26 de agosto de 2026
+    data: 26 de agosto de 2026
+    url: https://www.brisaconcessao.pt/Portals/0/Documentos/TabelaEcadaTaxas_23iva_25082026_v7.pdf
+    tipo: primaria
+  - id: brisa-taxas
+    entidade: Brisa Concessão Rodoviária
+    titulo: Taxas de portagem, forma de cálculo e arredondamento
+    url: https://www.brisaconcessao.pt/pt/clientes/portagens/taxas-de-portagem
+    tipo: primaria
+  - id: ine-outubro
+    entidade: INE
+    titulo: Índice de Preços no Consumidor, outubro de 2026 (quadros, total exceto habitação, Continente)
+    data: 11 de novembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770568089&DESTAQUESmodo=2&xlang=pt
+    tipo: primaria
+  - id: dl-87a
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 87-A/2022, de 29 de dezembro (artigos 2.º e 3.º)
+    data: 29 de dezembro de 2022
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2022-205493466
+    tipo: primaria
+  - id: 24noticias
+    entidade: 24 Notícias
+    titulo: "Portagens sobem em 2027: viajar de Lisboa ao Porto vai custar 26 euros"
+    data: 31 de dezembro de 2026
+    url: https://24noticias.sapo.pt/atualidade/artigos/portagens-sobem-em-2027-viajar-de-lisboa-ao-porto-vai-custar-26-euros
+    tipo: secundaria
+  - id: observador
+    entidade: Observador
+    titulo: Quase dois terços das portagens da Brisa aumentam em 2027. Fazer A1 vai custar mais 95 cêntimos e A2 mais 85 cêntimos
+    data: 31 de dezembro de 2026
+    url: https://observador.pt/2026/12/31/quase-dois-tercos-das-portagens-da-brisa-aumentam-em-2027-fazer-a1-vai-custar-mais-95-centimos-e-a2-mais-85-centimos/
+    tipo: secundaria
+  - id: je-2025
+    entidade: Jornal Económico
+    titulo: Brisa aumenta portagens. Quanto vai pagar?
+    data: dezembro de 2024
+    url: https://jornaleconomico.sapo.pt/noticias/brisa-aumenta-portagens-quanto-vai-pagar/
+    tipo: secundaria

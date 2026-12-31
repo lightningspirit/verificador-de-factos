@@ -10,7 +10,7 @@ Todas as condições são obrigatórias:
 
 - Está aberto, não é rascunho, vem de um ramo deste repositório e foi aberto pela conta do responsável. Os pull requests de forks ou de outras contas nunca são elegíveis.
 - Acrescenta uma só verificação nova em `src/content/verificacoes/` e, se for preciso, o favicon em `src/assets/favicons/`. Não altera nem apaga outros ficheiros.
-- A descrição tem a secção «Dúvidas em aberto» com «Nenhuma».
+- A descrição tem a secção «Dúvidas em aberto» com «Nenhuma». Uma dúvida é algo que pode mudar uma classificação, a conclusão ou o texto publicado, ou uma escolha do responsável. Uma fonte de que depende uma classificação e que não abriste é sempre uma dúvida. O que não afeta nenhuma classificação e já está em `limites` não é uma dúvida: indica-o na secção «Limites» da descrição.
 - O artigo foi lido completo. Uma verificação com acesso parcial não é elegível.
 
 Todos os outros esperam pelo responsável: correções a páginas publicadas, método, código, design, regras e verificações com dúvidas.
@@ -23,7 +23,7 @@ Todos os outros esperam pelo responsável: correções a páginas publicadas, m�
 
 > És o revisor independente do pull request N do repositório lightningspirit/verificador-de-factos. Lê `docs/revisao-automatica.md` e `CLAUDE.md` na versão do `main` e segue as secções «Revisão» e «Merge». Se passar, faz merge. Se não passar, comenta no pull request. No fim, diz o resultado, o commit revisto, as classificações a que chegaste e as fontes que não abriste.
 
-4. Se o texto do artigo foi fornecido pelo responsável, porque o site não abre, indica ao revisor só onde está esse texto.
+4. Se o responsável forneceu o artigo ou uma fonte, porque o site não abre, indica ao revisor só o link original e onde está o ficheiro. Não indiques páginas, números nem conclusões. O revisor confirma que o ficheiro é o documento citado. Um ficheiro que não veio do responsável não serve.
 5. Não discutas o resultado com o revisor. Se falhou, corrige o ficheiro e lança outro revisor novo. Se discordas, o pull request espera pelo responsável.
 6. Se não consegues lançar um subagente, não revejas tu: o pull request espera pelo responsável.
 
@@ -31,7 +31,7 @@ Todos os outros esperam pelo responsável: correções a páginas publicadas, m�
 
 Quem revê não pode ter escrito a verificação. Lê a descrição do pull request e as classificações do ficheiro só depois de chegares às tuas. Não uses as conclusões do autor como prova.
 
-1. Abre o artigo e cada fonte citada. Se não consegues abrir o artigo ou uma fonte de que depende uma classificação, o pull request espera pelo responsável.
+1. Abre o artigo e cada fonte citada. Se não consegues abrir o artigo ou uma fonte de que depende uma classificação, nem no site nem num ficheiro do responsável, o pull request espera pelo responsável. Se achas que um ponto da secção «Limites» afeta uma classificação, a revisão não passa.
 2. Classifica cada afirmação antes de comparar com o ficheiro. Refaz as contas. Confirma o período, a série e as citações.
 3. Confirma as regras de conteúdo do `CLAUDE.md`, sobretudo `central`, `autor`, `citado`, partidos e pessoas privadas.
 4. Confirma que o artigo não foi já verificado e que o tema existe com a mesma grafia, ou que é mesmo preciso um novo.

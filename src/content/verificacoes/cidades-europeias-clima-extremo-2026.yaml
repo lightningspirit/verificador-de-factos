@@ -2,7 +2,7 @@ titulo: "Cidades e clima: os números principais conferem, mas a névoa de Roter
 tema: Ambiente
 verificadoEm: 2026-12-31
 resumo: >-
-  Os principais valores de Barcelona, Paris, Atenas, Milão, Londres e Guimarães conferem com as fontes. Há um erro: em De Kuil, Roterdão, o projetista indica névoa numa praça, e não em duas. Não conseguimos verificar o número de escolas de Paris ligadas à rede de frio nem a transformação de um parque de estacionamento em Barcelona.
+  A maioria dos valores de Barcelona, Paris, Atenas, Milão, Londres e Guimarães confere com as fontes. Há um erro: em De Kuil, Roterdão, o projetista indica névoa numa praça, e não em duas. Não conseguimos verificar os 850 edifícios e 120 quilómetros da rede de frio de Paris nem a transformação de um parque de estacionamento em Barcelona.
 artigo:
   titulo: "Europa adapta 5 cidades ao clima extremo com cidades esponja e arrefecimento por rios"
   autor: "Craig Sauers (Euronews)"
@@ -21,6 +21,8 @@ limites:
   - "O artigo é uma tradução feita com ajuda de inteligência artificial, segundo a própria página."
   - "Vários valores vêm das entidades responsáveis pelos projetos. Não medimos os resultados no terreno."
   - "A capacidade de absorver água e a poupança de eletricidade são valores de projeto, sem método de cálculo publicado nas fontes."
+  - "Para a rede de frio de Paris, o dado oficial que abrimos é de 2024. O site da operadora recusou o acesso."
+  - "Não abrimos nenhuma fonte sobre o antigo parque de estacionamento de Barcelona, além do próprio artigo."
   - "Não verificámos a frase sobre as temperaturas de verão em Guimarães."
   - "Não verificámos o balanço inicial sobre cheias, incêndios, calor e tempestades na Europa em 2026."
 afirmacoes:
@@ -31,10 +33,10 @@ afirmacoes:
     fontes: [flux]
     destaque: true
   - texto: "Três escolas de Paris foram ligadas à rede de frio em 2026 e serão 29 até ao próximo verão"
-    classificacao: nao-verificavel
+    classificacao: confirmada
     explicacao: >-
-      A empresa do grupo Engie confirma a ligação da primeira escola, na primavera de 2026. Não abrimos uma fonte com os totais de três e de 29 escolas.
-    fontes: [escola]
+      O comunicado do grupo Engie indica três escolas ligadas este ano, cinco já em projeto e mais 21. São 29 até ao verão de 2027, se o calendário se cumprir.
+    fontes: [escolas-paris]
   - texto: "Em Barcelona, um antigo parque de estacionamento deu lugar a jardins, sombras e voleibol de praia"
     classificacao: nao-verificavel
     explicacao: >-
@@ -63,15 +65,15 @@ afirmacoes:
       O município prevê o fim das obras na primavera de 2027.
     fontes: [obra]
   - texto: "Paris arrefece cerca de 850 edifícios, incluindo o Louvre, com 120 quilómetros de tubagens"
-    classificacao: confirmada
+    classificacao: nao-verificavel
     explicacao: >-
-      A Euronews já indicava estes valores em julho. A rede existe desde 1991. A página da operadora não abriu.
-    fontes: [euronews-julho, frio]
+      A Câmara de Paris confirma a rede desde 1991 e a ligação ao Louvre. Em 2024 indicava 92 quilómetros, e não dá o número de edifícios. Não encontrámos dados oficiais atuais.
+    fontes: [camara-paris]
   - texto: "Segundo a Comissão Europeia, a rede de Paris gasta menos 35% de eletricidade do que o ar condicionado convencional"
     classificacao: confirmada
     explicacao: >-
       Uma página da Comissão, do Pacto de Autarcas, indica uma redução de 35% no consumo de eletricidade.
-    fontes: [autarcas, euronews-julho]
+    fontes: [autarcas]
     destaque: true
   - texto: "Atenas abriu em março, em Rizoupoli, um parque de 3800 metros quadrados com mais de 500 arbustos"
     classificacao: confirmada
@@ -136,11 +138,11 @@ fontes:
     data: "10 de setembro de 2026"
     url: https://www.fluxlandscape.nl/news/
     tipo: primaria
-  - id: escola
-    entidade: "Engie Solutions"
-    titulo: "Paris : la première école raccordée au réseau de froid urbain"
+  - id: escolas-paris
+    entidade: "Engie"
+    titulo: "ENGIE accélère dans les réseaux de chaleur et de froid en France"
     data: "2026"
-    url: https://www.engie-solutions.com/fr/presse/Paris-1ere-ecole-rafaichie-reseau-froid-urbain
+    url: https://newsroom.engie.com/actualites/engie-accelere-dans-les-reseaux-de-chaleur-et-de-froid-en-france-abd7c-ff316.html
     tipo: primaria
   - id: obra
     entidade: "Ajuntament de Barcelona"
@@ -158,12 +160,12 @@ fontes:
     titulo: "Sustainable cooling solutions for Paris"
     url: https://www.engie.com/en/explore/projects/engie-x-fraicheur-de-paris/
     tipo: primaria
-  - id: euronews-julho
-    entidade: "Euronews"
-    titulo: "Can Europe's waterways cool us down and replace air con?"
-    data: "8 de julho de 2026"
-    url: https://www.euronews.com/2026/07/08/more-deadly-heat-is-on-the-way-can-europes-waterways-cool-us-down-and-replace-air-con
-    tipo: secundaria
+  - id: camara-paris
+    entidade: "Câmara de Paris"
+    titulo: "Rapport d'activité des délégataires et des concessionnaires, exercice 2024"
+    data: "2026"
+    url: https://cdn.paris.fr/paris/2026/02/13/rapport-d-activite-des-delegataires-et-des-concessions_ex2024-WIKo.pdf
+    tipo: primaria
   - id: autarcas
     entidade: "Comissão Europeia, Pacto de Autarcas"
     titulo: "Decarbonised district cooling: how cities can both refresh and detox"

@@ -1,0 +1,97 @@
+titulo: Portugal não tem «os aumentos das rendas mais altos do mundo». Há 12 países onde sobem mais
+tema: Habitação
+verificadoEm: 2026-12-31
+resumo: >-
+  As rendas sobem mais em Portugal do que na média europeia, mas pelo menos 12 países têm aumentos maiores. É no preço das casas que
+  Portugal lidera. Sobre os fundos imobiliários com casas vazias no centro de Lisboa, não encontrámos dados públicos que confirmem ou
+  desmintam a afirmação do deputado do BE.
+artigo:
+  titulo: BE compreende novas formas de protesto pela habitação e diz que "ilegítimo" é o preço das casas
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-12-18
+  url: https://observador.pt/2026/12/18/be-compreende-novas-formas-de-protesto-pela-habitacao-e-diz-que-ilegitimo-e-o-preco-das-casas/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Observador.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Fabian Figueiredo e os factos do artigo. O título relata uma opinião e não foi avaliado.
+  - Só duas afirmações contam para o índice. É uma base muito pequena.
+  - A comparação das rendas usa os países com dados no Eurostat. Não cobre o mundo todo, mas basta um país com um aumento maior para desmentir a afirmação.
+  - O índice de rendas inclui contratos antigos e novos. Não há uma comparação oficial só com contratos novos.
+  - Não avaliámos as acusações entre o deputado e o presidente da Câmara de Lisboa, nem se a ocupação é legítima.
+afirmacoes:
+  - texto: Portugal tem «os aumentos das rendas mais altos do mundo»
+    classificacao: incorreta
+    explicacao: >-
+      Em novembro de 2026, as rendas subiram 5,2% num ano em Portugal. Subiram mais em 12 países com dados no Eurostat, como a
+      Turquia (38,6%), a Roménia (37,9%) e a Eslovénia (11,8%). Entre 2015 e 2025, 16 países tiveram aumentos maiores. Portugal lidera, sim, na
+      subida anual do preço das casas, segundo o BIS.
+    fontes: [eurostat-rendas-mes, eurostat-rendas-ano, bis-nota]
+    destaque: true
+  - texto: Há «fundos imobiliários que têm casas vazias no centro da cidade» de Lisboa
+    classificacao: nao-verificavel
+    explicacao: >-
+      É plausível, mas não encontrámos dados públicos sobre casas vazias por tipo de proprietário. Há cerca de 48 mil casas vagas em Lisboa,
+      segundo os Censos de 2021, com maior peso no centro histórico. O prédio ocupado na Rua dos Fanqueiros estava vazio, mas a dona
+      noticiada é uma empresa imobiliária, e não um fundo.
+    fontes: [carta-2023, ed-predio]
+    destaque: true
+  - texto: Dezassete pessoas foram detidas na operação da PSP na Rua dos Fanqueiros
+    classificacao: confirmada
+    explicacao: A CNN Portugal, que esteve no local, indica o mesmo número. A operação foi em 17 de dezembro de 2026.
+    fontes: [cnn-fanqueiros]
+  - texto: A crise na habitação atingiu níveis nunca vistos em democracia
+    classificacao: nao-verificavel
+    explicacao: >-
+      Depende da medida. A relação entre preços e rendimentos em 2025 é a pior da série do Eurostat, mas a série só começa em 2000. Não
+      permite comparar com os anos 70, 80 e 90.
+    fontes: [eurostat-esforco]
+fontes:
+  - id: eurostat-rendas-mes
+    entidade: Eurostat
+    titulo: HICP, monthly data, rendas efetivas CP041 (prc_hicp_minr)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-rendas-ano
+    entidade: Eurostat
+    titulo: HICP, annual data, rendas efetivas CP041 (prc_hicp_aind)
+    data: fevereiro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=en
+    tipo: primaria
+  - id: bis-nota
+    entidade: Banco de Pagamentos Internacionais (BIS)
+    titulo: BIS residential property price statistics, Q2 2026
+    data: 26 de novembro de 2026
+    url: https://www.bis.org/publications/bis-residential-property-price-statistics-q2-2026
+    tipo: primaria
+  - id: carta-2023
+    entidade: Câmara Municipal de Lisboa
+    titulo: Carta Municipal de Habitação de Lisboa, versão para consulta pública
+    data: outubro de 2023
+    url: https://www.am-lisboa.pt/documentos/1699880411C3iFM1sm7Ge45OM3.pdf
+    tipo: primaria
+  - id: ed-predio
+    entidade: Executive Digest
+    titulo: "Duas vendas em sete dias, um preço seis vezes superior e um hotel nos planos: a história do prédio ocupado em Lisboa"
+    data: dezembro de 2026
+    url: https://executivedigest.sapo.pt/dois-negocios-em-sete-dias-e-um-preco-seis-vezes-superior-a-historia-do-predio-ocupado-em-lisboa/
+    tipo: secundaria
+  - id: cnn-fanqueiros
+    entidade: CNN Portugal
+    titulo: O que se sabe sobre o edifício número 234 da Rua dos Fanqueiros
+    data: 17 de dezembro de 2026
+    url: https://cnnportugal.iol.pt/psp/rua-dos-fanqueiros/um-imovel-de-sete-milhoes-uma-ocupacao-ilegal-e-uma-intervencao-da-psp-o-que-se-sabe-sobre-o-edificio-numero-234-da-rua-dos-fanqueiros/20261217/6b23c7450cf22114c912b64f
+    tipo: secundaria
+  - id: eurostat-esforco
+    entidade: Eurostat
+    titulo: Standardised house price-to-income ratio (tipsho60)
+    data: novembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/tipsho60/default/table?lang=en
+    tipo: primaria

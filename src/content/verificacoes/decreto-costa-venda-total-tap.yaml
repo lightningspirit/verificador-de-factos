@@ -1,0 +1,72 @@
+titulo: O decreto de Costa permitia vender até 100% da TAP, mas não decidia a venda total
+tema: Transportes
+verificadoEm: 2026-12-31
+resumo: >-
+  O decreto de 2023 existiu, admitia a venda total da TAP e voltou ao Governo sem a assinatura do Presidente. Mas não previa «já os
+  100%». Fixava um mínimo de 51% e deixava a percentagem final para mais tarde. A participação de 5% na Lufthansa consta
+  da proposta para a venda total.
+artigo:
+  titulo: Para Miguel Sousa Tavares a TAP já devia ter sido vendida a 100%. E "uma coisa séria" era o Estado "devolver o dinheiro aos contribuintes"
+  autor: Redação CNN Portugal
+  orgao: CNN Portugal
+  publicadoEm: 2026-12-10
+  url: https://cnnportugal.iol.pt/privatizacao-da-tap/miguel-sousa-tavares/miguel-sousa-tavares-a-tap-e-uma-low-cost-com-precos-de-companhia-de-bandeira-eu-nao-distingo-a-tap-em-nada-das-low-cost/20261210/6b1b28040cf22114c912ab81
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado na CNN Portugal. Não vimos o vídeo do comentário.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Miguel Sousa Tavares que o artigo cita. O artigo atribui-as corretamente, mas não as confronta com fontes.
+  - Só três afirmações são verificáveis. É uma base pequena.
+  - O decreto de 2023 não foi publicado, porque não foi promulgado. Usámos a carta do Presidente e as declarações do Governo da altura.
+  - Não avaliámos as opiniões sobre a venda, sobre a TAP ser uma «low-cost» ou sobre a devolução do dinheiro.
+afirmacoes:
+  - texto: O Governo de António Costa teve um decreto-lei «que previa já os 100%»
+    classificacao: enganadora
+    explicacao: >-
+      O decreto de setembro de 2023 permitia vender qualquer percentagem a partir de 51%, incluindo 100%. Não decidia a venda
+      total. O ministro das Finanças de então disse que não estava definido se seriam «51%», «60%, 80% ou 100%». Admitiu até
+      que o Estado mantivesse uma participação.
+    fontes: [presidencia, eco-dez-pontos, eco-mudou]
+    destaque: true
+  - texto: O Presidente Marcelo Rebelo de Sousa não assinou esse decreto-lei
+    classificacao: confirmada
+    explicacao: >-
+      Devolveu-o ao Governo a 27 de outubro de 2023, sem promulgação. Pediu clareza sobre o papel do Estado depois da venda, a
+      compra e venda de ativos antes da privatização e a transparência do processo. Não recusou a privatização em si.
+    fontes: [presidencia]
+  - texto: Com a venda total, o Estado fica com 5% da Lufthansa e os respetivos dividendos
+    classificacao: confirmada
+    explicacao: >-
+      É o que consta da proposta da Lufthansa para os restantes 50,1% da TAP: 863 milhões de euros em dinheiro e cerca de 5% do
+      grupo alemão, avaliados em 488 milhões. Esta segunda fase ainda não está decidida. Os dividendos não são garantidos.
+    fontes: [eco-proposta]
+fontes:
+  - id: presidencia
+    entidade: Presidência da República
+    titulo: Presidente da República devolve ao Governo diploma de privatização da TAP
+    data: 27 de outubro de 2023
+    url: https://marcelorebelodesousa.arquivo.presidencia.pt/atualidade/toda-a-atualidade/2023/10/presidente-da-republica-devolve-ao-governo-diploma-de-privatizacao-da-tap/
+    tipo: primaria
+  - id: eco-dez-pontos
+    entidade: ECO
+    titulo: Os dez pontos essenciais do decreto de privatização da TAP
+    data: 29 de setembro de 2023
+    url: https://eco.sapo.pt/2023/09/29/os-dez-pontos-essenciais-do-decreto-de-privatizacao-da-tap/
+    tipo: secundaria
+  - id: eco-mudou
+    entidade: ECO
+    titulo: O que mudou na privatização da TAP desde a venda aprovada pelo PS
+    data: 10 de julho de 2025
+    url: https://eco.sapo.pt/2025/07/10/o-que-mudou-na-privatizacao-da-tap-desde-a-venda-aprovada-pelo-ps/
+    tipo: secundaria
+  - id: eco-proposta
+    entidade: ECO
+    titulo: Lufthansa quer chegar a 100% da TAP por mais 1.351 milhões. Governo vê recuperação da injeção do Estado
+    data: 14 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/14/lufthansa-quer-chegar-a-100-da-tap-por-mais-1-351-milhoes-governo-ve-recuperacao-da-injecao-do-estado/
+    tipo: secundaria

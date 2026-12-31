@@ -217,7 +217,7 @@ mark::before {
 .ficha div { display: flex; flex-wrap: wrap; gap: 2px 16px; border-top: 1px solid var(--linha); padding: 10px 0; }
 .ficha dt { flex: 0 0 150px; color: var(--suave); }
 .ficha dd { flex: 1 1 220px; min-width: 0; overflow-wrap: anywhere; }
-.calculo { background: var(--caixa); border: 1px solid var(--linha); border-top: 2px solid var(--tinta); padding: 18px clamp(16px, 4vw, 24px) 20px; align-self: start; }
+.calculo { background: var(--caixa); border: 1px solid var(--linha); border-top: 2px solid var(--tinta); padding: 18px clamp(16px, 4vw, 24px) 20px; }
 .calculo > h2 { font-size: 15px; font-weight: 700; margin-bottom: 12px; }
 .calculo .classe:not(.incorreta) { background: var(--fundo); }
 .calculo table { font-variant-numeric: tabular-nums; }
@@ -232,6 +232,8 @@ mark::before {
   .calculo .classe { padding-inline: 5px; font-size: 12px; }
 }
 @media (max-width: 340px) { .calculo :is(th, td):last-child { white-space: normal; } }
+.contas { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 56px; }
+.contas > * { flex: 1 1 380px; min-width: 0; }
 .passos div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-bottom: 1px solid var(--linha); padding: 10px 0; }
 .passos dd { flex: none; text-align: right; font-variant-numeric: tabular-nums; }
 .passos .final { border-bottom: 0; padding-bottom: 0; font-weight: 600; }

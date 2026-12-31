@@ -68,6 +68,11 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
       </ol>
     </section>
 
+    <section class="calculo" id="calculo">
+      <h2>Como se calcula o índice</h2>
+      <Calculo afirmacoes={d.afirmacoes} resultado={r} />
+    </section>
+
     <div class="colunas">
       <section class="seccao">
         <h2>Ficha da verificação</h2>
@@ -80,13 +85,8 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
           <div><dt>Revisão da página</dt><dd>{d.correcoes.length + 1}</dd></div>
         </dl>
       </section>
-      <section class="calculo" id="calculo">
-        <h2>Como se calcula o índice</h2>
-        <Calculo afirmacoes={d.afirmacoes} resultado={r} />
-      </section>
+      <section class="seccao"><h2>Limites</h2><div class="texto"><ul>{d.limites.map((l) => <li>{l}</li>)}</ul></div></section>
     </div>
-
-    <section class="seccao"><h2>Limites</h2><div class="texto"><ul>{d.limites.map((l) => <li>{l}</li>)}</ul></div></section>
 
     <section class="seccao">
       <h2>Fontes</h2>

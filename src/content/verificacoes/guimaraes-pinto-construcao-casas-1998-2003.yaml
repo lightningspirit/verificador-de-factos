@@ -24,6 +24,7 @@ limites:
   - Os preços são médias anuais do Banco de Pagamentos Internacionais. A série antiga usa métodos diferentes da atual.
   - Os dados de construção são fogos novos concluídos. Só encontrámos a série anual desde 1995. Para as décadas anteriores, usámos os edifícios contados nos Censos.
   - Não avaliámos o peso do alojamento local nem o da construção pública. O artigo não indica a fonte destes valores.
+  - O INE não publica no destaque o número de casas fora do mercado por estado de conservação. Calculámo-lo pela diferença entre dois valores da figura 26, 402.609 menos 154.075.
   - Os Censos contam como vagas casas em situações muito diferentes, como heranças por partilhar ou obras.
 afirmacoes:
   - texto: Depois de 2000 a subida dos preços abrandou e os preços «até começaram a cair»
@@ -42,8 +43,8 @@ afirmacoes:
   - texto: Destas 375 mil casas vagas fora do mercado, «237 mil» precisam de «obras médias ou profundas»
     classificacao: enganadora
     explicacao: >-
-      Pelos quadros do INE, 248.534 destas casas não precisam de obras ou só precisam de obras ligeiras. Sobram cerca de 127 mil com obras médias ou profundas.
-      O valor de 237 mil parece referir-se a todas as 723 mil casas vagas.
+      Pelos dados do INE, calculamos que 248.534 destas casas não precisam de obras ou só precisam de obras ligeiras. Sobram cerca de
+      127 mil com obras médias ou profundas. O valor de 237 mil parece referir-se a todas as 723 mil casas vagas.
     fontes: [ine-parque, publico-vagas]
     destaque: true
   - texto: Para cobrar IMI agravado, as autarquias encontraram «pouco mais de 11 mil» casas devolutas «no país todo»

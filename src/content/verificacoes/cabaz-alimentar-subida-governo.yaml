@@ -4,7 +4,7 @@ verificadoEm: 2026-12-31
 resumo: >-
   André Ventura disse que o cabaz alimentar nunca subiu tanto como com este Governo. É incorreto: subiu 24% entre janeiro de
   2022 e março de 2024, e 10% desde então. É verdade que atingiu o preço mais alto em maio de 2026. Luís Montenegro indicou
-  mais 1% desde fevereiro. A conta está certa, mas desde o início do ano a subida é de 5,8%.
+  mais 1% desde fevereiro. A conta está certa, mas induz em erro: desde o início do ano, a subida é de 5,8%.
 artigo:
   titulo: '"Não vamos legislar". Montenegro volta a rejeitar IVA Zero nos alimentos e subida do IRS nas rendas'
   autor: Mariana Ribeiro Soares, Joana Raposo Santos, Nicole Russo e Inês Moreira Santos
@@ -14,19 +14,19 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo do acompanhamento em direto da RTP. Não vimos o vídeo do debate.
 dadosAte: 2026-12-31
 limites:
   - O índice avalia quatro afirmações trocadas entre André Ventura e Luís Montenegro no debate de 10 de dezembro de 2026. Não avalia o resto do debate nem o trabalho da RTP.
-  - O limite do índice para títulos incorretos não se aplica. O título do artigo é sobre outro tema, e a RTP cita a frase sem a dar como certa.
   - O Governo de Luís Montenegro tomou posse a 2 de abril de 2024. Usámos como ponto de partida o cabaz da primeira semana de março de 2024, o valor mais próximo que conseguimos abrir.
   - O cabaz da DECO PROteste tem 63 produtos e só existe desde janeiro de 2022. Não permite comparar com governos anteriores. Usa preços médios das lojas online.
   - Uma subida durante um governo não prova que o governo a causou. A guerra na Ucrânia e o preço da energia também contam.
 afirmacoes:
   - texto: «Foi com este Governo que o cabaz alimentar subiu mais do que nunca na sua história» (André Ventura)
+    autor: André Ventura
     classificacao: incorreta
     explicacao: >-
       O cabaz da DECO PROteste passou de 187,70 euros, em janeiro de 2022, para 233,46 euros, em março de 2024. São mais 45,76
@@ -34,16 +34,20 @@ afirmacoes:
       dos alimentos do Eurostat mostra o mesmo: mais 26% entre dezembro de 2021 e março de 2024, e mais 7% até novembro de 2026. O que
       é verdade é que o preço atingiu o máximo com este Governo: 261,89 euros, em maio de 2026.
     fontes: [deco, cabaz-marco-2024, cabaz-dezembro-2026, cabaz-maximo, eurostat-alimentos]
+    central: true
     destaque: true
   - texto: O cabaz alimentar custa «mais um por cento do que aquilo que custava em fevereiro» (Luís Montenegro)
-    classificacao: confirmada
+    autor: Luís Montenegro
+    classificacao: enganadora
     explicacao: >-
-      O cabaz custava 253,19 euros a 25 de fevereiro e 255,84 euros a 9 de dezembro, mais 1%. A RTP cita 255,34 euros para esta
-      última data, o que não muda a conclusão. A data escolhida conta: em fevereiro, o preço já tinha subido muito. Desde o início de 2026, a
-      subida é de 14,01 euros, ou 5,8%.
+      A conta está certa: o cabaz custava 253,19 euros a 25 de fevereiro e 255,84 euros a 9 de dezembro, mais 1%.
+      A RTP cita 255,34 euros para esta última data, o que não muda a conta. Mas a data escolhida muda a
+      conclusão: em fevereiro, o preço já tinha subido muito. Desde o início de 2026, a subida é de 14,01 euros,
+      ou 5,8%.
     fontes: [cabaz-fevereiro-2026, cabaz-dezembro-2026]
     destaque: true
   - texto: «É com este Governo que o preço das casas atingiu o valor mais alto da sua história» (André Ventura)
+    autor: André Ventura
     classificacao: confirmada
     explicacao: >-
       O índice de preços da habitação está no valor mais alto desde o início da série, em 2008. No segundo trimestre de 2026,
@@ -51,6 +55,7 @@ afirmacoes:
       antes deste Governo.
     fontes: [eurostat-casas]
   - texto: O complemento solidário para idosos chega a 251 mil pessoas, mais 113 mil do que em abril de 2024 (Luís Montenegro)
+    autor: Luís Montenegro
     classificacao: confirmada
     explicacao: >-
       Havia 249.960 beneficiários em setembro de 2026, mais 1.385 do que em agosto. O Governo indica cerca de 140 mil em abril de
@@ -111,3 +116,8 @@ fontes:
     data: 3 de agosto de 2026
     url: https://portugal.gov.pt/gc25/comunicacao/noticias/complemento-solidario-para-idosos-passa-a-abranger-mais-105-mil-pessoas-em-pouco-mais-de-dois-anos
     tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      «Mais um por cento do que em fevereiro» passou de confirmada a enganadora: a data escolhida muda a
+      conclusão. A página deixou de ter índice (era 7): há menos de cinco afirmações verificáveis, de duas pessoas.

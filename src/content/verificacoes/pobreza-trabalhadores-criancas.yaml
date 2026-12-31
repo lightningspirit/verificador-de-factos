@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo do acompanhamento em direto da RTP. Não vimos o vídeo do debate.
@@ -27,6 +27,7 @@ limites:
   - Os dados mostram o aumento. Não mostram, só por si, a causa nem o responsável.
 afirmacoes:
   - texto: «A pobreza aumenta» para «os que trabalham» (Paulo Raimundo)
+    autor: Paulo Raimundo
     classificacao: confirmada
     explicacao: >-
       O risco de pobreza da população empregada passou de 8,6% em 2024 para 11,0% em 2025. São mais 2,4 pontos percentuais, o dobro da
@@ -34,6 +35,7 @@ afirmacoes:
     fontes: [ine-pobreza]
     destaque: true
   - texto: A pobreza aumenta para «as crianças» (Paulo Raimundo)
+    autor: Paulo Raimundo
     classificacao: confirmada
     explicacao: >-
       O risco de pobreza dos menores de 18 anos passou de 17,6% para 21,1%. É a maior subida entre os grupos de idade. Nas famílias
@@ -41,12 +43,14 @@ afirmacoes:
     fontes: [ine-pobreza]
     destaque: true
   - texto: Aumentou o número de pessoas em risco de pobreza no país (André Ventura)
+    autor: André Ventura
     classificacao: confirmada
     explicacao: >-
       Eram 1,9 milhões de pessoas em 2025, ou 16,6% da população. Em 2024, eram 1,8 milhões, ou 15,4%, já com as novas estimativas da
       população. A taxa de 2025 continua abaixo da de 2020, que foi de 18,4%.
     fontes: [ine-pobreza]
   - texto: Em Portugal «tem de se trabalhar cada vez mais para ganhar menos» (André Ventura)
+    autor: André Ventura
     classificacao: enganadora
     explicacao: >-
       Em média, não é o que os dados mostram. No terceiro trimestre de 2026, o salário bruto médio subiu 4,9% num ano, ou 1,5% depois de
@@ -73,3 +77,8 @@ fontes:
     data: dezembro de 2026
     url: https://ec.europa.eu/eurostat/databrowser/view/lfsq_ewhun2/default/table
     tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 7,5). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

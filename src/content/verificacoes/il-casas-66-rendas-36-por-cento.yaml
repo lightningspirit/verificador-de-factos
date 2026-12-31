@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo do artigo e a página da IL com as 24 medidas.
@@ -27,26 +27,31 @@ limites:
   - Não avaliámos as 24 medidas. São propostas políticas.
 afirmacoes:
   - texto: «O valor das casas se agravou em 66%»
+    autor: Mariana Leitão
     classificacao: enganadora
     explicacao: >-
       O documento da IL usa os 66% para a relação entre preços e rendimentos, de 2015 a 2025. Não é a subida dos preços. No
       Eurostat, o preço das casas subiu 164% nesse período, contra 62% na União Europeia. A relação entre preços e rendimentos
       piorou 61% nos dados do Eurostat, um valor próximo do da IL.
     fontes: [il-documento, eurostat-precos, eurostat-esforco]
+    central: true
     destaque: true
   - texto: «As rendas subiram 36%, quase o dobro da média europeia»
+    autor: Mariana Leitão
     classificacao: confirmada
     explicacao: >-
       Entre 2015 e 2025, as rendas subiram 36,4% em Portugal e 20,5% na União Europeia. É 1,8 vezes mais.
     fontes: [eurostat-rendas, il-documento]
     destaque: true
   - texto: A população de Portugal aumentou em mais de um milhão de pessoas
+    autor: Mariana Leitão
     classificacao: confirmada
     explicacao: >-
       Passou de 10,40 milhões no início de 2015 para 11,42 milhões no início de 2026, mais 1,03 milhões. Desde o início de 2005,
       o aumento é um pouco menor: 0,93 milhões.
     fontes: [eurostat-populacao, eurostat-populacao-idade]
   - texto: A construção de habitação abrandou depois de 2005
+    autor: Mariana Leitão
     classificacao: confirmada
     explicacao: >-
       Em 2025 foram construídas cerca de 27 mil casas novas, menos de um quarto do valor do início do século. As maiores quebras
@@ -95,3 +100,8 @@ fontes:
     data: 23 de outubro de 2026
     url: https://eco.sapo.pt/2026/10/23/os-numeros-que-precisa-de-saber-para-debater-habitacao/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 7,5). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

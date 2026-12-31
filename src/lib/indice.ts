@@ -23,15 +23,28 @@ export const pontosDe = (c: Classificacao) => (c === 'nao-verificavel' ? 0 : TER
 export const INDICE_MAXIMO = 9;
 export const LIMITE_CENTRAL_INCORRETA = 4;
 export const LIMITE_CENTRAL_ENGANADORA = 6;
+/** Com menos afirmações verificáveis, uma só classificação muda o índice em vários pontos. */
+export const MINIMO_VERIFICAVEIS = 5;
+
+/** Porque é que a página não mostra índice. */
+export type SemIndice = 'metade' | 'poucas' | 'autores';
+export const MOTIVOS: Record<SemIndice, string> = {
+  metade: 'Menos de metade das afirmações pôde ser verificada.',
+  poucas: `Há menos de ${MINIMO_VERIFICAVEIS} afirmações verificáveis.`,
+  autores: 'As afirmações não são todas da mesma pessoa.',
+};
 
 export interface Avaliavel {
   classificacao: Classificacao;
   central?: boolean;
+  /** Quem disse a afirmação, nas verificações de declarações. */
+  autor?: string;
 }
 
 export interface Resultado {
-  /** null quando menos de metade das afirmações é verificável. */
+  /** null quando a página não mostra índice: ver `semIndice`. */
   indice: number | null;
+  semIndice: SemIndice | null;
   exato: number | null;
   /** Ao meio ponto, antes de aplicar o limite. */
   arredondado: number | null;
@@ -54,8 +67,16 @@ export function calcularIndice(afirmacoes: readonly Avaliavel[]): Resultado {
   const total = afirmacoes.length;
   const verificaveis = total - contagem['nao-verificavel'];
   const base = { pontos: tercos / 3, verificaveis, total, contagem };
-  if (verificaveis === 0 || verificaveis * 2 < total) {
-    return { ...base, indice: null, exato: null, arredondado: null, limitado: false, limite: null };
+  const semIndice: SemIndice | null =
+    verificaveis === 0 || verificaveis * 2 < total
+      ? 'metade'
+      : verificaveis < MINIMO_VERIFICAVEIS
+        ? 'poucas'
+        : new Set(afirmacoes.map((a) => a.autor ?? '')).size > 1
+          ? 'autores'
+          : null;
+  if (semIndice) {
+    return { ...base, indice: null, semIndice, exato: null, arredondado: null, limitado: false, limite: null };
   }
   const exato = (tercos * INDICE_MAXIMO) / (3 * verificaveis);
   // Ao meio ponto mais próximo. A meio de dois valores, para cima.
@@ -67,7 +88,7 @@ export function calcularIndice(afirmacoes: readonly Avaliavel[]): Resultado {
       ? { classificacao: 'enganadora', maximo: LIMITE_CENTRAL_ENGANADORA }
       : null;
   const indice = limite ? Math.min(arredondado, limite.maximo) : arredondado;
-  return { ...base, indice, exato, arredondado, limitado: indice < arredondado, limite };
+  return { ...base, indice, semIndice: null, exato, arredondado, limitado: indice < arredondado, limite };
 }
 
 /** Um segmento por ponto da escala. O meio ponto enche metade de um segmento. */

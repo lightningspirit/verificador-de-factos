@@ -15,7 +15,7 @@ const partes = (titulo: string) => titulo.split(/(\S+-\S+)/);
       <h2><a href={v.href}>{partes(v.data.titulo).map((t, i) => (i % 2 ? <span class="junto">{t}</span> : t))}</a></h2>
       <p class="lead">{v.data.resumo}</p>
       <div class="medida">
-        <Indice valor={v.resultado.indice} />
+        <Indice valor={v.resultado.indice} motivo={v.resultado.semIndice} />
         <Contagem contagem={v.resultado.contagem} />
       </div>
     </article>

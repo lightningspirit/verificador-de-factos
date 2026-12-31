@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Observador.
@@ -70,9 +70,10 @@ afirmacoes:
       Só com o valor certo de Faro é que os quatro maiores distritos somam o total que o artigo apresenta.
     fontes: [aima-2025]
   - texto: O total de 1.543.697 estrangeiros em 2024 é o quádruplo do de 2017
-    classificacao: enganadora
+    classificacao: confirmada
     explicacao: >-
-      Em 2017 eram 421.802. O total de 2024 é 3,7 vezes maior, e não quatro. «Quase quadruplicou» seria correto.
+      Em 2017 eram 421.802. O total de 2024 é 3,7 vezes maior. O desvio face ao «quádruplo» é de 9%, dentro da
+      tolerância de 10%.
     fontes: [aima-2025]
   - texto: Lisboa, Setúbal, Porto e Faro têm 1.114.402 estrangeiros, 70,3% do total
     classificacao: confirmada
@@ -117,3 +118,8 @@ fontes:
     data: 22 de junho de 2026
     url: https://eco.sapo.pt/2026/06/22/populacao-residente-em-portugal-atinge-114-milhoes-estrangeiros-representam-14-do-total/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      «O quádruplo de 2017» passou de enganadora a confirmada: o valor exato é 3,7 vezes, um desvio inferior a
+      10%. O índice passou de 6 para 6,5.

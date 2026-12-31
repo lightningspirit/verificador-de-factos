@@ -14,14 +14,15 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no SAPO.
 dadosAte: 2026-12-31
 limites:
   - O índice avalia as afirmações do deputado que o artigo cita. O artigo atribui-as corretamente a quem as fez, mas não as confronta com dados.
-  - O limite de 6 no índice não se aplica. O título relata a posição do deputado e a tese, a ligação entre imigração e crise da habitação, não é verificável. As afirmações enganadoras são argumentos usados no debate.
+  - >-
+      O limite de 4 no índice aplica-se. A frase dos «dois milhões» dá o título a esta página e está incorreta.
   - Não vimos a gravação do debate. As frases foram lidas só no artigo.
   - Não conseguimos abrir o documento do INE. Os números do INE vêm do ECO e da Lusa. Os do Eurostat foram lidos na base de dados oficial.
   - Os dados do INE são de 31 de dezembro de 2025 e os de nascidos no estrangeiro são provisórios. Não há ainda um total oficial para 2026.
@@ -29,13 +30,14 @@ limites:
   - Não avaliámos opiniões, como a de que Portugal «tem imigrantes a mais», nem a proposta de remigração.
 afirmacoes:
   - texto: Existem «dois milhões de imigrantes» em Portugal
-    classificacao: enganadora
+    classificacao: incorreta
     explicacao: >-
       O INE estima 1.597.539 residentes de nacionalidade estrangeira no fim de 2025, 14% da população. Dois
       milhões são mais 25% do que isso. Há outra medida, a dos nascidos no estrangeiro, com 2.368.499 pessoas.
       Mas essa inclui portugueses que nasceram fora do país e pessoas que já têm nacionalidade portuguesa. O
       deputado falava de cidadãos estrangeiros e do seu retorno, por isso o primeiro número é o adequado.
     fontes: [eco-ine, lusa-ine, eurostat-nacionalidade, eurostat-nascimento]
+    central: true
     destaque: true
   - texto: «Não há casa para os jovens», trabalhadores, famílias e idosos, «mas há casas para paquistaneses, nepaleses, indianos e bengaleses»
     classificacao: enganadora
@@ -145,3 +147,7 @@ correcoes:
     descricao: Acrescentámos aos limites a razão pela qual o limite de 6 no índice não se aplica. As classificações e o índice não mudaram.
   - data: 2026-12-31
     descricao: O índice passou de 7 para 6,5. O método 1.2 arredonda ao meio ponto mais próximo, em vez do número inteiro. As classificações não mudaram.
+  - data: 2026-12-31
+    descricao: >-
+      «Dois milhões de imigrantes» passou de enganadora a incorreta: o desvio face ao número oficial é de 25%,
+      superior a 20%. É a afirmação do nosso título e limita o índice a 4. O índice passou de 6,5 para 4.

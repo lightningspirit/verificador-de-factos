@@ -1,10 +1,10 @@
 ---
-import { INDICE_MAXIMO, numero, segmentos } from '../lib/indice';
-interface Props { valor: number | null; grande?: boolean }
-const { valor, grande } = Astro.props;
+import { INDICE_MAXIMO, MOTIVOS, numero, segmentos, type SemIndice } from '../lib/indice';
+interface Props { valor: number | null; motivo?: SemIndice | null; grande?: boolean }
+const { valor, motivo, grande } = Astro.props;
 ---
 {valor === null ? (
-  <p><strong>Sem índice.</strong> Menos de metade das afirmações pôde ser verificada.</p>
+  <p><strong>Sem índice.</strong> {MOTIVOS[motivo ?? 'metade']}</p>
 ) : (
   <div class:list={['indice', { grande }]} role="img" aria-label={`Índice de rigor: ${numero(valor)} de ${INDICE_MAXIMO}`}>
     <p><strong>{numero(valor)}</strong> de {INDICE_MAXIMO} · índice de rigor</p>

@@ -2,9 +2,10 @@ titulo: A despesa prevista para a saúde desce em 2027, mas a queda vem do fim d
 tema: Saúde
 verificadoEm: 2026-12-31
 resumo: >-
-  André Ventura tem razão: a proposta de Orçamento para 2027 prevê menos despesa total e menos investimento na saúde. É a primeira descida nas
-  propostas que comparámos, de 2016 a 2027. Falta o contexto: sem o dinheiro do PRR, a despesa sobe 3%, e as transferências para o SNS crescem
-  4%. As críticas às propostas do PS partem de factos corretos. O PS queria pagar a descida do ISP com a suspensão de um corte no IRC.
+  A proposta de Orçamento para 2027 prevê menos despesa e menos investimento na saúde. É a primeira descida
+  nas propostas que comparámos, de 2016 a 2027. Mas a queda vem do fim do PRR: sem ele, a despesa sobe 3%, e
+  as transferências para o SNS crescem 4%. Por isso, «desinvestimento» é enganador. As críticas às propostas
+  do PS partem de factos corretos. O PS queria pagar a descida do ISP com a suspensão de um corte no IRC.
 artigo:
   titulo: 'OE2027: Ventura critica desinvestimento na saúde e "hipocrisia" do PS'
   autor: João Barros
@@ -14,7 +15,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Jornal Económico. Não lemos a transcrição do debate.
@@ -26,21 +27,26 @@ limites:
   o valor orçamentado.
 - 'Não classificámos a frase atribuída ao ministro Castro Almeida sobre mortes no SNS: não encontrámos a declaração original. «Hipocrisia» e «fraude»
   são opiniões.'
+- >-
+    «Desinvestimento» é a palavra do título. A notícia não a apresenta entre aspas como frase de André Ventura.
+    A frase sobre a troika é do jornalista.
 afirmacoes:
 - texto: A proposta de Orçamento para 2027 traz um desinvestimento na saúde
-  classificacao: confirmada
+  classificacao: enganadora
   explicacao: >-
-    A despesa total consolidada desce de 18 126 para 17 858 milhões de euros, ou menos 1,5% do que o estimado para 2026. O investimento cai cerca
-    de um terço, de 1 022 para 678 milhões. Falta contexto: a queda vem do fim do PRR. Sem ele, a despesa sobe 3,0%, segundo o Conselho Económico
-    e Social, e as transferências para o SNS crescem 4%.
+    A despesa efetiva prevista desce 1,4%, para 17 803,1 milhões de euros, segundo o Conselho Económico e
+    Social. O investimento cai cerca de um terço, de 1 022 para 678 milhões. Mas a queda vem do fim do PRR. Sem
+    ele, a despesa sobe 3,0%, e as transferências para o SNS crescem 4%. «Desinvestimento» sugere um corte que o
+    dinheiro nacional não tem. A palavra é do título da notícia.
   fontes: [cnn-saude, ces, sapo-sns]
   central: true
   destaque: true
 - texto: É a primeira vez desde a troika que tal acontece
   classificacao: confirmada
   explicacao: >-
-    As propostas de Orçamento de 2016 a 2026 previam todas mais despesa na saúde. O aumento menor foi o de 2026, com 1,5%, e o maior, face ao
-    ano anterior estimado, o de 2025, com cerca de 9%. A de 2027 é a primeira com uma descida. Não verificámos a proposta de 2015.
+    As propostas de Orçamento de 2016 a 2026 previam todas mais despesa na saúde. O aumento menor foi o de 2026,
+    com 1,5%, e o maior, face ao ano anterior estimado, o de 2025, com cerca de 9%. A de 2027 é a primeira com
+    uma descida. Não verificámos a proposta de 2015. A frase é do jornalista, e não de André Ventura.
   fontes: [cnn-saude, observador-oe2026, sapo-oe2020, sapo-oe2019, observador-oe2018, observador-oe2017, rtp-oe2016]
 - texto: Na proposta do PS, a descida do ISP «é financiada via IRC, que não baixa como o Governo planeava»
   classificacao: confirmada
@@ -131,3 +137,8 @@ fontes:
   titulo: Código do IRS, artigo 78.º-E
   url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78e.aspx
   tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      «Desinvestimento na saúde» passou de confirmada a enganadora: sem o PRR, a despesa sobe. É a regra nova para
+      o contexto em falta, igual em todas as páginas sobre este Orçamento. O índice passou de 9 para 6.

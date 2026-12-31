@@ -2,7 +2,7 @@ titulo: "Há mais de 1,6 milhões sem médico de família, mas o novo sistema de
 tema: Saúde
 verificadoEm: 2026-12-31
 resumo: >-
-  José Luís Carneiro acerta no número de utentes sem médico e no aumento da espera para cirurgia. A regra que tira as
+  José Luís Carneiro acerta no número de utentes sem médico. A espera aumentou nas cirurgias, mas quase não mudou nas primeiras consultas. A regra que tira as
   pequenas cirurgias da lista existe, mas o Governo diz que passam para outra lista. O sistema previsto para 1 de
   agosto foi adiado para janeiro de 2027.
 artigo:
@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: "Lemos o texto completo publicado no Observador."
@@ -31,13 +31,14 @@ afirmacoes:
       Eram 1.672.130 em junho de 2026, ou 15,5% dos inscritos. No fim de março de 2024, antes da posse do Governo,
       eram 1.539.222, ou 14,9%. Também há mais 346 mil utentes com médico, porque o total de inscritos cresceu.
     fontes: [csp]
+    central: true
     destaque: true
   - texto: "Os tempos de espera aumentaram desde que o Governo tomou posse"
-    classificacao: confirmada
+    classificacao: enganadora
     explicacao: >-
-      Nas cirurgias, sim. Em março de 2024, 75.109 pessoas esperavam há mais de 180 dias, 28% da lista. Em junho de
-      2026 eram 88.077, ou 31,6%. Nas primeiras consultas quase não mudou: 50,8% passaram o prazo no primeiro semestre
-      de 2026, contra 49,8% dois anos antes.
+      Só em parte. Nas cirurgias, sim: em março de 2024, 75.109 pessoas esperavam há mais de 180 dias, 28% da
+      lista. Em junho de 2026 eram 88.077, ou 31,6%. Nas primeiras consultas quase não mudou: 50,8% passaram o
+      prazo no primeiro semestre de 2026, contra 49,8% dois anos antes.
     fontes: [lic, cth]
   - texto: "No Amadora-Sintra, «cerca de 30%» dos utentes não têm médico de família"
     classificacao: confirmada
@@ -124,3 +125,8 @@ fontes:
     data: "outubro de 2026"
     url: https://sapo.pt/artigo/ministra-da-saude-anuncia-que-novo-sistema-de-acesso-a-consultas-e-cirurgias-arranca-em-janeiro-6ae49b8c767278ab51d49cd4
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      «Os tempos de espera aumentaram» passou de confirmada a enganadora: é verdade nas cirurgias, mas não nas
+      primeiras consultas. O índice passou de 8,5 para 7.

@@ -57,7 +57,7 @@ const fonte = (id: string) => d.fontes.find((f) => f.id === id)!;
         : <path d={`M0 ${meio}C50 ${meio} 50 ${ALTURA / 2} 100 ${ALTURA / 2}`} />)}
     </svg>
     <div class="chegada">
-      <Indice valor={r.indice} grande />
+      <Indice valor={r.indice} motivo={r.semIndice} grande />
       <p class="nota">({fracao(r.pontos)}) pontos ÷ {r.verificaveis} verificáveis × {INDICE_MAXIMO} = {numero(r.exato!)}. O meio ponto mais próximo é {numero(r.indice!)}.</p>
     </div>
   </div>

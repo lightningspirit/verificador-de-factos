@@ -46,7 +46,7 @@ const exemplos = [
       <ul class="limites">
         <li><strong class="serif">Máximo 6</strong> Se uma afirmação central ou o título for enganador.</li>
         <li><strong class="serif">Máximo 4</strong> Se uma afirmação central ou o título estiver incorreto.</li>
-        <li><strong class="serif">Sem índice</strong> Se menos de metade das afirmações for verificável.</li>
+        <li><strong class="serif">Sem índice</strong> Se menos de metade das afirmações for verificável, se houver menos de cinco afirmações verificáveis, ou se as afirmações não forem todas da mesma pessoa.</li>
       </ul>
       <p class="nota">Esta escala é própria deste site. Não é uma norma externa. O índice não avalia opiniões, intenções nem orientação política.</p>
     </section>
@@ -60,6 +60,11 @@ const exemplos = [
           <li>As comparações têm de usar o mesmo período e a mesma série de dados.</li>
           <li>A página diz se um valor é provisório ou revisto.</li>
           <li>Se o artigo não foi lido na íntegra, a página diz isso.</li>
+          <li>Contexto em falta: se o contexto inverte ou reduz muito a conclusão, a afirmação é enganadora. Se não muda a conclusão, fica confirmada, e a explicação indica o contexto.</li>
+          <li>Números: um desvio até 10%, ou um arredondamento normal, fica como confirmada, com o valor exato na explicação. Acima de 20%, ou se a conclusão mudar, é incorreta. Entre os dois, é enganadora. Se o número existe numa fonte, mas mede outra coisa, é enganadora.</li>
+          <li>Afirmação central: numa notícia, é o título do jornal. Numa página sobre declarações de uma pessoa, é a frase que dá o título à nossa página.</li>
+          <li>Opiniões e previsões não são classificadas.</li>
+          <li>Nas páginas sobre declarações, cada afirmação indica quem a fez.</li>
         </ul>
       </section>
       <section>

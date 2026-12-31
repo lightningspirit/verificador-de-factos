@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Observador. Não ouvimos o programa de rádio.
@@ -76,3 +76,8 @@ fontes:
   data: '2026'
   url: https://www.tribunalconstitucional.pt/tc/imprensa0200-bd9300.html
   tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 6). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

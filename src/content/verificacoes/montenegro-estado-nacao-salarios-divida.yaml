@@ -12,7 +12,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o artigo completo. Não vimos o vídeo do debate.
@@ -25,22 +25,27 @@ limites:
   - "Não verificámos os 2.000 milhões de euros de IRS «devolvidos» às famílias."
 afirmacoes:
   - texto: "Os salários líquidos cresceram «quase 15% em dois anos»"
+    autor: Luís Montenegro
     classificacao: confirmada
     explicacao: >-
       O salário médio líquido passou de 1.178 euros no segundo trimestre de 2024 para 1.348 no segundo trimestre de 2026: mais 14,4%. Entre os primeiros trimestres, a subida é de 16,9%. São valores nominais. No mesmo período, do segundo trimestre de 2024 ao de 2026, os preços subiram 5,2%. O ganho real foi de cerca de 9%.
     fontes: [ine, ihpc]
+    central: true
     destaque: true
   - texto: "Portugal tem excedentes orçamentais"
+    autor: Luís Montenegro
     classificacao: confirmada
     explicacao: >-
       O saldo foi positivo em 2024 e em 2025: 0,7% do PIB em cada ano. O excedente já existia em 2023, com 1,1%, antes de este primeiro-ministro tomar posse.
     fontes: [eurostat-divida]
   - texto: "A dívida pública desceu para menos de 90% do PIB"
+    autor: Luís Montenegro
     classificacao: desatualizada
     explicacao: >-
       É verdade para o fim de 2025: 89,2% do PIB, contra 93,0% um ano antes. Mas a dívida voltou a subir. O Eurostat publicou 91% para o primeiro trimestre de 2026, cinco dias depois do debate. A Comissão Europeia prevê 86,5% no fim de 2026.
     fontes: [eurostat-divida, div-t1, ce]
   - texto: "As medidas aprovadas por PS e Chega custam entre 1.200 e 1.300 milhões de euros por ano, de forma permanente"
+    autor: Luís Montenegro
     classificacao: nao-verificavel
     explicacao: >-
       É uma conta do Governo. O artigo não mostra as parcelas. Não encontrámos uma estimativa independente do total que permita confirmar ou desmentir o valor.
@@ -75,3 +80,8 @@ fontes:
     data: "17 de novembro de 2026"
     url: https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf
     tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 8). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

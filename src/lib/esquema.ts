@@ -28,6 +28,7 @@ export const esquemaVerificacao = z
       .array(
         z.strictObject({
           texto: texto.max(200, 'Citação longa: resuma ou encurte a afirmação'),
+          autor: texto.max(60).optional(),
           classificacao: z.enum(CLASSIFICACOES),
           explicacao: texto,
           fontes: z.array(texto).default([]),

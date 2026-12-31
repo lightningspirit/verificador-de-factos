@@ -12,7 +12,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o artigo completo. Não ouvimos as declarações.
@@ -23,25 +23,38 @@ limites:
   - "Não encontrámos a origem dos 7%. O artigo não a indica."
   - "Não avaliamos a acusação de «desmantelamento do SNS», que é uma opinião."
 afirmacoes:
-  - texto: "O Orçamento prevê «um corte de 7% no investimento na saúde»"
+  - texto: O Orçamento prevê um corte no investimento na saúde
+    autor: Paulo Raimundo
     classificacao: enganadora
     explicacao: >-
-      Há um corte, mas o valor não é esse. O investimento passa de 1.022,5 milhões de euros estimados para 2026 para 678,3 milhões em 2027: menos 33,7%. A descida vem do fim do PRR. Sem o PRR, o investimento sobe 22,2%, de 555,2 para 678,3 milhões. A despesa efetiva total da saúde desce 1,4% com o PRR e sobe 3,0% sem ele.
+      O investimento passa de 1.022,5 milhões de euros estimados para 2026 para 678,3 milhões em 2027. Mas a
+      descida vem do fim do PRR. Sem o PRR, o investimento sobe 22,2%, de 555,2 para 678,3 milhões. A despesa
+      efetiva total da saúde desce 1,4% com o PRR e sobe 3,0% sem ele.
     fontes: [oe2027]
     central: true
     destaque: true
+  - texto: O corte no investimento na saúde é de 7%
+    autor: Paulo Raimundo
+    classificacao: incorreta
+    explicacao: >-
+      Com o PRR, a descida é de 33,7%. Sem o PRR, há uma subida de 22,2%. Nenhuma das contas dá 7%. Não
+      encontrámos a origem do valor.
+    fontes: [oe2027]
   - texto: "«Metade dos recursos» do SNS destina-se a transferências para o setor privado"
+    autor: Paulo Raimundo
     classificacao: enganadora
     explicacao: >-
       As compras de bens e serviços são 47,2% da despesa da saúde no Orçamento para 2027. Mas incluem medicamentos, material clínico, eletricidade e outros fornecimentos. Em 2025, o SNS gastou 4.258 milhões de euros em serviços de saúde comprados fora: 25% da despesa de 16.962 milhões. Esse valor inclui exames, internamentos, parcerias e a comparticipação de medicamentos nas farmácias.
     fontes: [oe2027, cfp-sns]
     destaque: true
   - texto: "O Orçamento continua a reservar 2.000 milhões de euros para entregar a estrangeiros ricos, os residentes não habituais"
+    autor: Paulo Raimundo
     classificacao: enganadora
     explicacao: >-
       O valor é próximo do real: 2.099 milhões de euros em 2025. Mas não é dinheiro entregue. É imposto que o Estado não cobra. O Tribunal de Contas avisa que não é uma perda efetiva de receita, porque muitos podiam não viver cá sem o regime. O regime também abrange portugueses que regressaram. Fechou a novas inscrições, com um período transitório, e mantém-se para quem já lá estava. O Orçamento prevê uma descida das taxas preferenciais de IRS em 2027.
     fontes: [cge, tc-rnh, je-rnh, oe2027]
   - texto: "A verba destinada à habitação pública foi reduzida"
+    autor: Paulo Raimundo
     classificacao: confirmada
     explicacao: >-
       Os investimentos estruturantes em habitação passam de 2.905 milhões de euros em 2026 para 1.061 milhões em 2027: menos 63%. A maior queda é no programa de apoio ao acesso à habitação, financiado em grande parte pelo PRR, que acabou. A parte do parque público a custos acessíveis sobe, de 528 para 627 milhões.
@@ -77,3 +90,8 @@ fontes:
     data: "22 de maio de 2026"
     url: https://jornaleconomico.sapo.pt/noticias/incentivo-a-residentes-nao-habituais-atingiu-10-mil-milhoes/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      Separámos a frase sobre a saúde em duas afirmações: o corte, que é enganador, e o valor de 7%, que é
+      incorreto. É a regra nova dos números. O índice passou de 4,5 para 3,5.

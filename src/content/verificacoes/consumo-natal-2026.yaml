@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: parcial
   nota: Lemos o texto da página da RTP, que tem duas frases. Não vimos o vídeo, que pode explicar a origem dos dados.
@@ -66,3 +66,8 @@ fontes:
     data: 30 de dezembro de 2026
     url: https://cnnportugal.iol.pt/inflacao/precos/taxa-de-inflacao-cai-para-3-0-em-dezembro-com-baixa-dos-combustiveis-e-alimentos/20261230/6b34ebcd0cf2c49bb0c8f824
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 7). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

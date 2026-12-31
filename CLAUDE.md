@@ -23,7 +23,12 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - Português europeu, frases curtas, erros primeiro.
 - Nunca indiques orientação política, nem no texto nem nos dados.
 - Não copies o artigo. Usa o link e citações curtas.
-- `central: true` só para o título ou a tese do artigo. Se estiver incorreta, limita o índice a 4. Se for enganadora, limita a 6.
+- `central: true` só para o título ou a tese do artigo. Numa notícia, é o título do jornal: se o título atribui bem uma citação, está confirmado, mesmo que a citação esteja errada. Numa página sobre declarações de uma pessoa, é a frase que dá o título à nossa página. Se estiver incorreta, limita o índice a 4. Se for enganadora, limita a 6.
+- Contexto em falta: se o contexto inverte ou reduz muito a conclusão, classifica como enganadora. Se não muda a conclusão, fica confirmada e a explicação indica o contexto. O mesmo facto tem a mesma classificação em todas as páginas.
+- Números: desvio até 10%, ou arredondamento normal, é confirmada, com o valor exato na explicação. Acima de 20%, ou com outra conclusão, é incorreta. Entre os dois, é enganadora. Se o número existe numa fonte identificada, mas mede outro grupo, período ou medida, é enganadora.
+- Não classifiques opiniões nem previsões. Indica-as em `limites`.
+- `autor` (opcional) é quem fez a afirmação. Usa-o nas páginas sobre declarações, em todas as afirmações que sabes de quem são. Deixa-o vazio nos factos da notícia e nas verificações de artigos.
+- A página não tem índice com menos de cinco afirmações verificáveis, ou se as afirmações não têm todas o mesmo `autor`. Não juntes afirmações fracas só para chegar a cinco.
 - `destaque: true` mostra a afirmação em `/afirmacoes/`. As nove primeiras aparecem também na homepage. Usa poucas por artigo.
 - `tema` é a categoria e a base do link. Usa um tema que já exista, com a mesma grafia, e cria outro só se nenhum servir. Não o mudes depois de publicar: o link `/<tema>/<id>/` deixa de funcionar.
 - `/verificacoes/<id>/` redireciona sempre para o artigo. O build cria `_redirects`. Os guardados do leitor usam este link.

@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Observador.
@@ -26,37 +26,44 @@ limites:
   - A proposta sobre o arrendamento pode mudar na discussão na especialidade.
 afirmacoes:
   - texto: A esquerda «tinha tido 60% dos votos em 2019» e «passou a ter apenas um terço»
+    autor: Rui Tavares
     classificacao: enganadora
     explicacao: >-
       Em 2019, PS, BE, CDU e Livre somaram 53,3%. Com o PAN, 56,6%. Em 2025, os mesmos partidos somaram 31,8%, ou 33,2% com o PAN. O «terço» está
       certo, e a queda foi grande. Os 60% estão acima de qualquer das somas.
     fontes: [mai-2019, mai-2025]
+    central: true
     destaque: true
   - texto: «Dois meses antes, António José Seguro aparecia em quinto lugar»
+    autor: Rui Tavares
     classificacao: enganadora
     explicacao: >-
       Dependia da sondagem. Na da Intercampus, de novembro de 2025, tinha menos do que os 11,5% de Cotrim de Figueiredo e ficava atrás de quatro
       candidatos. Na da Pitagórica, feita entre 5 e 14 de novembro, estava em terceiro, com 17,4%, em empate técnico com os dois primeiros.
     fontes: [sabado-sondagem, eco-sondagem]
   - texto: Com a proposta do Governo, as rendas antecipadas passam «de duas» para três e «a caução fica ilimitada»
+    autor: Rui Tavares
     classificacao: confirmada
     explicacao: >-
       É o que está na proposta. Hoje, o limite é de duas rendas antecipadas e duas de caução. Mas ainda não é lei, por isso os senhorios não podem
       já pedir «as cauções que quiserem». A proposta foi aprovada na generalidade em 30 de setembro de 2026, depois da entrevista.
     fontes: [lisboa-arrendamento]
   - texto: O Livre falhou a eleição para o Parlamento Europeu em 2024 «por poucos milhares de votos»
+    autor: Rui Tavares
     classificacao: confirmada
     explicacao: >-
       O Livre teve 148.492 votos. O último dos 21 lugares exigia mais de 158.388, o quociente do oitavo eleito do PS (1.267.106 a dividir por
       8). Faltaram cerca de 9.900 votos.
     fontes: [mai-europeias]
   - texto: A Convenção Europeia dos Direitos Humanos «define que a propriedade privada é um direito humano»
+    autor: Rui Tavares
     classificacao: confirmada
     explicacao: >-
       O direito à propriedade está no artigo 1.º do Protocolo n.º 1, que completa a Convenção. Não é absoluto: o Estado pode limitar este direito
       por utilidade pública, nas condições da lei.
     fontes: [tedh]
   - texto: «Não existe constitucionalmente uma candidatura a primeiro-ministro»
+    autor: Rui Tavares
     classificacao: confirmada
     explicacao: >-
       Os portugueses elegem deputados. O artigo 187.º da Constituição diz que o Presidente da República nomeia o primeiro-ministro, ouvidos os
@@ -109,3 +116,8 @@ fontes:
     titulo: Constituição da República Portuguesa, texto consolidado
     url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775
     tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A frase sobre os votos da esquerda dá o título a esta página, é enganadora e passa a limitar o índice a 6.
+      As classificações não mudaram. O índice passou de 7 para 6.

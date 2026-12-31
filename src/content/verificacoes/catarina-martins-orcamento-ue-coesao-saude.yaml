@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no ECO.
@@ -26,6 +26,7 @@ limites:
   - As percentagens de um orçamento e do outro não são totalmente comparáveis, porque a proposta muda a organização das rubricas.
 afirmacoes:
   - texto: Os fundos de coesão «representavam 65% do orçamento comunitário e agora, na melhor das hipóteses, vão representar 45%»
+    autor: Catarina Martins
     classificacao: enganadora
     explicacao: >-
       Em 2021-2027, a rubrica da coesão, resiliência e valores vale 35% e a dos recursos naturais e ambiente, onde está a agricultura, vale 33%.
@@ -34,6 +35,7 @@ afirmacoes:
     fontes: [tribunal-contas, rtp, comissao-coesao]
     destaque: true
   - texto: «Os programas de saúde desapareceram do orçamento»
+    autor: Catarina Martins
     classificacao: enganadora
     explicacao: >-
       O orçamento atual tem um programa próprio, o EU4Health, criado com 5,3 mil milhões de euros. A lista de programas da nova proposta não tem
@@ -41,6 +43,7 @@ afirmacoes:
       de saúde, com a proteção civil.
     fontes: [comissao-proposta, euronews-saude]
   - texto: «A Europa é uma das maiores potências militares do mundo»
+    autor: Catarina Martins
     classificacao: confirmada
     explicacao: >-
       É verdade em despesa. Em 2025, a Europa gastou 864 mil milhões de dólares e os 29 países europeus da NATO gastaram 559 mil milhões. Os Estados
@@ -82,3 +85,8 @@ fontes:
     data: abril de 2026
     url: https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf
     tipo: primaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 5). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
+      classificações não mudaram.

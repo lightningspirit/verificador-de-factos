@@ -1,0 +1,38 @@
+---
+import Classe from './Classe.astro';
+import { INDICE_MAXIMO, ROTULOS, fracao, linhasCalculo, numero, type Avaliavel, type Resultado } from '../lib/indice';
+interface Props { afirmacoes: readonly Avaliavel[]; resultado: Resultado }
+const { afirmacoes, resultado: r } = Astro.props;
+const linhas = linhasCalculo(afirmacoes);
+const centrais = r.limite ? afirmacoes.flatMap((a, i) => (a.central && a.classificacao === r.limite!.classificacao ? [i + 1] : [])) : [];
+const exatoCurto = r.exato === null ? '' : `${Math.abs(r.exato * 100 - Math.round(r.exato * 100)) < 1e-9 ? '=' : '≈'} ${numero(r.exato)}`;
+---
+<div class="texto">
+  <p>Cada afirmação verificável vale entre 0 e 1 ponto: confirmada 1, desatualizada 2/3, enganadora 1/3, incorreta 0.</p>
+  <div>
+    <table>
+      <thead><tr><th scope="col">Classificação</th><th scope="col">Afirmações</th><th scope="col">Pontos</th></tr></thead>
+      <tbody>
+        {linhas.map((l) => (
+          <tr>
+            <th scope="row"><Classe valor={l.classificacao} /></th>
+            <td>{l.numeros.map((n, i) => <>{i > 0 && ', '}<a href={`#afirmacao-${n}`} aria-label={`Afirmação ${n}`}>{n}</a></>)}</td>
+            <td>{l.parcela ? `${l.numeros.length} × ${fracao(l.parcela.valor)} = ${fracao(l.parcela.pontos)}` : 'Não conta'}</td>
+          </tr>
+        ))}
+      </tbody>
+      <tfoot><tr><th scope="row">Soma</th><td>{r.verificaveis} {r.verificaveis === 1 ? 'verificável' : 'verificáveis'}</td><td>{fracao(r.pontos)}</td></tr></tfoot>
+    </table>
+    {r.exato !== null && r.arredondado !== null && r.indice !== null
+      ? <dl class="passos">
+          <div><dt>Soma a dividir pelas verificáveis, vezes {INDICE_MAXIMO}</dt><dd>{Number.isInteger(r.pontos) ? r.pontos : `(${fracao(r.pontos)})`} ÷ {r.verificaveis} × {INDICE_MAXIMO} {exatoCurto}</dd></div>
+          <div><dt>Meio ponto mais próximo</dt><dd>{numero(r.arredondado)}</dd></div>
+          {r.limite
+            ? <div><dt>Limite: {centrais.length === 1 ? 'a afirmação central' : 'as afirmações centrais'} {centrais.map((n, i) => <>{i > 0 && ', '}<a href={`#afirmacao-${n}`}>{n}</a></>)} {centrais.length === 1 ? `é ${ROTULOS[r.limite.classificacao][0].toLowerCase()}` : `são ${ROTULOS[r.limite.classificacao][1]}`}{!r.limitado && '. Não altera o resultado'}</dt><dd>máximo {r.limite.maximo}</dd></div>
+            : <div><dt>Limite por afirmação central enganadora ou incorreta</dt><dd>não se aplica</dd></div>}
+          <div class="final"><dt>Índice de rigor</dt><dd><strong>{numero(r.indice)}</strong> de {INDICE_MAXIMO}</dd></div>
+        </dl>
+      : <p>Só {r.verificaveis} de {r.total} afirmações são verificáveis. Abaixo de metade, a página não mostra índice.</p>}
+  </div>
+  <p class="nota">O índice mede as afirmações factuais. Não avalia opiniões nem orientação política. <a href="/metodo/">Ver o método</a></p>
+</div>

@@ -1,0 +1,113 @@
+titulo: Saldo da Segurança Social sobe 395 milhões em 2027 face à estimativa atual, não 1,8 mil milhões
+tema: Segurança Social
+verificadoEm: 2026-12-31
+resumo: >-
+  As projeções estão bem citadas: o sistema previdencial entra em défice no início da década de 2040 e o fundo de
+  reserva não se esgota até 2070. O título é que engana. Os 1,8 mil milhões comparam com o orçamento inicial de 2026,
+  já ultrapassado. Face à estimativa atual para 2026, o saldo sobe 395 milhões, ou 6,1%.
+artigo:
+  titulo: Saldo da Segurança Social engorda 1,8 mil milhões em 2027 e entra em défice na década de 2040
+  autor: Luís Leitão
+  orgao: ECO
+  publicadoEm: 2026-10-08
+  url: https://eco.sapo.pt/2026/10/08/saldo-da-seguranca-social-engorda-18-mil-milhoes-em-2027-e-entra-em-defice-na-decada-de-2040/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Os valores de 2026 são uma previsão de execução e os de 2027 são um orçamento. Ainda podem mudar.
+  - As projeções até 2070 são cenários do Governo. Confirmámos se o artigo os cita bem, não se vão acontecer.
+  - Usámos a proposta de Orçamento de 8 de outubro de 2026. Não comparámos com a versão final aprovada no Parlamento.
+afirmacoes:
+  - texto: O saldo da Segurança Social engorda 1,8 mil milhões em 2027
+    classificacao: enganadora
+    explicacao: >-
+      O valor está no relatório do Governo, mas compara com o orçamento inicial de 2026: de 4.964 para 6.841 milhões,
+      mais 37,8%. Na mesma tabela, a estimativa atual para 2026 já é de 6.446 milhões. Face a ela, a subida é de 395
+      milhões, ou 6,1%. O valor é só do sistema previdencial. No total da Segurança Social, o saldo sobe 619,8 milhões.
+    fontes: [eic, ces]
+    central: true
+    destaque: true
+  - texto: O sistema previdencial entra em défice na década de 2040
+    classificacao: confirmada
+    explicacao: >-
+      O relatório coloca os primeiros défices no início da década de 2040. O saldo ainda é positivo em 2040, com 517
+      milhões de euros, e é negativo em 2050. É um cenário, com os pressupostos atuais.
+    fontes: [eic, ces]
+    central: true
+    destaque: true
+  - texto: As contribuições de 34.896 milhões em 2027 são mais 8,7% face à previsão de execução deste ano
+    classificacao: incorreta
+    explicacao: >-
+      Os 8,7% comparam com o orçamento inicial de 2026, de 32.091 milhões. Face à previsão de execução, de 32.361
+      milhões, a subida é de 7,8%. Na mesma frase, os 4,6% da despesa corrente também usam o orçamento inicial. Face à
+      previsão de execução, a despesa sobe 7,1%.
+    fontes: [eic, ces]
+  - texto: Em 2025, as receitas correntes subiram 9,7% e as despesas 7,7%, e o saldo corrente aumentou 20,7%
+    classificacao: confirmada
+    explicacao: >-
+      São os valores do relatório. As contribuições somaram 30.152 milhões, 93% das receitas correntes e 9,8% do PIB,
+      como diz o artigo.
+    fontes: [eic]
+  - texto: O excedente desce de 5.062 milhões em 2030 para 517 milhões em 2040, e o saldo é de -1.717 milhões em 2050
+    classificacao: confirmada
+    explicacao: >-
+      Os valores estão na projeção do relatório, a preços de 2027. O défice é de 1.916 milhões em 2060 e de 1.617
+      milhões em 2070, ou 0,3% do PIB.
+    fontes: [eic]
+  - texto: A despesa com pensões passa de 6,8% do PIB em 2027 para 9,4% em 2070
+    classificacao: confirmada
+    explicacao: >-
+      Em euros, passa de 23.132 para 53.659 milhões. O artigo não diz que estes valores são a preços de 2027, sem a
+      inflação futura.
+    fontes: [eic]
+  - texto: O fundo de reserva das pensões chega para cobrir os défices até 2070
+    classificacao: confirmada
+    explicacao: >-
+      É a conclusão do relatório para todos os cenários testados. Depende de uma rentabilidade média de 4,56% ao ano e
+      de o fundo continuar a receber parte do IRC e do adicional ao IMI. O Conselho Económico e Social lembra que os
+      testes não juntam vários cenários maus ao mesmo tempo.
+    fontes: [eic, ces]
+    destaque: true
+  - texto: As projeções usam 10,4 milhões de residentes em 2025 e não incluem a revisão do INE para 11,4 milhões
+    classificacao: confirmada
+    explicacao: >-
+      O relatório reconhece esta falha. O Governo prevê rever a informação no primeiro trimestre de 2027. A
+      projeção para 2070 é de 9 milhões de residentes.
+    fontes: [eic, ces]
+  - texto: Com menos imigração, o défice de 2070 sobe para 0,9% do PIB. Com mais imigração, há um excedente de 0,2%
+    classificacao: confirmada
+    explicacao: >-
+      São os cenários do relatório, com menos ou mais 33% de imigração de fora da União Europeia. No cenário de
+      referência, o défice é de 0,3% do PIB.
+    fontes: [eic]
+  - texto: O relatório só avalia o sistema previdencial e deixa de fora a Caixa Geral de Aposentações
+    classificacao: confirmada
+    explicacao: >-
+      O Conselho Económico e Social diz o mesmo: o relatório não avalia o conjunto do sistema público de pensões.
+      Já em 2024, o Tribunal de Contas tinha criticado esta limitação.
+    fontes: [ces, tc]
+fontes:
+  - id: eic
+    entidade: Ministério das Finanças
+    titulo: Orçamento do Estado para 2027, Elementos Informativos e Complementares (quadros 2.33 e 2.34)
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc20_Relatorio_ElementosInformativosEComplementares.pdf
+    tipo: primaria
+  - id: ces
+    entidade: Conselho Económico e Social
+    titulo: Parecer sobre a Proposta de Orçamento do Estado para 2027
+    data: 3 de novembro de 2026
+    url: https://ces.pt/wp-content/uploads/2026/11/Parecer-OE2027.pdf
+    tipo: primaria
+  - id: tc
+    entidade: Tribunal de Contas
+    titulo: Auditoria ao Relatório sobre a Sustentabilidade Financeira da Segurança Social (relatório 17/2024)
+    data: dezembro de 2024
+    url: https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2024/rel017-2024-2s.pdf
+    tipo: primaria

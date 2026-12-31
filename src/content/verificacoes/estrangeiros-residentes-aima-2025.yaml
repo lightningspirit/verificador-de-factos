@@ -1,0 +1,119 @@
+titulo: Brasileiros são 31% dos estrangeiros, mas há mais 42 mil residentes, e não 38 mil
+tema: Imigração
+verificadoEm: 2026-12-31
+resumo: >-
+  O título está certo: os brasileiros são 31,1% dos 1.585.854 estrangeiros que a AIMA conta, e o crescimento
+  abrandou. Mas o aumento num ano foi de 42.157 pessoas, e não de 38 mil. O artigo erra também o número e o sexo dos
+  menores e três valores por país e por local. Os dados sobre idade ativa e distritos conferem.
+artigo:
+  titulo: Brasileiros são quase um terço dos 1,58 milhões de estrangeiros em Portugal. Crescimento abranda face a anos anteriores, diz AIMA
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-09-22
+  url: https://observador.pt/2026/09/22/brasileiros-sao-quase-um-terco-dos-158-milhoes-de-estrangeiros-em-portugal-crescimento-abranda-face-a-anos-anteriores-diz-aima/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Observador.
+dadosAte: 2026-12-31
+limites:
+  - Estes números contam a nacionalidade. Não incluem quem nasceu no estrangeiro e tem nacionalidade portuguesa, e nada dizem sobre a etnia.
+  - A AIMA conta títulos de residência e processos em curso. O INE faz uma estimativa da população. Os totais são próximos, mas os números por país são diferentes.
+  - Lemos os números do INE no ECO, e não no documento original.
+  - Vários valores da AIMA estão só em gráficos. Lemo-los nas imagens do relatório.
+  - Estar em idade ativa não é o mesmo que trabalhar. O artigo não indica quantos estrangeiros têm emprego.
+  - Não avaliámos todos os números sobre atendimentos, títulos emitidos e concelhos, nem as opiniões da AIMA sobre integração.
+afirmacoes:
+  - texto: Os brasileiros são quase um terço dos 1,58 milhões de estrangeiros em Portugal
+    classificacao: confirmada
+    explicacao: >-
+      A AIMA conta 493.622 brasileiros em 1.585.854 residentes estrangeiros, ou 31,1%, no fim de 2025. O INE estima
+      574.195 brasileiros em 1.597.539, ou 35,9%. Nas duas fontes, os estrangeiros são cerca de 14% da população, que é
+      de 11.424.031 pessoas.
+    fontes: [aima-2025, eco-ine]
+    central: true
+    destaque: true
+  - texto: O crescimento da população estrangeira abranda face a anos anteriores
+    classificacao: confirmada
+    explicacao: >-
+      O número de residentes subiu 2,7% em 2025. Em 2024 tinha subido 18,3%. O INE também mostra um abrandamento, com mais
+      59.113 pessoas em 2025 e mais 188.252 em 2024.
+    fontes: [aima-2025, eco-ine]
+    central: true
+  - texto: Há mais 38 mil residentes estrangeiros do que em 2024
+    classificacao: incorreta
+    explicacao: >-
+      São mais 42.157. A AIMA indica 1.543.697 no fim de 2024 e 1.585.854 no fim de 2025. O próprio artigo apresenta os dois
+      totais, e a diferença entre eles não é 38 mil.
+    fontes: [aima-2025]
+    destaque: true
+  - texto: 84,6% dos estrangeiros têm entre 18 e 64 anos, 9,1% são menores e 6,3% têm 65 ou mais anos
+    classificacao: confirmada
+    explicacao: >-
+      As três percentagens estão no relatório e somam 100%. O grupo dos 18 aos 34 anos é o maior, com 629.370 pessoas. O INE
+      usa outra faixa, dos 15 aos 64 anos, e chega a 86,1%.
+    fontes: [aima-2025, eco-ine]
+    destaque: true
+  - texto: Há 135.750 menores estrangeiros, a maioria do sexo feminino
+    classificacao: incorreta
+    explicacao: >-
+      O gráfico da AIMA soma 144.346 menores de 18 anos, o que corresponde aos 9,1% que o artigo também refere. A maioria é
+      do sexo masculino, com 73.994 rapazes e 70.352 raparigas.
+    fontes: [aima-2025]
+  - texto: Vivem em Portugal 53.304 nepaleses. Há 53.683 estrangeiros em Cascais e 166.124 no distrito de Faro
+    classificacao: incorreta
+    explicacao: >-
+      Os três números estão errados. O relatório indica 56.304 nepaleses, 56.383 estrangeiros em Cascais e 167.124 em Faro.
+      Só com o valor certo de Faro é que os quatro maiores distritos somam o total que o artigo apresenta.
+    fontes: [aima-2025]
+  - texto: O total de 1.543.697 estrangeiros em 2024 é o quádruplo do de 2017
+    classificacao: enganadora
+    explicacao: >-
+      Em 2017 eram 421.802. O total de 2024 é 3,7 vezes maior, e não quatro. «Quase quadruplicou» seria correto.
+    fontes: [aima-2025]
+  - texto: Lisboa, Setúbal, Porto e Faro têm 1.114.402 estrangeiros, 70,3% do total
+    classificacao: confirmada
+    explicacao: >-
+      A soma e a percentagem conferem com o relatório. Só o distrito de Lisboa tem 605.895, ou 38,2%, que o artigo
+      arredonda para «cerca de 40%».
+    fontes: [aima-2025]
+  - texto: Os angolanos ultrapassaram os indianos e são a segunda maior comunidade
+    classificacao: confirmada
+    explicacao: >-
+      A AIMA conta 99.050 angolanos e 91.405 indianos. O INE tem a mesma ordem, com 103.140 e 93.683. Seguem-se
+      a Ucrânia e Cabo Verde na lista da AIMA.
+    fontes: [aima-2025, eco-ine]
+    destaque: true
+  - texto: Os cidadãos de países lusófonos são quase metade dos estrangeiros
+    classificacao: confirmada
+    explicacao: >-
+      Brasil, Angola, Cabo Verde, Guiné-Bissau e São Tomé e Príncipe somam 757.412 pessoas, ou 47,8%. Moçambique e
+      Timor-Leste acrescentam mais algumas, mas o relatório não mostra esses números no gráfico das nacionalidades.
+    fontes: [aima-2025]
+  - texto: A América do Norte e Central foi a região que mais contribuiu para o crescimento, com mais 10%
+    classificacao: enganadora
+    explicacao: >-
+      Foi a que teve a maior taxa de crescimento, mas parte de um número pequeno. Tem mais 2.811 pessoas. África
+      contribuiu muito mais, com mais 23.207. A descida de 4,1% na Ásia está certa.
+    fontes: [aima-2025]
+  - texto: Os pedidos de proteção internacional baixaram para 1.765, e os de menores não acompanhados caíram 69,6%
+    classificacao: confirmada
+    explicacao: >-
+      O relatório indica 1.765 pedidos em 2025, menos 34,1% do que em 2024. Os menores não acompanhados passaram de 204 para 62.
+    fontes: [aima-2025]
+fontes:
+  - id: aima-2025
+    entidade: AIMA
+    titulo: Relatório de Migrações e Asilo 2025
+    data: setembro de 2026
+    url: https://aima.gov.pt/docs/Relatorio_de_Migracoes_e_Asilo_2025.pdf
+    tipo: primaria
+  - id: eco-ine
+    entidade: ECO
+    titulo: População residente em Portugal atinge 11,4 milhões. Estrangeiros representam 14% do total
+    data: 22 de junho de 2026
+    url: https://eco.sapo.pt/2026/06/22/populacao-residente-em-portugal-atinge-114-milhoes-estrangeiros-representam-14-do-total/
+    tipo: secundaria

@@ -1,0 +1,124 @@
+titulo: O imposto sobre os combustíveis subiu várias vezes nos «920 dias sem um único imposto a aumentar»
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  O primeiro-ministro disse que passaram 920 dias sem um único imposto a aumentar. As portarias dos seus governos mostram o
+  contrário. A taxa de carbono subiu três vezes em 2024 e o imposto sobre os combustíveis subiu em dezembro de 2025. O Governo
+  retirava descontos temporários, mas a taxa cobrada aumentou.
+artigo:
+  titulo: 'Montenegro: "Tomámos posse há 920 dias. São 920 dias sem um único imposto a aumentar"'
+  autor: Mariana Lima Cunha
+  orgao: Observador
+  publicadoEm: 2026-10-09
+  url: https://observador.pt/liveblogs/primeiro-ministro-vai-ao-parlamento-para-mais-um-debate-quinzenal-um-dia-apos-a-entrega-da-proposta-de-orcamento-do-estado-para-2027/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos as entradas do direto do Observador sobre o debate. Não vimos o vídeo.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações do primeiro-ministro no debate de 9 de outubro de 2026. O Observador cita-as, mas não as confronta com dados.
+  - Só quatro afirmações contam para o índice. É uma base pequena.
+  - Verificámos o imposto sobre os combustíveis. Basta uma subida para a frase não estar certa, por isso não analisámos todos os outros impostos.
+  - Outros impostos desceram no mesmo período, como o IRS e o IRC. Não calculámos o efeito total.
+  - Não verificámos os 5,2 mil milhões de euros «devolvidos» nem a subida de 15% dos rendimentos, também referidos no debate.
+afirmacoes:
+  - texto: São «920 dias sem um único imposto a aumentar»
+    classificacao: incorreta
+    explicacao: >-
+      A taxa de carbono subiu em agosto e duas vezes em setembro de 2024, até 81 euros por tonelada. Em dezembro de 2025, o imposto
+      por mil litros subiu de 481,26 para 497,52 euros na gasolina e de 337,21 para 361,60 no gasóleo. O Conselho das Finanças
+      Públicas estima mais 173 milhões de receita em 2026 com a mudança do ISP e da taxa de carbono. O Governo apresentou as subidas
+      como o fim gradual de descontos temporários de 2022. No dia do debate, um novo desconto temporário punha o ISP abaixo desses
+      valores: 428,15 euros na gasolina e 264,40 no gasóleo.
+    fontes: [portaria-2024, portaria-2026, observador-2024, sapo-2024, portaria-2025, portaria-jan-2025, cfp]
+    central: true
+    destaque: true
+  - texto: O Governo tomou posse há 920 dias
+    classificacao: confirmada
+    explicacao: >-
+      O primeiro Governo de Luís Montenegro tomou posse a 2 de abril de 2024. São 920 dias até 9 de outubro de 2026. O período
+      inclui dois governos.
+    fontes: [posse]
+  - texto: A receita do imposto sobre os combustíveis vai crescer em 2027 porque desceu em 2026
+    classificacao: confirmada
+    explicacao: >-
+      O Orçamento prevê 3.796 milhões em 2027, mais 5,2% do que os 3.610 milhões estimados para 2026. Até novembro de 2026, a receita
+      caiu 4,1%, em parte por causa do desconto temporário. O relatório do Orçamento justifica a subida com o aumento do consumo.
+    fontes: [oe2027, sintese]
+  - texto: Em 2022, a taxa de inflação era o triplo da atual
+    classificacao: confirmada
+    explicacao: >-
+      É uma aproximação. A inflação média foi de 8,1% em 2022 e de 2,9% entre janeiro e setembro de 2026, ou 2,7 vezes mais. Face
+      aos 3,6% de setembro de 2026, a média de 2022 é pouco mais do dobro.
+    fontes: [eurostat]
+fontes:
+  - id: portaria-2024
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Portaria n.º 203-A/2024/1, taxa do adicionamento sobre as emissões de CO2
+    data: setembro de 2024
+    url: https://info-aduaneiro.portaldasfinancas.gov.pt/pt/legislacao_aduaneira/iec_doclib/Documents/Portaria_203_A_2024_1.pdf
+    tipo: primaria
+  - id: portaria-jan-2025
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Portaria n.º 355-B/2024/1, taxas do ISP em vigor desde 1 de janeiro de 2025
+    data: dezembro de 2024
+    url: https://info-aduaneiro.portaldasfinancas.gov.pt/pt/legislacao_aduaneira/iec_doclib/Documents/Portaria_355_B_2024_1.pdf
+    tipo: primaria
+  - id: portaria-2025
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Portaria n.º 427-A/2025/1, taxas do ISP em vigor desde 1 de dezembro de 2025
+    data: 28 de novembro de 2025
+    url: https://info-aduaneiro.portaldasfinancas.gov.pt/pt/legislacao_aduaneira/iec_doclib/Documents/Portaria_427_A_2025_1.pdf
+    tipo: primaria
+  - id: portaria-2026
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Portaria n.º 448-A/2026/1, taxas do ISP em vigor desde 5 de outubro de 2026
+    data: 2 de outubro de 2026
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/portaria-448-a-2026-1.pdf
+    tipo: primaria
+  - id: cfp
+    entidade: Conselho das Finanças Públicas
+    titulo: Análise da Proposta de Orçamento do Estado para 2027 (quadro 13)
+    data: outubro de 2026
+    url: https://www.cfp.pt/pt/publicacoes/orcamento-do-estado/analise-da-proposta-de-orcamento-do-estado-para-2027
+    tipo: primaria
+  - id: posse
+    entidade: Governo de Portugal
+    titulo: Tomou posse o XXIV Governo
+    data: 2 de abril de 2024
+    url: https://portugal.gov.pt/gc24/comunicacao/noticias/tomou-posse-o-xxiv-governo
+    tipo: primaria
+  - id: oe2027
+    entidade: Ministério das Finanças
+    titulo: Relatório do Orçamento do Estado para 2027
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc19_Relatorio.pdf
+    tipo: primaria
+  - id: sintese
+    entidade: Entidade Orçamental
+    titulo: Síntese da Execução Orçamental de novembro de 2026
+    data: dezembro de 2026
+    url: https://www.eo.gov.pt/execucaoorcamental/SintesedaExecucaoOrcamentalMensal/2026/dezembro/1226-SinteseExecucaoOrcamental_novembro2026.pdf
+    tipo: primaria
+  - id: eurostat
+    entidade: Eurostat
+    titulo: Índice harmonizado de preços no consumidor, taxa homóloga, Portugal (prc_hicp_minr)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en
+    tipo: primaria
+  - id: observador-2024
+    entidade: Observador
+    titulo: Taxa de carbono sobe à boleia da baixa dos combustíveis
+    data: 25 de agosto de 2024
+    url: https://observador.pt/2024/08/25/taxa-de-carbono-sobe-a-boleia-da-baixa-dos-combustiveis-mas-ainda-falta-descongelar-3-a-4-centimos/
+    tipo: secundaria
+  - id: sapo-2024
+    entidade: 24 Notícias
+    titulo: Nova atualização da taxa de carbono anula descida do preço dos combustíveis
+    data: setembro de 2024
+    url: https://24noticias.sapo.pt/atualidade/artigos/nova-atualizacao-da-taxa-de-carbono-anula-descida-do-preco-dos-combustiveis
+    tipo: secundaria

@@ -1,0 +1,189 @@
+titulo: Os deputados têm livre trânsito, mas a lei não o torna incondicional
+tema: Sociedade
+verificadoEm: 2026-12-31
+resumo: >-
+  O título está certo. O livre trânsito dos deputados existe na lei, mas o artigo cita sem contraponto que «basta
+  identificar-se» e que a norma «não abre exceções». A lei exige o cartão de deputado, e um parecer da PGR de 1983
+  manda ponderar outros interesses. A Constituição garante a todos a deslocação e a manifestação sem autorização.
+  Não encontrámos uma decisão sobre a legalidade do fecho da praça. Sobre as tendas, os juristas divergem.
+artigo:
+  titulo: Aguiar-Branco pede esclarecimentos a Moedas por Fabian Figueiredo ter sido impedido de aceder à Praça do Município
+  autor: Diogo Barreto
+  orgao: Sábado
+  publicadoEm: 2026-12-14
+  url: https://www.sabado.pt/portugal/detalhe/aguiar-branco-pede-esclarecimentos-a-moedas-por-fabian-figueiredo-ter-sido-impedido-de-aceder-a-praca-do-municipio
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto lido na página pública do artigo, por extração automática.
+dadosAte: 2026-12-31
+limites:
+  - O artigo cita o protesto do deputado. Avaliámos as afirmações citadas, não a decisão do jornal de as publicar.
+  - Não vimos a ordem de fecho da praça nem encontrámos a resposta da Câmara de Lisboa ao Parlamento.
+  - O parecer da PGR é de 1983 e trata de normas anteriores, com a mesma expressão. Lemos as conclusões, não o texto integral. Não é uma decisão de um tribunal.
+  - Não lemos a sentença sobre a tenda no Rossio. Usámos notícias que a citam.
+  - Não encontrámos uma decisão do Tribunal Constitucional sobre o recurso dessa sentença.
+  - Esta página não é aconselhamento jurídico.
+afirmacoes:
+  - texto: '«A norma não abre exceções» ao livre trânsito dos deputados'
+    classificacao: enganadora
+    explicacao: >-
+      O texto da lei não tem uma lista de exceções, mas o direito tem condições. Em 1983, o Conselho Consultivo da
+      PGR analisou a mesma expressão, então noutras normas. Concluiu, por unanimidade, que o livre trânsito está
+      ligado ao exercício das funções e deve ser ponderado com os interesses que a Administração protege. O parecer
+      não trata de praças vedadas pela polícia.
+    fontes: [estatuto, pgr-1983]
+    destaque: true
+  - texto: Para ter livre trânsito, «basta identificar-se como Deputado»
+    classificacao: enganadora
+    explicacao: >-
+      A lei é mais exigente: o livre trânsito depende da «exibição do cartão especial de identificação». O artigo
+      diz que o deputado se identificou, mas não diz se mostrou o cartão.
+    fontes: [estatuto]
+  - texto: O Estatuto dos Deputados reconhece a «livre circulação em locais públicos de acesso condicionado»
+    classificacao: confirmada
+    explicacao: >-
+      É o artigo 15.º, n.º 3, alínea b). A Constituição também garante aos deputados o contacto com os eleitores
+      (artigo 155.º, n.º 1) e obriga as entidades públicas a cooperar com eles, nos termos da lei (n.º 3).
+    fontes: [estatuto, constituicao]
+  - texto: Uma praça vedada pela polícia é, «por definição», um local público de acesso condicionado
+    classificacao: nao-verificavel
+    explicacao: >-
+      É uma interpretação jurídica. O Estatuto dos Deputados não define «acesso condicionado», e não encontrámos
+      uma decisão de um tribunal sobre um caso igual.
+    fontes: [estatuto]
+  - texto: O impedimento «viola de forma flagrante a Constituição e a lei»
+    classificacao: nao-verificavel
+    explicacao: >-
+      É a posição do deputado. O caso foi enviado a uma comissão parlamentar, e não encontrámos uma conclusão nem
+      uma decisão judicial. A PSP disse que a Câmara, «autoridade administrativa competente», decidiu a intervenção
+      e que respeitou a legalidade e a proporcionalidade. Referia-se à retirada das tendas, horas antes.
+    fontes: [observador, sapo]
+  - texto: A vedação restringe «a liberdade de circulação e o direito de reunião e de manifestação»
+    classificacao: confirmada
+    explicacao: >-
+      A vedação limitou os dois direitos, que são de todos os cidadãos (artigos 44.º e 45.º da Constituição).
+      Restringir não é sempre ilegal: a restrição tem de ter base na Constituição e na lei e limitar-se ao necessário
+      (artigo 18.º). A manifestação não precisa de autorização. A lei de 1974 pede um aviso prévio e só permite
+      impedir ou interromper protestos em certos casos.
+    fontes: [constituicao, dl-406, cnn]
+    destaque: true
+  - texto: O presidente do Parlamento pediu esclarecimentos ao presidente da Câmara de Lisboa
+    classificacao: confirmada
+    explicacao: >-
+      Enviou-lhe a queixa e pediu «colaboração institucional» para obter informação. Não tomou posição sobre a
+      legalidade do impedimento.
+    fontes: [observador, cm]
+    central: true
+  - texto: O caso foi enviado à Comissão de Transparência, nos termos do artigo 27.º-A do Estatuto dos Deputados
+    classificacao: confirmada
+    explicacao: Esse artigo permite à comissão apreciar «quaisquer outras questões relativas ao mandato dos Deputados».
+    fontes: [estatuto, observador]
+  - texto: A polícia impediu o deputado de entrar na Praça do Município, em 13 de dezembro
+    classificacao: confirmada
+    explicacao: >-
+      Vários órgãos noticiaram o impedimento, e o Observador descreve um vídeo em que o deputado fala com um agente e não passa.
+      Outros eleitos, jornalistas e advogadas também foram travados. Vários entraram mais tarde.
+    fontes: [observador-especial, cnn]
+  - texto: «Só passavam os hóspedes de um hotel situado na praça»
+    classificacao: confirmada
+    explicacao: >-
+      A CNN Portugal confirmou que, nessa altura, só os turistas do hotel tinham autorização para passar. A regra
+      mudou durante a tarde. A PSP invocou a segurança e a vontade de evitar novas tendas.
+    fontes: [cnn, observador-especial]
+  - texto: Os agentes cumpriam uma ordem do presidente da Câmara
+    classificacao: nao-verificavel
+    explicacao: >-
+      O deputado diz que os agentes lhe deram esta resposta. A PSP disse que a Câmara determinou a interdição do
+      local. Não encontrámos a ordem escrita nem a identificação oficial do seu autor.
+    fontes: [observador-psp]
+  - texto: No local decorria um protesto da Acampada
+    classificacao: confirmada
+    explicacao: >-
+      Nessa madrugada, a polícia tinha retirado cerca de dez tendas. A lei das manifestações não fala de tendas e
+      fixa o limite das 00h30. Em novembro, um tribunal de Lisboa autorizou uma manifestante a ter uma tenda no
+      Rossio e recusou aplicar esse limite de forma automática. O Ministério Público recorreu, como a lei obriga.
+      Jorge Reis Novais e Teresa Violante veem as tendas como parte do protesto. Vital Moreira considera as
+      acampadas ilícitas, e Tiago Duarte defende que cumprir a lei não viola o direito de manifestação.
+    fontes: [cnn, dl-406, eco, rtp-recurso, executive, nam]
+    destaque: true
+fontes:
+  - id: estatuto
+    entidade: Diário da República
+    titulo: Estatuto dos Deputados (Lei n.º 7/93), versão consolidada, artigos 12.º, 15.º e 27.º-A
+    url: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1993-34556175
+    tipo: primaria
+  - id: constituicao
+    entidade: Diário da República
+    titulo: Constituição da República Portuguesa, versão consolidada, artigos 18.º, 44.º, 45.º e 155.º
+    url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775
+    tipo: primaria
+  - id: dl-406
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 406/74, sobre o direito de reunião, artigos 2.º, 3.º, 5.º, 11.º e 13.º
+    data: 29 de agosto de 1974
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/406-1974-424767
+    tipo: primaria
+  - id: pgr-1983
+    entidade: Conselho Consultivo da Procuradoria-Geral da República
+    titulo: Parecer n.º 84/1983, sobre o livre trânsito dos deputados
+    data: 24 de novembro de 1983
+    url: https://www.ministeriopublico.pt/es/pareceres-pgr/7341
+    tipo: primaria
+  - id: observador
+    entidade: Observador
+    titulo: Notícia sobre o pedido do presidente da Assembleia da República
+    data: 14 de dezembro de 2026
+    url: https://observador.pt/2026/12/14/acampada-aguiar-branco-pede-esclarecimentos-a-moedas-depois-de-deputado-do-bloco-ter-sido-impedido-de-aceder-a-praca-do-municipio/
+    tipo: secundaria
+  - id: cm
+    entidade: Correio da Manhã
+    titulo: Notícia sobre o pedido de «colaboração institucional»
+    url: https://www.cmjornal.pt/politica/detalhe/aguiar-branco-pede-colaboracao-de-moedas-apos-fabian-figueiredo-ser-impedido-de-aceder-a-praca-do-municipio
+    tipo: secundaria
+  - id: observador-especial
+    entidade: Observador
+    titulo: Reportagem sobre o dia do protesto na Praça do Município
+    url: https://observador.pt/especiais/manifestantes-divididos-por-grades-baias-derrubadas-e-cinco-identificados-acampada-de-lisboa-instala-se-sem-tendas-na-praca-do-municipio/
+    tipo: secundaria
+  - id: observador-psp
+    entidade: Observador
+    titulo: Notícia sobre a queixa à Provedora de Justiça, com a explicação da PSP
+    data: 14 de dezembro de 2026
+    url: https://observador.pt/2026/12/14/habitacao-catarina-martins-queixa-se-a-provedora-de-justica-contra-ordens-ilegais-de-moedas/
+    tipo: secundaria
+  - id: cnn
+    entidade: CNN Portugal
+    titulo: Notícia sobre o fecho da Praça do Município
+    data: 13 de dezembro de 2026
+    url: https://cnnportugal.iol.pt/acampada/acampada-de-lisboa/policia-impede-a-entrada-de-pessoas-da-praca-do-municipio-o-que-esta-a-acontecer-e-gravissimo/20261213/6b1eb66a0cf2c0fc744b9973
+    tipo: secundaria
+  - id: sapo
+    entidade: SAPO
+    titulo: Notícia sobre o protesto do deputado, com o comunicado da PSP
+    url: https://sapo.pt/artigo/fabian-figueiredo-envia-protesto-a-aguiar-branco-apos-ser-impedido-de-aceder-a-praca-do-municipio-6b1ef03a9d23ce4b8abb5dfc
+    tipo: secundaria
+  - id: eco
+    entidade: ECO
+    titulo: Notícia sobre a sentença da tenda no Rossio e a posição do Governo
+    data: 2 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/02/mai-diz-que-decisao-sobre-protesto-no-rossio-so-abrange-renata-cambra-e-nao-autoriza-acampamentos-coletivos/
+    tipo: secundaria
+  - id: rtp-recurso
+    entidade: RTP
+    titulo: Notícia sobre o recurso para o Tribunal Constitucional
+    url: https://www.rtp.pt/noticias/pais/pgr-recorre-de-decisao-judicial-que-autorizava-a-instalar-tenda-em-manifestacao-na-madrugada_n1776545
+    tipo: secundaria
+  - id: executive
+    entidade: Executive Digest
+    titulo: Notícia com as posições de Jorge Reis Novais, Teresa Violante e Vital Moreira
+    url: https://executivedigest.sapo.pt/habitacao-constitucionalistas-apontam-violacao-grosseira-do-direito-a-manifestacao/
+    tipo: secundaria
+  - id: nam
+    entidade: Notícias ao Minuto
+    titulo: Notícia com as posições de vários constitucionalistas, incluindo Tiago Duarte
+    url: https://www.noticiasaominuto.com/pais/3073503/violacao-do-direito-ou-abuso-de-direito-constitucionalistas-explicam
+    tipo: secundaria

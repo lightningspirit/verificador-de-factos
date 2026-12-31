@@ -1,0 +1,99 @@
+titulo: Cerca de 20% dos imigrantes receberam prestações sociais em 2025, e não «25 a 30%»
+tema: Imigração
+verificadoEm: 2026-12-31
+resumo: >-
+  O Chega estima que 25 a 30% dos imigrantes recebem prestações sociais. Os dados oficiais apontam para cerca de 20% ao longo
+  de 2025 e 13% num só mês. A descida do RSI nos Açores é real e até maior do que a indicada. É também verdade que há
+  apoios sem descontos prévios.
+artigo:
+  titulo: Chega exige limitação de apoios para imigrantes como condição para viabilizar Prestação Social Única
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-06-05
+  url: https://observador.pt/2026/06/05/chega-exige-limitacao-de-apoios-para-imigrantes-como-condicao-para-viabilizar-prestacao-social-unica/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Observador.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de André Ventura e do Chega que o artigo cita. O artigo atribui-as corretamente, mas não as confronta com dados.
+  - O limite de 6 no índice não se aplica. O título relata a exigência do partido, e não a estimativa de 25 a 30%.
+  - Só três afirmações contam para o índice. É uma base pequena.
+  - Não encontrámos a origem da estimativa do Chega. O artigo não a indica.
+  - Os números de beneficiários vêm do Ministério do Trabalho e foram lidos no Observador e na RTP. As percentagens são cálculos nossos.
+  - O total de beneficiários conta quem recebeu algum apoio durante o ano. Alguns já podem ter saído do país. O abono de uma criança também ajuda a família, que não entra na conta.
+  - Não avaliámos a proposta de exigir cinco anos de contribuições. É uma opção política.
+afirmacoes:
+  - texto: «25 a 30%» dos imigrantes recebem prestações sociais, «desde abonos a rendimentos sociais de inserção»
+    classificacao: enganadora
+    explicacao: >-
+      Em 2025, 324,6 mil estrangeiros receberam alguma prestação. São 20,5% dos 1.585.854 residentes que a AIMA conta. Só em dezembro,
+      foram 213 mil, ou 13,4%. A percentagem só chega a 29% se dividirmos pelos contribuintes, e não por todos os imigrantes. O RSI
+      chegou a 11.756 estrangeiros, menos de 1%.
+    fontes: [observador-perfil, rtp-ss, aima-2025]
+    destaque: true
+  - texto: Há imigrantes que recebem apoios sem descontarem
+    classificacao: confirmada
+    explicacao: >-
+      Alguns apoios dependem dos rendimentos ou da família, e não dos descontos. É assim também para os portugueses. Em 2025, os
+      estrangeiros receberam 392 milhões de euros desse tipo, sobretudo prestações familiares, e 430 milhões do regime
+      contributivo. Descontaram 4.149 milhões.
+    fontes: [cfp]
+    destaque: true
+  - texto: Nos Açores, «conseguimos baixar em 40%» o Rendimento Social de Inserção
+    classificacao: confirmada
+    explicacao: >-
+      A descida é até maior. Havia 14.563 beneficiários em 2020 e 5.173 em março de 2026, menos 64%. O Tribunal de Contas nota
+      que o número já descia desde 2018. O Governo Regional é do PSD, CDS-PP e PPM. Os dados não mostram que parte da descida se deve ao Chega.
+    fontes: [tribunal-contas, sapo-acores]
+  - texto: Muitos dos que deixaram de receber RSI nos Açores «não precisavam»
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos dados sobre a situação de quem deixou de receber. A descida, só por si, não mostra o motivo.
+  - texto: O dinheiro poupado no RSI dos Açores foi para pescadores e para o setor social
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos um documento que ligue as duas despesas. O Tribunal de Contas indica que a despesa com o RSI
+      desceu 5,2 milhões de euros entre 2020 e 2022, mas não diz para onde foi esse valor.
+    fontes: [tribunal-contas]
+fontes:
+  - id: observador-perfil
+    entidade: Observador
+    titulo: Quem são os contribuintes estrangeiros, onde trabalham e o que recebem da Segurança Social?
+    data: fevereiro de 2026
+    url: https://observador.pt/especiais/quem-sao-os-contribuintes-estrangeiros-onde-trabalham-e-o-que-recebem-da-seguranca-social/
+    tipo: secundaria
+  - id: rtp-ss
+    entidade: RTP
+    titulo: Contribuições de estrangeiros para Segurança Social sobem oito vezes em dez anos
+    data: fevereiro de 2026
+    url: https://www.rtp.pt/noticias/economia/14-do-total-contribuicoes-de-estrangeiros-para-seguranca-social-sobem-oito-vezes-em-dez-anos_n1720398
+    tipo: secundaria
+  - id: aima-2025
+    entidade: AIMA
+    titulo: Relatório de Migrações e Asilo 2025
+    data: setembro de 2026
+    url: https://aima.gov.pt/docs/Relatorio_de_Migracoes_e_Asilo_2025.pdf
+    tipo: primaria
+  - id: cfp
+    entidade: Conselho das Finanças Públicas
+    titulo: Evolução Orçamental da Segurança Social e da CGA em 2025, Relatório n.º 04/2026
+    data: maio de 2026
+    url: https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp-rel-04-2026.pdf
+    tipo: primaria
+  - id: tribunal-contas
+    entidade: Tribunal de Contas
+    titulo: Auditoria ao Rendimento Social de Inserção nos Açores, Relatório n.º 14/2023
+    data: '2023'
+    url: https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2023/rel014-2023-sratc.pdf
+    tipo: primaria
+  - id: sapo-acores
+    entidade: SAPO
+    titulo: Açores com descida de beneficiários do RSI em Março
+    data: abril de 2026
+    url: https://sapo.pt/artigo/acores-com-descida-de-beneficiarios-do-rsi-em-marco-69e98a844b8794bbb339eae5
+    tipo: secundaria

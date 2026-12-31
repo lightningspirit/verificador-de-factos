@@ -1,0 +1,25 @@
+name: Sugerir um artigo
+description: Um artigo ou uma afirmação pública que devemos comparar com as fontes.
+title: 'Artigo: '
+body:
+  - type: markdown
+    attributes:
+      value: Este pedido é público. Não inclua dados pessoais, seus ou de outras pessoas. Não copie o texto do artigo. Nem todas as sugestões dão uma verificação.
+  - type: input
+    id: artigo
+    attributes:
+      label: Link do artigo
+    validations:
+      required: true
+  - type: textarea
+    id: duvida
+    attributes:
+      label: O que devemos verificar?
+      description: Indique as frases ou os valores que lhe parecem errados ou duvidosos. Use citações curtas.
+    validations:
+      required: true
+  - type: textarea
+    id: fontes
+    attributes:
+      label: O que já encontrou
+      description: Opcional. Se já comparou o artigo com as fontes, escreva as conclusões e junte os links.

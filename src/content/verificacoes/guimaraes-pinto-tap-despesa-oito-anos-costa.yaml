@@ -1,0 +1,115 @@
+titulo: A despesa pública sobe mais em quatro anos do que nos oito de Costa, em euros e não em percentagem
+tema: Transportes
+verificadoEm: 2026-12-31
+resumo: >-
+  As contas de Guimarães Pinto sobre a TAP estão certas: a oferta total é de 2.552 milhões e não cobre os 3.344 milhões que o Estado lá pôs.
+  O lucro de 2025 foi baixo face aos grandes grupos europeus. A despesa pública também sobe mais em euros de 2023 a 2027 do que de 2015 a
+  2023. Mas esta conta usa previsões e não desconta a inflação: em percentagem, a subida é menor.
+artigo:
+  titulo: 'Grande Entrevista a Carlos Guimarães Pinto: "O Estado não deve estar no negócio das companhias aéreas"'
+  autor: RTP
+  orgao: RTP
+  publicadoEm: 2026-12-09
+  url: https://www.rtp.pt/noticias/economia/grande-entrevista-a-carlos-guimaraes-pinto-o-estado-nao-deve-estar-no-negocio-das-companhias-aereas_n1784402
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado pela RTP. Não vimos o vídeo da entrevista.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Carlos Guimarães Pinto citadas no texto. A entrevista completa pode ter mais contexto.
+  - A despesa de 2026 e 2027 é uma previsão da proposta de Orçamento, antes das alterações no Parlamento.
+  - Comparámos 2015 com 2023 e 2023 com 2027. O artigo não diz que anos ou valores usou.
+  - Não avaliámos se a maior parte dos Estados europeus tem participações pequenas em companhias aéreas. Não encontrámos uma lista completa e atual.
+  - Não avaliámos se o Estado deve ter uma companhia aérea. É uma opção política.
+afirmacoes:
+  - texto: A despesa pública «irá subir mais nestes quatro anos do que nos oito anos de António Costa»
+    classificacao: confirmada
+    explicacao: >-
+      De 2015 a 2023, a despesa subiu 27,0 mil milhões, de 86,7 para 113,6. De 2023 a 2027, sobe 29,4 mil milhões, para 143,1. Em
+      percentagem é o contrário: 31% em oito anos e 26% em quatro, embora o ritmo anual seja agora maior. Os valores não descontam a inflação. Face ao
+      PIB, a despesa desceu de 48,3% para 42,0% com Costa e volta a 42,0% em 2027.
+    fontes: [eurostat-despesa, oe2027]
+    destaque: true
+  - texto: «Os lucros da TAP não são nada extraordinários» face aos de outras companhias
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025, a TAP lucrou 4,1 milhões, cerca de 0,1% das receitas. A Lufthansa lucrou 3,4%, a Air France-KLM cerca de 5% e a IAG 3.342 milhões. O lucro da TAP foi
+      reduzido por um efeito fiscal extraordinário. Sem ele, continuaria abaixo destes grupos.
+    fontes: [eco-lucro, lufthansa, ed-iag, ed-afklm]
+    destaque: true
+  - texto: Há «uma oferta total de 2.500 milhões de euros» pela TAP
+    classificacao: confirmada
+    explicacao: >-
+      São 1.201 milhões por até 49,9% e 1.351 milhões pelo resto, num total de 2.552 milhões. Destes, 488 milhões são ações da Lufthansa.
+      A proposta para a segunda parte não é vinculativa.
+    fontes: [eco-proposta]
+  - texto: A TAP não tem valor para «compensar tudo aquilo que foi lá injetado»
+    classificacao: confirmada
+    explicacao: >-
+      O Estado pôs 3.344 milhões na TAP, segundo as contas do ECO. A oferta total fica 792 milhões abaixo, sem contar com a inflação.
+    fontes: [eco-proposta]
+  - texto: A Iniciativa Liberal defende há muito tempo a privatização da TAP
+    classificacao: confirmada
+    explicacao: >-
+      Em janeiro de 2020, o partido já propunha privatizar a TAP, a Caixa Geral de Depósitos e a RTP. A proposta voltou no programa
+      eleitoral de 2025.
+    fontes: [eco-2020, eco-programa]
+fontes:
+  - id: eurostat-despesa
+    entidade: Eurostat
+    titulo: Despesa total das administrações públicas, Portugal (gov_10a_main)
+    data: outubro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=en
+    tipo: primaria
+  - id: oe2027
+    entidade: Ministério das Finanças
+    titulo: Relatório do Orçamento do Estado para 2027
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc19_Relatorio.pdf
+    tipo: primaria
+  - id: lufthansa
+    entidade: Lufthansa Group
+    titulo: Relatório anual de 2025, resumo de dez anos
+    data: março de 2026
+    url: https://report.lufthansagroup.com/2025/annual-report/en/further-information/ten-year-overview/
+    tipo: primaria
+  - id: eco-lucro
+    entidade: ECO
+    titulo: No 'stopover' entre reestruturação e venda (parcial), TAP apresenta-se com o pior lucro de quatro anos
+    data: 11 de abril de 2026
+    url: https://eco.sapo.pt/2026/04/11/no-stopover-entre-reestruturacao-e-venda-parcial-tap-apresenta-se-com-o-pior-lucro-de-quatro-anos/
+    tipo: secundaria
+  - id: ed-iag
+    entidade: Executive Digest
+    titulo: Lucro do grupo IAG sobe 22,3% para máximo de 3.342 ME em 2025
+    data: 27 de fevereiro de 2026
+    url: https://executivedigest.sapo.pt/lucro-do-grupo-iag-sobe-223-para-maximo-de-3-342-me-em-2025/
+    tipo: secundaria
+  - id: ed-afklm
+    entidade: Executive Digest
+    titulo: Grupo Air France-KLM com lucro líquido recorde de 1.750 ME em 2025
+    data: 19 de fevereiro de 2026
+    url: https://executivedigest.sapo.pt/grupo-air-france-klm-com-lucro-liquido-recorde-de-1-750-me-em-2025/
+    tipo: secundaria
+  - id: eco-proposta
+    entidade: ECO
+    titulo: Lufthansa quer chegar a 100% da TAP por mais 1.351 milhões. Governo vê recuperação da injeção do Estado
+    data: 14 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/14/lufthansa-quer-chegar-a-100-da-tap-por-mais-1-351-milhoes-governo-ve-recuperacao-da-injecao-do-estado/
+    tipo: secundaria
+  - id: eco-2020
+    entidade: ECO
+    titulo: 'OE2020: Iniciativa Liberal quer IVA da eletricidade nos 13% e RTP, CGD e TAP privatizadas'
+    data: 27 de janeiro de 2020
+    url: https://eco.sapo.pt/2020/01/27/oe2020-iniciativa-liberal-quer-iva-da-eletricidade-nos-13-e-rtp-cgd-e-tap-privatizadas/
+    tipo: secundaria
+  - id: eco-programa
+    entidade: ECO
+    titulo: Programa eleitoral. IL quer privatizar TAP, Caixa Geral de Depósitos, RTP e CP
+    data: 10 de abril de 2025
+    url: https://eco.sapo.pt/2025/04/10/programa-eleitoral-il-quer-privatizar-tap-caixa-geral-de-depositos-rtp-e-cp
+    tipo: secundaria

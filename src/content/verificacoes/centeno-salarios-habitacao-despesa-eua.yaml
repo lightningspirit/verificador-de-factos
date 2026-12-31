@@ -1,0 +1,107 @@
+titulo: O total de salários quase duplicou em dez anos, mas o salário médio não
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  Os salários não duplicaram para cada trabalhador. O salário médio subiu cerca de 58% entre 2015 e 2025. O que quase
+  duplicou foi o total pago, também porque há mais pessoas a trabalhar. A despesa pública dos Estados Unidos subiu 12,2%
+  em outubro, e não 6%. A afirmação sobre os anos com menos construção está certa.
+artigo:
+  titulo: Centeno pede “paciência” para a construção de habitação e vê Estados Unidos “a falecer”
+  autor: Lusa
+  orgao: ECO
+  publicadoEm: 2026-11-04
+  url: https://eco.sapo.pt/2026/11/04/centeno-pede-paciencia-para-a-construcao-de-habitacao-e-ve-estados-unidos-a-falecer/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026. Não ouvimos a gravação da conferência.
+dadosAte: 2026-12-31
+limites:
+  - A frase sobre os salários que duplicaram é um resumo da notícia, sem aspas. Não sabemos as palavras exatas do orador, que ressalvou que a subida não foi igual para todos.
+  - Os valores são nominais. Não descontam a subida dos preços.
+  - Os dados de 2025 das contas nacionais são provisórios.
+  - O Eurostat não separa aqui o setor privado. Retirámos a administração pública, a educação e a saúde do total. É uma aproximação, porque há empresas privadas nestas áreas.
+  - Os dados de outubro dos Estados Unidos saíram depois da conferência. Não sabemos que fonte o orador usou.
+  - As opiniões sobre a habitação, a imigração e as políticas dos Estados Unidos não contam para o índice.
+afirmacoes:
+  - texto: Os salários em Portugal duplicaram nos últimos dez anos
+    classificacao: enganadora
+    explicacao: >-
+      O total de salários pagos quase duplicou: de 61,2 para 115,7 mil milhões de euros entre 2015 e 2025. Mas há mais
+      pessoas a trabalhar por conta de outrem: eram 3,87 milhões e são 4,56 milhões. O salário médio a tempo inteiro
+      passou de 16 534 para 26 202 euros por ano. É uma subida de cerca de 58%.
+    fontes: [eurostat-massa, eurostat-emprego, eurostat-salario]
+    destaque: true
+  - texto: O valor global dos salários pagos no setor privado duplicou entre 2015 e 2025
+    classificacao: confirmada
+    explicacao: >-
+      Sem a administração pública, a educação e a saúde, o total passou de 43,6 para 85,2 mil milhões de euros. É 1,96
+      vezes mais. O número de trabalhadores nestas áreas subiu cerca de 16%.
+    fontes: [eurostat-massa, eurostat-emprego]
+  - texto: O total no setor privado passou de 32 mil milhões de euros para cerca de 64 mil milhões
+    classificacao: nao-verificavel
+    explicacao: >-
+      A notícia não indica a fonte. A nossa aproximação dá valores mais altos, de 43,6 e 85,2 mil milhões, mas pode não
+      medir a mesma coisa. A proporção é semelhante.
+    fontes: [eurostat-massa]
+  - texto: 2014 e 2015 são os anos de menor construção e de menor licenciamento em Portugal
+    classificacao: confirmada
+    explicacao: >-
+      O mínimo de casas concluídas foi em 2015, com 9 625. O mínimo de casas licenciadas foi em 2014. Há um pormenor:
+      em 2013 licenciaram-se menos casas do que em 2015. Os dois anos estão, mesmo assim, no ponto mais baixo da crise.
+    fontes: [ine-concluidos, ine-2015, eurostat-licencas]
+    destaque: true
+  - texto: A despesa pública americana cresceu 6% entre outubro de 2025 e outubro de 2026
+    classificacao: enganadora
+    explicacao: >-
+      A despesa subiu, mas o valor não é o de outubro. Segundo o Tesouro, passou de 688,7 para 773,0 mil milhões de
+      dólares, mais 12,2%. O valor de 6% está perto da subida do ano fiscal completo, até setembro: 5,5%.
+    fontes: [tesouro-outubro, tesouro-setembro]
+fontes:
+  - id: eurostat-massa
+    entidade: Eurostat
+    titulo: Rendimento por ramo de atividade, ordenados e salários (nama_10_a10)
+    data: 23 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-emprego
+    entidade: Eurostat
+    titulo: Emprego por ramo de atividade, contas nacionais (nama_10_a10_e)
+    data: 18 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10_e/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-salario
+    entidade: Eurostat
+    titulo: Salário médio por trabalhador, ajustado a tempo inteiro (nama_10_fte)
+    data: 6 de novembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table?lang=en
+    tipo: primaria
+  - id: ine-concluidos
+    entidade: INE
+    titulo: Fogos concluídos, série longa anual
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0011724&contexto=bd&selTab=tab2
+    tipo: primaria
+  - id: ine-2015
+    entidade: INE
+    titulo: Número de fogos cuja construção foi licenciada em 2015 aumentou pela primeira vez desde 2000
+    data: 18 de julho de 2016
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=250040373&DESTAQUESmodo=2&xlang=pt
+    tipo: primaria
+  - id: eurostat-licencas
+    entidade: Eurostat
+    titulo: Licenças de construção, dados anuais (sts_cobp_a)
+    url: https://ec.europa.eu/eurostat/databrowser/view/sts_cobp_a/default/table?lang=en
+    tipo: primaria
+  - id: tesouro-outubro
+    entidade: Tesouro dos Estados Unidos
+    titulo: Monthly Treasury Statement, outubro de 2026
+    url: https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202610.pdf
+    tipo: primaria
+  - id: tesouro-setembro
+    entidade: Tesouro dos Estados Unidos
+    titulo: Monthly Treasury Statement, setembro de 2026
+    url: https://fiscaldata.treasury.gov/static-data/published-reports/mts/MonthlyTreasuryStatement_202609.pdf
+    tipo: primaria

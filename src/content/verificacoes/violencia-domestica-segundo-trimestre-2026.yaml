@@ -1,0 +1,75 @@
+titulo: "Violência doméstica: os 13,3% comparam com o inverno. Face a 2025, a subida foi de 2%"
+tema: Segurança
+verificadoEm: 2026-12-31
+resumo: >-
+  O título compara o segundo trimestre com o primeiro. As participações sobem sempre entre estes dois trimestres, em todos os anos desde 2019. Face ao mesmo período de 2025, a subida foi de 2%. O artigo indica este valor no texto, mas não no título. Também erra o ano da comparação: escreve 2016 em vez de 2026. O número de mortes foi entretanto revisto de sete para nove.
+artigo:
+  titulo: "Violência doméstica sobe 13,3% e faz sete vítimas mortais em três meses"
+  autor: "RTP / Lusa"
+  orgao: "RTP"
+  publicadoEm: 2026-08-04
+  url: https://www.rtp.pt/noticias/pais/violencia-domestica-sobe-133-e-faz-sete-vitimas-mortais-em-tres-meses_n1757673
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: "Texto completo lido na página da RTP em 31 de dezembro de 2026."
+dadosAte: 2026-12-31
+limites:
+  - "Os dados são participações à PSP e à GNR. Não medem os casos que não foram comunicados."
+  - "A CIG pode rever os trimestres já publicados. Usámos os valores disponíveis em 31 de dezembro de 2026."
+  - "A CIG não explica a revisão do número de mortes do segundo trimestre."
+afirmacoes:
+  - texto: "Violência doméstica sobe 13,3%"
+    classificacao: enganadora
+    explicacao: >-
+      O cálculo está certo: 6.949 participações no primeiro trimestre e 7.871 no segundo. Mas o segundo trimestre tem sempre mais participações do que o primeiro. A subida foi de 12% em 2025, 12,5% em 2024 e 12,8% em 2023. Para saber se o problema aumenta, compara-se o mesmo período: a subida foi de 2%.
+    fontes: [cig]
+    central: true
+    destaque: true
+  - texto: "A PSP e a GNR registaram 7.871 ocorrências entre abril e junho, quase mais 2% do que em 2025"
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025 foram 7.718, o que dá mais 2,0%. Nos primeiros nove meses de 2026 foram 23.634, mais 3% do que no mesmo período de 2025.
+    fontes: [cig]
+  - texto: "O aumento de 13,3% é face ao primeiro trimestre de 2016"
+    classificacao: incorreta
+    explicacao: >-
+      O ano está errado. Os 6.949 casos são do primeiro trimestre de 2026.
+    fontes: [cig]
+  - texto: "Foram assassinadas sete pessoas no segundo trimestre: cinco mulheres, uma criança e um homem"
+    classificacao: desatualizada
+    explicacao: >-
+      A CIG indica agora nove vítimas neste trimestre: três mulheres, três crianças e três homens. Em novembro, a RTP ainda indicava sete, mas já com três mulheres e três crianças.
+    fontes: [cig, rtp-novembro]
+    destaque: true
+  - texto: "No primeiro semestre morreram 13 pessoas, menos duas do que em 2025"
+    classificacao: desatualizada
+    explicacao: >-
+      Com os valores revistos, foram 15 vítimas no primeiro semestre de 2026, as mesmas 15 do primeiro semestre de 2025.
+    fontes: [cig]
+  - texto: "Havia 1.643 reclusos por violência doméstica, mais 12,4% do que um ano antes"
+    classificacao: confirmada
+    explicacao: >-
+      Eram 415 em prisão preventiva e 1.228 em pena efetiva. Um ano antes eram 1.461. A subida exata é de 12,46%. No fim de setembro, o total já era de 1.709.
+    fontes: [cig]
+  - texto: "Havia 6.522 pessoas com teleassistência e 1.390 acolhidas na rede nacional de apoio"
+    classificacao: confirmada
+    explicacao: >-
+      As pessoas acolhidas eram 681 mulheres, 688 crianças e 21 homens, como diz o artigo.
+    fontes: [cig]
+fontes:
+  - id: cig
+    entidade: "CIG"
+    titulo: "Indicadores estatísticos de violência doméstica, dados trimestrais até ao 3.º trimestre de 2026"
+    data: "consultado em 31 de dezembro de 2026"
+    url: https://www.cig.gov.pt/area-portal-da-violencia/portal-violencia-domestica/indicadores-estatisticos/
+    tipo: primaria
+  - id: rtp-novembro
+    entidade: "RTP"
+    titulo: "Violência doméstica. Registaram-se 20 mortes em nove meses"
+    data: "novembro de 2026"
+    url: https://www.rtp.pt/noticias/pais/violencia-domestica-registaram-se-20-mortes-em-nove-meses_n1779553
+    tipo: secundaria

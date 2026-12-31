@@ -1,0 +1,113 @@
+titulo: "SNS fez menos 24 mil cirurgias em sete meses, mas a despesa em saúde não duplicou com o PS"
+tema: Saúde
+verificadoEm: 2026-12-31
+resumo: >-
+  José Luís Carneiro está certo nas cirurgias e quase certo nas primeiras consultas. Não encontrámos a origem dos
+  12,7% no tempo de espera. Na resposta, Luís Montenegro acerta nos médicos de família, mas não na despesa: subiu 63%
+  entre 2015 e 2023, não «mais do que duplicou».
+artigo:
+  titulo: "Governo \"de parabéns\" ou em \"bolha\"? Habitação e Orçamento do Estado dominam debate quinzenal"
+  autor: Ana Sofia Rodrigues, Cristina Santos, Filipe Alexandre Gonçalves, Carlos Santos Neves
+  orgao: RTP
+  publicadoEm: 2026-10-09
+  url: https://www.rtp.pt/noticias/politica/primeiro-ministro-e-oposicao-em-debate-um-dia-apos-a-entrega-da-proposta-de-orcamento-do-estado-para-2027_e1770559
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: "Lemos o texto completo do acompanhamento em direto da RTP. Não vimos o vídeo do debate."
+dadosAte: 2026-12-31
+limites:
+  - "Verificámos só a troca de números sobre saúde entre José Luís Carneiro e Luís Montenegro. O índice junta as afirmações dos dois e não avalia o resto do debate."
+  - "As frases são as que a RTP escreveu. Não as comparámos com a transcrição do Parlamento."
+  - "Os dados do SNS são provisórios e podem ser revistos. As diferenças e as percentagens são cálculos nossos."
+  - "Os dados de cirurgias são de operações programadas em hospitais do SNS. As urgentes quase não mudaram."
+afirmacoes:
+  - texto: "Em sete meses, «há menos 24 mil cirurgias»"
+    classificacao: confirmada
+    explicacao: >-
+      De janeiro a julho de 2026 houve 461.402 cirurgias programadas, contra 485.645 um ano antes. São menos 24.243,
+      ou 5%. Ainda assim, são mais do que as 429.875 dos mesmos meses de 2023, o ano que Montenegro pediu para
+      comparar. Até outubro, a quebra face a 2025 já era de 35.531.
+    fontes: [cir, obs-lista]
+    destaque: true
+  - texto: "Nos mesmos sete meses, há «uma quebra de 21 mil nas primeiras consultas»"
+    classificacao: confirmada
+    explicacao: >-
+      Foram 2.356.347 primeiras consultas nos hospitais, menos 20.394 do que em 2025. É uma descida de 0,9%, próxima
+      do valor citado. Os dados são revistos todos os meses. O total de consultas subiu 1,9%, porque houve mais
+      consultas de seguimento.
+    fontes: [cons]
+  - texto: "Há «um aumento de 12,7 por cento dos tempos de espera médio para cirurgias»"
+    classificacao: nao-verificavel
+    explicacao: >-
+      Os dados que consultámos no Portal da Transparência não indicam o tempo médio de espera, e a RTP não diz a
+      fonte. Outros números mostram uma subida: em julho, 86.755 pessoas esperavam há mais de 180 dias, mais 14,7% do
+      que um ano antes.
+    fontes: [lic]
+  - texto: "Mais de 350 mil utentes receberam médico de família, e entraram mais 416 mil no SNS"
+    classificacao: confirmada
+    explicacao: >-
+      Entre abril de 2024 e junho de 2026, há mais 350.569 utentes com médico. Os inscritos subiram 415.513 até
+      agosto, mas as regras de contagem mudaram em julho de 2026. Falta dizer que os utentes sem médico também
+      aumentaram: mais 106 mil até junho.
+    fontes: [csp, cspn]
+  - texto: "Carneiro «fez parte de governos que mais do que duplicaram a despesa em saúde»"
+    classificacao: incorreta
+    explicacao: >-
+      A despesa pública em saúde passou de 11.060 milhões de euros em 2015 para 18.045 milhões em 2023, mais 63%. A
+      despesa do SNS passou de 9.025 para 14.255 milhões, mais 58%. É muito, mas não é o dobro. Os valores não
+      descontam a inflação.
+    fontes: [eurostat, conta]
+    destaque: true
+fontes:
+  - id: cir
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Intervenções Cirúrgicas nos Cuidados de Saúde Hospitalares"
+    data: "dados até outubro de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/intervencoes-cirurgicas/
+    tipo: primaria
+  - id: obs-lista
+    entidade: "Observador"
+    titulo: "Número de utentes a aguardar cirurgia atinge valor mais alto de sempre — 284 mil pessoas"
+    data: "2026"
+    url: https://observador.pt/especiais/numero-de-utentes-a-aguardar-cirurgia-atinge-valor-mais-alto-de-sempre-284-mil-pessoas-producao-cirurgica-do-sns-continua-em-queda/
+    tipo: secundaria
+  - id: cons
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Consultas Médicas Hospitalares"
+    data: "dados até outubro de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/01_sica_evolucao-mensal-das-consultas-medicas-hospitalares/
+    tipo: primaria
+  - id: lic
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Inscritos em LIC dentro do TMRG (180 dias)"
+    data: "dados até outubro de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/inscritos-em-lic-dentro-do-tmrg-180-dias/
+    tipo: primaria
+  - id: csp
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Utentes Inscritos em Cuidados de Saúde Primários (série até junho de 2026)"
+    data: "janeiro de 2016 a junho de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/utentes-inscritos-em-cuidados-de-saude-primarios/
+    tipo: primaria
+  - id: cspn
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Inscritos em Cuidados de Saúde Primários (série desde julho de 2026)"
+    data: "dados até novembro de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/inscritoscuidadosdesaudeprimarios/
+    tipo: primaria
+  - id: eurostat
+    entidade: "Eurostat"
+    titulo: "Despesa das administrações públicas por função (gov_10a_exp), saúde, Portugal"
+    data: "dados até 2024"
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10a_exp/default/table
+    tipo: primaria
+  - id: conta
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Conta do Serviço Nacional de Saúde"
+    data: "dados até novembro de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/conta-do-servico-nacional-de-saude/
+    tipo: primaria

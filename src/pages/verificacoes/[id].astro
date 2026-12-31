@@ -4,6 +4,7 @@ import Indice from '../../components/Indice.astro';
 import Classe from '../../components/Classe.astro';
 import Contagem from '../../components/Contagem.astro';
 import { SITE } from '../../config';
+import { favicon } from '../../lib/favicons';
 import { INDICE_MAXIMO, ROTULOS, numero } from '../../lib/indice';
 import { dataISO, dataLonga, todas } from '../../lib/verificacoes';
 export async function getStaticPaths() {
@@ -14,6 +15,7 @@ const { data: d, resultado: r } = v;
 const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
 const naoVerificaveis = r.total - r.verificaveis;
 const item = JSON.stringify({ id: v.id, titulo: d.titulo, indice: r.indice, data: dataISO(d.verificadoEm) });
+const icone = favicon(d.artigo.url);
 const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Modelo: ${d.modelo.nome} (${d.modelo.id}).`;
 ---
 <Base titulo={d.titulo} descricao={d.resumo} tipo="article">
@@ -37,7 +39,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
           <p class="nota">{r.verificaveis} das {r.total} afirmações puderam ser verificadas.{naoVerificaveis > 0 && ' As restantes não contam para o índice.'} <a href="#calculo">Ver o cálculo</a></p>
         </div>
         <div class="original">
-          <span class="nota">Artigo original</span>
+          <p class="origem">{icone && <img src={icone} alt="" width="24" height="24" />}Artigo original</p>
           <strong>{d.artigo.titulo}</strong>
           <span>{d.artigo.autor}, {d.artigo.orgao}, {dataLonga(d.artigo.publicadoEm)}</span>
           <a class="toque" href={d.artigo.url} rel="noopener">Ler no {d.artigo.orgao}</a>

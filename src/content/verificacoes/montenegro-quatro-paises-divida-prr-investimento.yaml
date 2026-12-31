@@ -1,0 +1,101 @@
+titulo: "Portugal cresce mais e tem excedente, mas a dívida ainda está acima da média da UE"
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  O primeiro-ministro disse que só Portugal, Dinamarca, Chipre e Irlanda crescem acima da média, têm contas equilibradas e dívida abaixo da média da UE. Portugal não cumpre o último critério: 86,5% do PIB em 2026, contra 83,9% na UE. O PRR foi pago a 100%, mas o plano tinha sido reduzido. O recorde de investimento é o dos contratos da AICEP, não o do total do país.
+artigo:
+  titulo: "Montenegro rejeita IVA zero nos alimentos: “É uma medida para a manchete, não é uma medida para ter efeito concreto na vida das pessoas”"
+  autor: Executive Digest
+  orgao: Executive Digest
+  publicadoEm: 2026-12-10
+  url: https://executivedigest.sapo.pt/montenegro-rejeita-iva-zero-nos-alimentos-e-uma-medida-para-a-manchete-nao-e-uma-medida-para-ter-efeito-concreto-na-vida-das-pessoas/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o artigo completo. Não vimos o vídeo do debate.
+dadosAte: 2026-12-31
+limites:
+  - "O índice avalia afirmações do primeiro-ministro no debate de 10 de dezembro de 2026. Não avalia o trabalho do jornal, que as cita."
+  - "Os valores de 2026 são previsões da Comissão Europeia. Os valores finais só saem em 2027."
+  - "O artigo resume, sem citar, a frase sobre o investimento estrangeiro. O período não está indicado. Usámos 2025, o último ano completo."
+  - "Não verificámos os 5.200 milhões de impostos «devolvidos», os 1.300 milhões de apoio nos combustíveis nem a opinião sobre o IVA zero."
+afirmacoes:
+  - texto: "«Só quatro países da Europa» crescem acima da média, têm contas equilibradas e «descem dívida abaixo da média da UE»: Portugal, Dinamarca, Chipre e Irlanda"
+    classificacao: incorreta
+    explicacao: >-
+      Portugal cresce mais do que a UE (2,3% contra 1,4%, em 2026) e tem um excedente previsto de 0,1% do PIB. Mas a dívida prevista é de 86,5% do PIB, acima dos 83,9% da UE. Só fica abaixo da média da zona euro (89,6%). A Comissão prevê que passe para baixo da média da UE em 2027, e o próprio Governo o disse em novembro. A Irlanda também falha: a previsão para 2026 é uma queda do PIB de 0,4%. Se bastasse a dívida descer, a Grécia também entrava na lista: cresce 1,8%, tem excedente e a dívida desce.
+    fontes: [ce, eurostat-divida, governo-ce]
+    destaque: true
+  - texto: "O PRR foi executado «dentro do prazo», com «execução a 100%»"
+    classificacao: confirmada
+    explicacao: >-
+      Portugal cumpriu os 379 marcos e metas da versão final. Bruxelas aprovou o último pedido a 20 de novembro e pagou-o a 22 de dezembro, já depois do debate. O total recebido é de 21.905 milhões de euros. A execução a 100% mede os compromissos com Bruxelas. A 16 de dezembro, os beneficiários tinham recebido 16.293 milhões. Dos 138 investimentos analisados pela comissão de acompanhamento, 43 estavam operacionais.
+    fontes: [prr, eco-prr, obs-cna]
+  - texto: "Portugal não perdeu «nenhum cêntimo» do PRR"
+    classificacao: enganadora
+    explicacao: >-
+      Portugal recebeu tudo o que estava na versão final do plano. Mas essa versão é mais pequena. Em novembro de 2023, o PRR valia 22.210 milhões de euros e tinha 463 marcos e metas. Acabou com 21.905 milhões e 379 marcos, depois de sete reprogramações. São cerca de 300 milhões a menos.
+    fontes: [prr, eco-cna]
+  - texto: "Portugal registou o melhor ano de investimento estrangeiro"
+    classificacao: enganadora
+    explicacao: >-
+      O Governo refere-se aos contratos assinados com a AICEP. Em 2025, tiveram o maior valor desde a Autoeuropa. O investimento direto estrangeiro total, medido pelo Banco de Portugal, desceu 34,9% nesse ano: de 13.071 para 8.510 milhões de euros.
+    fontes: [aicep, ide]
+fontes:
+  - id: ce
+    entidade: Comissão Europeia
+    titulo: "Previsões económicas do outono de 2026"
+    data: "17 de novembro de 2026"
+    url: https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf
+    tipo: primaria
+  - id: eurostat-divida
+    entidade: Eurostat
+    titulo: "Saldo orçamental e dívida pública, em percentagem do PIB (gov_10dd_edpt1)"
+    data: "21 de outubro de 2026"
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en
+    tipo: primaria
+  - id: governo-ce
+    entidade: Governo de Portugal
+    titulo: "Comissão Europeia confirma previsões do Governo"
+    data: "novembro de 2026"
+    url: https://portugal.gov.pt/gc25/comunicacao/comunicados/comissao-europeia-confirma-previsoes-do-governo
+    tipo: primaria
+  - id: prr
+    entidade: Recuperar Portugal
+    titulo: "Dotação total: Portugal recebe o último cheque do PRR"
+    data: "22 de dezembro de 2026"
+    url: https://recuperarportugal.gov.pt/2026/12/22/dotacao-total-portugal-recebe-o-ultimo-cheque-do-prr/
+    tipo: primaria
+  - id: eco-prr
+    entidade: ECO
+    titulo: "Portugal já recebeu 100% do PRR"
+    data: "22 de dezembro de 2026"
+    url: https://eco.sapo.pt/2026/12/22/portugal-ja-recebeu-100-do-prr/
+    tipo: secundaria
+  - id: obs-cna
+    entidade: Observador
+    titulo: "PRR: relatório final da Comissão Nacional de Acompanhamento"
+    data: "28 de dezembro de 2026"
+    url: https://observador.pt/2026/12/28/prr-temos-muitas-casas-e-equipamentos-mas-nao-ha-garantia-de-continuidade-alerta-comissao-de-acompanhamento/
+    tipo: secundaria
+  - id: eco-cna
+    entidade: ECO
+    titulo: "Mobilidade e habitação com as maiores revisões em baixa, segundo o relatório final da CNA-PRR"
+    data: "28 de dezembro de 2026"
+    url: https://eco.sapo.pt/2026/12/28/mobilidade-e-habitacao-com-as-maiores-revisao-em-baixa/
+    tipo: secundaria
+  - id: aicep
+    entidade: Governo de Portugal
+    titulo: "Reforço das exportações, internacionalização e investimento estrangeiro"
+    data: "2026"
+    url: https://portugal.gov.pt/pt/gc25/comunicacao/noticias/reforco-das-exportacoes-internacionalizacao-e-investimento-estrangeiro
+    tipo: primaria
+  - id: ide
+    entidade: Observador / Agência Lusa
+    titulo: "Investimento direto estrangeiro em 2025, dados do Banco de Portugal"
+    data: "27 de fevereiro de 2026"
+    url: https://observador.pt/2026/02/27/investimento-direto-estrangeiro-em-portugal-cai-349-em-2025-para-8-510-milhoes-de-euros/
+    tipo: secundaria

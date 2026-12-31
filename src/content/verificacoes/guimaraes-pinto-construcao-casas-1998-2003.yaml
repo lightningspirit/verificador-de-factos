@@ -1,0 +1,134 @@
+titulo: Portugal construiu 645 mil casas em seis anos, mas os preços só desceram com a inflação descontada
+tema: Habitação
+verificadoEm: 2026-12-31
+resumo: >-
+  Os números da construção estão certos: mais de 100 mil casas por ano, em média, de 1998 a 2003, e só 2002 quase iguala os últimos seis anos.
+  Mas os preços não caíram depois de 2000: subiram menos do que a inflação. A subida de 1998 a 2000 foi também menor do que a de 2017 a 2019.
+  Os 237 mil fogos a precisar de obras não cabem nos 375 mil fora do mercado. E os dados não provam que a construção, só por si, resolveu o problema.
+artigo:
+  titulo: Como resolver (e não resolver) o problema da habitação
+  autor: Carlos Guimarães Pinto
+  orgao: SAPO
+  publicadoEm: 2026-10-20
+  url: https://sapo.pt/artigo/como-resolver-e-nao-resolver-o-problema-da-habitacao-6ad63bb124d059fd8bedec86
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no SAPO.
+dadosAte: 2026-12-31
+limites:
+  - O artigo é de opinião. O índice avalia só as afirmações factuais, e não as propostas.
+  - Os preços são médias anuais do Banco de Pagamentos Internacionais. A série antiga usa métodos diferentes da atual.
+  - Os dados de construção são fogos novos concluídos. Só encontrámos a série anual desde 1995. Para as décadas anteriores, usámos os edifícios contados nos Censos.
+  - Não avaliámos o peso do alojamento local nem o da construção pública. O artigo não indica a fonte destes valores.
+  - O INE não publica no destaque o número de casas fora do mercado por estado de conservação. Calculámo-lo pela diferença entre dois valores da figura 26, 402.609 menos 154.075.
+  - Os Censos contam como vagas casas em situações muito diferentes, como heranças por partilhar ou obras.
+afirmacoes:
+  - texto: Depois de 2000 a subida dos preços abrandou e os preços «até começaram a cair»
+    classificacao: enganadora
+    explicacao: >-
+      Só caíram com a inflação descontada: 2,8% em 2002 e 2,1% em 2003. Os preços pagos continuaram a subir, 0,7% em 2002 e 1,1% em 2003.
+      A primeira descida foi em 2008. O artigo só refere «termos reais» noutra frase.
+    fontes: [bis]
+    destaque: true
+  - texto: O aumento dos preços em 1998, 1999 e 2000 é muito semelhante ao de 2017 a 2019
+    classificacao: enganadora
+    explicacao: >-
+      De 1998 a 2000, os preços subiram 4,5%, 9,0% e 7,8%. De 2017 a 2019, subiram 9,2%, 10,3% e 10,0%. São 23% contra 32% em
+      três anos. Sem a inflação, a diferença é maior: 14% contra 29%.
+    fontes: [bis]
+  - texto: Destas 375 mil casas vagas fora do mercado, «237 mil» precisam de «obras médias ou profundas»
+    classificacao: enganadora
+    explicacao: >-
+      Pelos dados do INE, calculamos que 248.534 destas casas não precisam de obras ou só precisam de obras ligeiras. Sobram cerca de
+      127 mil com obras médias ou profundas. O valor de 237 mil parece referir-se a todas as 723 mil casas vagas.
+    fontes: [ine-parque, publico-vagas]
+    destaque: true
+  - texto: Para cobrar IMI agravado, as autarquias encontraram «pouco mais de 11 mil» casas devolutas «no país todo»
+    classificacao: enganadora
+    explicacao: >-
+      Foram 10.998 prédios em 2022, mas em apenas 35 dos 308 municípios. O número não mede as casas devolutas do país. O artigo admite falhas de
+      fiscalização, mas não diz que a maioria dos municípios ficou de fora.
+    fontes: [eco-imi]
+  - texto: De 1998 a 2003, a média anual «superou as 100 mil casas», com 125.708 em 2002
+    classificacao: confirmada
+    explicacao: >-
+      Foram 90.946, 108.198, 112.612, 115.154, 125.708 e 92.508 fogos. O total é de 645.126, ou 107,5 mil por ano.
+    fontes: [ine-fogos]
+    destaque: true
+  - texto: Cerca de um décimo das casas do país foi construído nesses seis anos
+    classificacao: confirmada
+    explicacao: Os 645 mil fogos equivalem a 10,8% dos 5,97 milhões de casas contadas em 2021.
+    fontes: [ine-fogos, ine-parque]
+  - texto: Só em 2002 construíram-se «quase tantos fogos» como nos últimos seis anos
+    classificacao: confirmada
+    explicacao: De 2020 a 2025 foram concluídos 132.143 fogos. Em 2002 foram 125.708, ou 95% desse valor.
+    fontes: [ine-fogos]
+  - texto: A década anterior foi a pior em construção «desde que há democracia»
+    classificacao: confirmada
+    explicacao: >-
+      De 2010 a 2019 concluíram-se 149.547 fogos, menos de 15 mil por ano. Os Censos apontam no mesmo sentido: 110.784 edifícios
+      construídos de 2011 a 2021, apenas 3,1% do total.
+    fontes: [ine-fogos, ine-parque, ine-censos]
+  - texto: Em termos reais, só 19 anos depois os preços voltaram ao nível de 2000
+    classificacao: confirmada
+    explicacao: Com 2010 igual a 100, o índice real era de 120,1 em 2000, 119,5 em 2019 e 130,0 em 2020.
+    fontes: [bis]
+  - texto: As casas vagas fora do mercado baixaram de 460 mil para 375 mil entre os dois últimos Censos
+    classificacao: confirmada
+    explicacao: >-
+      Eram cerca de 460 mil em 2011 e 375.118 em 2021. O total de casas vagas desceu menos, de 735 mil para 723 mil, porque há mais casas para
+      venda ou arrendamento.
+    fontes: [observador-vagas, publico-vagas]
+  - texto: «O problema resolveu-se em poucos anos através do maior surto de construção da história do país»
+    classificacao: nao-verificavel
+    explicacao: >-
+      A construção foi muito alta e os preços reais desceram depois. Mas os dados não separam este efeito de outros, como a
+      economia e o crédito à habitação. Não provam que a construção foi a causa.
+    fontes: [ine-fogos, bis]
+fontes:
+  - id: bis
+    entidade: Banco de Pagamentos Internacionais
+    titulo: Preços da habitação, séries nominais e reais, Portugal
+    data: dezembro de 2026
+    url: https://data.bis.org/static/bulk/WS_SPP_csv_flat.zip
+    tipo: primaria
+  - id: ine-fogos
+    entidade: Instituto Nacional de Estatística
+    titulo: Fogos concluídos em construções novas para habitação familiar (indicador 0000076)
+    data: julho de 2026
+    url: https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000076&Dim1=S7A1998,S7A1999,S7A2000,S7A2001,S7A2002,S7A2003&Dim2=PT&Dim3=T&lang=PT
+    tipo: primaria
+  - id: ine-parque
+    entidade: Instituto Nacional de Estatística
+    titulo: 'O parque habitacional: análise e evolução (2011-2021)'
+    data: 8 de maio de 2024
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=665568526&att_display=n&att_download=y
+    tipo: primaria
+  - id: ine-censos
+    entidade: Instituto Nacional de Estatística
+    titulo: O que nos dizem os Censos sobre a habitação
+    data: 8 de fevereiro de 2023
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=597930440&att_display=n&att_download=y
+    tipo: primaria
+  - id: publico-vagas
+    entidade: Público
+    titulo: Quantas casas vagas há na minha freguesia? Veja o mapa
+    data: '2023'
+    url: https://www.publico.pt/interactivos/mapa-vagos-freguesias/
+    tipo: secundaria
+  - id: observador-vagas
+    entidade: Observador
+    titulo: Falta de oferta? Portugal tem 723 mil casas vazias
+    data: 15 de fevereiro de 2023
+    url: https://observador.pt/especiais/falta-de-oferta-de-habitacao-portugal-tem-723-mil-casas-vazias-mais-de-150-mil-so-na-zona-de-lisboa/
+    tipo: secundaria
+  - id: eco-imi
+    entidade: ECO
+    titulo: Quase 11 mil prédios devolutos tiveram agravamento de IMI em 35 municípios
+    data: 9 de março de 2023
+    url: https://eco.sapo.pt/2023/03/09/quase-11-mil-predios-devolutos-tiveram-agravamento-de-imi-em-35-municipios/
+    tipo: secundaria

@@ -1,0 +1,174 @@
+titulo: Os crimes violentos desceram em 2025, apesar de o assalto ao banco ser real
+tema: Segurança
+verificadoEm: 2026-12-31
+resumo: >-
+  A ideia de que a imigração traz «cada vez mais crimes violentos deste tipo» é enganadora. Em 2025, a
+  criminalidade violenta desceu 1,6% e os roubos a bancos caíram de 32 para 16. O suspeito detido em Lisboa é
+  brasileiro, como foi dito. O artigo relata bem o caso, mas não confronta a afirmação com os dados.
+artigo:
+  titulo: Ventura recusa que Chega esteja em "deriva ideológica"
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-12-17
+  url: https://observador.pt/2026/12/17/ventura-recusa-que-chega-esteja-em-deriva-ideologica/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.1'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo no Observador.
+dadosAte: 2026-12-31
+limites:
+  - O tema principal do artigo é um debate interno de um partido, que é opinião. Verificámos os factos, sobretudo os do assalto e da criminalidade.
+  - O limite de 6 no índice não se aplica. O título e a tese são sobre o debate interno do partido. As afirmações enganadoras sobre crime e imigração surgem no fim do artigo.
+  - Não há ainda dados nacionais completos de 2026. Os três assaltos a bancos noticiados entre outubro e novembro não entram nos números de 2025.
+  - A série da população estrangeira tem uma quebra em 2022 e um método novo do INE em 2025. A comparação com 2016 é aproximada.
+  - Os números contam crimes participados à polícia. Não incluem os que ninguém denunciou.
+  - O relatório de segurança interna não divide os crimes violentos por nacionalidade do autor.
+  - Não vimos a gravação das declarações.
+afirmacoes:
+  - texto: «À medida que deixarmos entrar cá toda a gente», vamos ter «cada vez mais crimes violentos deste tipo»
+    classificacao: enganadora
+    explicacao: >-
+      O futuro não se verifica, mas a tendência sugerida não está nos dados. Em 2025 houve 14.149 crimes violentos
+      e graves, menos 1,6% do que em 2024. Os roubos a bancos caíram de 32 para 16. Desde 2016, os crimes violentos
+      desceram 16%, enquanto a população estrangeira mais do que quadruplicou. Houve subidas entre 2022 e 2024,
+      depois do mínimo da pandemia. Os reclusos estrangeiros são 18,1% do total, acima do seu peso na população,
+      que é de 14%. Isso não prova que a imigração faça subir o crime.
+    fontes: [rasi, eurostat, eco-ine]
+    destaque: true
+  - texto: Entra «toda a gente, sem sabermos» se «têm cadastro ou se não têm»
+    classificacao: enganadora
+    explicacao: >-
+      A lei manda recusar o visto de residência ou de estada temporária a quem foi condenado por um crime punível em
+      Portugal com mais de um ano de prisão. Prevê também verificações de segurança antes do visto. Estas regras
+      não cobrem todas as entradas, e uma regra na lei não garante que o controlo funcione sempre. Não se sabe
+      como entraram os suspeitos deste assalto.
+    fontes: [lei-estrangeiros]
+    destaque: true
+  - texto: Não há feridos a registar no assalto
+    classificacao: desatualizada
+    explicacao: >-
+      Era a informação inicial da polícia. Mais tarde, a PSP indicou uma pessoa com ferimentos ligeiros: uma
+      mulher com dores num joelho, assistida no local.
+    fontes: [observador-assalto]
+  - texto: Os responsáveis pelo assalto são brasileiros
+    classificacao: confirmada
+    explicacao: >-
+      Está confirmado para o detido, de 22 anos. O outro suspeito também é estrangeiro, mas as notícias que lemos
+      não indicam a sua nacionalidade.
+    fontes: [rtp-pcc, noticias24-pcc]
+    destaque: true
+  - texto: A PSP deteve um suspeito e outro fugiu numa viatura, no Novo Banco da Praça de Londres
+    classificacao: confirmada
+    explicacao: Foi na manhã de 17 de dezembro. O segundo suspeito saiu pelas traseiras, onde tinha um carro à espera.
+    fontes: [rtp-assalto, observador-assalto]
+  - texto: O deputado Bruno Nunes saiu da bancada, passou a não inscrito e recorreu da expulsão ao Tribunal Constitucional
+    classificacao: confirmada
+    explicacao: >-
+      Pediu a passagem a não inscrito a 11 de dezembro e foi expulso do partido no mesmo dia. A 16 de dezembro,
+      confirmou à Lusa a queixa ao Tribunal Constitucional.
+    fontes: [observador-nunes, rtp-nunes]
+  - texto: O Chega bloqueou alterações às leis laborais
+    classificacao: confirmada
+    explicacao: >-
+      O partido votou contra a proposta do Governo, que foi rejeitada em junho de 2026. Outros partidos também
+      votaram contra. Não avaliámos se a proposta permitiria «mais despedimentos».
+    fontes: [noticias24-laboral]
+  - texto: O Chega «tem mostrado que está a crescer»
+    classificacao: confirmada
+    explicacao: >-
+      Tinha 26,7% numa sondagem de 14 de dezembro, contra 22,76% nas legislativas de 2025. A margem de erro é de 3,53
+      pontos. A frase é de 17 de dezembro. No fim do mês, a mesma sondagem dava-lhe 25,8%. «E muito» é uma opinião.
+    fontes: [sondagem-14, sondagem-30, legislativas-2025]
+  - texto: Os responsáveis são «um grupo organizado de criminosos»
+    classificacao: nao-verificavel
+    explicacao: >-
+      As autoridades investigam uma ligação ao Primeiro Comando da Capital, uma organização criminosa brasileira.
+      Essa ligação não foi confirmada oficialmente nas notícias que lemos.
+    fontes: [rtp-pcc, noticias24-pcc]
+fontes:
+  - id: rasi
+    entidade: Sistema de Segurança Interna
+    titulo: Relatório Anual de Segurança Interna 2025, páginas 39, 40 e 161
+    data: março de 2026
+    url: https://www.ssi.gov.pt/publicacoes/rasi/RASI2025.pdf
+    tipo: primaria
+  - id: eurostat
+    entidade: Eurostat
+    titulo: População a 1 de janeiro por nacionalidade, Portugal (migr_pop1ctz)
+    data: atualização de 10 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/migr_pop1ctz?geo=PT&sex=T&age=TOTAL&unit=NR&sinceTimePeriod=2015&citizen=FOR_STLS&citizen=NAT&citizen=TOTAL
+    tipo: primaria
+  - id: lei-estrangeiros
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: Lei n.º 23/2007, artigos 52.º e 53.º, versão atual
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=920&tabela=leis
+    tipo: primaria
+  - id: eco-ine
+    entidade: ECO
+    titulo: População residente em Portugal atinge 11,4 milhões. Estrangeiros representam 14% do total
+    data: 22 de junho de 2026
+    url: https://eco.sapo.pt/2026/06/22/populacao-residente-em-portugal-atinge-114-milhoes-estrangeiros-representam-14-do-total/
+    tipo: secundaria
+  - id: rtp-assalto
+    entidade: RTP
+    titulo: Detido um dos dois suspeitos do assalto a agência do Novo Banco em Lisboa
+    data: 17 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/pais/detido-um-dos-dois-suspeitos-do-assalto-a-agencia-do-novo-banco-em-lisboa_n1786114
+    tipo: secundaria
+  - id: observador-assalto
+    entidade: Observador
+    titulo: Assalto ao Novo Banco em Lisboa. Homem armado fugiu, outro foi algemado
+    data: 17 de dezembro de 2026
+    url: https://observador.pt/2026/12/17/assalto-a-banco-na-praca-de-londres-em-lisboa-uma-pessoa-esta-barricada-dentro-do-cofre-outra-foi-algemada/
+    tipo: secundaria
+  - id: rtp-pcc
+    entidade: RTP
+    titulo: Notícia sobre a investigação aos suspeitos do assalto
+    data: 18 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/pais/suspeitos-de-assalto-ao-novo-banco-serao-membros-da-rede-criminosa-brasileira-pcc_n1786390
+    tipo: secundaria
+  - id: noticias24-pcc
+    entidade: 24 Notícias
+    titulo: Notícia sobre as linhas de investigação do assalto
+    data: dezembro de 2026
+    url: https://24noticias.sapo.pt/atualidade/artigos/assalto-ao-novo-banco-em-lisboa-autoridades-investigam-ligacao-dos-suspeitos-a-rede-criminosa-brasileira
+    tipo: secundaria
+  - id: observador-nunes
+    entidade: Observador
+    titulo: Notícia sobre a saída e a expulsão de Bruno Nunes
+    data: 11 de dezembro de 2026
+    url: https://observador.pt/2026/12/11/bruno-nunes-do-chega-passa-a-deputado-nao-inscrito/
+    tipo: secundaria
+  - id: rtp-nunes
+    entidade: RTP, com Lusa
+    titulo: Bruno Nunes recorre ao Tribunal Constitucional para contestar expulsão do Chega
+    data: 16 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/politica/bruno-nunes-recorre-ao-tribunal-constitucional-para-contestar-expulsao-do-chega_n1785848
+    tipo: secundaria
+  - id: noticias24-laboral
+    entidade: 24 Notícias, no SAPO
+    titulo: Reforma laboral chumbada na generalidade. Chega vota contra
+    data: junho de 2026
+    url: https://sapo.pt/artigo/reforma-laboral-chumbada-na-generalidade-chega-vota-contra-6a353337e8bab651cd37465f
+    tipo: secundaria
+  - id: sondagem-14
+    entidade: Observador
+    titulo: Notícia sobre a sondagem da Pitagórica para a CNN Portugal
+    data: 14 de dezembro de 2026
+    url: https://observador.pt/2026/12/14/tracking-poll-ps-desce-e-ve-agora-chega-e-ad-mais-proximos-do-primeiro-lugar/
+    tipo: secundaria
+  - id: sondagem-30
+    entidade: Observador
+    titulo: Notícia sobre a última sondagem do ano
+    data: 30 de dezembro de 2026
+    url: https://observador.pt/2026/12/30/ad-e-chega-sobem-mas-montenegro-mantem-segundo-lugar-ps-desce-mas-continua-em-primeiro/
+    tipo: secundaria
+  - id: legislativas-2025
+    entidade: 24 Notícias
+    titulo: Contagem final dos resultados oficiais das legislativas de 2025
+    data: 31 de maio de 2025
+    url: https://24noticias.sapo.pt/atualidade/artigos/contagem-final-resultados-oficiais-confirmam-vitoria-da-ad-tudo-sobre-todos-os-votos
+    tipo: secundaria

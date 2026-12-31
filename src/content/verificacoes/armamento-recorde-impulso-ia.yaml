@@ -1,0 +1,106 @@
+titulo: O recorde da indústria de armamento é real, mas as empresas de IA pesam menos de 0,5%
+tema: Inteligência Artificial
+verificadoEm: 2026-12-31
+resumo: >-
+  Os números do artigo conferem com o relatório do SIPRI. O título é que exagera o papel da IA. As duas empresas
+  especializadas em IA somam 0,4% das receitas e cerca de 3% do crescimento. Sem elas, a subida seria de 7,5%, em vez
+  de 7,7%. O SIPRI explica o recorde sobretudo com a procura de armas desde a invasão da Ucrânia.
+artigo:
+  titulo: Receitas da indústria de armamento batem recorde com impulso da inteligência artificial
+  autor: Lusa
+  orgao: ECO
+  publicadoEm: 2026-12-07
+  url: https://eco.sapo.pt/2026/12/07/receitas-da-industria-de-armamento-batem-recorde-com-impulso-da-inteligencia-artificial/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - O SIPRI não separa as receitas de IA dentro das empresas tradicionais, como a RTX ou a BAE Systems. O peso total da IA é maior do que o das duas empresas especializadas, mas não é conhecido.
+  - Os cálculos sobre a Anduril e a Palantir são nossos, com a tabela do SIPRI em dólares constantes de 2025. A Arca ficou fora do cálculo do crescimento, porque não há dados de 2024.
+  - As percentagens de crescimento são reais, ou seja, descontam a inflação.
+afirmacoes:
+  - texto: Receitas da indústria de armamento batem recorde com impulso da inteligência artificial
+    classificacao: enganadora
+    explicacao: >-
+      O recorde é real, mas a IA não é o motor principal. A Anduril e a Palantir faturaram 3,35 mil milhões de dólares
+      em armamento, 0,4% dos 766 mil milhões. Explicam cerca de 3% do crescimento. O SIPRI atribui a subida à procura
+      que cresce desde a invasão da Ucrânia, em 2022. Também diz que a importância da IA militar está a aumentar.
+    fontes: [sipri-relatorio, sipri-tabela, sipri-comunicado]
+    central: true
+    destaque: true
+  - texto: As 100 maiores empresas faturaram um recorde de 766 mil milhões de dólares em 2025, mais 7,7%
+    classificacao: confirmada
+    explicacao: >-
+      São os valores do SIPRI. Ao câmbio médio de novembro de 2026, são cerca de 692 mil milhões de euros. O artigo
+      arredonda para 700 mil milhões.
+    fontes: [sipri-relatorio, eurostat-cambio]
+    destaque: true
+  - texto: 85 das 100 empresas aumentaram as receitas, e 42 cresceram 10% ou mais
+    classificacao: confirmada
+    explicacao: O SIPRI indica os mesmos valores. As 85 empresas com subidas são também um recorde.
+    fontes: [sipri-relatorio]
+  - texto: O crescimento anual foi o maior desde 2019, e as receitas subiram 31% numa década
+    classificacao: confirmada
+    explicacao: Os 31% são em termos reais e referem-se ao período de 2016 a 2025.
+    fontes: [sipri-relatorio]
+  - texto: Os Estados Unidos têm 38 empresas na lista e um peso de 46%, um mínimo histórico, contra 51% em 2020
+    classificacao: confirmada
+    explicacao: As receitas foram de 352 mil milhões de dólares, o que dá 46% do total.
+    fontes: [sipri-relatorio]
+  - texto: Seis empresas dos Estados Unidos estão entre as 10 maiores e somam 68% das receitas do país na lista
+    classificacao: confirmada
+    explicacao: São a Lockheed Martin, a RTX, a Northrop Grumman, a General Dynamics, a Boeing e a L3Harris.
+    fontes: [sipri-relatorio]
+  - texto: As receitas militares da Anduril subiram 115% e as da Palantir 67%, os maiores aumentos da lista
+    classificacao: confirmada
+    explicacao: >-
+      As percentagens estão certas, mas partem de valores baixos. A Anduril passou de 0,92 para 1,98 mil milhões de
+      dólares, e a Palantir de 0,82 para 1,37 mil milhões. Ocupam os lugares 80 e 93.
+    fontes: [sipri-relatorio, sipri-tabela]
+    destaque: true
+  - texto: O armamento representa 90% das receitas da Anduril e 31% das da Palantir
+    classificacao: confirmada
+    explicacao: São os valores do SIPRI para 2025.
+    fontes: [sipri-relatorio]
+  - texto: As oito empresas chinesas cresceram 3,2%, para 98 mil milhões de dólares, depois da quebra de 2024
+    classificacao: confirmada
+    explicacao: >-
+      O SIPRI liga a quebra de 2024 a atrasos e revisões de contratos durante investigações de corrupção. Os valores da
+      AVIC (mais 4,6%) e da NORINCO (mais 7,7%, após menos 31%) também conferem.
+    fontes: [sipri-relatorio]
+  - texto: As receitas subiram 23% no Japão, com seis empresas, e 18% na Coreia do Sul, com quatro
+    classificacao: confirmada
+    explicacao: >-
+      Os valores estão certos. No Japão, o SIPRI destaca o reforço militar do país. Na Coreia do Sul, destaca as
+      exportações, sobretudo para a Polónia.
+    fontes: [sipri-relatorio]
+fontes:
+  - id: sipri-relatorio
+    entidade: SIPRI
+    titulo: The SIPRI Top 100 Arms-producing and Military Services Companies, 2025
+    data: 7 de dezembro de 2026
+    url: https://www.sipri.org/sites/default/files/2026-12/fs_2612_top_100_2025.pdf
+    tipo: primaria
+  - id: sipri-tabela
+    entidade: SIPRI
+    titulo: Tabela das 100 maiores empresas, 2002 a 2025
+    data: dezembro de 2026
+    url: https://www.sipri.org/sites/default/files/SIPRI-Top-100-2002-2025.xlsx
+    tipo: primaria
+  - id: sipri-comunicado
+    entidade: SIPRI
+    titulo: Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth
+    data: 7 de dezembro de 2026
+    url: https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth
+    tipo: primaria
+  - id: eurostat-cambio
+    entidade: Eurostat
+    titulo: Euro/ECU exchange rates, monthly data (ert_bil_eur_m)
+    data: 5 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/ert_bil_eur_m/default/table?lang=en
+    tipo: primaria

@@ -32,12 +32,36 @@ Todos os outros esperam pelo responsável: correções a páginas publicadas, m�
 
 ## Revisão
 
-Quem revê não pode ter escrito a verificação. Lê a descrição do pull request e as classificações do ficheiro só depois de chegares às tuas. Não uses as conclusões do autor como prova.
+Quem revê não pode ter escrito a verificação. Não uses as conclusões do autor como prova. A primeira parte é cega: até escreveres as tuas classificações, não abras a descrição, os comentários, os commits nem o diff do pull request, e não abras o ficheiro da verificação.
 
-1. Abre o artigo e cada fonte citada. Se não consegues abrir o artigo ou uma fonte de que depende uma classificação, nem no site nem num ficheiro do responsável, o pull request espera pelo responsável. Se achas que um ponto da secção «Limites» afeta uma classificação, a revisão não passa.
-2. Classifica cada afirmação antes de comparar com o ficheiro. Refaz as contas. Confirma o período, a série e as citações.
+### Primeira parte: cega
+
+1. Vê só o ramo, o commit e a lista de ficheiros:
+
+   ```sh
+   gh api repos/lightningspirit/verificador-de-factos/pulls/N --jq '[.head.ref, .head.sha, .draft, .state]'
+   gh api repos/lightningspirit/verificador-de-factos/pulls/N/files --jq '.[] | [.status, .filename]'
+   ```
+
+2. Vê o artigo, as afirmações e as fontes, sem as conclusões. Corre a versão do script que está no `main`, depois de `npm ci`:
+
+   ```sh
+   git show <commit>:src/content/verificacoes/<id>.yaml | node scripts/revisao-cega.mjs
+   ```
+
+3. Abre o artigo e cada fonte citada. Se não consegues abrir o artigo ou uma fonte de que depende uma classificação, nem no site nem num ficheiro do responsável, o pull request espera pelo responsável.
+4. Classifica cada afirmação. Refaz as contas. Confirma o período, a série e as citações.
+5. Escreve as tuas classificações, com o motivo, num ficheiro temporário fora do repositório. Não as mudes depois de veres as do autor.
+
+### Segunda parte: comparação
+
+1. Abre agora o ficheiro completo e a descrição. Confirma as condições para o merge automático.
+2. Compara as classificações. Uma diferença faz falhar a revisão, mesmo que o motivo do autor te convença.
 3. Confirma as regras de conteúdo do `CLAUDE.md`, sobretudo `central`, `autor`, `citado`, partidos e pessoas privadas.
 4. Confirma que o artigo não foi já verificado e que o tema existe com a mesma grafia, ou que é mesmo preciso um novo.
+5. Se achas que um ponto da secção «Limites» afeta uma classificação, a revisão não passa.
+
+Se viste as conclusões do autor antes de escreveres as tuas, não faças merge. Diz isso no resultado: o autor lança outro revisor novo, e esta revisão não conta como falhada.
 
 Se há um erro ou uma classificação diferente, escreve um comentário no pull request com o commit revisto, o problema e a fonte. Não corrijas o ficheiro: quem corrige deixa de ser independente. Quem abriu o pull request corrige, e há nova revisão. À segunda revisão falhada, o pull request espera pelo responsável.
 

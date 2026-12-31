@@ -64,10 +64,13 @@ export function calcularIndice(afirmacoes: readonly Avaliavel[]): Resultado {
   return { ...base, indice, exato, limitado: indice < arredondado, limite };
 }
 
-export function descreverContagem(contagem: Record<Classificacao, number>): string {
-  return CLASSIFICACOES.filter((c) => contagem[c] > 0)
-    .map((c) => `${contagem[c]} ${contagem[c] === 1 ? ROTULOS[c][0].toLowerCase() : ROTULOS[c][1]}`)
-    .join(', ');
+/** Uma entrada por classificação presente, por ordem, como «2 confirmadas». */
+export function itensContagem(contagem: Record<Classificacao, number>) {
+  return CLASSIFICACOES.filter((c) => contagem[c] > 0).map((classificacao) => {
+    const n = contagem[classificacao];
+    const [singular, plural] = ROTULOS[classificacao];
+    return { classificacao, texto: `${n} ${n === 1 ? singular.toLowerCase() : plural}` };
+  });
 }
 
 export const numero = (n: number, casas = 2) =>

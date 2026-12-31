@@ -2,8 +2,9 @@
 import Base from '../../layouts/Base.astro';
 import Indice from '../../components/Indice.astro';
 import Classe from '../../components/Classe.astro';
+import Contagem from '../../components/Contagem.astro';
 import { SITE } from '../../config';
-import { INDICE_MAXIMO, ROTULOS, descreverContagem, numero } from '../../lib/indice';
+import { INDICE_MAXIMO, ROTULOS, numero } from '../../lib/indice';
 import { dataISO, dataLonga, todas } from '../../lib/verificacoes';
 export async function getStaticPaths() {
   return (await todas()).map((v) => ({ params: { id: v.id }, props: { v } }));
@@ -19,7 +20,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
   <div class="pagina">
     <div class="abertura">
       <div>
-        <p class="nota">{d.tema} · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
+        <p class="nota"><span class="tema">{d.tema}</span> · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
         <h1>{d.titulo}</h1>
         <section class="resumo"><h2>Em resumo</h2><p class="lead">{d.resumo}</p></section>
         <div class="acoes" id="acoes" data-item={item} hidden>
@@ -32,7 +33,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
       <aside aria-label="Índice e artigo original">
         <div class="pilha">
           <Indice valor={r.indice} grande />
-          <p>{descreverContagem(r.contagem)}.</p>
+          <Contagem contagem={r.contagem} />
           <p class="nota">{r.verificaveis} das {r.total} afirmações puderam ser verificadas.{naoVerificaveis > 0 && ' As restantes não contam para o índice.'} <a href="#calculo">Ver o cálculo</a></p>
         </div>
         <div class="original">

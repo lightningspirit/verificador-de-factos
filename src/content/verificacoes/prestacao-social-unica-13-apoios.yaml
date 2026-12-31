@@ -1,0 +1,168 @@
+titulo: A Prestação Social Única junta 13 apoios e as regras principais estão certas
+tema: Segurança Social
+verificadoEm: 2026-12-31
+resumo: >-
+  Não encontrámos erros nas afirmações verificadas. O decreto-lei confirma as 13 prestações, o limite de património e o ano de residência.
+  Um detalhe: a lei produz efeitos a 31 de dezembro de 2026, um dia antes do indicado.
+artigo:
+  titulo: Como será a Prestação Social Única, o novo apoio que reúne 13 prestações sociais em Portugal
+  autor: DN IA
+  orgao: Diário de Notícias
+  publicadoEm: 2026-12-31
+  url: https://www.dn.pt/economia/como-ser-a-prestao-social-nica-o-novo-apoio-que-rene-13-prestaes-sociais-em-portugal
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Diário de Notícias. O artigo indica que foi escrito com ajuda de inteligência artificial.
+dadosAte: 2026-12-31
+limites:
+  - O Parlamento ainda pode alterar o decreto-lei. O ECO noticiou a 16 de dezembro uma votação prevista para 6 de janeiro, e a Lusa noticiou a 30 de dezembro que não há nova data. Não classificámos esse ponto.
+  - Na manhã de 31 de dezembro de 2026, não encontrámos a portaria com o IAS de 2027. O limite de património usa o IAS de 2026.
+  - Não classificámos as posições de organizações, as declarações da ministra sobre pobreza e municípios, nem a data de implementação prevista no início da reforma.
+  - A despesa de 2027 é uma previsão do Orçamento do Estado, e a percentagem de beneficiários com menos apoio é uma estimativa do Governo.
+afirmacoes:
+  - texto: A Prestação Social Única reúne 13 prestações sociais não contributivas num único regime
+    classificacao: confirmada
+    explicacao: >-
+      O decreto-lei extingue e incorpora 13 prestações: cinco pensões e complementos, o subsídio social de desemprego, o rendimento social de
+      inserção e seis subsídios sociais de parentalidade. O Complemento Solidário para Idosos não entra.
+    fontes: [dl-166]
+    central: true
+  - texto: A nova prestação existe a partir de 1 de janeiro
+    classificacao: confirmada
+    explicacao: >-
+      A data legal é um dia antes. O decreto-lei entrou em vigor em agosto e produz efeitos a 31 de dezembro de 2026. A Lusa indica que os
+      pagamentos começam a partir de 1 de janeiro.
+    fontes: [dl-166, lusa]
+    destaque: true
+  - texto: Cidadãos de países fora da União Europeia precisam de um ano de residência com título válido
+    classificacao: confirmada
+    explicacao: >-
+      A regra é essa, com exceções que o artigo não indica. Não se aplica a nacionais do Espaço Económico Europeu, de Estados com acordo de livre
+      circulação com a União Europeia, nem a refugiados e apátridas reconhecidos.
+    fontes: [dl-166]
+  - texto: O património mobiliário e os bens móveis sujeitos a registo não podem passar 60 vezes o IAS, cerca de 32.200 euros em cada categoria
+    classificacao: confirmada
+    explicacao: >-
+      São duas condições separadas. Com o IAS de 2026, de 537,13 euros, 60 vezes são 32.227,80 euros. Quando houver IAS de 2027, o limite sobe.
+    fontes: [dl-166, ias-2026]
+    destaque: true
+  - texto: O valor de referência é 50% do IAS, com majorações por parentalidade e desemprego
+    classificacao: confirmada
+    explicacao: O valor depende também da composição do agregado e dos rendimentos.
+    fontes: [dl-166]
+  - texto: No cálculo contam os rendimentos dos três meses anteriores ao pedido, incluindo os apoios regulares à habitação
+    classificacao: confirmada
+    explicacao: >-
+      É a regra geral do decreto-lei. Há exceções: os rendimentos de capitais e prediais contam pelo ano civil anterior, e as pensões pelo valor
+      pago na data do pedido.
+    fontes: [dl-166]
+  - texto: Os beneficiários do rendimento social de inserção e das pensões passam oficiosamente para a nova prestação, com salvaguarda dos valores
+    classificacao: confirmada
+    explicacao: >-
+      O decreto-lei prevê a passagem sem pedido e garante o valor que recebem. No rendimento social de inserção, a garantia vale durante o
+      período de atribuição em curso. Para as pensões de viuvez e orfandade no mesmo agregado, o artigo 57.º manda calcular o valor pelas novas
+      regras e não repete a garantia. O preâmbulo diz que a conversão não reduz a proteção. Quem recebe subsídios sociais de parentalidade ou de
+      desemprego mantém-nos até ao fim.
+    fontes: [dl-166]
+  - texto: A prestação desce gradualmente à medida que sobem os rendimentos do trabalho
+    classificacao: confirmada
+    explicacao: >-
+      A componente de incentivo ao trabalho soma ao cálculo os primeiros rendimentos, até 20% do IAS, e metade do resto.
+    fontes: [dl-166]
+  - texto: Beneficiários em idade ativa que não trabalham têm de estar disponíveis para atividades solidárias até 15 horas por semana
+    classificacao: confirmada
+    explicacao: >-
+      O limite pode subir em certos casos, até 20 horas. Há dispensas, por exemplo para estudantes, cuidadores informais principais e pessoas com
+      incapacidade de 80% ou mais.
+    fontes: [dl-166]
+  - texto: O Governo estima que 6% dos futuros beneficiários possam receber menos do que no sistema anterior
+    classificacao: confirmada
+    explicacao: >-
+      É a estimativa publicada pelo Governo. O Governo diz também que nenhum dos atuais beneficiários é prejudicado.
+    fontes: [governo-94]
+  - texto: O Orçamento do Estado para 2027 prevê 734,3 milhões de euros para a prestação, mais 10,1% do que em 2026
+    classificacao: confirmada
+    explicacao: >-
+      O relatório do Orçamento indica 734,3 milhões em 2027 e 667,1 milhões de execução prevista em 2026 para as 13 prestações. A subida é de 10,1%.
+    fontes: [oe2027]
+  - texto: O Governo estima poupar cerca de 3,2 milhões de euros por ano com um único sistema informático
+    classificacao: confirmada
+    explicacao: Uma secretária de Estado deu esse valor numa audição parlamentar.
+    fontes: [rtp-poupanca]
+  - texto: O Governo pediu urgência invocando o risco de perder cerca de 620 milhões de euros do PRR
+    classificacao: confirmada
+    explicacao: O pedido de urgência ao Parlamento refere a perda de cerca de 620 milhões de euros se a reforma não avançasse.
+    fontes: [eco-urgencia]
+  - texto: O Presidente promulgou o diploma a 7 de agosto e avisou que a simplificação não pode diminuir a proteção social
+    classificacao: confirmada
+    explicacao: >-
+      O decreto-lei indica a promulgação a 7 de agosto. A RTP cita o aviso do Presidente.
+    fontes: [dl-166, rtp-promulgacao]
+  - texto: A votação de alterações na especialidade, marcada para 16 de dezembro, foi adiada a pedido da Iniciativa Liberal
+    classificacao: confirmada
+    explicacao: >-
+      A comissão de Trabalho adiou a votação da apreciação parlamentar. Sem alterações aprovadas, a prestação começa com o texto do Governo.
+    fontes: [je-adiamento, eco-adiamento]
+fontes:
+  - id: dl-166
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 166/2026, que cria a prestação social única
+    data: 13 de agosto de 2026
+    url: https://files.diariodarepublica.pt/1s/2026/08/15600/0001100041.pdf
+    tipo: primaria
+  - id: ias-2026
+    entidade: Diário da República
+    titulo: Portaria n.º 480-A/2025/1, valor do IAS para 2026
+    data: 30 de dezembro de 2025
+    url: https://files.diariodarepublica.pt/1s/2025/12/25001/0000200002.pdf
+    tipo: primaria
+  - id: governo-94
+    entidade: Governo de Portugal
+    titulo: Prestação Social Única aumenta ou mantém apoio para 94% dos futuros beneficiários
+    url: https://portugal.gov.pt/gc25/comunicacao/noticias/prestacao-social-unica-aumenta-ou-mantem-apoio-para-94-dos-futuros-beneficiarios
+    tipo: primaria
+  - id: oe2027
+    entidade: Ministério das Finanças
+    titulo: Relatório do Orçamento do Estado para 2027
+    data: 8 de outubro de 2026
+    url: https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/documentos/Financas/20261008-CM-Relat%C3%B3rio-do-Or%C3%A7amento-do-Estado-27.pdf
+    tipo: primaria
+  - id: lusa
+    entidade: Agência Lusa, no Observador
+    titulo: Prestação Social Única começa a ser paga em janeiro sem alterações do Parlamento
+    data: 30 de dezembro de 2026
+    url: https://observador.pt/2026/12/30/prestacao-social-unica-comeca-a-ser-paga-em-janeiro-sem-alteracoes-do-parlamento/
+    tipo: secundaria
+  - id: rtp-poupanca
+    entidade: RTP
+    titulo: Governo aponta a poupança de 3,2 milhões anuais com sistema único na PSU
+    url: https://www.rtp.pt/noticias/economia/governo-aponta-a-poupanca-de-32-milhoes-anuais-com-sistema-unico-na-psu_n1748258
+    tipo: secundaria
+  - id: eco-urgencia
+    entidade: ECO
+    titulo: Parlamento aprova pedido do Governo para discutir Prestação Social Única em dez dias
+    data: 2 de junho de 2026
+    url: https://eco.sapo.pt/2026/06/02/parlamento-aprova-pedido-do-governo-para-discutir-prestacao-social-unica-em-dez-dias/
+    tipo: secundaria
+  - id: rtp-promulgacao
+    entidade: RTP
+    titulo: Presidente da República promulga decreto-lei que cria a Prestação Social Única
+    url: https://www.rtp.pt/noticias/politica/presidente-da-republica-promulga-decreto-lei-que-cria-a-prestacao-social-unica_n1758254
+    tipo: secundaria
+  - id: je-adiamento
+    entidade: Jornal Económico
+    titulo: Livre e PCP lamentam adiamento da votação da apreciação parlamentar à PSU
+    data: 16 de dezembro de 2026
+    url: https://jornaleconomico.sapo.pt/noticias/livre-e-pcp-lamentam-adiamento-da-votacao-da-apreciacao-parlamentar-a-psu/
+    tipo: secundaria
+  - id: eco-adiamento
+    entidade: ECO
+    titulo: Adiada votação da Prestação Social Única para janeiro
+    data: 16 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/16/adiada-votacao-da-prestacao-social-unica-por-pedido-da-il-e-preciso-tempo-para-analisar-propostas/
+    tipo: secundaria
+correcoes: []

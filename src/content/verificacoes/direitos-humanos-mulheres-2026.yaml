@@ -1,0 +1,155 @@
+titulo: Números sobre a violência contra as mulheres em 2026 conferem, mas falta contexto sobre os femicídios
+tema: Sociedade
+verificadoEm: 2026-12-31
+resumo: >-
+  Os números do artigo de opinião conferem com as fontes. Falta contexto: até 15 de novembro, as mulheres assassinadas
+  em Portugal subiram de 24 para 30, mas os femicídios passaram de 21 para 20. Os 32% da ONU vêm de um inquérito com só
+  54 respostas. Não confirmámos a posição do Conselho da Europa «em dezembro último».
+artigo:
+  titulo: '2026: um ano de retrocesso dos direitos humanos'
+  autor: Ana Leonor Marciano
+  orgao: SAPO
+  publicadoEm: 2026-12-30
+  url: https://sapo.pt/artigo/2026-um-ano-de-retrocesso-dos-direitos-humanos-6b3537a68a37cc8e25ca95d7
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do SAPO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - É um artigo de opinião. Verificámos só os factos. O título, que fala num «ano de retrocesso», é uma avaliação da autora e não conta para o índice.
+  - Não abrimos os documentos originais da UMAR. Usámos notícias que citam o comunicado e as conferências de imprensa. A contagem da UMAR baseia-se em casos noticiados, e não em dados da polícia.
+  - A Comissão para a Cidadania e a Igualdade de Género confirma a publicação dos dados do 3.º trimestre. O total de ocorrências está num painel interativo que não conseguimos ler. Usámos uma notícia que cita esses dados.
+  - O site do Conselho da Europa recusou o acesso. Lemos o relatório de 2025 sobre Portugal numa cópia oficial portuguesa.
+  - Os dados de 2026 para Portugal são provisórios.
+afirmacoes:
+  - texto: Pelo menos 33 mulheres foram assassinadas em Portugal em 2026, contra 26 em todo o ano de 2025, mais cerca de 27%
+    classificacao: confirmada
+    explicacao: >-
+      São os números da UMAR, e a conta está certa: 26,9%. O total inclui todos os assassinatos de mulheres, e não só os
+      femicídios. O ano de 2026 ainda não estava fechado. No mesmo período dos dois anos, até 15 de novembro, a subida foi
+      de 24 para 30, ou seja, 25%.
+    fontes: [rtp-umar, obs-2025]
+    destaque: true
+  - texto: Até 15 de novembro houve 30 mortes, 20 delas femicídios, e 38 tentativas de femicídio
+    classificacao: confirmada
+    explicacao: >-
+      Os valores conferem, incluindo os 18 femicídios em relações de intimidade e os dois de meninas por vingança. O artigo
+      não compara com 2025. No mesmo período desse ano, a UMAR contou 21 femicídios e 40 tentativas, em dados preliminares.
+      O total de femicídios quase não mudou, mas os cometidos em relações de intimidade subiram de 16 para 18.
+    fontes: [obs-2026, rtp-umar, obs-2025]
+    destaque: true
+  - texto: Em 13 dos 18 femicídios na intimidade havia violência anterior, conhecida por terceiros em 11 e denunciada em 7
+    classificacao: confirmada
+    explicacao: Os três valores conferem com o comunicado da UMAR. A denúncia às autoridades existia em 39% dos 18 casos.
+    fontes: [rtp-umar]
+  - texto: PSP e GNR registaram 23.634 ocorrências de violência doméstica entre janeiro e setembro de 2026, mais cerca de 3%
+    classificacao: confirmada
+    explicacao: >-
+      A soma dos três trimestres dá 23.634, mais 692 do que as 22.942 do mesmo período de 2025, ou seja, 3,0%. São
+      participações às autoridades: uma subida pode refletir mais violência, mais denúncias ou ambas. Nos mesmos meses, as
+      mortes em contexto de violência doméstica passaram de 21 para 20.
+    fontes: [ed-cig, cig-t3]
+    destaque: true
+  - texto: Cerca de 47 mil mulheres e raparigas foram mortas em 2025 por companheiros ou familiares, uma a cada onze minutos
+    classificacao: confirmada
+    explicacao: >-
+      É a estimativa publicada pela ONU em 24 de novembro de 2026. Dá 129 mortes por dia, uma a cada 11,2 minutos. A
+      estimativa para 2024 era de 50 mil. A ONU avisa que a descida se deve sobretudo a melhores dados e não mostra uma
+      redução real.
+    fontes: [unodc]
+  - texto: Cerca de 840 milhões de mulheres e raparigas sofreram violência por parceiro íntimo ou violência sexual por outros
+    classificacao: confirmada
+    explicacao: >-
+      É a estimativa da Organização Mundial da Saúde para a violência ao longo da vida, quase uma em cada três mulheres. Foi
+      publicada em novembro de 2025, com estimativas referentes a 2023. Segundo a organização, a proporção quase não mudou
+      desde 2000.
+    fontes: [oms, oms-ficha]
+  - texto: Mais de 230 milhões de mulheres e raparigas vivem com as consequências da mutilação genital feminina
+    classificacao: confirmada
+    explicacao: >-
+      É a estimativa da UNICEF, publicada em março de 2024. São mais 30 milhões do que na estimativa de 2016. O número junta
+      mulheres adultas e crianças.
+    fontes: [unicef]
+  - texto: 32% dos mecanismos nacionais de igualdade de género inquiridos perderam influência nos últimos dois anos
+    classificacao: confirmada
+    explicacao: >-
+      O valor está no relatório da ONU de 2026, que fala em perda de «poder institucional». O inquérito teve só 54 respostas,
+      por isso 32% são cerca de 17 organismos. É o que os próprios organismos declararam, e não uma medição externa.
+    fontes: [onu-genero]
+  - texto: Em dezembro último, o Conselho da Europa voltou a pedir a Portugal formação, combate a estereótipos e melhores práticas
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não conseguimos abrir um documento de dezembro. O conteúdo é coerente com o relatório do GREVIO sobre Portugal, de maio
+      de 2025, que pede formação obrigatória para magistrados, formação sobre estereótipos e atenção ao historial de violência
+      nos tribunais de família. O artigo não identifica o documento nem o ano a que se refere.
+    fontes: [grevio]
+fontes:
+  - id: rtp-umar
+    entidade: RTP
+    titulo: Quase três mulheres assassinadas por mês em Portugal em 2026
+    data: 26 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/pais/quase-tres-mulheres-assassinadas-por-mes-em-portugal-em-2026_n1787805
+    tipo: secundaria
+  - id: obs-2026
+    entidade: Observador
+    titulo: Portugal registou 20 femicídios e 38 tentativas entre janeiro e 15 de novembro
+    data: 24 de novembro de 2026
+    url: https://observador.pt/2026/11/24/portugal-registou-20-femicidios-e-38-tentativas-entre-janeiro-e-15-de-novembro/
+    tipo: secundaria
+  - id: obs-2025
+    entidade: Observador
+    titulo: Pelo menos 24 mulheres assassinadas em 2025 até 15 de novembro
+    data: 24 de novembro de 2025
+    url: https://observador.pt/2025/11/24/pelo-menos-24-mulheres-assassinadas-em-2025-ate-15-de-novembro/
+    tipo: secundaria
+  - id: cig-t3
+    entidade: Comissão para a Cidadania e a Igualdade de Género
+    titulo: Dados trimestrais de crimes de violência doméstica, 3.º trimestre de 2026
+    data: 16 de novembro de 2026
+    url: https://www.cig.gov.pt/2026/11/dados-trimestrais-de-crimes-de-violencia-domestica-3-o-trimestre-de-2026/
+    tipo: primaria
+  - id: ed-cig
+    entidade: Executive Digest
+    titulo: Violência doméstica matou 20 pessoas até setembro e denúncias aumentaram 28%
+    data: 16 de novembro de 2026
+    url: https://executivedigest.sapo.pt/violencia-domestica-matou-20-pessoas-ate-setembro-e-denuncias-aumentaram-28/
+    tipo: secundaria
+  - id: unodc
+    entidade: Gabinete das Nações Unidas contra a Droga e o Crime e ONU Mulheres
+    titulo: Five women killed every hour by a partner or close relative in 2025
+    data: 24 de novembro de 2026
+    url: https://www.unodc.org/unodc/en/press/releases/2026/November/five-women-killed-every-hour-by-a-partner-or-close-relative-in-2025.html
+    tipo: primaria
+  - id: oms
+    entidade: Organização Mundial da Saúde
+    titulo: 'Lifetime toll: 840 million women faced partner or sexual violence'
+    data: 19 de novembro de 2025
+    url: https://www.who.int/news/item/19-11-2025-lifetime-toll--840-million-women-faced-partner-or-sexual-violence
+    tipo: primaria
+  - id: oms-ficha
+    entidade: Organização Mundial da Saúde
+    titulo: Violence against women, ficha informativa
+    url: https://www.who.int/news-room/fact-sheets/detail/violence-against-women
+    tipo: primaria
+  - id: unicef
+    entidade: UNICEF
+    titulo: Over 230 million girls and women alive today have been subjected to female genital mutilation
+    data: 8 de março de 2024
+    url: https://www.unicef.org/press-releases/over-230-million-girls-and-women-alive-today-have-been-subjected-female-genital
+    tipo: primaria
+  - id: onu-genero
+    entidade: ONU Mulheres e Divisão de Estatística das Nações Unidas
+    titulo: 'Progress on the Sustainable Development Goals: The gender snapshot 2026'
+    data: setembro de 2026
+    url: https://unstats.un.org/sdgs/gender-snapshot/2026/GenderSnapshot2026.pdf
+    tipo: primaria
+  - id: grevio
+    entidade: GREVIO, Conselho da Europa
+    titulo: Building trust by delivering support, protection and justice, relatório temático sobre Portugal
+    data: 27 de maio de 2025
+    url: https://www.cig.gov.pt/wp-content/uploads/2025/05/GREVIO20255-First-thematic-evaluation-report-Portugal_eng_web.pdf
+    tipo: primaria

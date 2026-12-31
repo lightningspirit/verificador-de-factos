@@ -1,0 +1,76 @@
+titulo: "Menos de 1% dos fogos causaram 81% da área ardida: certo em julho e quase igual em outubro"
+tema: Ambiente
+verificadoEm: 2026-12-31
+resumo: >-
+  O título está certo e continua quase igual: até 15 de outubro, 1% dos fogos causou 82% da área ardida. O problema está nas causas. Os 42% de queimas e queimadas são uma parte dos fogos com causa apurada, e não de todos os fogos. Outros dados mudaram depois de julho: 2026 passou do terceiro para o sexto lugar em área ardida desde 2016.
+artigo:
+  titulo: "Menos de 1% dos fogos deste ano causaram 81% da área ardida"
+  autor: "Agência Lusa"
+  orgao: "Observador"
+  publicadoEm: 2026-08-06
+  url: https://observador.pt/2026/08/06/menos-de-1-dos-fogos-deste-ano-causaram-81-da-area-ardida/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: "Texto completo lido na página do Observador em 31 de dezembro de 2026."
+dadosAte: 2026-12-31
+limites:
+  - "O artigo usa dados até 31 de julho. Comparámos com o último relatório do ICNF que encontrámos, até 15 de outubro."
+  - "Os dados do ICNF de 2026 são provisórios e só incluem Portugal continental."
+  - "As percentagens sobre o número total de fogos são o nosso cálculo com os quadros do ICNF."
+afirmacoes:
+  - texto: "Menos de 1% dos fogos deste ano causaram 81% da área ardida"
+    classificacao: confirmada
+    explicacao: >-
+      Foram 44 grandes incêndios em 5.755, ou 0,8%. Arderam neles 43.573 dos 53.731 hectares. Até 15 de outubro, foram 84 em 8.374, ou 1%, com 82% da área.
+    fontes: [icnf-julho, icnf-outubro]
+    central: true
+    destaque: true
+  - texto: "Até 31 de julho houve 5.755 incêndios rurais e 53.731 hectares ardidos"
+    classificacao: confirmada
+    explicacao: >-
+      Arderam 24.129 hectares de povoamentos, 22.724 de matos e 6.878 de agricultura. Até 15 de outubro, o total subiu para 8.374 incêndios e 74.377 hectares.
+    fontes: [icnf-julho, icnf-outubro]
+  - texto: "2026 é já o terceiro ano com mais área ardida desde 2016, atrás de 2017 e 2022"
+    classificacao: desatualizada
+    explicacao: >-
+      Era verdade até 31 de julho. Até 15 de outubro, 2026 passou para o sexto lugar, com menos 48% de área ardida do que a média dos dez anos anteriores.
+    fontes: [icnf-julho, icnf-outubro]
+    destaque: true
+  - texto: "42% dos fogos tiveram origem em queimas e queimadas"
+    classificacao: enganadora
+    explicacao: >-
+      Os 42% referem-se só aos 3.747 incêndios com causa apurada, que são 65% do total. Dariam cerca de 27% de todos os fogos. Até outubro, a parte das queimas e queimadas desceu para 31% das causas apuradas. O fogo posto subiu de 16% para 22%.
+    fontes: [icnf-julho, icnf-outubro]
+    destaque: true
+  - texto: "Foram investigados 81% dos incêndios, responsáveis por 30% da área ardida"
+    classificacao: confirmada
+    explicacao: >-
+      O valor estava certo e mostra um limite dos dados: em julho, faltava concluir a investigação dos fogos que causaram 70% da área ardida. Em outubro, os fogos investigados já representavam 98% da área.
+    fontes: [icnf-julho, icnf-outubro]
+  - texto: "Houve cinco incêndios com mil hectares ou mais, e o de Valpaços foi o maior, com 13.849 hectares"
+    classificacao: desatualizada
+    explicacao: >-
+      Era o que dizia o relatório de julho. Até 15 de outubro foram 11. A área de Valpaços foi revista para 11.619 hectares, e o maior passou a ser o de Vouzela, com 12.746.
+    fontes: [icnf-julho, icnf-outubro]
+  - texto: "Porto, Braga e Viana do Castelo tiveram mais incêndios. Vila Real, Viseu e Bragança tiveram mais área ardida"
+    classificacao: confirmada
+    explicacao: >-
+      Os valores por distrito conferem com o relatório de julho. Vila Real tinha 14.368 hectares, 27% do total.
+    fontes: [icnf-julho]
+fontes:
+  - id: icnf-julho
+    entidade: "ICNF"
+    titulo: "3.º relatório provisório de incêndios rurais de 2026, 1 de janeiro a 31 de julho"
+    data: "3 de agosto de 2026"
+    url: https://www.icnf.pt/api/file/doc/b40f28f501689f36
+    tipo: primaria
+  - id: icnf-outubro
+    entidade: "ICNF"
+    titulo: "8.º relatório provisório de incêndios rurais de 2026, 1 de janeiro a 15 de outubro"
+    data: "16 de outubro de 2026"
+    url: https://www.icnf.pt/api/file/doc/97f873de469be10c
+    tipo: primaria

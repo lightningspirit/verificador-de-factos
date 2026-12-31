@@ -15,7 +15,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.1'
+versaoMetodo: '1.2'
 acesso:
   tipo: integral
   nota: Texto lido na página do SAPO em 31 de dezembro de 2026.
@@ -169,3 +169,6 @@ fontes:
     data: 28 de maio de 2022
     url: https://eco.sapo.pt/2022/05/28/pedro-dominguinhos-e-o-novo-presidente-da-comissao-de-acompanhamento-do-prr/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: O índice passou de 5 para 5,5. O método 1.2 arredonda ao meio ponto mais próximo, em vez do número inteiro. As classificações não mudaram.

@@ -27,7 +27,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - `destaque: true` mostra a afirmação na homepage. Usa poucas por artigo.
 - `tema` é a categoria e a base do link. Usa um tema que já exista, com a mesma grafia, e cria outro só se nenhum servir. Não o mudes depois de publicar: o link `/<tema>/<id>/` deixa de funcionar.
 - `/verificacoes/<id>/` redireciona sempre para o artigo. O build cria `_redirects`. Os guardados do leitor usam este link.
-- O índice é calculado. Não o escrevas no ficheiro.
+- O índice é calculado e arredondado ao meio ponto mais próximo. Não o escrevas no ficheiro.
 - Um erro comunicado por um leitor é uma pista, não uma prova. Confirma-o nas fontes antes de corrigir.
 - Não escrevas nos ficheiros, commits ou pull requests nomes, emails ou links internos de quem trabalha no projeto.
 - Omite no nosso texto o nome de pessoas privadas. O título e o link do artigo original ficam como foram publicados.

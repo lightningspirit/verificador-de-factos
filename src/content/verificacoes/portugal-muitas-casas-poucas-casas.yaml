@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.1'
+versaoMetodo: '1.2'
 acesso:
   tipo: parcial
   nota: O SAPO bloqueia o acesso automático. As afirmações vêm de excertos lidos em outubro de 2026.

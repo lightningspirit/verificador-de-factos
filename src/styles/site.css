@@ -113,10 +113,13 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .indice { display: grid; gap: 10px; max-width: 260px; }
 .indice p { display: flex; align-items: baseline; gap: 10px; color: var(--suave); }
 .indice strong { font: 600 56px/1 var(--serif); font-variant-numeric: lining-nums; color: var(--tinta); }
+.indice.grande { max-width: 280px; }
+.indice.grande p { white-space: nowrap; }
 .indice.grande strong { font-size: 88px; }
 .segmentos { display: flex; gap: 3px; }
 .segmentos i { flex: 1; height: 8px; border: 1px solid var(--tinta); }
 .segmentos i.cheio { background: var(--tinta); }
+.segmentos i.meio { background: linear-gradient(to right, var(--tinta) 50%, transparent 50%); }
 
 /* Homepage */
 .destaques { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; padding-top: 32px; }

@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.1'
+versaoMetodo: '1.2'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no SAPO.
@@ -143,3 +143,5 @@ fontes:
 correcoes:
   - data: 2026-12-31
     descricao: Acrescentámos aos limites a razão pela qual o limite de 6 no índice não se aplica. As classificações e o índice não mudaram.
+  - data: 2026-12-31
+    descricao: O índice passou de 7 para 6,5. O método 1.2 arredonda ao meio ponto mais próximo, em vez do número inteiro. As classificações não mudaram.

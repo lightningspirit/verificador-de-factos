@@ -19,6 +19,10 @@ it('ignora dados corrompidos e ids inválidos', () => {
   expect(ler(armazem('{"a":1}'))).toEqual([]);
   expect(ler(armazem(JSON.stringify([null, { ...item, id: '../x' }, item])))).toEqual([item]);
 });
+it('aceita meios pontos e recusa outros decimais ou valores fora da escala', () => {
+  const com = (indice: number) => ({ ...item, indice });
+  expect(ler(armazem(JSON.stringify([com(8.5), com(8.3), com(9.5), com(-0.5)])))).toEqual([com(8.5)]);
+});
 it('não falha se o browser bloquear o armazenamento', () => {
   const falha = { getItem: () => { throw new Error(); }, setItem: () => { throw new Error(); } };
   expect(ler(falha)).toEqual([]);

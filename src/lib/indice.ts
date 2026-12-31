@@ -53,7 +53,8 @@ export function calcularIndice(afirmacoes: readonly Avaliavel[]): Resultado {
     return { ...base, indice: null, exato: null, limitado: false, limite: null };
   }
   const exato = (tercos * INDICE_MAXIMO) / (3 * verificaveis);
-  const arredondado = Math.round(exato);
+  // Ao meio ponto mais próximo. A meio de dois valores, para cima.
+  const arredondado = Math.round(exato * 2) / 2;
   const central = (c: Classificacao) => afirmacoes.some((a) => a.central && a.classificacao === c);
   const limite: Resultado['limite'] = central('incorreta')
     ? { classificacao: 'incorreta', maximo: LIMITE_CENTRAL_INCORRETA }
@@ -63,6 +64,10 @@ export function calcularIndice(afirmacoes: readonly Avaliavel[]): Resultado {
   const indice = limite ? Math.min(arredondado, limite.maximo) : arredondado;
   return { ...base, indice, exato, limitado: indice < arredondado, limite };
 }
+
+/** Um segmento por ponto da escala. O meio ponto enche metade de um segmento. */
+export const segmentos = (indice: number) =>
+  Array.from({ length: INDICE_MAXIMO }, (_, i) => (indice >= i + 1 ? 'cheio' : indice > i ? 'meio' : 'vazio'));
 
 /** Uma entrada por classificação presente, por ordem, como «2 confirmadas». */
 export function itensContagem(contagem: Record<Classificacao, number>) {

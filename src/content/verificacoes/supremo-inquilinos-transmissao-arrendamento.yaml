@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.1'
+versaoMetodo: '1.2'
 acesso:
   tipo: integral
   nota: O site do Público recusou o acesso automático. O texto completo foi copiado da página por uma pessoa.

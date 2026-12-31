@@ -10,4 +10,4 @@ export const SITE = {
   // Preencha só quando o repositório for público: https://github.com/<conta>/<repositório>/issues/new?template=erro.yml
   contacto: '',
 };
-export const VERSAO_METODO = '1.1';
+export const VERSAO_METODO = '1.2';

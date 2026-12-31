@@ -85,7 +85,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
         <div class="texto">
           <p>Cada afirmação verificável vale entre 0 e 1 ponto: confirmada 1, desatualizada 2/3, enganadora 1/3, incorreta 0.</p>
           {r.exato !== null
-            ? <p>{numero(r.pontos)} pontos em {r.verificaveis} possíveis. Em {INDICE_MAXIMO}, dá {numero(r.exato, 1)}. {r.limitado && r.limite ? `Uma afirmação central é ${ROTULOS[r.limite.classificacao][0].toLowerCase()}, por isso o índice não passa de ${r.limite.maximo}. ` : ''}O índice é {r.indice}.</p>
+            ? <p>{numero(r.pontos)} pontos em {r.verificaveis} possíveis. Em {INDICE_MAXIMO}, dá {numero(r.exato, 1)}. {r.limitado && r.limite ? `Uma afirmação central é ${ROTULOS[r.limite.classificacao][0].toLowerCase()}, por isso o índice não passa de ${r.limite.maximo}. ` : ''}{r.indice !== null && `O índice é ${numero(r.indice)}.`}</p>
             : <p>Só {r.verificaveis} de {r.total} afirmações são verificáveis. Abaixo de metade, a página não mostra índice.</p>}
           <p class="nota">O índice mede as afirmações factuais. Não avalia opiniões nem orientação política.</p>
         </div>

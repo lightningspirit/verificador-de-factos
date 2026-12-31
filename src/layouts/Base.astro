@@ -2,6 +2,7 @@
 import '@fontsource-variable/source-serif-4/standard.css';
 import '@fontsource-variable/libre-franklin/wght.css';
 import '../styles/site.css';
+import Marca from '../components/Marca.astro';
 import Pesquisa from '../components/Pesquisa.astro';
 import { SITE } from '../config';
 interface Props { titulo?: string; descricao: string; capa?: boolean; nota?: string; tipo?: string; semBarra?: boolean; noticias?: boolean }
@@ -33,7 +34,7 @@ const menu = [['/', 'Notícias'], ['/#afirmacoes', 'Afirmações'], ['/guardados
     <div class="folha">
       <header>
         <div class="barra">
-          {capa ? <span class="nota">{nota}</span> : <a class="nome" href="/">{SITE.nome}</a>}
+          {capa ? <span class="nota">{nota}</span> : <a class="nome" href="/"><Marca />{SITE.nome}</a>}
           {!capa && !semBarra && <Pesquisa />}
           <button type="button" id="tema" role="switch" aria-checked="false" aria-label="Modo escuro" title="Modo escuro" hidden>
             <span class="calha" aria-hidden="true">
@@ -42,7 +43,7 @@ const menu = [['/', 'Notícias'], ['/#afirmacoes', 'Afirmações'], ['/guardados
             </span>
           </button>
         </div>
-        {capa && <div class="capa"><h1><a class="nome" href="/">{SITE.nome}</a></h1><p class="nota">{SITE.lema}</p><Pesquisa grande /></div>}
+        {capa && <div class="capa"><h1><a class="nome" href="/"><Marca />{SITE.nome}</a></h1><p class="nota">{SITE.lema}</p><Pesquisa grande /></div>}
         <nav class:list={['menu', { centro: capa }]} aria-label="Principal">
           {menu.map(([href, rotulo]) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : noticias && href === '/' ? 'true' : undefined}>{rotulo}</a>)}
         </nav>

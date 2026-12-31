@@ -1,0 +1,110 @@
+titulo: Um em cada cinco contribuintes é estrangeiro, mas o saldo de 16,3 mil milhões não conta tudo
+tema: Imigração
+verificadoEm: 2026-12-31
+resumo: >-
+  Os estrangeiros são 19,7% dos contribuintes da Segurança Social. O saldo de 16,3 mil milhões de euros exclui apoios como
+  o abono de família e o RSI. Com eles, desce para cerca de 14,4 mil milhões. O número de contribuintes estrangeiros
+  não «quase quadruplicou»: é 5,5 vezes maior. O que quase quadruplicou foi o seu peso no total.
+artigo:
+  titulo: Imigrantes representam um quinto dos contribuintes para a Segurança Social e geraram saldo líquido de 16,3 mil milhões em dez anos
+  autor: Marina Ferreira
+  orgao: Observador
+  publicadoEm: 2026-05-28
+  url: https://observador.pt/2026/05/28/imigrantes-ja-representam-um-quinto-das-contribuicoes-para-a-seguranca-social-e-geraram-saldo-liquido-de-163-mil-milhoes-em-dez-anos/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo, na versão corrigida pelo Observador às 21h16 do dia da publicação.
+dadosAte: 2026-12-31
+limites:
+  - «Imigrantes» são aqui pessoas de nacionalidade estrangeira. Quem já tem nacionalidade portuguesa não entra nesta conta.
+  - O total de 1.115.541 conta quem descontou em algum momento de 2025. Num só mês são menos, cerca de 840 mil em dezembro de 2025.
+  - Não conseguimos abrir o relatório do Observatório das Migrações. O número de contribuintes em 2015 vem da notícia da RTP que o cita.
+  - O Governo considera que não se pode calcular um saldo exato, porque faltam receitas e despesas. Os saldos aqui indicados são só contribuições menos prestações.
+  - Avaliámos sobretudo a parte sobre imigrantes. Não classificámos os números sobre a despesa com pensões e o Complemento Solidário para Idosos.
+afirmacoes:
+  - texto: Os imigrantes são um quinto dos contribuintes da Segurança Social. Eram 5,1% em 2015 e são 19,7% em 2025
+    classificacao: confirmada
+    explicacao: >-
+      São os valores do Conselho das Finanças Públicas, que conta 1.115.541 contribuintes estrangeiros em 2025. Outra medida do
+      trabalho é a taxa de emprego dos 15 aos 64 anos. Em 2025, foi de 74,1% nos estrangeiros e de 73,9% nos
+      portugueses, segundo o Eurostat.
+    fontes: [cfp, eurostat-emprego, observador-ss]
+    central: true
+    destaque: true
+  - texto: Os imigrantes geraram um saldo líquido de 16,3 mil milhões de euros em dez anos
+    classificacao: enganadora
+    explicacao: >-
+      O valor é do Conselho das Finanças Públicas, mas só desconta as prestações do regime contributivo, como o desemprego, a doença e
+      a parentalidade. O mesmo relatório mostra mais 1,9 mil milhões em apoios não contributivos, como o abono de família e o RSI. Com
+      eles, o saldo é de cerca de 14,4 mil milhões. O texto refere o regime contributivo, mas nem ele nem o título
+      dizem que faltam os outros apoios. De 2015 a 2025 são onze anos, e não dez.
+    fontes: [cfp, observador-ss]
+    central: true
+    destaque: true
+  - texto: Os contribuintes estrangeiros quase quadruplicaram desde 2015
+    classificacao: incorreta
+    explicacao: >-
+      Passaram de 204.150 para 1.115.541. É 5,5 vezes o número inicial. O que quase quadruplicou foi o peso no total de
+      contribuintes, de 5,1% para 19,7%. É isso que diz o relatório.
+    fontes: [cfp, rtp-om]
+    destaque: true
+  - texto: Sem trabalhadores estrangeiros, o número de contribuintes teria praticamente estabilizado em 2024 e 2025
+    classificacao: confirmada
+    explicacao: >-
+      Os contribuintes portugueses aumentaram 9.314 em 2024 e 3.054 em 2025. Os estrangeiros aumentaram 143.817 e
+      67.367. É um cálculo simples. Não mostra o que teria acontecido ao emprego sem imigração.
+    fontes: [cfp]
+  - texto: As contribuições de estrangeiros passaram de 481 milhões para 4,1 mil milhões de euros, e as prestações contributivas de 77 para 430 milhões
+    classificacao: confirmada
+    explicacao: >-
+      Os quatro valores estão no relatório e comparam 2015 com 2025. Com os apoios não contributivos, as
+      prestações de 2025 sobem para 822 milhões. As contribuições continuam a ser cinco vezes maiores.
+    fontes: [cfp]
+  - texto: Mais de metade da subida do número de contribuintes em 2025 deve-se a estrangeiros
+    classificacao: confirmada
+    explicacao: >-
+      É muito mais do que metade. Na decomposição do relatório, os estrangeiros são 67.367 dos 70.421 novos contribuintes, ou 96%.
+    fontes: [cfp]
+  - texto: Os estrangeiros recebem menos prestações face ao que descontam, por serem mais jovens e estarem no início da carreira
+    classificacao: confirmada
+    explicacao: >-
+      É a explicação do Conselho das Finanças Públicas. O relatório avisa, e o artigo também, que o saldo pode diminuir
+      nas próximas décadas, quando estes trabalhadores tiverem direito a pensões.
+    fontes: [cfp]
+  - texto: A Segurança Social teve em 2025 um excedente máximo de 6,6 mil milhões de euros
+    classificacao: confirmada
+    explicacao: O valor é de 6.657 milhões, sem os fundos europeus FSE e FEAC. O arredondamento correto é 6,7 mil milhões.
+    fontes: [cfp]
+  - texto: Na Caixa Geral de Aposentações, havia 0,70 subscritores por aposentado no final de 2024
+    classificacao: incorreta
+    explicacao: O valor de 0,70 é do final de 2025. No final de 2024 era 0,73. O artigo atribui os dois valores ao mesmo ano.
+    fontes: [cfp]
+fontes:
+  - id: cfp
+    entidade: Conselho das Finanças Públicas
+    titulo: Evolução Orçamental da Segurança Social e da CGA em 2025, Relatório n.º 04/2026
+    data: maio de 2026
+    url: https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp-rel-04-2026.pdf
+    tipo: primaria
+  - id: eurostat-emprego
+    entidade: Eurostat
+    titulo: Taxa de emprego por nacionalidade, Portugal, 15 a 64 anos (lfsa_ergan)
+    data: atualização de 10 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ergan?geo=PT&sex=T&unit=PC&age=Y15-64&sinceTimePeriod=2022
+    tipo: primaria
+  - id: rtp-om
+    entidade: Lusa, via RTP
+    titulo: Imigrantes representam 14% das contribuições para a segurança social
+    data: março de 2026
+    url: https://www.rtp.pt/noticias/economia/imigrantes-representam-14-das-contribuicoes-para-a-seguranca-social_n1725074
+    tipo: secundaria
+  - id: observador-ss
+    entidade: Observador
+    titulo: Estrangeiros com contribuições pagas à Segurança Social em Portugal aumentaram mais de cinco vezes na última década
+    data: 20 de fevereiro de 2026
+    url: https://observador.pt/2026/02/20/estrangeiros-com-contribuicoes-pagas-a-seguranca-social-em-portugal-aumentaram-mais-de-cinco-vezes-na-ultima-decada/
+    tipo: secundaria

@@ -13,7 +13,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado pelo Executive Digest.
@@ -24,6 +24,7 @@ limites:
   - A candidatura e as avaliações dos peritos não são públicas.
 afirmacoes:
   - texto: «O Governo português ocultou» a contestação popular na avaliação do projeto
+    autor: Catarina Martins
     classificacao: nao-verificavel
     explicacao: >-
       Não encontrámos documentos que o provem ou desmintam. Questionada pela Lusa, a Comissão não respondeu se conhecia a contestação. Disse que a
@@ -32,36 +33,42 @@ afirmacoes:
     central: true
     destaque: true
   - texto: A Comissão Europeia «não tinha nenhuma destas informações sobre a contestação popular»
+    autor: Catarina Martins
     classificacao: incorreta
     explicacao: >-
-      Em junho de 2025, a associação de Covas do Barroso e outras duas organizações pediram à Comissão que reavaliasse o estatuto da mina. A Comissão
+      Catarina Martins diz que foi a própria Comissão a dar esta indicação. Mas, em junho de 2025, a associação de Covas do Barroso e outras duas organizações pediram à Comissão que reavaliasse o estatuto da mina. A Comissão
       rejeitou o pedido em novembro de 2025. Não sabemos o que foi dito na reunião nem o que a Comissão sabia antes da escolha, em março de 2025.
     fontes: [observador-queixa, cnn-estatuto]
   - texto: O Governo é responsável por transmitir a Bruxelas «os dados de avaliação global» dos projetos
+    autor: Catarina Martins
     classificacao: enganadora
     explicacao: >-
       Pelo regulamento europeu, é o promotor do projeto que entrega a candidatura à Comissão, com provas e um plano para facilitar a aceitação
       pública. O Governo tem outro papel: participa no conselho que dá parecer e pode opor-se a um projeto no seu território.
     fontes: [regulamento]
-  - texto: Um projeto estratégico «tem de ser aceite pela comunidade local»
+  - texto: Um projeto estratégico tem de ser aceite pela comunidade local
+    autor: Catarina Martins
     classificacao: enganadora
     explicacao: >-
       O regulamento exige um envolvimento sério das comunidades locais e um plano para facilitar a aceitação pública. Não dá às comunidades um direito de veto. A Comissão diz
       que os projetos devem cumprir requisitos de aceitação pública e pode reavaliá-los em qualquer fase.
     fontes: [regulamento, nm-ce]
   - texto: A mina é alvo de «forte contestação popular»
+    autor: Catarina Martins
     classificacao: confirmada
     explicacao: >-
       O relatório da consulta pública de 2021 já registava «forte oposição». Em junho de 2026, a Assembleia Municipal de Boticas pediu a suspensão do
       processo, por larga maioria. Em outubro, houve bloqueios aos trabalhos.
     fontes: [consulta, observador-mocao, cnn-bloqueio]
   - texto: «A população recusou vender terrenos privados e terrenos comuns baldios para a mina»
+    autor: Catarina Martins
     classificacao: enganadora
     explicacao: >-
       Os baldios de Covas do Barroso dizem que rejeitaram a proposta da empresa em assembleia. Mas parte dos proprietários vendeu: a Savannah indicava, em 2023, 90 propriedades
       vendidas ou com venda acordada. É um número da empresa.
     fontes: [observador-baldios, eco-terrenos]
   - texto: A empresa «nem sequer tem os terrenos de que necessita para fazer a prospeção»
+    autor: Catarina Martins
     classificacao: confirmada
     explicacao: >-
       Por isso pediu a servidão administrativa. A própria Savannah disse que ela dava acesso a terrenos de que ainda não era proprietária. O despacho
@@ -134,3 +141,7 @@ fontes:
     data: 20 de novembro de 2023
     url: https://eco.sapo.pt/2023/11/20/litio-savannah-diz-ser-totalmente-falso-que-esteja-a-usurpar-terrenos-em-boticas/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      Indicámos o autor das afirmações e acrescentámos que Catarina Martins atribui à Comissão a falta de informação sobre a contestação. O índice e as classificações não mudaram.

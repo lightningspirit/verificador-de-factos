@@ -1,0 +1,146 @@
+titulo: O IVA zero baixou os preços em 2023, e congelar as propinas poupa cerca de 20 euros por ano
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  Cotrim de Figueiredo diz que o IVA zero «não mexeu nos preços». Um estudo publicado pelo Banco de Portugal concluiu o contrário: 99% da
+  descida do imposto chegou aos consumidores. O aumento das propinas não seria de 14 ou 15 euros por mês, mas de 16 a 20 euros por ano.
+  Estão certas a conta sobre as rendas de 2.300 euros e a previsão de que o Orçamento perderia o excedente.
+artigo:
+  titulo: '"É um desespero. O país está a tornar-se totalmente ingovernável"'
+  autor: Ana Teresa Banha
+  orgao: Notícias ao Minuto
+  publicadoEm: 2026-11-22
+  url: https://www.noticiasaominuto.com/politica/3088458/cotrim
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo do artigo. Não vimos o comentário na SIC Notícias.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de João Cotrim de Figueiredo que o artigo cita. O título é uma opinião e não conta para o índice.
+  - Não vimos o vídeo. Um número pode ter sido mal transcrito no artigo, sobretudo «por mês» na frase sobre as propinas.
+  - O aumento das propinas é um cálculo nosso, com uma inflação de 2,3% a 2,9% sobre 697 euros, o máximo nas licenciaturas. Os mestrados e doutoramentos podem ter valores mais altos.
+  - Não avaliámos o custo de «cinco milhões» do congelamento. Não encontrámos o cálculo oficial.
+  - Não avaliámos as previsões sobre o efeito nas rendas nem se as medidas são boas ou más.
+afirmacoes:
+  - texto: O IVA zero «não mexeu nos preços finais ao consumidor»
+    classificacao: incorreta
+    explicacao: >-
+      Um estudo publicado pelo Banco de Portugal em 2024 concluiu que 99% da descida do imposto passou para os preços. O próprio banco
+      estimou que a inflação dos alimentos ficou cerca de 3,5% abaixo do que seria sem a medida. O efeito acabou quando o IVA voltou, em
+      janeiro de 2024.
+    fontes: [eco-licoes, eco-cabaz]
+    destaque: true
+  - texto: No congelamento das propinas, «estamos a falar de 14 ou 15 euros por mês»
+    classificacao: incorreta
+    explicacao: >-
+      O Governo queria subir as propinas ao ritmo da inflação. Sobre o máximo de 697 euros por ano, seriam 16 a 20 euros por ano. O
+      Governo falou em menos de dois euros por mês. O valor citado aproxima-se do aumento anual, não do mensal.
+    fontes: [ed-propinas, ed-valor]
+    destaque: true
+  - texto: O IVA zero «é regressiva»; «quem tem mais dinheiro, gasta mais, beneficia mais»
+    classificacao: enganadora
+    explicacao: >-
+      Em euros, é verdade: 29% do benefício das isenções e taxas reduzidas vai para os 20% com mais rendimento. Mas uma medida é regressiva
+      quando pesa mais, em proporção, sobre quem tem menos. Aqui acontece o contrário: as taxas reduzidas baixam o IVA médio dos mais pobres para
+      12,2%, contra 13,7% nos mais ricos.
+    fontes: [je-iva]
+  - texto: Há uma proposta para «reintegrar definitivamente» as pessoas recrutadas para o PRR
+    classificacao: enganadora
+    explicacao: >-
+      A proposta aprovada obriga a abrir concursos para os postos que respondam a necessidades permanentes. Não converte os
+      contratos de forma automática.
+    fontes: [eco-prr]
+  - texto: Os partidos apresentaram «quase três mil propostas de alteração»
+    classificacao: confirmada
+    explicacao: Eram 2.847 na noite do último dia do prazo, um novo máximo.
+    fontes: [eco-propostas]
+  - texto: O ministro das Finanças estima que o IVA zero custe «cerca de 200 milhões» por trimestre
+    classificacao: confirmada
+    explicacao: >-
+      O ministro usou esse valor. A estimativa parece alta: em 2023, a Conta Geral do Estado registou 265,9 milhões em oito meses
+      e meio.
+    fontes: [eco-ministro, cge2023]
+  - texto: Sem o IRS de 10%, um senhorio tem de cobrar 2.760 euros para receber o que recebe hoje com 2.300
+    classificacao: confirmada
+    explicacao: >-
+      Com 10% de imposto, 2.300 euros dão 2.070 euros líquidos. Com 25%, são precisos 2.760 euros. São mais 460 euros, um pouco acima
+      dos «400» que também refere. A conta vale para contratos sujeitos à taxa geral de 25%.
+    fontes: [eco-senhorios]
+    destaque: true
+  - texto: «Nem superavit vai haver»
+    classificacao: confirmada
+    explicacao: >-
+      Dois dias depois, o Ministério das Finanças passou a prever um défice de 0,2% do PIB, ou 525 milhões de euros. É uma previsão: o
+      primeiro-ministro diz que vai evitar o défice.
+    fontes: [eco-aprovado]
+fontes:
+  - id: eco-licoes
+    entidade: ECO
+    titulo: Oposição pressiona Governo para avançar com IVA Zero. Quais são as lições do passado?
+    data: 23 de março de 2026
+    url: https://eco.sapo.pt/2026/03/23/oposicao-pressiona-governo-para-avancar-com-iva-zero-quais-sao-as-licoes-do-passado/
+    tipo: secundaria
+  - id: eco-cabaz
+    entidade: ECO
+    titulo: IVA Zero regressa ao cabaz alimentar. O que esperar da medida
+    data: 20 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/20/iva-zero-regressa-ao-cabaz-alimentar-o-que-esperar-da-medida/
+    tipo: secundaria
+  - id: ed-propinas
+    entidade: Executive Digest
+    titulo: 'OE2027: Chega e PS querem congelar propinas, Governo diz que aumento é inferior a 2 euros por mês'
+    data: 20 de novembro de 2026
+    url: https://executivedigest.sapo.pt/oe2027-chega-e-ps-querem-congelar-propinas-governo-diz-que-aumento-e-inferior-a-2-euros-por-mes/
+    tipo: secundaria
+  - id: ed-valor
+    entidade: Executive Digest
+    titulo: 'Propinas congeladas em 2027: estudantes não vão pagar mais no próximo ano letivo'
+    data: 8 de dezembro de 2026
+    url: https://executivedigest.sapo.pt/propinas-congeladas-em-2027-estudantes-nao-vao-pagar-mais-no-proximo-ano-letivo-e-ha-diplomas-e-certidoes-que-passam-a-ser-gratuitos-veja-as-mudancas/
+    tipo: secundaria
+  - id: je-iva
+    entidade: Jornal Económico
+    titulo: IVA reverte um terço da redistribuição feita pelo IRS
+    data: 29 de maio de 2025
+    url: https://jornaleconomico.sapo.pt/noticias/iva-reverte-um-terco-da-redistribuicao-feita-pelo-irs/
+    tipo: secundaria
+  - id: eco-prr
+    entidade: ECO
+    titulo: PS e Chega aprovam concursos para integrar trabalhadores do PRR na Administração Pública
+    data: 18 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/18/ps-e-chega-aprovam-concursos-para-integrar-trabalhadores-do-prr-na-administracao-publica/
+    tipo: secundaria
+  - id: eco-propostas
+    entidade: ECO
+    titulo: Partidos apresentam mais de 2.800 propostas de alteração ao Orçamento. Novo máximo histórico
+    data: 6 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/06/partidos-apresentam-2-847-propostas-de-alteracao-ao-orcamento-novo-maximo-historico/
+    tipo: secundaria
+  - id: eco-ministro
+    entidade: ECO
+    titulo: Miranda Sarmento alega que estimativa de 200 milhões para IVA zero «até é conservadora»
+    data: 10 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/10/miranda-sarmento-alega-que-estimativa-de-200-milhoes-para-iva-zero-ate-e-conservadora/
+    tipo: secundaria
+  - id: cge2023
+    entidade: Ministério das Finanças
+    titulo: Conta Geral do Estado de 2023, volume I, tomo I (quadros 2.3 e 3.5)
+    data: '2024'
+    url: https://www.eo.gov.pt/politicaorcamental/ContaGeraldoEstado/2023/CGE_2023_vol1tomo01.pdf
+    tipo: primaria
+  - id: eco-senhorios
+    entidade: ECO
+    titulo: Senhorios sofrem corte no rendimento com acordo entre PS e Chega
+    data: 20 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/20/senhorios-sofrem-corte-no-rendimento-com-entendimento-entre-ps-e-chega-e-um-atentado-ao-estado-de-direito/
+    tipo: secundaria
+  - id: eco-aprovado
+    entidade: ECO
+    titulo: Orçamento do Estado para 2027 aprovado em votação final graças à abstenção do PS
+    data: 24 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/24/orcamento-do-estado-para-2027-aprovado-em-votacao-final-gracas-a-abstencao-do-ps/
+    tipo: secundaria

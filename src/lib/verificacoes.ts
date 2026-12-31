@@ -1,4 +1,5 @@
 import { getCollection } from 'astro:content';
+import { porArtigo } from './datas';
 import { calcularIndice } from './indice';
 import { slugTema } from './temas';
 
@@ -9,12 +10,7 @@ export async function todas() {
       const hrefTema = `/${slugTema(v.data.tema)}/`;
       return { ...v, resultado: calcularIndice(v.data.afirmacoes), hrefTema, href: `${hrefTema}${v.id}/` };
     })
-    .sort(
-      (a, b) =>
-        +b.data.verificadoEm - +a.data.verificadoEm ||
-        +b.data.artigo.publicadoEm - +a.data.artigo.publicadoEm ||
-        a.id.localeCompare(b.id),
-    );
+    .sort(porArtigo);
 }
 
 export type Item = Awaited<ReturnType<typeof todas>>[number];

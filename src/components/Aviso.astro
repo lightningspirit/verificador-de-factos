@@ -1,0 +1,11 @@
+---
+import { maisDeUmAno } from '../lib/datas';
+import { dataISO, dataLonga } from '../lib/verificacoes';
+interface Props { publicadoEm: Date; completo?: boolean }
+const { publicadoEm, completo } = Astro.props;
+// O site é estático: o aviso está sempre no HTML e src/scripts/site.ts mostra-o quando o artigo faz mais de um ano.
+---
+<span class="aviso" data-publicado={dataISO(publicadoEm)} hidden={!maisDeUmAno(publicadoEm)}>
+  <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M8 2 1.5 13.5h13zM8 6.5v3.5M8 11.2v1" /></svg>
+  <span>{completo ? `O artigo original tem mais de um ano. Foi publicado a ${dataLonga(publicadoEm)}.` : 'Artigo com mais de um ano'}</span>
+</span>

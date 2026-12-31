@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Aviso from '../../components/Aviso.astro';
 import Indice from '../../components/Indice.astro';
 import Classe from '../../components/Classe.astro';
 import Contagem from '../../components/Contagem.astro';
@@ -25,6 +26,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
       <div>
         <p class="nota"><a class="tema" href={v.hrefTema}>{d.tema}</a> · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
         <h1>{d.titulo}</h1>
+        <Aviso publicadoEm={d.artigo.publicadoEm} completo />
         <section class="resumo"><h2>Em resumo</h2><p class="lead">{d.resumo}</p></section>
         <div class="acoes" id="acoes" data-item={item} hidden>
           <button type="button" id="guardar" aria-pressed="false">Guardar neste browser</button>

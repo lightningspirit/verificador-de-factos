@@ -1,0 +1,125 @@
+titulo: As oito decisões favoráveis à Savannah não são oito vitórias sobre a mina do Barroso
+tema: Ambiente
+verificadoEm: 2026-12-31
+resumo: >-
+  O tribunal rejeitou o pedido para anular o contrato da mina, segundo a empresa. Mas a contagem de oito decisões favoráveis engana: duas são
+  de um conflito com o presidente da associação local, uma caiu por erro processual e outra porque os trabalhos já tinham acabado. A ação
+  contra a declaração ambiental ainda espera decisão. O início da produção passou para 2028.
+artigo:
+  titulo: Tribunal indefere ação para anular contrato de concessão da mina em Boticas
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2025-10-21
+  url: https://observador.pt/2025/10/21/tribunal-indefere-acao-para-anular-contrato-de-concessao-da-mina-em-boticas/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado pelo Observador e o comunicado da empresa, com a lista das decisões.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações da Savannah citadas no artigo.
+  - Não lemos as sentenças. Usámos o resumo de cada processo feito pela própria Savannah, que é parte interessada.
+  - Não encontrámos informação pública sobre um recurso contra a decisão do contrato.
+  - Não avaliámos se a mina deve avançar.
+afirmacoes:
+  - texto: É a «oitava decisão judicial consecutiva favorável à Savannah, num total de oito»
+    classificacao: enganadora
+    explicacao: >-
+      A lista da empresa tem oito linhas, mas nem todas validam o projeto. Duas são sobre uma agressão a um ex-funcionário e uma queixa por difamação. Uma ação
+      caiu em 2023 porque foi posta contra a entidade errada. Uma providência cautelar foi arquivada porque os trabalhos já tinham terminado. As
+      outras quatro foram decididas contra os opositores. Em junho de 2026, uma nova providência cautelar voltou a parar os trabalhos durante cerca de 20 dias.
+    fontes: [savannah-tabela, observador-retoma]
+    central: true
+    destaque: true
+  - texto: O tribunal julgou improcedente a ação para anular o contrato de concessão da mina
+    classificacao: confirmada
+    explicacao: >-
+      O comunicado da empresa e o relatório e contas dizem o mesmo: o Tribunal Administrativo e Fiscal de Mirandela rejeitou a ação da Junta de
+      Freguesia. É uma decisão de primeira instância, que admitia recurso. Não decide a validade da declaração ambiental, contestada noutro processo.
+    fontes: [savannah-tabela, savannah-contas]
+  - texto: Os processos são «apresentados repetidamente pelo mesmo pequeno grupo de reclamantes»
+    classificacao: enganadora
+    explicacao: >-
+      A lista da empresa mostra três autores diferentes nas ações contra o projeto: a Junta de Freguesia, que é um órgão eleito, a comunidade
+      dos baldios e três proprietários. O Ministério Público também defendeu, em 2024, a anulação da declaração ambiental.
+    fontes: [savannah-tabela, rtp-mp]
+  - texto: A Savannah prevê iniciar a produção de lítio em 2027
+    classificacao: desatualizada
+    explicacao: A previsão mudou. A empresa aponta agora o início da construção para 2027 e a primeira produção para 2028.
+    fontes: [savannah-servidao]
+  - texto: O recurso confirmado na área da mina é de 39 milhões de toneladas
+    classificacao: confirmada
+    explicacao: >-
+      O relatório da empresa indica 39,1 milhões de toneladas. É o peso da rocha com minério, não o do lítio. O teor é de 1,05%, o que dá
+      cerca de 412 mil toneladas de óxido de lítio.
+    fontes: [savannah-contas]
+  - texto: A mina obteve uma declaração ambiental condicionada em 2023
+    classificacao: confirmada
+    explicacao: >-
+      A declaração favorável condicionada é de 30 de maio de 2023. O projeto de execução foi entregue em novembro de 2026 e a decisão da Agência
+      Portuguesa do Ambiente é esperada em janeiro de 2027. A ação para anular a declaração, de 2023, continua sem sentença.
+    fontes: [despacho, ptgreen]
+  - texto: A Comissão Europeia considerou a mina um projeto estratégico em março de 2025
+    classificacao: confirmada
+    explicacao: >-
+      A Comissão manteve o estatuto em novembro de 2025, quando rejeitou um pedido de três associações para o retirar. A decisão foi depois contestada na justiça
+      europeia.
+    fontes: [cnn-estatuto, udcb-lista]
+fontes:
+  - id: savannah-tabela
+    entidade: Savannah Resources
+    titulo: Nova decisão judicial favorável à Savannah Resources, com a lista dos processos
+    data: 21 de outubro de 2025
+    url: https://savannahresources.com/wp-content/uploads/2025/11/Nova-Decisao-Judical-favoravel-a-Savannah-Resources.pdf
+    tipo: primaria
+  - id: savannah-contas
+    entidade: Savannah Resources
+    titulo: Relatório e contas de 2025
+    data: abril de 2026
+    url: https://savannahresources.com/wp-content/uploads/2026/05/Financial-Results-for-the-Year-Ended-31-Dec-2025.pdf
+    tipo: primaria
+  - id: savannah-servidao
+    entidade: Savannah Resources
+    titulo: Comunicado sobre a servidão administrativa
+    data: 6 de maio de 2026
+    url: https://savannahresources.com/wp-content/uploads/2026/05/Servidao-Administrativa-publicada-em-Diario-da-Republica.pdf
+    tipo: primaria
+  - id: despacho
+    entidade: Diário da República
+    titulo: Despacho n.º 5823/2026, servidão administrativa na Mina do Barroso
+    data: 6 de maio de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/despacho/5823-2026-1110001657
+    tipo: primaria
+  - id: observador-retoma
+    entidade: Observador
+    titulo: 'Lítio: Savannah pode retomar trabalhos em Boticas após suspensão de 20 dias'
+    data: 29 de junho de 2026
+    url: https://observador.pt/2026/06/29/litio-savannah-pode-retomar-trabalhos-em-boticas-apos-suspensao-de-20-dias/
+    tipo: secundaria
+  - id: rtp-mp
+    entidade: RTP
+    titulo: MP defende nulidade da Declaração de Impacto Ambiental da mina do Barroso
+    data: fevereiro de 2024
+    url: https://www.rtp.pt/noticias/pais/mp-defende-nulidade-da-declaracao-de-impacto-ambiental-da-mina-do-barroso_n1549355
+    tipo: secundaria
+  - id: ptgreen
+    entidade: Jornal PT Green
+    titulo: Savannah reconhece que anulação da DIA em tribunal pode afetar projeto da Mina do Barroso
+    data: 26 de novembro de 2026
+    url: https://sapo.pt/artigo/savannah-reconhece-que-anulacao-da-dia-em-tribunal-pode-afetar-projeto-da-mina-do-barroso-6b07dae1ed7962199d2056bc
+    tipo: secundaria
+  - id: cnn-estatuto
+    entidade: CNN Portugal
+    titulo: Savannah diz que Comissão Europeia reafirma e reforça mina do Barroso
+    data: 4 de dezembro de 2025
+    url: https://cnnportugal.iol.pt/litio/ong/savannah-diz-que-comissao-europeia-reafirma-e-reforca-mina-do-barroso/20251204/69315da1d34e3caad84c01af
+    tipo: secundaria
+  - id: udcb-lista
+    entidade: Unidos em Defesa de Covas do Barroso
+    titulo: Comunicado sobre a seleção dos projetos estratégicos e a ação na justiça europeia
+    data: maio de 2026
+    url: https://udcb.pt/comunicados/pressao-politica-na-inclusao-projetos-estrategicos-de-litio
+    tipo: secundaria

@@ -3,8 +3,8 @@ tema: Economia
 verificadoEm: 2026-12-31
 resumo: >-
   O artigo diz que 2026 terá o maior crescimento desde 2023, mas o INE reviu o de 2024 para 2,7%, acima dos 2,3% a 2,4%
-  previstos. Há mais três falhas: o valor do excedente até setembro, a taxa de desemprego jovem e a troca de população ativa
-  por população em idade ativa. Inflação, dívida e poupança estão certas.
+  previstos. Também erra ao dizer que o país cresceu em linha com a Europa: cresceu mais. Há falhas no excedente até setembro,
+  no desemprego jovem e na população ativa. Inflação, dívida e poupança estão certas.
 artigo:
   titulo: A evolução da economia portuguesa em 2026 em seis gráficos
   autor: Diogo Mendo Fernandes
@@ -16,11 +16,11 @@ modelo:
   id: claude-opus-5-6
 versaoMetodo: '1.3'
 acesso:
-  tipo: parcial
-  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026. Não conseguimos abrir os seis gráficos.
+  tipo: integral
+  nota: Texto completo e dados dos seis gráficos lidos em 31 de dezembro de 2026.
 dadosAte: 2026-12-31
 limites:
-  - Não verificámos os valores que só aparecem nos seis gráficos.
+  - Comparámos os dados dos gráficos com o INE e o Eurostat. Não confirmámos as médias de previsões que o ECO calculou para 2026 a 2028.
   - O crescimento, o saldo e a dívida de 2026 são previsões. Só comparámos o artigo com o que as instituições publicaram.
   - A inflação de dezembro e a média de 2026 são estimativas. O INE publica os valores finais em 13 de janeiro de 2027.
   - Não classificámos as opiniões dos economistas, nem a estimativa de que o PRR contribui com 0,8 pontos para o crescimento.
@@ -30,9 +30,17 @@ afirmacoes:
     classificacao: desatualizada
     explicacao: >-
       Era assim com os dados antigos, que davam 2,2% em 2024. Em setembro, o INE reviu esse ano para 2,7%, como o próprio ECO
-      noticiou. Para 2026, o Governo prevê 2,3% e o Banco de Portugal 2,4%. Será mais do que os 1,9% de 2025, mas menos do que
+      noticiou e como mostra o primeiro gráfico do artigo. Para 2026, o Governo prevê 2,3% e o Banco de Portugal 2,4%. Será mais do que os 1,9% de 2025, mas menos do que
       em 2024.
     fontes: [eurostat-pib, eco-pib-2024, oe2027, bdp]
+    destaque: true
+  - texto: A economia portuguesa tem crescido em linha com a média europeia nos últimos anos
+    classificacao: incorreta
+    explicacao: >-
+      A frase está na legenda do primeiro gráfico. Portugal cresceu mais do que a União Europeia em todos os anos desde 2022: 3,1%
+      contra 0,4% em 2023, 2,7% contra 1,4% em 2024 e 1,9% contra 1,4% em 2025. No terceiro trimestre de 2026, foram 2,4% contra
+      1,5%.
+    fontes: [eurostat-pib, eurostat-pib-trim]
     destaque: true
   - texto: O PIB cresceu 0,2% em cadeia nos primeiros três meses do ano
     classificacao: confirmada
@@ -43,7 +51,7 @@ afirmacoes:
   - texto: A inflação acelerou até abril, abrandou até julho e atingiu em outubro 3,8%, o valor mais alto desde maio de 2023
     classificacao: confirmada
     explicacao: >-
-      A taxa passou de 1,9% em janeiro para 3,35% em abril, 3,0% em julho e 3,8% em outubro. Em maio de 2023 era de 4,0%. Um
+      A taxa passou de 1,9% em janeiro para 3,3% em abril, 3,0% em julho e 3,8% em outubro. Em maio de 2023 era de 4,0%. Um
       pormenor: o valor de janeiro foi o mais baixo desde março de 2025, e não desde meados desse ano.
     fontes: [ine-ipc-nov, ine-ipc-2023]
   - texto: A inflação abrandou para 3% em dezembro e a média anual foi de 3,1%, acima dos 2,9% previstos pelo Governo
@@ -110,7 +118,6 @@ afirmacoes:
       Os valores estão certos. Em 2008, a dívida era de 75,5%. Falta um aviso do próprio banco: a projeção exclui operações
       previstas no Orçamento, como a compra de ativos, que somam 4 pontos do PIB em 2026 e 2027. Com elas, a descida seria menor.
     fontes: [bdp, eurostat-divida]
-    destaque: true
   - texto: A taxa de poupança das famílias caiu de 12,9% no final de 2024 para 11% em setembro de 2026
     classificacao: confirmada
     explicacao: >-
@@ -165,13 +172,13 @@ fontes:
     tipo: primaria
   - id: eurostat-pib
     entidade: Eurostat
-    titulo: Crescimento anual do PIB em volume, Portugal (nama_10_gdp)
+    titulo: Crescimento anual do PIB em volume, Portugal e União Europeia (nama_10_gdp)
     data: dezembro de 2026
     url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table?lang=en
     tipo: primaria
   - id: eurostat-pib-trim
     entidade: Eurostat
-    titulo: Crescimento trimestral do PIB em volume, Portugal (namq_10_gdp)
+    titulo: Crescimento trimestral do PIB em volume, Portugal e União Europeia (namq_10_gdp)
     data: dezembro de 2026
     url: https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en
     tipo: primaria

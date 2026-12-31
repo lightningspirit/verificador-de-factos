@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import Categorias from '../../components/Categorias.astro';
+import Destaques from '../../components/Destaques.astro';
+import Paginador from '../../components/Paginador.astro';
+import { paginar } from '../../lib/paginas';
+import { todas } from '../../lib/verificacoes';
+// A página 1 é a homepage.
+export async function getStaticPaths() {
+  return paginar(await todas()).slice(1).map((p) => ({ params: { pagina: String(p.atual) }, props: { p } }));
+}
+const { p } = Astro.props;
+---
+<Base titulo={`Notícias, página ${p.atual}`} descricao={`Verificações de factos anteriores, página ${p.atual} de ${p.total}.`}>
+  <Categorias />
+  <h1 class="titulo-categoria">Notícias <span class="nota">Página {p.atual} de {p.total}</span></h1>
+  <Destaques lista={p.itens} />
+  <Paginador atual={p.atual} total={p.total} base="/" />
+</Base>

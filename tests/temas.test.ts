@@ -16,7 +16,7 @@ it('recusa duas grafias para o mesmo endereço', () => {
   expect(() => categorias(['Habitação', 'habitacao'])).toThrow('«Habitação» e «habitacao»');
 });
 it('redireciona o endereço antigo de cada artigo e ignora as outras páginas', () => {
-  expect(redirecionamentos(['', 'metodo/', 'metodo/x/', 'habitacao/', 'habitacao/prr-1/'])).toBe(
+  expect(redirecionamentos(['', 'metodo/', 'metodo/x/', 'pagina/2/', 'habitacao/', 'habitacao/pagina/2/', 'habitacao/prr-1/'])).toBe(
     '/verificacoes/prr-1 /habitacao/prr-1/ 302\n/verificacoes/prr-1/ /habitacao/prr-1/ 302\n',
   );
 });

@@ -65,6 +65,7 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .categorias a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; text-decoration: none; }
 .categorias a:hover { text-decoration: underline; }
 .categorias a[aria-current] { color: var(--acento); font-weight: 600; box-shadow: inset 0 -2px var(--acento); }
+.titulo-categoria .nota { font: 400 14px/1.5 'Libre Franklin Variable', Arial, sans-serif; letter-spacing: 0; white-space: nowrap; }
 .titulo-categoria { font: 700 clamp(32px, 4.2vw, 50px)/1.12 var(--serif); letter-spacing: -0.015em; padding-top: 32px; }
 
 /* Interruptor do tema: o círculo fica sobre o sol ou sobre a lua. */
@@ -142,10 +143,24 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .medida .indice { flex: 0 0 220px; }
 .medida .indice p { font-size: 15px; white-space: nowrap; }
 .medida .indice strong { font-size: 48px; }
+.paginador {
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 0 16px;
+  border-block: 1px solid var(--linha); border-top-color: var(--tinta); margin-bottom: 40px; font-size: 15px;
+}
+.paginador a, .paginador li > span { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 44px; min-height: 44px; }
+.paginador a { text-decoration: none; font-weight: 500; }
+.paginador a:hover { text-decoration: underline; }
+.paginador a[aria-current] { color: var(--acento); font-weight: 600; box-shadow: inset 0 -2px var(--acento); }
+.paginador ol { grid-column: 2; grid-row: 1; list-style: none; padding: 0; display: flex; }
+.paginador .recentes { grid-column: 1; justify-self: start; }
+.paginador .anteriores { grid-column: 3; justify-self: end; }
 .fim { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 64px; margin-top: 16px; }
 .sem-verificacoes { padding-top: 32px; }
 @media (max-width: 800px) {
   .destaques { grid-template-columns: minmax(0, 1fr); }
+  .paginador { grid-template-columns: 1fr 1fr; }
+  .paginador ol { grid-column: 1 / -1; grid-row: 2; justify-content: center; }
+  .paginador .anteriores { grid-column: 2; }
   .destaque { grid-row: auto; grid-template-rows: none; padding-bottom: 32px; }
   .destaque:nth-child(2) { border-top: 1px solid var(--tinta); padding-top: 20px; }
   .destaque:nth-child(odd)::after { display: none; }

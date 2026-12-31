@@ -2,19 +2,22 @@
 import Base from '../../layouts/Base.astro';
 import Categorias from '../../components/Categorias.astro';
 import Destaques from '../../components/Destaques.astro';
+import Paginador from '../../components/Paginador.astro';
+import { paginar } from '../../lib/paginas';
 import { categorias, slugTema } from '../../lib/temas';
 import { todas } from '../../lib/verificacoes';
 export async function getStaticPaths() {
   const lista = await todas();
   return categorias(lista.map((v) => v.data.tema)).map((c) => ({
     params: { tema: c.slug },
-    props: { nome: c.nome, lista: lista.filter((v) => slugTema(v.data.tema) === c.slug) },
+    props: { nome: c.nome, base: `/${c.slug}/`, p: paginar(lista.filter((v) => slugTema(v.data.tema) === c.slug))[0] },
   }));
 }
-const { nome, lista } = Astro.props;
+const { nome, base, p } = Astro.props;
 ---
 <Base titulo={nome} descricao={`Verificações de factos sobre o tema ${nome}.`}>
   <Categorias />
   <h1 class="titulo-categoria">{nome}</h1>
-  <Destaques lista={lista} />
+  <Destaques lista={p.itens} />
+  <Paginador atual={p.atual} total={p.total} base={base} />
 </Base>

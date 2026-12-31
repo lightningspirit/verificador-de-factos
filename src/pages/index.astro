@@ -2,24 +2,24 @@
 import Base from '../layouts/Base.astro';
 import Categorias from '../components/Categorias.astro';
 import Destaques from '../components/Destaques.astro';
-import Origem from '../components/Origem.astro';
+import Paginador from '../components/Paginador.astro';
 import Classe from '../components/Classe.astro';
 import { SITE } from '../config';
+import { paginar } from '../lib/paginas';
 import { dataLonga, todas } from '../lib/verificacoes';
 const lista = await todas();
 const ultima = lista.length > 0 && new Date(Math.max(...lista.map((v) => +v.data.verificadoEm)));
-const EM_DESTAQUE = 8; // número par, para preencher as duas colunas
-const destaques = lista.slice(0, EM_DESTAQUE);
-const arquivo = lista.slice(EM_DESTAQUE);
+const [p] = paginar(lista);
 const afirmacoes = lista
   .flatMap((v) => v.data.afirmacoes.map((a, i) => ({ ...a, href: `${v.href}#afirmacao-${i + 1}`, orgao: v.data.artigo.orgao })))
   .filter((a) => a.destaque)
   .slice(0, 9);
 ---
 <Base capa descricao={SITE.lema} nota={ultima ? `Última verificação: ${dataLonga(ultima)}` : undefined}>
-  {destaques.length === 0 && <p class="sem-verificacoes">Ainda não há verificações publicadas.</p>}
+  {lista.length === 0 && <p class="sem-verificacoes">Ainda não há verificações publicadas.</p>}
   <Categorias />
-  <Destaques lista={destaques} />
+  <Destaques lista={p.itens} />
+  <Paginador atual={p.atual} total={p.total} base="/" />
   <section class="seccao" id="afirmacoes">
     <h2>Afirmações verificadas</h2>
     <div class="grelha">
@@ -34,12 +34,6 @@ const afirmacoes = lista
     </div>
   </section>
   <div class="fim">
-    {arquivo.length > 0 && (
-      <section class="seccao" id="arquivo">
-        <h2>Verificações anteriores</h2>
-        <ul class="lista">{arquivo.map((v) => <li><a href={v.href}>{v.data.titulo}</a><span class="nota"><Origem v={v} /></span></li>)}</ul>
-      </section>
-    )}
     <section class="seccao" data-guardados="5">
       <h2>Guardados neste browser</h2>
       <p class="nota vazio">Ainda não guardou verificações. A lista fica só neste browser.</p>

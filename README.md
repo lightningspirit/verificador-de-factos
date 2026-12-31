@@ -2,7 +2,7 @@
 
 Um site que compara artigos de imprensa e afirmações públicas com as fontes. Para cada um, mostra o que está certo, o que está errado e o que falta saber.
 
-**[Ver o site](https://verificador-de-factos.lightningspirit.workers.dev)** · **[Comunicar um erro](https://github.com/lightningspirit/verificador-de-factos/issues/new?template=erro.yml)** · **[Como avaliamos](https://verificador-de-factos.lightningspirit.workers.dev/metodo/)**
+**[Ver o site](https://verificador-de-factos.lightningspirit.workers.dev)** · **[Sugerir um artigo](https://github.com/lightningspirit/verificador-de-factos/issues/new?template=artigo.yml)** · **[Comunicar um erro](https://github.com/lightningspirit/verificador-de-factos/issues/new?template=erro.yml)** · **[Como avaliamos](https://verificador-de-factos.lightningspirit.workers.dev/metodo/)**
 
 ## Como funciona
 
@@ -25,29 +25,25 @@ Algumas páginas têm um índice de rigor, de 0 a 9, calculado a partir das clas
 
 ## Como contribuir
 
-### Encontrou um erro?
+Há duas formas. Para a primeira, não precisa de saber programar, só de uma conta no GitHub.
 
-[Preencha este formulário](https://github.com/lightningspirit/verificador-de-factos/issues/new?template=erro.yml). Não precisa de saber programar, só de uma conta no GitHub. Indique:
+### 1. Enviar um artigo ou um erro
 
-- o link da verificação;
-- a frase ou o valor errado;
-- uma fonte que mostre o erro.
+Preencha um formulário no GitHub:
 
-Confirmamos o erro nas fontes antes de corrigir. A correção fica registada na página. O pedido é público: não inclua dados pessoais.
+- **[Sugerir um artigo](https://github.com/lightningspirit/verificador-de-factos/issues/new?template=artigo.yml):** indique o link e o que lhe parece errado ou duvidoso. Se já comparou o artigo com as fontes, junte o que encontrou.
+- **[Comunicar um erro](https://github.com/lightningspirit/verificador-de-factos/issues/new?template=erro.yml):** indique o link da verificação, a frase ou o valor errado e uma fonte que mostre o erro.
 
-### Quer propor uma verificação?
+Um modelo de IA avalia cada artigo sugerido e decide se há factos para verificar. Nem todas as sugestões dão uma verificação. O que nos envia é uma pista: confirmamos tudo nas fontes antes de publicar ou corrigir.
+
+Os pedidos são públicos. Não inclua dados pessoais nem copie o texto do artigo.
+
+### 2. Corrigir ou melhorar o site
 
 1. Faça uma cópia (*fork*) do repositório e crie um ramo.
-2. Crie um ficheiro em `src/content/verificacoes/`. Use um dos que já existem como modelo.
-3. Siga as regras de [CLAUDE.md](CLAUDE.md). Servem para pessoas e para modelos de IA. O ficheiro tem de indicar o modelo que fez a verificação.
-4. Corra `npm test` e `npm run build`.
-5. Abra um pull request em rascunho, com uma só verificação. Na descrição, junte a secção «Dúvidas em aberto». Quando estiver pronta, tire-o de rascunho.
-
-Não copie o texto do artigo: use o link e citações curtas.
-
-### Quer melhorar o site?
-
-Abra um pull request pequeno, com uma só mudança, e explique o problema que resolve. As regras de design também estão em [CLAUDE.md](CLAUDE.md).
+2. Faça uma só mudança. As regras de conteúdo e de design estão em [CLAUDE.md](CLAUDE.md).
+3. Corra `npm test` e `npm run build`.
+4. Abra um pull request e explique o problema que resolve.
 
 As propostas de outras pessoas nunca são publicadas automaticamente: o responsável pelo projeto decide se as aceita.
 

@@ -1,0 +1,100 @@
+titulo: "Os «mais de 200 dirigentes» substituídos na Saúde são uma estimativa, e a conta tem falhas"
+tema: Saúde
+verificadoEm: 2026-12-31
+resumo: >-
+  O número vem de uma conta do Diário de Notícias: 206 lugares, como se cada nova administração tivesse trocado seis
+  pessoas. Mas nem todas têm seis nomeados, e pelo menos numa ficaram dois membros da anterior. A mudança em 29 das 39
+  unidades locais de saúde é real, mas o total exato não está provado.
+artigo:
+  titulo: "Ministra da Saúde substituiu mais de 200 dirigentes em dois anos"
+  autor: Patrícia Abreu
+  orgao: ECO
+  publicadoEm: 2026-11-20
+  url: https://eco.sapo.pt/2026/11/20/ministra-da-saude-substituiu-mais-de-200-dirigentes-em-dois-anos/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: "Lemos o texto completo no ECO e a notícia do Diário de Notícias em que se baseia, republicada no SAPO."
+dadosAte: 2026-12-31
+limites:
+  - "Não reconstruímos a lista completa. O total certo pode ser maior ou menor do que 206. A lista original é do Sindicato dos Médicos do Norte e não a encontrámos publicada."
+  - "Classificámos o título como enganador porque apresenta uma estimativa como se fosse uma contagem, sem o dizer. Não provámos que o número está errado."
+  - "Não avaliámos as críticas sobre «escolhas partidárias». São opiniões das pessoas citadas."
+afirmacoes:
+  - texto: "«Ministra da Saúde substituiu mais de 200 dirigentes em dois anos»"
+    classificacao: enganadora
+    explicacao: >-
+      O Diário de Notícias multiplicou 29 administrações por seis lugares (174) e somou 10 dos IPO e 22 de outros
+      organismos: 206. Mas na do Baixo Alentejo dois dos cinco nomeados já vinham da anterior. E seis não é um número
+      fixo: a lei prevê até seis ou sete lugares, e a do Médio Ave foi nomeada com cinco. Há também mandatos que
+      chegaram ao fim. Em junho, só oito das 26 administrações mudadas tinham sido exoneradas antes do prazo. O ECO
+      não explica a conta.
+    fontes: [dn, beja, dl102, rcm174, obs-uls]
+    central: true
+    destaque: true
+  - texto: "A ministra «já assinou mais de 50 despachos de nomeação ou recondução»"
+    classificacao: enganadora
+    explicacao: >-
+      O Diário de Notícias fala em 50, e não em mais de 50. Uma recondução mantém a pessoa no lugar, por isso não
+      prova uma substituição. Além disso, há administrações nomeadas por resolução do Conselho de Ministros, como a do
+      Médio Ave, e não por despacho da ministra.
+    fontes: [dn, rcm174]
+  - texto: "A ministra «só não mudou 12 administrações»"
+    classificacao: confirmada
+    explicacao: >-
+      É o número da notícia original. A lista inclui dez unidades locais de saúde, o que bate certo: 39 menos 29.
+      Junta ainda o IPO de Coimbra, a Unidade de Alcoologia do Porto e o presidente do Instituto de Medicina Legal,
+      que foi reconduzido.
+    fontes: [dn]
+  - texto: "A ministra demitiu em novembro duas administrações que já tinha nomeado, uma delas «há seis meses»"
+    classificacao: confirmada
+    explicacao: >-
+      São as unidades de Aveiro, nomeada em maio, e do Algarve. A do Algarve foi nomeada em 2024 e reconduzida em
+      setembro de 2026, dois meses antes da demissão.
+    fontes: [eco-aveiro, dn-algarve, dn]
+fontes:
+  - id: dn
+    entidade: "Diário de Notícias, no SAPO"
+    titulo: "Ana Paula Martins já substituiu mais de 200 dirigentes da Saúde em dois anos de mandato"
+    data: "novembro de 2026"
+    url: https://sapo.pt/artigo/ana-paula-martins-ja-substituiu-mais-de-200-dirigentes-da-saude-em-dois-anos-de-mandato-6aff72322feb67ff6bf97040
+    tipo: secundaria
+  - id: beja
+    entidade: "SAPO"
+    titulo: "Governo nomeia Nelson Carvalho para liderar ULS do Baixo Alentejo"
+    data: "julho de 2026"
+    url: https://sapo.pt/artigo/governo-nomeia-nelson-carvalho-para-liderar-uls-do-baixo-alentejo-6a48a9e2cac12a526ca99296
+    tipo: secundaria
+  - id: dl102
+    entidade: "Diário da República"
+    titulo: "Decreto-Lei n.º 102/2023, de 7 de novembro"
+    data: "novembro de 2023"
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278
+    tipo: primaria
+  - id: rcm174
+    entidade: "Diário da República"
+    titulo: "Resolução do Conselho de Ministros n.º 174/2025"
+    data: "2025"
+    url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/174-2025-945116918
+    tipo: primaria
+  - id: obs-uls
+    entidade: "Observador"
+    titulo: "Governo mudou dois terços das administrações hospitalares em dois anos"
+    data: "junho de 2026"
+    url: https://observador.pt/especiais/governo-mudou-dois-tercos-das-administracoes-hospitalares-em-dois-anos-larga-maioria-dos-novos-presidentes-tem-ligacoes-ao-psd/
+    tipo: secundaria
+  - id: eco-aveiro
+    entidade: "ECO"
+    titulo: "Ministra da Saúde demite presidente da ULS de Aveiro detido por suspeita de corrupção"
+    data: "novembro de 2026"
+    url: https://eco.sapo.pt/2026/11/10/ministra-da-saude-demite-presidente-da-uls-de-aveiro-detido-por-suspeita-de-corrupcao/
+    tipo: secundaria
+  - id: dn-algarve
+    entidade: "Diário de Notícias, no SAPO"
+    titulo: "Ministra reconduziu administração da ULS Algarve em setembro"
+    data: "novembro de 2026"
+    url: https://sapo.pt/artigo/ministra-reconduziu-administracao-da-uls-algarve-em-setembro-por-lhe-garantirem-que-situacao-em-portimao-estava-a-melhorar-6af5725d56a09239b497cc8b
+    tipo: secundaria

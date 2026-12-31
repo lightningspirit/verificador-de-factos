@@ -42,7 +42,7 @@ if (acoes) {
   const mostrar = () => {
     const sim = contem(ler(armazem), item.id);
     guardar.setAttribute('aria-pressed', String(sim));
-    guardar.textContent = sim ? 'Guardado neste browser' : 'Guardar neste browser';
+    guardar.querySelector('span')!.textContent = sim ? 'Guardado neste browser' : 'Guardar neste browser';
   };
   acoes.hidden = false;
   mostrar();

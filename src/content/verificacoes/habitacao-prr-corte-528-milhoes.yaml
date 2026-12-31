@@ -1,0 +1,171 @@
+titulo: Corte de 528 milhões na habitação do PRR confirma-se, mas duas datas estão erradas
+tema: Habitação
+verificadoEm: 2026-12-31
+resumo: >-
+  O corte de 528 milhões (16%) está certo, se a comparação começar em novembro de 2023. Face ao plano inicial de 2021,
+  a habitação perdeu só 35 milhões, e o artigo não o diz. A descida para 2,8 mil milhões foi em maio de 2025, não em
+  maio de 2024. A subida para quase 2,9 mil milhões foi aprovada em dezembro de 2025, não em setembro. As duas datas
+  erradas vêm de uma tabela da própria comissão de acompanhamento.
+artigo:
+  titulo: Habitação foi das áreas mais sacrificadas nas revisões do PRR, com corte de 528 milhões de euros, ou 16%
+  autor: Luís Reis Ribeiro
+  orgao: Dinheiro Vivo / SAPO
+  publicadoEm: 2026-12-30
+  url: https://sapo.pt/artigo/habitacao-foi-das-areas-mais-sacrificadas-nas-revisoes-do-prr-com-corte-de-528-milhoes-de-euros-ou-16-6b357fdba27590ca0e546143
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.1'
+acesso:
+  tipo: integral
+  nota: Texto lido na página do SAPO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - O relatório final da comissão de acompanhamento (CNA-PRR) ainda não estava no site da comissão em 31 de dezembro de 2026. Lemos a tabela das dotações e as citações reproduzidas pelo ECO.
+  - Não encontrámos os quadros oficiais das duas reprogramações de 2026. Os 2.698 milhões finais vêm só da tabela da CNA-PRR.
+  - As citações longas do relatório sobre concursos, mão de obra e funcionamento dos serviços não foram classificadas uma a uma.
+  - As opiniões e as intenções do Governo não contam para o índice.
+afirmacoes:
+  - texto: A habitação foi das áreas mais sacrificadas nas revisões do PRR, com um corte de 528 milhões de euros, ou 16%
+    classificacao: confirmada
+    explicacao: >-
+      A dotação passou de 3.226 milhões, em novembro de 2023, para 2.698 milhões na versão final. São menos 528 milhões,
+      ou 16,4%. Em euros, é o segundo maior corte. Em percentagem, seis áreas perderam mais. O artigo indica o ponto de
+      partida, mas não diz que o plano inicial tinha 2.733 milhões. Face a esse valor, a perda é de 35 milhões, ou 1,3%.
+    fontes: [eco-tabela, prr-adenda-2025]
+    central: true
+    destaque: true
+  - texto: Na reprogramação de maio de 2024, a habitação desceu para 2,8 mil milhões
+    classificacao: incorreta
+    explicacao: >-
+      Foi em maio de 2025. A adenda oficial de 13 de maio de 2025 mostra a descida de 3.226 para 2.824 milhões. Antes dela,
+      o plano em vigor, de outubro de 2024, ainda tinha 3.226 milhões. O erro vem da tabela do relatório final
+      da CNA-PRR, que indica «Maio 2024». O relatório anterior da mesma comissão indica maio de 2025.
+    fontes: [prr-adenda-2025, eco-tabela, cna-abril-2026]
+    destaque: true
+  - texto: No acordo de setembro de 2025, a verba recuperou para quase 2,9 mil milhões
+    classificacao: incorreta
+    explicacao: >-
+      O valor está certo (2.857 milhões), mas a data não. A decisão de 29 de setembro de 2025 mantinha 2.824 milhões.
+      A subida veio na proposta entregue em 31 de outubro e aprovada em 12 de dezembro de 2025. A tabela da CNA-PRR
+      também indica «Set. 2025».
+    fontes: [prr-simplificacao, eco-dezembro-2025, eco-tabela]
+    destaque: true
+  - texto: A verba caiu para 2,7 mil milhões na última reprogramação e na versão final
+    classificacao: confirmada
+    explicacao: A tabela da CNA-PRR indica 2.720 milhões na versão de janeiro de 2026 e 2.698 milhões na versão final.
+    fontes: [eco-tabela]
+  - texto: O peso da habitação no PRR baixou de quase 15% para perto de 12%
+    classificacao: confirmada
+    explicacao: >-
+      Era 14,5% em novembro de 2023 (3.226 em 22.216 milhões) e é 12,3% na versão final (2.698 em 21.905 milhões).
+    fontes: [eco-tabela]
+  - texto: O PRR foi alvo de quatro grandes reprogramações
+    classificacao: enganadora
+    explicacao: >-
+      Foram sete, segundo a contagem do ECO. A tabela da CNA-PRR mostra cinco versões depois da inicial, quatro delas
+      após novembro de 2023. O artigo não explica quais conta como «grandes».
+    fontes: [eco-sete, eco-tabela]
+    destaque: true
+  - texto: A primeira revisão subiu o PRR de 16,4 mil milhões para 22,2 mil milhões
+    classificacao: incorreta
+    explicacao: O valor inicial era 16,6 mil milhões (16.644 milhões). Os 22,2 mil milhões estão certos.
+    fontes: [eco-tabela, eco-sete]
+  - texto: A Mobilidade Sustentável foi a área mais sacrificada, com um corte de 782 milhões
+    classificacao: confirmada
+    explicacao: Passou de 1.262 milhões, em novembro de 2023, para 480 milhões. É o maior corte em euros e em percentagem.
+    fontes: [eco-tabela]
+  - texto: A mobilidade caiu de 1,3 mil milhões «iniciais» para «quase metade» (480 milhões)
+    classificacao: incorreta
+    explicacao: >-
+      A frase mistura duas bases. Face aos 1.262 milhões de novembro de 2023, ficou 38% da verba, muito menos de metade.
+      Os 480 milhões são metade da dotação inicial, mas essa era de 967 milhões.
+    fontes: [eco-tabela]
+    destaque: true
+  - texto: Estavam concluídas 31.792 casas até agosto, cerca de 12 mil novas (37,7%), e 53,4% das respostas em Lisboa
+    classificacao: confirmada
+    explicacao: >-
+      São os números do instituto da habitação (IHRU) enviados ao ECO pelo Ministério. A percentagem está bem calculada.
+      A CNA-PRR não conseguiu validar as 12 mil casas novas.
+    fontes: [eco-casas, observador-cna]
+    destaque: true
+  - texto: A comissão não tem dados que lhe permitam confirmar as 12 mil casas novas
+    classificacao: confirmada
+    explicacao: O presidente da CNA-PRR disse-o em 28 de dezembro. A comissão pediu os dados ao IHRU, mas não os recebeu.
+    fontes: [observador-cna, eco-casas]
+  - texto: O relatório identifica 20.873 fogos no 1.º Direito e 5.994 noutra vertente, perto de 27 mil
+    classificacao: nao-verificavel
+    explicacao: A soma está certa (26.867), mas não conseguimos abrir o relatório final para confirmar as duas parcelas.
+  - texto: A comissão foi extinta de forma antecipada, com surpresa dos seus membros
+    classificacao: confirmada
+    explicacao: >-
+      O último relatório estava previsto para 2027. A comissão soube do novo prazo pelo Diário da República
+      e extinguiu-se em 28 de dezembro de 2026.
+    fontes: [eco-extincao, observador-cna]
+  - texto: O presidente da comissão, Pedro Dominguinhos, é «economista do ISEG»
+    classificacao: enganadora
+    explicacao: >-
+      Formou-se em Economia e doutorou-se em Gestão no ISEG. Mas é professor do Instituto Politécnico de Setúbal,
+      a que presidiu entre 2014 e 2022.
+    fontes: [eco-dominguinhos]
+fontes:
+  - id: eco-tabela
+    entidade: ECO
+    titulo: Mobilidade e habitação com as maiores revisões em baixa, com a tabela do relatório final da CNA-PRR
+    data: 28 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/28/mobilidade-e-habitacao-com-as-maiores-revisao-em-baixa/
+    tipo: secundaria
+  - id: prr-adenda-2025
+    entidade: Recuperar Portugal
+    titulo: Adenda ao Plano de Recuperação e Resiliência, versão aprovada pelo Conselho da UE
+    data: 13 de maio de 2025
+    url: https://recuperarportugal.gov.pt/wp-content/uploads/2025/05/PRR_Reprogramacao_2025_CID_aprovada.pdf
+    tipo: primaria
+  - id: prr-simplificacao
+    entidade: Recuperar Portugal
+    titulo: Revisão e simplificação do PRR
+    data: 20 de novembro de 2025
+    url: https://recuperarportugal.gov.pt/wp-content/uploads/2025/11/PRR_Simplificacao_edit4.pdf
+    tipo: primaria
+  - id: cna-abril-2026
+    entidade: CNA-PRR
+    titulo: Relatório 1/2026
+    data: abril de 2026
+    url: https://cnaprr.pt/wp-content/uploads/2026/04/CNAPRR-Relatorio-1_2026.pdf
+    tipo: primaria
+  - id: eco-dezembro-2025
+    entidade: ECO
+    titulo: Conselho Europeu deu «luz verde» à reprogramação do PRR
+    data: 12 de dezembro de 2025
+    url: https://eco.sapo.pt/2025/12/12/conselho-europeu-deu-luz-verde-a-reprogramacao-do-prr/
+    tipo: secundaria
+  - id: eco-sete
+    entidade: ECO
+    titulo: As sete tentativas de corrigir o tiro da bazuca
+    data: 1 de setembro de 2026
+    url: https://eco.sapo.pt/2026/09/01/as-sete-tentativas-de-corrigir-o-tiro-da-bazuca/
+    tipo: secundaria
+  - id: eco-casas
+    entidade: ECO
+    titulo: Há 31.792 casas concluídas no PRR. Só 12 mil são novas
+    data: 23 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/23/ha-31-792-casas-concluidas-no-prr-so-12-mil-sao-novas/
+    tipo: secundaria
+  - id: observador-cna
+    entidade: Observador
+    titulo: 'PRR. «Temos muitas casas e equipamentos» mas não há «garantia de continuidade», alerta comissão de acompanhamento'
+    data: 28 de dezembro de 2026
+    url: https://observador.pt/2026/12/28/prr-temos-muitas-casas-e-equipamentos-mas-nao-ha-garantia-de-continuidade-alerta-comissao-de-acompanhamento/
+    tipo: secundaria
+  - id: eco-extincao
+    entidade: ECO
+    titulo: Extinção antecipada da CNA impede acompanhamento final do PRR
+    data: 28 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/28/extincao-antecipada-da-cna-impede-acompanhamento-final-do-prr/
+    tipo: secundaria
+  - id: eco-dominguinhos
+    entidade: ECO
+    titulo: Pedro Dominguinhos é o novo presidente da comissão de acompanhamento do PRR
+    data: 28 de maio de 2022
+    url: https://eco.sapo.pt/2022/05/28/pedro-dominguinhos-e-o-novo-presidente-da-comissao-de-acompanhamento-do-prr/
+    tipo: secundaria

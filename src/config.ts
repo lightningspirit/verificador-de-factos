@@ -6,8 +6,7 @@ export const SITE = {
   url: 'https://verificador-de-factos.lightningspirit.workers.dev',
   // false: pede aos motores de busca que não indexem o site. No lançamento, mude para true.
   indexar: false,
-  // Link para comunicar erros. Vazio: a página mostra que o contacto ainda não existe.
-  // Preencha só quando o repositório for público: https://github.com/<conta>/<repositório>/issues/new?template=erro.yml
-  contacto: '',
+  // Link para comunicar erros, na página Método. Se ficar vazio, a página mostra que o contacto ainda não existe.
+  contacto: 'https://github.com/lightningspirit/verificador-de-factos/issues/new?template=erro.yml',
 };
 export const VERSAO_METODO = '1.3';

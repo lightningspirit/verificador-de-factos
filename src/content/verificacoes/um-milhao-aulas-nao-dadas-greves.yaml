@@ -24,6 +24,9 @@ limites:
   - Os dados resultam dos registos das escolas públicas do continente. Só entram agrupamentos com pelo menos 95% dos registos completos.
   - Algumas notícias indicam 697.364 aulas em novembro. Usámos 597.364, porque só este valor concorda com «quase 600 mil», dito pelo ministro e publicado por vários meios.
   - Não avaliámos a dimensão da falta de professores nem as causas das greves.
+pessoas:
+  - nome: Fernando Alexandre
+    cargo: ministro da Educação, Ciência e Inovação
 afirmacoes:
   - texto: Mais de um milhão de aulas não foram dadas em outubro e novembro
     classificacao: confirmada
@@ -34,6 +37,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: Quase 200 mil dessas aulas não foram dadas por causa de greves
+    citado: Fernando Alexandre
     classificacao: nao-verificavel
     explicacao: >-
       A única fonte é o ministro da Educação. Falou em «cerca de 20%» e em «cerca de 100 mil» em outubro, mas 20% de 424

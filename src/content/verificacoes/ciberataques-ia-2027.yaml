@@ -25,6 +25,9 @@ limites:
   - Não conseguimos abrir o relatório da Hiscox nem a notícia da TSF com os dados do CNCS. Usámos notícias que os citam.
   - Os dados da PJ para dezembro são parciais. O mês ainda não tinha terminado.
   - Os títulos de outras notícias, mostrados em caixas no meio do artigo, não foram avaliados.
+pessoas:
+  - nome: David Silva
+    cargo: diretor executivo da CyberX
 afirmacoes:
   - texto: Ciberataques com IA, mais alvos e cada vez menos tempo para reagir
     classificacao: confirmada
@@ -75,6 +78,7 @@ afirmacoes:
       sido usada IA.
     fontes: [nam-cgd]
   - texto: A IA ainda não trouxe uma forma radicalmente nova de atacar
+    citado: David Silva
     classificacao: confirmada
     explicacao: >-
       A frase é de David Silva, da CyberX. O CNCS diz o mesmo sobre o ARTEX: a ferramenta «não inventa técnicas

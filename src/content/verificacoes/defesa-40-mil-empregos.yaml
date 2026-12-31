@@ -24,6 +24,9 @@ limites:
   - A CIP representa empresas, incluindo as que podem receber estas encomendas. Isso não invalida os números, mas é informação útil para o leitor.
   - O número de empregos é uma previsão. Avaliámos a forma como o título a apresenta, não se vai acontecer.
   - Para o valor das fragatas, usámos a notícia sobre a audição do ministro no Parlamento. Não vimos o contrato.
+pessoas:
+  - nome: Nuno Melo
+    cargo: ministro da Defesa Nacional
 afirmacoes:
   - texto: Investimento em Defesa pode criar mais 40 mil empregos em Portugal
     classificacao: enganadora
@@ -46,6 +49,7 @@ afirmacoes:
     explicacao: O valor é da CIP. Não encontrámos um documento oficial com este total e este prazo.
     fontes: [observador-cip]
   - texto: As fragatas custam 3,9 mil milhões de euros, com 325 milhões para a indústria portuguesa
+    citado: Nuno Melo
     classificacao: confirmada
     explicacao: >-
       O ministro da Defesa indicou no Parlamento um total de 3 914 milhões de euros e uma incorporação nacional de 325

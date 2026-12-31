@@ -26,8 +26,13 @@ limites:
   - Os 18,7 meses são um cálculo nosso, com a despesa mensal de 2025. Com as pensões de 2026, o valor seria menor.
   - >-
       Não classificámos a frase de que não há razão para alarme com a sustentabilidade. É uma opinião.
+pessoas:
+  - nome: João Oliveira
+    cargo: eurodeputado
+    data: 2026-11-10
 afirmacoes:
   - texto: Portugal ocupou em 2025 o 3.º lugar dos países da OCDE com maiores fundos públicos de reserva para pensões
+    citado: João Oliveira
     classificacao: incorreta
     explicacao: >-
       O terceiro lugar é no crescimento em 2025, de 16,9%, atrás de Espanha e da Coreia do Sul. Em percentagem do PIB,
@@ -36,6 +41,7 @@ afirmacoes:
     fontes: [ocde, eic]
     destaque: true
   - texto: O fundo cresceu 6,1 mil milhões de euros em 2025 e atingiu 42 mil milhões
+    citado: João Oliveira
     classificacao: confirmada
     explicacao: >-
       O valor exato é de 41.947 milhões, mais 6.068,5 milhões num ano. Destes, 4.000 milhões vieram dos excedentes da
@@ -43,6 +49,7 @@ afirmacoes:
       portugueses, não no da OCDE.
     fontes: [gt, eic]
   - texto: Com 48,73 mil milhões, o sistema público tem dinheiro para mais de dois anos de pensões em Portugal
+    citado: João Oliveira
     classificacao: enganadora
     explicacao: >-
       A conta dos dois anos só inclui as pensões do sistema previdencial. No final de 2025, o fundo cobria 24,8 meses
@@ -51,6 +58,7 @@ afirmacoes:
     fontes: [eic, gt, eco-fundo]
     destaque: true
   - texto: A comissária responsável pela União da Poupança e dos Investimentos foi indicada pelo Governo PSD/CDS
+    citado: João Oliveira
     classificacao: confirmada
     explicacao: >-
       O primeiro-ministro anunciou a escolha em 28 de agosto de 2024. A comissária defende mais pensões complementares

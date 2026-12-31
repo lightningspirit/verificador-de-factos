@@ -32,7 +32,7 @@ afirmacoes:
       Era assim com os dados antigos, que davam 2,2% em 2024. Em setembro, o INE reviu esse ano para 2,7%, como o próprio ECO
       noticiou e como mostra o primeiro gráfico do artigo. Para 2026, o Governo prevê 2,3% e o Banco de Portugal 2,4%. Será mais do que os 1,9% de 2025, mas menos do que
       em 2024.
-    fontes: [eurostat-pib, eco-pib-2024, oe2027, bdp]
+    fontes: [eurostat-pib, eco-pib-2024, oe2027, bdp, eco-bdp-pib]
     destaque: true
   - texto: A economia portuguesa tem crescido em linha com a média europeia nos últimos anos
     classificacao: incorreta
@@ -101,7 +101,7 @@ afirmacoes:
     explicacao: >-
       São as previsões do Orçamento e do Boletim Económico de dezembro. Se houver excedente, será o quarto ano seguido: 1,1% em
       2023, 0,7% em 2024 e 0,7% em 2025.
-    fontes: [oe2027, bdp, eurostat-divida]
+    fontes: [oe2027, bdp, eco-bdp-divida, eurostat-divida]
   - texto: A dívida pública desce desde o pico do primeiro trimestre de 2021 e fechou 2025 abaixo de 90%, pela primeira vez desde 2009
     classificacao: confirmada
     explicacao: >-
@@ -111,13 +111,13 @@ afirmacoes:
   - texto: O Governo espera que a dívida termine 2026 em torno de 87,5% do PIB
     classificacao: confirmada
     explicacao: É a previsão do relatório do Orçamento para 2027. O Banco de Portugal prevê 83,8%.
-    fontes: [oe2027, bdp]
+    fontes: [oe2027, bdp, eco-bdp-divida]
   - texto: O Banco de Portugal prevê uma dívida de 79,8% em 2027, abaixo de 80% pela primeira vez desde 2008, e de 73,7% em 2029
     classificacao: confirmada
     explicacao: >-
       Os valores estão certos. Em 2008, a dívida era de 75,5%. Falta um aviso do próprio banco: a projeção exclui operações
       previstas no Orçamento, como a compra de ativos, que somam 4 pontos do PIB em 2026 e 2027. Com elas, a descida seria menor.
-    fontes: [bdp, eurostat-divida]
+    fontes: [bdp, eco-bdp-divida, eurostat-divida]
   - texto: A taxa de poupança das famílias caiu de 12,9% no final de 2024 para 11% em setembro de 2026
     classificacao: confirmada
     explicacao: >-
@@ -235,4 +235,16 @@ fontes:
     titulo: Dívida pública recua para 88,4% do PIB no terceiro trimestre
     data: 2 de novembro de 2026
     url: https://eco.sapo.pt/2026/11/02/divida-publica-recua-para-884-do-pib-no-terceiro-trimestre/
+    tipo: secundaria
+  - id: eco-bdp-pib
+    entidade: ECO
+    titulo: Banco de Portugal revê em alta crescimento da economia neste e no próximo ano
+    data: 21 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/21/banco-de-portugal-reve-em-alta-crescimento-da-economia-neste-e-no-proximo-ano/
+    tipo: secundaria
+  - id: eco-bdp-divida
+    entidade: ECO
+    titulo: Banco de Portugal coloca rácio da dívida abaixo dos 80% do PIB já em 2027
+    data: 21 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/21/banco-de-portugal-coloca-racio-da-divida-abaixo-dos-80-do-pib-ja-em-2027/
     tipo: secundaria

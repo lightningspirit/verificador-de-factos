@@ -1,0 +1,110 @@
+titulo: 'Cem anos de ações e obrigações: os retornos estão certos, as perdas ficam suavizadas'
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  Os retornos conferem com o livro original: um dólar em grandes ações dos EUA passou a 14.751 dólares em cem anos, ou
+  814 depois da inflação. As perdas parecem menores do que foram. O artigo não indica a queda de 84% iniciada em 1929, e
+  os períodos que descreve somam quase metade do século, não um terço. Os dados são só dos EUA, sem custos nem impostos.
+artigo:
+  titulo: 'Riqueza Exponencial: O que 100 anos de ações e obrigações ensinam aos Investidores'
+  autor: Roger G. Ibbotson, em resumo e tradução de Tiago Carapeto
+  orgao: Jornal PT50, no SAPO
+  publicadoEm: 2026-12-30
+  url: https://sapo.pt/artigo/riqueza-exponencial-o-que-100-anos-de-acoes-e-obrigacoes-ensinam-aos-investidores-6b34bbb2a27590ca0e43fc8a
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do SAPO em 31 de dezembro de 2026.
+dadosAte: 2025-12-31
+limites:
+  - É um artigo de opinião que resume um livro. Verificámos só os factos. Os conselhos de investimento e as previsões não foram avaliados. Esta página não é aconselhamento financeiro.
+  - Os números vêm de índices criados pelos autores do livro. Comparámos as grandes ações com outra série, a do S&P 500 da Universidade de Nova Iorque, que só começa em 1928. Não encontrámos uma segunda fonte para as pequenas empresas.
+  - Os resultados são só dos EUA. O mesmo livro diz que é imprudente basear previsões apenas nesse país. Entre 1900 e 2025, as ações dos EUA renderam 6,6% ao ano depois da inflação, e as do resto do mundo 4,5%.
+  - São retornos de índices, sem custos nem impostos. O livro reconhece que, nos primeiros 50 anos, seria muito difícil um investidor ter uma carteira igual a estes índices.
+afirmacoes:
+  - texto: Um dólar investido em 1926 nas grandes empresas americanas valia 14.751 dólares no final de 2025
+    classificacao: confirmada
+    explicacao: >-
+      É o valor do livro, com um retorno de 10,1% ao ano e os dividendos sempre reinvestidos. A taxa exata é de cerca de
+      10,07%. A série independente do S&P 500 dá um valor próximo, 10,0% ao ano entre 1928 e 2025. O artigo avisa que a
+      conta não inclui custos nem impostos.
+    fontes: [livro, nyu]
+    central: true
+    destaque: true
+  - texto: As ações de pequena capitalização renderam 10,9% ao ano e chegaram a 32.425 dólares
+    classificacao: confirmada
+    explicacao: >-
+      Os dois valores estão no livro e são coerentes entre si. O risco também foi maior: o desvio-padrão anual foi de
+      27,5%, contra 18,9% nas grandes empresas.
+    fontes: [livro]
+  - texto: As obrigações do Tesouro de longo prazo renderam 4,9% ao ano (117 dólares) e os bilhetes a 30 dias 3,3% (25 dólares)
+    classificacao: confirmada
+    explicacao: Os valores são os do livro. O cálculo a partir das taxas arredondadas dá cerca de 120 e 26 dólares, uma diferença normal de arredondamento.
+    fontes: [livro]
+  - texto: Com um retorno de 10% ao ano durante 50 anos, 1 dólar transforma-se em 117
+    classificacao: confirmada
+    explicacao: O cálculo está certo. O resultado é 117,39 dólares.
+    fontes: [livro]
+  - texto: Sem dividendos, o dólar valeria 398 em vez de 14.751. Cerca de 97% do crescimento deveu-se aos dividendos reinvestidos
+    classificacao: confirmada
+    explicacao: >-
+      A diferença é de 14.353 dólares, ou 97,3% do total. Este valor inclui os ganhos obtidos com os dividendos
+      reinvestidos, não só os dividendos. Em taxa anual, a subida do preço vale cerca de 6,2% dos 10,1%.
+    fontes: [livro]
+    destaque: true
+  - texto: Os preços subiram 2,9% ao ano. Eram precisos 18 dólares para comprar o que 1 dólar comprava no início
+    classificacao: confirmada
+    explicacao: O livro indica os mesmos valores para a inflação dos EUA entre 1926 e 2025.
+    fontes: [livro]
+  - texto: Após a inflação, os 14.751 dólares correspondem a 814. As obrigações renderam menos de oito vezes e os bilhetes menos de duas
+    classificacao: confirmada
+    explicacao: >-
+      O valor exato é de 813,53 dólares. As obrigações de longo prazo multiplicaram o capital por cerca de 6,5 e os
+      bilhetes do Tesouro por 1,39. O livro também usa 820 dólares nas conclusões, o que corresponde a arredondar a inflação para 18 vezes.
+    fontes: [livro]
+  - texto: Em pelo menos três períodos de 10 ou mais anos, cerca de um terço do século, as ações estiveram abaixo do máximo anterior
+    classificacao: enganadora
+    explicacao: >-
+      O livro diz «cerca de um terço», mas os períodos que descreve somam mais: duas décadas, 16 anos e uma década, ou
+      cerca de 46 anos. No gráfico 2.5 do livro, os três períodos longos somam perto de 40 anos. Entre 1966 e 1982, houve
+      novos máximos, por exemplo em 1972. Pelo S&P 500, 56 dos 98 anos entre 1928 e 2025 acabaram abaixo do máximo anterior.
+    fontes: [livro, nyu]
+    destaque: true
+  - texto: Entre 1966 e 1982, o crescimento real das ações foi quase nulo
+    classificacao: confirmada
+    explicacao: O livro diz o mesmo. Na série do S&P 500, o valor real no final de 1982 era cerca de 1% inferior ao do final de 1965, com dividendos.
+    fontes: [livro, nyu]
+  - texto: Estas quedas foram profundas, cerca de 44% em 1973-1974 e perto de 50% depois da bolha tecnológica e em 2008
+    classificacao: enganadora
+    explicacao: >-
+      Os números estão certos, mas falta a maior queda. A que começou em 1929 chegou a 83,6%, segundo o mesmo livro. O
+      artigo fala de perdas em termos reais, mas estas percentagens não descontam a inflação. No S&P 500, 1973 e 1974
+      somaram uma perda de 37%, ou 48% depois da inflação.
+    fontes: [livro, nyu]
+    destaque: true
+  - texto: O desvio-padrão anual foi de 18,9% nas ações das grandes empresas, contra 10,6% nas obrigações de longo prazo
+    classificacao: confirmada
+    explicacao: Os valores estão no quadro 2.3 do livro. Na série do S&P 500 desde 1928, o desvio-padrão é de 19,4%.
+    fontes: [livro, nyu]
+  - texto: O estudo de Ibbotson e Sinquefield, de 1976, media pela primeira vez os retornos totais de ações, obrigações e inflação nos EUA
+    classificacao: confirmada
+    explicacao: >-
+      É correto para o conjunto. Só para as ações, já havia estudos de retornos de longo prazo, de 1938 e de 1964, como o
+      livro reconhece.
+    fontes: [livro]
+fontes:
+  - id: livro
+    entidade: CFA Institute Research Foundation
+    titulo: 'Exponential Wealth: Centuries of Stock and Bond Returns (capítulos 1, 2, 3, 5, 9 e 11 e conclusões)'
+    data: 2026, dados até dezembro de 2025
+    url: https://rpc.cfainstitute.org/sites/default/files/docs/research-reports/rf_ibbotson_2026_exponentialwealth_monograph_online.pdf
+    tipo: primaria
+  - id: nyu
+    entidade: Stern School of Business, Universidade de Nova Iorque
+    titulo: Historical Returns on Stocks, Bonds and Bills, 1928-2025
+    data: dados até dezembro de 2025
+    url: https://pages.stern.nyu.edu/~adamodar/pc/datasets/histretSP.xls
+    tipo: secundaria

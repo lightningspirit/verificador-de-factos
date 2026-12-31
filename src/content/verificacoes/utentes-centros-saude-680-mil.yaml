@@ -1,0 +1,85 @@
+titulo: "Centros de saúde têm mais 680 mil inscritos, mas a comparação com a população junta territórios"
+tema: Saúde
+verificadoEm: 2026-12-31
+resumo: >-
+  As contas da notícia estão certas: mais 680 mil inscritos em dez anos e 1,59 milhões sem médico de família. A
+  comparação com a população é que falha. Os inscritos são só do continente, e a população indicada inclui os Açores e
+  a Madeira. O INE também já reviu esse valor.
+artigo:
+  titulo: "Utentes inscritos nos centros de saúde aumentaram 680 mil em 10 anos"
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-04-01
+  url: https://observador.pt/2026/04/01/utentes-inscritos-nos-centros-de-saude-aumentaram-680-mil-em-10-anos/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: "Lemos o texto completo publicado no Observador."
+dadosAte: 2026-12-31
+limites:
+  - "A série terminou em junho de 2026, com 10.811.298 inscritos. As regras mudaram em julho, e o SNS avisa que os novos valores não são diretamente comparáveis."
+  - "O número de inscritos depende também da limpeza dos registos. Entre fevereiro de 2023 e março de 2024 desceu 243 mil. O aumento não mede só pessoas novas."
+  - "A população por região vem do Eurostat, que usa os dados do INE. As diferenças e as percentagens são cálculos nossos."
+  - "Não verificámos os 121 mil utentes sem contacto há mais de cinco anos nem as declarações sobre as novas regras."
+afirmacoes:
+  - texto: "O número de utentes inscritos nos centros de saúde aumentou cerca de 680 mil em 10 anos"
+    classificacao: confirmada
+    explicacao: >-
+      Passou de 10.078.116 em fevereiro de 2016 para 10.758.431 em fevereiro de 2026. São mais 680.315, ou 6,75%. No
+      continente, a população cresceu mais: cerca de um milhão entre o início de 2016 e o início de 2025.
+    fontes: [csp, pop]
+    central: true
+    destaque: true
+  - texto: "1.592.778 utentes não tinham médico de família, cerca de 950 mil mais do que em setembro de 2019"
+    classificacao: confirmada
+    explicacao: >-
+      Em setembro de 2019 eram 641.228, o valor mais baixo da série. A diferença é de 951.550. Em junho de 2026 já
+      eram 1.672.130.
+    fontes: [csp]
+  - texto: "Há mais 143 mil utentes com médico de família do que há dez anos"
+    classificacao: confirmada
+    explicacao: >-
+      Passaram de 9.011.114 para 9.154.115, mais 143.001. Como os inscritos cresceram mais, a percentagem com médico
+      desceu de 89,4% para 85,1%.
+    fontes: [csp]
+  - texto: "O máximo de utentes com médico foi em setembro de 2019, e o número desceu até agosto de 2024"
+    classificacao: confirmada
+    explicacao: >-
+      Foram 9.609.290 em setembro de 2019 e 8.740.276 em agosto de 2024. São o valor mais alto e o mais baixo da
+      série, que começa em 2016.
+    fontes: [csp]
+  - texto: "Os inscritos «coincidem sensivelmente» com a população residente, «incluindo as regiões autónomas»"
+    classificacao: enganadora
+    explicacao: >-
+      O portal só conta o continente. A população do continente era de 10,88 milhões no fim de 2024, mais 120 mil do
+      que os inscritos. O total do país, que a notícia usa, era então de 10,75 milhões. O INE reviu-o depois para
+      11,39 milhões.
+    fontes: [csp, pop, rtp-pop, 24-pop]
+fontes:
+  - id: csp
+    entidade: "SNS, Portal da Transparência"
+    titulo: "Utentes Inscritos em Cuidados de Saúde Primários (série até junho de 2026)"
+    data: "janeiro de 2016 a junho de 2026"
+    url: https://transparencia.sns.gov.pt/explore/dataset/utentes-inscritos-em-cuidados-de-saude-primarios/
+    tipo: primaria
+  - id: pop
+    entidade: "Eurostat"
+    titulo: "População em 1 de janeiro por região (demo_r_d2jan), Portugal"
+    data: "dezembro de 2026"
+    url: https://ec.europa.eu/eurostat/databrowser/view/demo_r_d2jan/default/table
+    tipo: primaria
+  - id: rtp-pop
+    entidade: "RTP"
+    titulo: "População residente em Portugal atinge 11,4 milhões. 14% são estrangeiros"
+    data: "2026"
+    url: https://www.rtp.pt/noticias/pais/populacao-residente-em-portugal-atinge-114-milhoes-14-sao-estrangeiros_n1748664
+    tipo: secundaria
+  - id: 24-pop
+    entidade: "24 Notícias"
+    titulo: "Portugal ultrapassa os 11 milhões de habitantes. 14% são imigrantes"
+    data: "2026"
+    url: https://24noticias.sapo.pt/atualidade/artigos/portugal-ultrapassa-os-11-milhoes-de-habitantes-14-sao-imigrantes
+    tipo: secundaria

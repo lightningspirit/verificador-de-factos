@@ -1,0 +1,94 @@
+titulo: A maioria das 32 mil casas do PRR não estava em obra quando a AD tomou posse
+tema: Habitação
+verificadoEm: 2026-12-31
+resumo: >-
+  O programa foi lançado por governos do PS com os municípios. Mas, em abril de 2024, menos de metade das 31.792 casas tinha financiamento contratado
+  ou aprovado. Um ano depois, as casas entregues e em obra ainda não chegavam a metade. Também não é certo que o Governo da AD não tenha dado
+  «um único contributo»: reforçou o financiamento e mudou regras. E 32 mil casas concluídas não são 32 mil casas entregues.
+artigo:
+  titulo: Pedro Nuno Santos defende as acampadas. “A caricatura que se faz das assembleias populares é uma ofensa aos jovens portugueses"
+  autor: Luís Rosa
+  orgao: Observador
+  publicadoEm: 2026-11-09
+  url: https://observador.pt/2026/11/09/pedro-nuno-santos-defende-as-acampadas-a-caricatura-que-se-faz-das-assembleias-populares-e-uma-ofensa-aos-jovens-portugueses/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Observador.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações sobre habitação que Pedro Nuno Santos fez numa entrevista à SIC e que o artigo cita. Não avalia o trabalho do
+    jornalista nem as opiniões sobre as acampadas.
+  - Não encontrámos uma contagem oficial de todas as casas em obra em abril de 2024. Usámos as casas com financiamento contratado ou aprovado
+    e a contagem de abril de 2025, que é das casas contratadas com os municípios.
+  - Uma obra pode começar antes de o financiamento ser aprovado. Por isso, o número de casas em obra em abril de 2024 pode ser diferente do número
+    de casas financiadas.
+  - 'Não classificámos «o maior programa de construção pública de há décadas»: depende do que se conta, e a maior parte das casas são reabilitações.'
+afirmacoes:
+  - texto: «Quando a AD toma posse, a maioria dessas casas estava em obra»
+    classificacao: incorreta
+    explicacao: >-
+      A AD tomou posse em 2 de abril de 2024. As candidaturas dos municípios entregues até ao aviso que fechou em 31 de março somavam 14.072 casas
+      contratadas ou aprovadas, menos de metade de 31.792. Pouco mais de 2.000 estavam terminadas. Um ano depois, em abril de 2025, havia 1.950
+      casas entregues e 10.741 em obra: 12.691 no total, ou 40% de 31.792.
+    fontes: [cna-2024, cna-2025, eco-outubro]
+    destaque: true
+  - texto: O Governo da AD não deu «um único contributo para que estas casas fossem construídas»
+    classificacao: incorreta
+    explicacao: >-
+      Em junho de 2024, uma nova portaria permitiu avançar com termos de responsabilidade, assinados com 83 municípios. O Governo também juntou
+      ao PRR dinheiro do Orçamento do Estado, do Banco Europeu de Investimento e do Banco Português de Fomento. O tamanho deste contributo é discutível.
+      Que não houve nenhum é incorreto.
+    fontes: [cna-2024, eco-outubro]
+  - texto: O programa foi lançado pelo Governo do PS, com as autarquias e o dinheiro do PRR
+    classificacao: confirmada
+    explicacao: >-
+      O programa 1.º Direito é anterior à AD. Entrou no PRR em 2021, com a meta de 26 mil casas até 2026, e apoia-se nas estratégias locais de
+      habitação dos municípios.
+    fontes: [cna-2024, cnn-direito]
+  - texto: O Governo «entregou 32 mil casas», frase que Pedro Nuno Santos atribui a Luís Montenegro
+    classificacao: enganadora
+    explicacao: >-
+      Em agosto de 2026 estavam concluídas 31.792 casas. Concluída não é o mesmo que entregue a uma família: no fim de 2025, só 2.401 de 18.778
+      casas concluídas tinham sido entregues. Além disso, só cerca de 12.000 são novas soluções de habitação. As outras são sobretudo reabilitações.
+    fontes: [eco-outubro, eco-maio, cna-2026]
+fontes:
+  - id: cna-2024
+    entidade: Comissão Nacional de Acompanhamento do PRR
+    titulo: Relatório 1/2024, investimento em habitação
+    data: julho de 2024
+    url: https://cnaprr.pt/wp-content/uploads/2024/07/Relatorio-1_2024-CNAPRR_CI.pdf
+    tipo: primaria
+  - id: cna-2025
+    entidade: Comissão Nacional de Acompanhamento do PRR
+    titulo: Relatório 1/2025, investimento em habitação
+    data: junho de 2025
+    url: https://cnaprr.pt/wp-content/uploads/2025/06/Relatorio-1_2025-CNAPRR.pdf
+    tipo: primaria
+  - id: cna-2026
+    entidade: Comissão Nacional de Acompanhamento do PRR
+    titulo: Relatório 1/2026, investimento em habitação
+    data: abril de 2026
+    url: https://cnaprr.pt/wp-content/uploads/2026/04/CNAPRR-Relatorio-1_2026.pdf
+    tipo: primaria
+  - id: eco-outubro
+    entidade: ECO
+    titulo: Há 31.792 casas concluídas no PRR. Só 12 mil são novas
+    data: 23 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/23/ha-31-792-casas-concluidas-no-prr-so-12-mil-sao-novas/
+    tipo: secundaria
+  - id: eco-maio
+    entidade: ECO
+    titulo: Apenas 12% das casas do 1.º Direito concluídas foram entregues após mudança nas metas do PRR
+    data: 21 de maio de 2026
+    url: https://eco.sapo.pt/2026/05/21/apenas-12-das-casas-do-1-o-direito-concluidas-foram-entregues-apos-mudanca-nas-metas-do-prr/
+    tipo: secundaria
+  - id: cnn-direito
+    entidade: CNN Portugal
+    titulo: Concursos desertos atrasam entrega de casas do 1.º Direito
+    data: 21 de maio de 2025
+    url: https://cnnportugal.iol.pt/construcao-civil/conta-geral-do-estado-de-2024/concursos-desertos-atrasam-entrega-de-casas-do-1-direito/20250521/682d7775d34e3f0bae9e6f6d
+    tipo: secundaria

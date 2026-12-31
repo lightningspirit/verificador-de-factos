@@ -1,0 +1,70 @@
+titulo: Portugal tem o nono salário médio mais baixo da UE, e desce um lugar com o poder de compra
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  Não encontrámos erros. O salário médio a tempo inteiro em Portugal foi de 26 202 euros em 2025, 36,8% abaixo da
+  média da União Europeia. É o nono mais baixo entre 26 países. Com o poder de compra, a diferença desce para 27%,
+  mas Portugal passa do 18.º para o 19.º lugar. A nossa conta, com preços revistos em dezembro, dá quase o mesmo.
+artigo:
+  titulo: 'Salários na Europa: Portugal é o nono país que paga menos e perde uma posição quando se considera o poder de compra'
+  autor: Executive Digest
+  orgao: Executive Digest
+  publicadoEm: 2026-11-26
+  url: https://executivedigest.sapo.pt/salarios-na-europa-portugal-e-o-nono-pais-que-paga-menos-e-perde-uma-posicao-quando-se-considera-o-poder-de-compra/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: parcial
+  nota: Artigo lido em 31 de dezembro de 2026 com uma ferramenta que extrai os dados e citações curtas. Não vimos os gráficos.
+dadosAte: 2026-12-31
+limites:
+  - São salários brutos anuais. Quem trabalha a tempo parcial conta como se trabalhasse a tempo inteiro. Não é o valor que o trabalhador recebe na conta.
+  - A média sobe com os salários mais altos. Não indica o que ganha um trabalhador típico.
+  - Os Países Baixos não têm dados em 2025. Por isso, a comparação tem 26 países e não 27.
+  - Calculámos o poder de compra com os preços do consumo das famílias. O Eurostat atualizou-os em 17 de dezembro, depois do artigo. É a explicação provável para as pequenas diferenças.
+afirmacoes:
+  - texto: Portugal é o nono país da União Europeia que paga menos
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025, o salário médio em Portugal foi de 26 202 euros por ano. Só oito dos 26 países com dados têm um valor
+      mais baixo. É o 18.º lugar a contar do mais alto.
+    fontes: [eurostat-salario, eco-salario]
+    central: true
+    destaque: true
+  - texto: Portugal perde uma posição quando se considera o poder de compra
+    classificacao: confirmada
+    explicacao: >-
+      Refizemos a conta com os preços de cada país. Portugal passa do 18.º para o 19.º lugar, como diz o artigo.
+    fontes: [eurostat-salario, eurostat-precos]
+    central: true
+  - texto: O salário médio português está 15 262 euros, ou 36,8%, abaixo da média da União Europeia
+    classificacao: confirmada
+    explicacao: A média da União é de 41 464 euros. A diferença para 26 202 euros é de 15 262 euros, ou seja, 36,8%.
+    fontes: [eurostat-salario]
+  - texto: Com o poder de compra, a diferença para a média europeia desce para 27%
+    classificacao: confirmada
+    explicacao: >-
+      O artigo indica 30 269 unidades de poder de compra. Com os preços revistos em dezembro, obtemos 30 496, e uma
+      diferença de 26,5%. A conclusão é a mesma.
+    fontes: [eurostat-salario, eurostat-precos]
+fontes:
+  - id: eurostat-salario
+    entidade: Eurostat
+    titulo: Salário médio por trabalhador, ajustado a tempo inteiro (nama_10_fte)
+    data: 6 de novembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-precos
+    entidade: Eurostat
+    titulo: Paridades de poder de compra, consumo das famílias (prc_ppp_ind_1)
+    data: 17 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table?lang=en
+    tipo: primaria
+  - id: eco-salario
+    entidade: ECO
+    titulo: Portugal tem o nono salário médio mais baixo da UE para empregos a tempo inteiro
+    data: 6 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/06/portugal-tem-o-nono-salario-medio-mais-baixo-da-ue-para-empregos-a-tempo-inteiro/
+    tipo: secundaria

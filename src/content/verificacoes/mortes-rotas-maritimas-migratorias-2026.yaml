@@ -1,0 +1,131 @@
+titulo: O total de 4.400 mortos nas rotas marítimas está certo, mas a queda de 32% nas chegadas já está desatualizada
+tema: Imigração
+verificadoEm: 2026-12-31
+resumo: >-
+  O total está certo e é uma estimativa mínima. Mas a queda de 32% nas chegadas só vai até setembro: até novembro, é de 12%.
+  O aumento de 45% no Mediterrâneo Ocidental também só vai até setembro: com as 475 vítimas até novembro, é de 16%. No
+  Mediterrâneo Oriental, o recorde só existe se compararmos de janeiro a novembro. No ano inteiro, 2015 foi pior.
+artigo:
+  titulo: Pelo menos 4.400 pessoas mortas ou desaparecidas nas rotas marítimas migratórias em 2026
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-12-31
+  url: https://observador.pt/2026/12/31/pelo-menos-4-400-pessoas-mortas-ou-desaparecidas-nas-rotas-maritimas-migratorias-em-2026/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo no Observador. Não conseguimos abrir o comunicado do ACNUR que a notícia cita.
+dadosAte: 2026-12-31
+limites:
+  - Como não abrimos o comunicado do ACNUR, não sabemos se os erros de período vêm do comunicado ou da notícia. Verificámos os números com os dados da OIM e com os relatórios e o portal do ACNUR.
+  - Recalculámos as mortes com a base de dados da OIM, descarregada a 31 de dezembro de 2026. Os números são provisórios e podem ser revistos.
+  - Os totais juntam mortos e desaparecidos. São mínimos, porque alguns naufrágios não ficam registados.
+  - As chegadas incluem as entradas por mar em Itália e Malta, e por mar e por terra em Espanha, na Grécia e em Chipre.
+  - Não avaliámos as opiniões e os apelos do ACNUR.
+afirmacoes:
+  - texto: Pelo menos 4.400 pessoas morreram ou desapareceram nas rotas marítimas migratórias em 2026
+    classificacao: confirmada
+    explicacao: >-
+      A base da OIM soma 4.425 entre janeiro e novembro: 1.133 no Mediterrâneo Central, 893 na rota atlântica da África
+      Ocidental, 838 no golfo de Bengala e mar de Andamão, 625 no Mediterrâneo Oriental, 475 no Ocidental e 461 na rota
+      entre o Corno de África e o Iémen. Esta última inclui mortes em terra: 163 das 461 não foram por afogamento.
+    fontes: [oim-dados]
+    central: true
+    destaque: true
+  - texto: O balanço equivale a quase 90 pessoas por semana
+    classificacao: confirmada
+    explicacao: >-
+      De janeiro a novembro há quase 48 semanas. Com 4.400 vítimas, a média é de 92 por semana.
+    fontes: [oim-dados]
+  - texto: As chegadas pelo Mediterrâneo e pelo Atlântico caíram 32% até setembro, para 78.500, o nível mais baixo desde 2020
+    classificacao: desatualizada
+    explicacao: >-
+      Os números até setembro estão certos. Mas o portal do ACNUR já tem dados mais recentes, e as chegadas subiram muito: 19.545 em
+      outubro e 27.599 em novembro, contra 16.405 e 11.700 em 2025. De janeiro a novembro, o mesmo período das mortes, foram
+      cerca de 125.600, menos 12% do que em 2025. Já não é o nível mais baixo desde 2020: em 2021 foram cerca de 113.600. Em
+      Espanha, as chegadas até novembro subiram 44%.
+    fontes: [acnur-t3, acnur-portal, acnur-espanha]
+    destaque: true
+  - texto: As rotas do Mediterrâneo registaram 2.233 mortos e desaparecidos entre janeiro e novembro, mais 15% num ano
+    classificacao: confirmada
+    explicacao: >-
+      A base da OIM dá o mesmo total. No mesmo período de 2025 foram 1.940, o que dá uma subida de 15,1%.
+    fontes: [oim-dados]
+  - texto: O Mediterrâneo Central continua a ser a rota marítima mais mortífera do mundo, com 1.133 vítimas
+    classificacao: confirmada
+    explicacao: >-
+      É o valor mais alto entre as rotas marítimas na base da OIM. A notícia não diz que o número desceu 5%: no mesmo período
+      de 2025 foram 1.197.
+    fontes: [oim-dados]
+  - texto: As mortes e os desaparecimentos aumentaram 45% no Mediterrâneo Ocidental, para 475
+    classificacao: enganadora
+    explicacao: >-
+      As 475 vítimas são de janeiro a novembro. No mesmo período de 2025 foram 409, e a subida é de 16%. O aumento de 45%
+      corresponde a janeiro a setembro, de 318 para 461. A frase junta uma percentagem e um total de períodos diferentes.
+    fontes: [oim-dados]
+    destaque: true
+  - texto: No Mediterrâneo Oriental, o número de vítimas quase duplicou entre janeiro e novembro, com mais 87%, para 625
+    classificacao: confirmada
+    explicacao: >-
+      A base da OIM indica 625 vítimas, contra 334 no mesmo período de 2025. A subida é de 87,1%.
+    fontes: [oim-dados]
+  - texto: No Mediterrâneo Oriental, o número de vítimas é o mais alto em mais de dez anos e desde o início da vigilância, em 2014
+    classificacao: enganadora
+    explicacao: >-
+      Na base da OIM, é o valor mais alto desde 2016. Mas só passa o de 2015 se contarmos de janeiro a novembro: 625 contra 598.
+      No ano inteiro, 2015 teve 804 vítimas, e 2026 tinha 640 até 27 de dezembro. A forma de contar também pesa. O portal do ACNUR indica 799 vítimas nesta rota em 2015 e também em 2023.
+      A OIM só conta 171 em 2023, porque põe o naufrágio de Pylos, na Grécia, na rota central.
+    fontes: [oim-dados, acnur-grecia]
+    destaque: true
+  - texto: A rota atlântica ao largo da África Ocidental registou uma forte subida das mortes nos últimos meses
+    classificacao: confirmada
+    explicacao: >-
+      Foram 168 vítimas entre janeiro e junho e 725 entre julho e novembro, das quais 345 só em novembro. Mesmo assim, o total
+      até novembro, 893, é 6% inferior ao de 2025, que foi 947.
+    fontes: [oim-dados, acnur-atlantico]
+  - texto: Na Ásia do Sul e do Sudeste morreram ou desapareceram no mar 820 pessoas, a maioria refugiados rohingyas
+    classificacao: confirmada
+    explicacao: >-
+      A OIM conta 838 pessoas até novembro, mais 2% do que o número citado. Destas, 579, ou 69%, eram de Myanmar, o país de
+      origem dos rohingyas. A base indica a nacionalidade, e não a etnia.
+    fontes: [oim-dados]
+fontes:
+  - id: oim-dados
+    entidade: Organização Internacional para as Migrações (OIM)
+    titulo: Missing Migrants Project, base de dados completa de 2014 a 2026
+    data: descarregada a 31 de dezembro de 2026
+    url: https://missingmigrants.iom.int/downloads
+    tipo: primaria
+  - id: acnur-t3
+    entidade: ACNUR
+    titulo: 'Mixed Movements Arrival Trends: 2026 Q3'
+    data: dezembro de 2026
+    url: https://data.unhcr.org/en/documents/details/125223
+    tipo: primaria
+  - id: acnur-portal
+    entidade: ACNUR
+    titulo: Europe Sea Arrivals, chegadas por mês
+    data: consultado a 31 de dezembro de 2026
+    url: https://data.unhcr.org/en/situations/europe-sea-arrivals
+    tipo: primaria
+  - id: acnur-espanha
+    entidade: ACNUR
+    titulo: Spain Arrivals Snapshot, November 2026
+    data: 24 de dezembro de 2026
+    url: https://data.unhcr.org/en/documents/details/125363
+    tipo: primaria
+  - id: acnur-grecia
+    entidade: ACNUR
+    titulo: Europe Sea Arrivals, Grécia, mortos e desaparecidos por ano
+    data: consultado a 31 de dezembro de 2026
+    url: https://data.unhcr.org/en/situations/europe-sea-arrivals/location/24489
+    tipo: primaria
+  - id: acnur-atlantico
+    entidade: OIM e ACNUR
+    titulo: Western African Atlantic Route Factsheet, January-June 2026
+    data: 30 de dezembro de 2026
+    url: https://data.unhcr.org/en/documents/details/125416
+    tipo: primaria

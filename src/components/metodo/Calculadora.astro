@@ -1,0 +1,42 @@
+---
+import Classe from '../Classe.astro';
+import { CLASSIFICACOES, INDICE_MAXIMO, ROTULOS } from '../../lib/indice';
+import type { Item } from '../../lib/verificacoes';
+const { exemplos } = Astro.props as { exemplos: { rotulo: string; item: Item }[] };
+const centralDe = (i: Item) => i.data.afirmacoes.find((a) => a.central && ['incorreta', 'enganadora'].includes(a.classificacao))?.classificacao ?? '';
+---
+<div class="calculadora" data-calculadora hidden>
+  <div class="exemplos" role="group" aria-label="Começar com um artigo verificado">
+    <span class="nota">Começar com um artigo:</span>
+    {exemplos.map(({ rotulo, item }, i) => (
+      <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-exemplo={JSON.stringify({ contagem: item.resultado.contagem, central: centralDe(item) })}>{rotulo}</button>
+    ))}
+  </div>
+  <div class="mesa">
+    <div>
+      {CLASSIFICACOES.map((c) => (
+        <div class="contador" data-classe={c}>
+          <Classe valor={c} />
+          <div class="mais-menos">
+            <button type="button" data-soma="-1" aria-label={`Tirar uma ${ROTULOS[c][0].toLowerCase()}`}>−</button>
+            <output>0</output>
+            <button type="button" data-soma="1" aria-label={`Juntar uma ${ROTULOS[c][0].toLowerCase()}`}>+</button>
+          </div>
+          <span class="nota" data-parcela></span>
+        </div>
+      ))}
+      <fieldset>
+        <legend>O título ou a tese do artigo é…</legend>
+        <label><input type="radio" name="central" value="" checked /> Sem erro</label>
+        <label><input type="radio" name="central" value="enganadora" /> Enganador</label>
+        <label><input type="radio" name="central" value="incorreta" /> Incorreto</label>
+      </fieldset>
+    </div>
+    <div class="resultado" aria-live="polite">
+      <div class="indice grande" data-com-indice><p><strong data-indice></strong> de {INDICE_MAXIMO} · índice de rigor</p><div class="segmentos" aria-hidden="true">{Array.from({ length: INDICE_MAXIMO }, () => <i />)}</div></div>
+      <p class="sem-indice serif" data-sem-indice hidden>Sem índice</p>
+      <p data-conta></p>
+      <p data-regra></p>
+    </div>
+  </div>
+</div>

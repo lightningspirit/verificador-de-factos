@@ -1,0 +1,199 @@
+titulo: É exagero dizer que a falha da Microsoft parou a maior parte das organizações em Portugal
+tema: Cibersegurança
+verificadoEm: 2026-12-31
+resumo: >-
+  O artigo cita um especialista que diz que a falha da Microsoft deixou a maior parte das organizações em Portugal
+  sem conseguir funcionar. É enganador: a falha afetou o email e outras ferramentas, mas o Estado, os hospitais e vários
+  transportes continuaram a funcionar. Os outros factos que foi possível verificar conferem. O título é fiel à
+  entrevista, mas transforma um risco numa certeza.
+artigo:
+  titulo: Cibersegurança “nunca foi prioridade” em Portugal e ritmo de ataques vai aumentar
+  autor: Executive Digest com Lusa
+  orgao: Executive Digest
+  publicadoEm: 2026-12-31
+  url: https://executivedigest.sapo.pt/ciberseguranca-nunca-foi-prioridade-em-portugal-e-ritmo-de-ataques-vai-aumentar/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do Executive Digest em 31 de dezembro de 2026. O texto é da agência Lusa e saiu também noutros jornais.
+dadosAte: 2026-12-31
+limites:
+  - As opiniões do entrevistado não contam para o índice. É o caso da falta de investimento durante décadas, da falta de preparação da administração pública e da boa proteção atual da Vodafone e da Sonae.
+  - As previsões para 2027 também não contam para o índice.
+  - Não encontrámos uma contagem das organizações portuguesas afetadas pela falha da Microsoft. A classificação baseia-se nas declarações do Governo, de empresas e de associações no dia 13 de novembro.
+  - Só tivemos acesso às frases da entrevista que a Lusa publicou, não à entrevista completa.
+pessoas:
+  - nome: Luís Antunes
+    cargo: diretor do C3P da Universidade do Porto
+    data: 2026-12-31
+afirmacoes:
+  - texto: Cibersegurança «nunca foi prioridade» em Portugal e ritmo de ataques vai aumentar
+    classificacao: confirmada
+    explicacao: >-
+      O título resume a entrevista e a citação está bem atribuída a Luís Antunes. Mas o entrevistado fala do «risco» de
+      os ataques serem mais recorrentes, não de uma certeza. «Nunca foi prioridade» é a opinião dele. No papel, o Estado
+      disse o contrário: em 2015, a primeira estratégia nacional para o ciberespaço pedia que a segurança fosse
+      «considerada como uma prioridade nacional».
+    fontes: [eco-lusa, rcm-2015]
+    central: true
+    destaque: true
+  - texto: A falha da Microsoft deixou «a maior parte das organizações em Portugal sem conseguir funcionar»
+    citado: Luís Antunes
+    classificacao: enganadora
+    explicacao: >-
+      A falha de 12 e 13 de novembro foi real e longa. Afetou o email e outras ferramentas usadas pela generalidade da
+      administração pública e por várias empresas. Mas o Governo disse que o funcionamento normal estava assegurado por
+      outros meios. Os hospitais, o INEM, as farmácias, o Metropolitano de Lisboa, a Carris e a CP mantiveram a atividade.
+      A confederação empresarial CIP falou em operações e reuniões adiadas, não em paragem geral.
+    fontes: [eco-microsoft, observador-microsoft, tek-microsoft]
+    destaque: true
+  - texto: Os ciberataques massificaram-se
+    citado: Luís Antunes
+    classificacao: confirmada
+    explicacao: >-
+      O Centro Nacional de Cibersegurança registou 5.797 incidentes até 14 de dezembro de 2026, cerca de 50% mais do que
+      em todo o ano de 2025. O número não inclui a deteção automática. Uma parte da subida vem de haver mais deteção e
+      mais notificações, segundo o próprio centro.
+    fontes: [dn-incidentes]
+  - texto: Com IA, um só «hacker» pode usar agentes de «software» para atacar várias instituições
+    citado: Luís Antunes
+    classificacao: confirmada
+    explicacao: >-
+      Já aconteceu em Portugal. Entre 25 de setembro e 8 de outubro, um agente de IA permitiu a um só operador atacar cinco
+      organizações em duas semanas, segundo a Modat e o CERT.PT. O CERT-EU também prevê ataques automáticos mais
+      frequentes e em maior escala.
+    fontes: [modat, cert-eu]
+    destaque: true
+  - texto: A Caixa Geral de Depósitos foi um exemplo recente de ciberataque em Portugal
+    classificacao: confirmada
+    explicacao: O banco confirmou o ataque em 21 de dezembro de 2026 e suspendeu temporariamente o site e a aplicação.
+    fontes: [nam-cgd]
+  - texto: A Vodafone e a Sonae já tinham sido atacadas
+    classificacao: confirmada
+    explicacao: >-
+      A Vodafone Portugal foi atacada na noite de 7 de fevereiro de 2022. A Sonae MC, dona do Continente, foi atacada em
+      30 de março do mesmo ano. As duas empresas confirmaram os ataques.
+    fontes: [eco-vodafone, eco-sonae]
+  - texto: A prescrição eletrónica de medicamentos foi criada para combater a fraude
+    citado: Luís Antunes
+    classificacao: confirmada
+    explicacao: >-
+      A portaria de 2011 que definiu as regras diz que o sistema dá mais informação, «desencorajando e combatendo a
+      fraude». Não era o único objetivo: a portaria refere também o acesso aos medicamentos, a qualidade da prescrição e
+      menos erros.
+    fontes: [portaria-198]
+  - texto: O desenho do sistema de prescrição eletrónica não teve em conta a cibersegurança
+    citado: Luís Antunes
+    classificacao: nao-verificavel
+    explicacao: >-
+      O próprio artigo diz que o caso «não foi público». Não encontrámos documentos que confirmem ou desmintam a afirmação.
+  - texto: Um computador quântico com escala quebra a grande maioria dos sistemas de segurança atuais na Internet
+    citado: Luís Antunes
+    classificacao: confirmada
+    explicacao: >-
+      O centro de cibersegurança britânico diz que a maioria dos algoritmos tradicionais de chave pública, usados para
+      trocar chaves e assinar, ficará vulnerável. A cifra simétrica, como o AES com 128 bits ou mais, não é muito afetada.
+      Esse computador ainda não existe e a mudança para algoritmos resistentes já começou.
+    fontes: [ncsc-pqc]
+  - texto: Em Portugal, é «muito fácil» fazer uma chamada que mostra o número oficial de um banco
+    citado: Luís Antunes
+    classificacao: confirmada
+    explicacao: >-
+      A Associação Portuguesa de Bancos diz que chegam aos clientes chamadas com origem falsa que mostram os números
+      legítimos. A Anacom recebeu 188 queixas de falsificação do número em 2025 e 270 só até 1 de junho de 2026. A lei que
+      obriga as operadoras a bloquear estas chamadas ainda não foi votada na generalidade.
+    fontes: [eco-apritel, observador-spoofing]
+    destaque: true
+fontes:
+  - id: rcm-2015
+    entidade: Diário da República
+    titulo: Resolução do Conselho de Ministros n.º 36/2015, Estratégia Nacional de Segurança do Ciberespaço
+    data: 12 de junho de 2015
+    url: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/36-2015-67468089
+    tipo: primaria
+  - id: portaria-198
+    entidade: Diário da República
+    titulo: Portaria n.º 198/2011, regras de prescrição eletrónica de medicamentos
+    data: 18 de maio de 2011
+    url: https://diariodarepublica.pt/dr/detalhe/portaria/198-2011-287801
+    tipo: primaria
+  - id: modat
+    entidade: Modat e CERT.PT
+    titulo: How an AI Agent Broke Into Portugal's Public Sector With Old Tricks
+    data: 14 de dezembro de 2026
+    url: https://modat.io/blog/when-the-attacker-is-an-ai-agent/
+    tipo: primaria
+  - id: cert-eu
+    entidade: CERT-EU
+    titulo: 'From Penetration Testing to Cyber Threat: Beware of ARTEX'
+    data: 5 de novembro de 2026
+    url: https://www.cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex
+    tipo: primaria
+  - id: ncsc-pqc
+    entidade: National Cyber Security Centre (Reino Unido)
+    titulo: Next steps in preparing for post-quantum cryptography
+    url: https://www.ncsc.gov.uk/paper/next-steps-in-preparing-for-post-quantum-cryptography
+    tipo: primaria
+  - id: eco-lusa
+    entidade: ECO/Lusa
+    titulo: Cibersegurança “nunca foi prioridade” em Portugal e ritmo de ataques vai aumentar
+    data: 31 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/31/ciberseguranca-nunca-foi-prioridade-em-portugal-e-ritmo-de-ataques-vai-aumentar/
+    tipo: secundaria
+  - id: eco-microsoft
+    entidade: ECO
+    titulo: Falha da Microsoft afeta Estado, mas funcionamento dos serviços está assegurado
+    data: 13 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/13/membros-do-governo-sem-acesso-ao-email-devido-a-falha-global-da-microsoft/
+    tipo: secundaria
+  - id: observador-microsoft
+    entidade: Observador
+    titulo: Serviços da Microsoft começam a estabilizar após falha mundial
+    data: 13 de novembro de 2026
+    url: https://observador.pt/2026/11/13/ha-mais-de-12-horas-com-falha-mundial-que-afeta-outlook-e-teams-microsoft-diz-que-os-esforcos-de-recuperacao-continuam/
+    tipo: secundaria
+  - id: tek-microsoft
+    entidade: TEK Notícias
+    titulo: 'Microsoft 365: Serviços em recuperação e uma falha global ainda sem fim à vista'
+    data: 13 de novembro de 2026
+    url: https://tek.sapo.pt/noticias/internet/artigos/microsoft-365-servicos-em-recuperacao-e-uma-falha-global-ainda-sem-fim-a-vista-o-que-causou-um-dos-maiores-apagoes-da-historia-da-empresa/
+    tipo: secundaria
+  - id: dn-incidentes
+    entidade: Diário de Notícias/Lusa
+    titulo: Cibersegurança nacional registou mais 50% de incidentes do que em 2025
+    data: 18 de dezembro de 2026
+    url: https://www.dn.pt/sociedade/cibersegurana-nacional-registou-mais-50-de-incidentes-do-que-em-2025
+    tipo: secundaria
+  - id: nam-cgd
+    entidade: Notícias ao Minuto
+    titulo: Ciberataque à Caixa Geral, o que se passou e o que falta resolver
+    data: 21 de dezembro de 2026
+    url: https://www.noticiasaominuto.com/tech/3103547/ciberataque-a-cgd-o-que-se-passou-e-o-que-falta-resolver
+    tipo: secundaria
+  - id: eco-vodafone
+    entidade: ECO
+    titulo: Vodafone Portugal foi alvo de ciberataque
+    data: 8 de fevereiro de 2022
+    url: https://eco.sapo.pt/2022/02/08/vodafone-portugal-foi-alvo-de-ciberataque/
+    tipo: secundaria
+  - id: eco-sonae
+    entidade: ECO
+    titulo: Sonae MC alvo de ataque informático
+    data: 30 de março de 2022
+    url: https://eco.sapo.pt/2022/03/30/sonae-mc-alvo-de-ataque-informatico-site-do-continente-esta-em-manutencao/
+    tipo: secundaria
+  - id: eco-apritel
+    entidade: ECO
+    titulo: 'Operadoras lamentam críticas da banca sobre SMS falsos: «É injusto»'
+    data: 28 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/28/operadoras-lamentam-criticas-da-banca-sobre-sms-falsos-e-injusto-nao-ha-meios-legais-para-ir-mais-longe/
+    tipo: secundaria
+  - id: observador-spoofing
+    entidade: Observador
+    titulo: Proposta para travar spam por telefone chegará «muito brevemente» ao Parlamento
+    data: 5 de junho de 2026
+    url: https://observador.pt/2026/06/05/proposta-para-travar-spam-por-telefone-chegara-muito-brevemente-ao-parlamento-anacom-recebeu-270-queixas-este-ano/
+    tipo: secundaria

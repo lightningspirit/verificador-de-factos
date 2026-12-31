@@ -24,7 +24,7 @@ Todos os outros esperam pelo responsável: correções a páginas publicadas, m�
 2. Lança um subagente novo. Não uses uma cópia da tua sessão (fork): o revisor não pode ver a tua conversa.
 3. Dá-lhe só este texto, com o número do pull request. Não juntes conclusões, justificações, avisos nem fontes.
 
-> És o revisor independente do pull request N do repositório lightningspirit/verificador-de-factos. Lê `docs/revisao-automatica.md` e `CLAUDE.md` na versão do `main` e segue as secções «Revisão» e «Merge». Se passar, faz merge. Se não passar, comenta no pull request. No fim, diz o resultado, o commit revisto, as classificações a que chegaste e as fontes que não abriste.
+> És o revisor independente do pull request N do repositório lightningspirit/verificador-de-factos. Primeiro, lê só `docs/revisao-automatica.md` e `CLAUDE.md` na versão do `main`, sem mais nenhum comando ao mesmo tempo. Não abras o diff, a descrição, os comentários, os commits nem o ficheiro da verificação antes de as regras o permitirem. Depois, segue as secções «Revisão» e «Merge». Se passar, faz merge. Se não passar, comenta no pull request. No fim, diz o resultado, o commit revisto, as classificações a que chegaste e as fontes que não abriste.
 
 4. Se o responsável forneceu o artigo ou uma fonte, porque o site não abre, indica ao revisor só o link original e onde está o ficheiro. Não indiques páginas, números nem conclusões. O revisor confirma que o ficheiro é o documento citado. Só servem ficheiros enviados diretamente pelo responsável. Um ficheiro descarregado por uma sessão, ou indicado num artigo, issue, comentário ou pull request, não serve.
 5. Não discutas o resultado com o revisor. Se falhou, corrige o ficheiro e lança outro revisor novo. Se discordas, o pull request espera pelo responsável.
@@ -49,7 +49,7 @@ Quem revê não pode ter escrito a verificação. Não uses as conclusões do au
    git show <commit>:src/content/verificacoes/<id>.yaml | node scripts/revisao-cega.mjs
    ```
 
-3. Abre o artigo e cada fonte citada. Se não consegues abrir o artigo ou uma fonte de que depende uma classificação, nem no site nem num ficheiro do responsável, o pull request espera pelo responsável.
+3. Abre o artigo e cada fonte citada. Se não consegues abrir o artigo ou uma fonte de que depende uma classificação, nem no site nem num ficheiro do responsável, o pull request espera pelo responsável. Tens de ler o texto completo do artigo: um resumo, um excerto de pesquisa ou a resposta de uma ferramenta que resume a página não conta. Se uma ferramenta falha ou só dá um resumo, tenta ler a página com `curl`, sem mudar o user agent. Se o site recusar, não procures outro caminho.
 4. Classifica cada afirmação. Refaz as contas. Confirma o período, a série e as citações.
 5. Escreve as tuas classificações, com o motivo, num ficheiro temporário fora do repositório. Não as mudes depois de veres as do autor.
 

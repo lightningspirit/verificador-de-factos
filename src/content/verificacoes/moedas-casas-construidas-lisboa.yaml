@@ -1,0 +1,130 @@
+titulo: Moedas compara 1.243 casas novas com 155, mas os registos da Câmara apontam para 294 na década anterior
+tema: Habitação
+verificadoEm: 2026-12-31
+resumo: >-
+  O número de 155 casas vem dos Censos e está na Carta de Habitação de 2023. A mesma página avisa que deve ser lido com prudência
+  e indica mais casas nos registos da Câmara: 294 entre 2012 e 2021. Não encontrámos uma lista pública que confirme as 1.243
+  casas. Pelo menos 128 das entregues desde 2021 começaram a ser construídas em 2020, no mandato anterior.
+artigo:
+  titulo: Câmara de Lisboa construiu 36% das quase 3.500 casas entregues em cinco anos de Moedas
+  autor: Agência Lusa
+  orgao: CNN Portugal
+  publicadoEm: 2026-10-20
+  url: https://cnnportugal.iol.pt/camara-de-lisboa/carlos-moedas/camara-de-lisboa-construiu-36-das-quase-3-500-casas-entregues-em-cinco-anos-de-moedas/20261020/6ad7d330d34e53c759c7745a
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado na CNN Portugal.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Carlos Moedas e do PS que o artigo cita. O artigo atribui-as corretamente e avisa que faltam detalhes sobre as casas entregues.
+  - Quatro das oito afirmações não são verificáveis e não contam para o índice. É uma base pequena.
+  - Lemos a versão da Carta Municipal de Habitação que foi a consulta pública em outubro de 2023. Não lemos a versão final, aprovada em 2024. O PS diz que os gráficos sobre construção foram eliminados ou corrigidos nessa versão.
+  - Mesmo com 294 casas, a década anterior teve pouca construção municipal. A Carta diz que foi a que menos contribuiu para o parque municipal em 100 anos.
+  - Não avaliámos a diferença de fundos europeus entre os dois períodos, nem os projetos futuros.
+afirmacoes:
+  - texto: Desde 2021, foram construídas de raiz 1.243 habitações municipais, 36% das 3.444 entregues
+    classificacao: nao-verificavel
+    explicacao: >-
+      A conta está certa, mas o número vem só do presidente da Câmara. Não encontrámos uma lista pública das casas nem das datas de
+      início das obras. Algumas vêm do mandato anterior: a obra de 128 casas em Entrecampos começou em julho de 2020 e as chaves
+      foram entregues em julho de 2022.
+    fontes: [sabado-entrecampos, governo-entrecampos]
+    central: true
+    destaque: true
+  - texto: Segundo a Carta Municipal da Habitação, foram construídas de raiz 155 casas entre 2011 e 2021
+    classificacao: enganadora
+    explicacao: >-
+      O número está na Carta de 2023, mas vem dos Censos e só conta casas de residência habitual. A Carta pede prudência na leitura.
+      Os registos da Câmara, na mesma página, indicam 164 casas novas atribuídas entre 2012 e 2021 e mais 130 concluídas no fim de
+      2021: 294 no total. A Carta diz que os registos internos confirmam a ordem de grandeza. O PS conta 663, mas inclui reabilitação
+      e cooperativas.
+    fontes: [carta-2023, eco-carta, lpp-carta]
+    destaque: true
+  - texto: Foram entregues 3.444 chaves de casas municipais nos últimos cinco anos
+    classificacao: confirmada
+    explicacao: >-
+      É coerente com o relatório da Câmara, que indicava 3.365 chaves até ao fim de agosto de 2026. Uma chave entregue não é
+      sempre uma casa nova. Pode ser uma casa reabilitada ou uma casa que mudou de inquilino.
+    fontes: [informacao-escrita]
+  - texto: "PS: a diferença entre os dois períodos é de apenas 60 casas entregues"
+    classificacao: nao-verificavel
+    explicacao: >-
+      O artigo não indica o período nem o que o PS conta como casa entregue. Não encontrámos um documento com esta comparação.
+  - texto: Entre 2008 e 2021, a Câmara vendeu 599 milhões de euros em imobiliário
+    classificacao: nao-verificavel
+    explicacao: >-
+      Moedas repetiu o número em novembro, mas não encontrámos as contas que o confirmem.
+    fontes: [cm-hasta]
+  - texto: A Câmara recebeu 286 milhões de euros pelos terrenos do aeroporto
+    classificacao: confirmada
+    explicacao: >-
+      É o valor do acordo entre o Governo e a Câmara, então presidida por António Costa.
+    fontes: [observador-aeroporto]
+  - texto: O projeto do Vale de Santo António tem 48 hectares e mais de 2.400 casas
+    classificacao: confirmada
+    explicacao: >-
+      O plano aprovado na Assembleia Municipal em janeiro de 2025 prevê 2.400 casas em 48 hectares. São casas previstas, e não
+      construídas.
+    fontes: [eco-beato]
+  - texto: Há projetos para mais de 2.000 casas no Vale de Chelas e 1.300 em Marvila
+    classificacao: nao-verificavel
+    explicacao: Não encontrámos um documento público com estas áreas e estes números de casas.
+fontes:
+  - id: carta-2023
+    entidade: Câmara Municipal de Lisboa
+    titulo: Carta Municipal de Habitação de Lisboa, versão para consulta pública, página 70
+    data: outubro de 2023
+    url: https://www.am-lisboa.pt/documentos/1699880411C3iFM1sm7Ge45OM3.pdf
+    tipo: primaria
+  - id: informacao-escrita
+    entidade: Câmara Municipal de Lisboa
+    titulo: Informação Escrita do Presidente, 1 de junho a 31 de agosto de 2026
+    data: setembro de 2026
+    url: https://www.am-lisboa.pt/documentos/1788945053T5uUA5mi0Vc46TS6.pdf
+    tipo: primaria
+  - id: governo-entrecampos
+    entidade: Governo de Portugal
+    titulo: 128 casas de renda acessível entregues em Lisboa
+    data: 25 de julho de 2022
+    url: https://portugal.gov.pt/gc23/comunicacao/noticias/128-casas-de-renda-acessivel-entregues-em-lisboa
+    tipo: primaria
+  - id: sabado-entrecampos
+    entidade: Sábado
+    titulo: Já arrancou a construção de 128 fogos a preços acessíveis em Entrecampos, Lisboa
+    data: 24 de julho de 2020
+    url: https://www.sabado.pt/dinheiro/detalhe/ja-arrancou-a-construcao-de-128-fogos-a-precos-acessiveis-em-entrecampos-lisboa
+    tipo: secundaria
+  - id: eco-carta
+    entidade: ECO
+    titulo: Carta Municipal de Habitação de Lisboa acaba em troca de acusações entre PS e executivo de Carlos Moedas
+    data: 9 de outubro de 2024
+    url: https://eco.sapo.pt/2024/10/09/carta-municipal-de-habitacao-de-lisboa-acaba-em-troca-de-acusacoes-entre-ps-e-executivo-de-carlos-moedas/
+    tipo: secundaria
+  - id: lpp-carta
+    entidade: Lisboa Para Pessoas
+    titulo: Afinal, a Carta Municipal de Habitação de Lisboa voltou e foi aprovada
+    data: 12 de novembro de 2024
+    url: https://lisboaparapessoas.pt/2024/11/12/carta-municipal-habitacao-lisboa-aprovacao/
+    tipo: secundaria
+  - id: cm-hasta
+    entidade: Correio da Manhã
+    titulo: Moedas recusa lições de quem vendeu 122 prédios em Lisboa e PS recorda dívida de 965 milhões de euros
+    data: 17 de novembro de 2026
+    url: https://www.cmjornal.pt/politica/detalhe/moedas-recusa-licoes-de-quem-vendeu-122-predios-em-lisboa-e-ps-recorda-divida-de-965-milhoes-de-euros
+    tipo: secundaria
+  - id: observador-aeroporto
+    entidade: Observador
+    titulo: "\"Uma das maiores intervenções imobiliárias em Lisboa nas últimas décadas\": os terrenos da Portela"
+    data: 6 de dezembro de 2023
+    url: https://observador.pt/2023/12/06/uma-das-maiores-intervencoes-imobiliarias-em-lisboa-nas-ultimas-decadas-mesmo-com-poucos-edificios-terrenos-da-portela-podem-ser-mina/
+    tipo: secundaria
+  - id: eco-beato
+    entidade: ECO
+    titulo: Lisboa avança com loteamento de terrenos no Beato onde prevê 204 novas casas
+    data: 30 de maio de 2025
+    url: https://eco.sapo.pt/2025/05/30/lisboa-avanca-com-loteamento-de-terrenos-no-beato-onde-preve-204-novas-casas/
+    tipo: secundaria

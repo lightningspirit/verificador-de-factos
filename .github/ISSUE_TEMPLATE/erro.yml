@@ -1,0 +1,27 @@
+name: Comunicar um erro
+description: Uma verificação publicada tem um erro ou está desatualizada.
+title: 'Erro: '
+body:
+  - type: markdown
+    attributes:
+      value: Este pedido é público. Não inclua dados pessoais, seus ou de outras pessoas.
+  - type: input
+    id: pagina
+    attributes:
+      label: Link da verificação
+    validations:
+      required: true
+  - type: textarea
+    id: erro
+    attributes:
+      label: O que está errado?
+      description: Copie a frase ou o valor e explique o erro.
+    validations:
+      required: true
+  - type: textarea
+    id: fonte
+    attributes:
+      label: Fonte que mostra o erro
+      description: Indique o link. De preferência, uma fonte primária, como o INE, uma lei ou o relatório original.
+    validations:
+      required: true

@@ -1,0 +1,121 @@
+titulo: 'Despesa líquida em 2027: o Banco de Portugal prevê mesmo o dobro do Governo'
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  Não encontrámos erros. O Banco de Portugal prevê uma subida de 5,1% da despesa líquida em 2027 e o Orçamento 2,5%. O limite
+  europeu é de 1,2%. As duas previsões foram feitas sem as medidas que o Parlamento acrescentou ao Orçamento, avaliadas em
+  800 milhões de euros. O artigo diz isso sobre os números do Banco de Portugal.
+artigo:
+  titulo: Banco de Portugal prevê que despesa líquida cresça em 2027 o dobro do estimado pelo Governo
+  autor: Luís Leitão
+  orgao: ECO
+  publicadoEm: 2026-12-21
+  url: https://eco.sapo.pt/2026/12/21/banco-de-portugal-preve-que-despesa-liquida-cresca-em-2027-o-dobro-do-estimado-pelo-governo/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Os valores de 2026 e 2027 são previsões. Podem ser revistos.
+  - Não abrimos o parecer da Comissão Europeia. Os valores da Comissão vêm do gráfico do Banco de Portugal, que o cita.
+  - O ministro das Finanças entregou quadros atualizados em 24 de novembro. Não os encontrámos e não sabemos se a previsão de 2,5% mudou.
+  - O impacto de 800 milhões de euros é uma estimativa do Ministério das Finanças, lida na imprensa.
+afirmacoes:
+  - texto: O Banco de Portugal prevê que a despesa líquida cresça 5,1% em 2027, o dobro dos 2,5% do Governo
+    classificacao: confirmada
+    explicacao: >-
+      Os 5,1% estão no gráfico C2.4 do Boletim Económico. Os 2,5% estão no relatório do Orçamento. A relação é de 2,04 vezes.
+      As duas previsões são anteriores às medidas que o Parlamento acrescentou.
+    fontes: [bdp, oe2027]
+    central: true
+    destaque: true
+  - texto: As duas previsões ficam acima do limite de 1,2% aprovado para Portugal
+    classificacao: confirmada
+    explicacao: >-
+      O Conselho da União Europeia fixou um crescimento máximo de 1,2% em 2027. O relatório do Orçamento reconhece que a sua
+      estimativa excede esse valor.
+    fontes: [conselho, oe2027]
+  - texto: Para 2027, a Comissão Europeia aponta para 4,3% e o Conselho das Finanças Públicas para 3,5%
+    classificacao: confirmada
+    explicacao: >-
+      O gráfico do Banco de Portugal mostra os dois valores. O relatório do Conselho das Finanças Públicas confirma os 3,5%.
+    fontes: [bdp, cfp]
+  - texto: Em 2026, o Banco de Portugal calcula uma subida de 8,4% e as Finanças de 5,7%, para um limite de 5,1%
+    classificacao: confirmada
+    explicacao: >-
+      Os três valores estão certos. A Comissão Europeia prevê 8,1% e o Conselho das Finanças Públicas 7,6%, também acima do
+      limite.
+    fontes: [bdp, oe2027, conselho]
+  - texto: O Governo prevê um desvio acumulado de 0,5% do PIB em 2027, abaixo do teto de 0,6%. O CFP chega a 2%
+    classificacao: confirmada
+    explicacao: >-
+      O Governo chega a 0,5% depois do desconto para a defesa. Sem ele, o desvio é de 0,9%. O Conselho das Finanças Públicas
+      (CFP) calcula 2%, com ou sem o desconto, porque não prevê um aumento do peso da defesa em 2027.
+    fontes: [oe2027, cfp]
+    destaque: true
+  - texto: O desvio não deverá levar a um procedimento por défice excessivo
+    classificacao: confirmada
+    explicacao: >-
+      É a leitura do Banco de Portugal, enquanto o défice não passar de 0,5% do PIB. O banco prevê um excedente de 0,1% em
+      2026 e défices de 0,1% em 2027 e de 0,2% em 2028 e 2029.
+    fontes: [bdp]
+  - texto: Os números do Banco de Portugal deixam de fora as medidas aprovadas na especialidade, avaliadas em 800 milhões
+    classificacao: confirmada
+    explicacao: >-
+      O boletim diz que essas medidas não foram incorporadas, segundo as regras do Eurosistema. O ministro das Finanças
+      indicou o impacto de 800 milhões de euros. A previsão do Governo para 2027 passou de um excedente de 0,1% do PIB para
+      um défice de 0,2%.
+    fontes: [bdp, nam, dn]
+  - texto: Entre 2025 e 2028, a despesa líquida cresce em média 6,1% por ano, face aos 3,6% acordados
+    classificacao: confirmada
+    explicacao: >-
+      Refizemos a conta com os valores anuais do gráfico e obtivemos as duas médias. O Banco de Portugal prevê também um
+      crescimento médio de 5,8% do PIB potencial nominal, acima dos 3,8% usados para definir a trajetória.
+    fontes: [bdp, conselho]
+  - texto: As medidas que baixam a receita, com destaque para o IRS, explicam 11,4% da subida
+    classificacao: confirmada
+    explicacao: >-
+      É o valor do boletim para 2025–2028. Entre 2015 e 2024, o peso destas medidas foi maior, de 14,8%. As despesas com pessoal e as
+      prestações sociais explicam mais de metade da subida, como diz o artigo.
+    fontes: [bdp]
+fontes:
+  - id: bdp
+    entidade: Banco de Portugal
+    titulo: Boletim Económico de dezembro de 2026 (capítulo I e caixa 2)
+    data: 21 de dezembro de 2026
+    url: https://www.bportugal.pt/sites/default/files/documents/2026-12/be_dez2026_pt.pdf
+    tipo: primaria
+  - id: oe2027
+    entidade: Ministério das Finanças
+    titulo: Relatório do Orçamento do Estado para 2027 (quadro 3.4)
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc19_Relatorio.pdf
+    tipo: primaria
+  - id: cfp
+    entidade: Conselho das Finanças Públicas
+    titulo: Análise da Proposta de Orçamento do Estado para 2027 (secção 2.4.3)
+    data: outubro de 2026
+    url: https://www.cfp.pt/pt/publicacoes/orcamento-do-estado/analise-da-proposta-de-orcamento-do-estado-para-2027
+    tipo: primaria
+  - id: conselho
+    entidade: Conselho da União Europeia
+    titulo: Recomendação sobre as políticas económicas, sociais, de emprego, estruturais e orçamentais de Portugal (C/2026/3935)
+    data: 10 de julho de 2026
+    url: https://eur-lex.europa.eu/eli/C/2026/3935/oj
+    tipo: primaria
+  - id: nam
+    entidade: Notícias ao Minuto
+    titulo: BdP prevê excedente de 0,1% do PIB este ano e défice em 2027
+    data: 21 de dezembro de 2026
+    url: https://www.noticiasaominuto.com/pais/3103017/bdp-preve-excedente-de-0-1-do-pib-este-ano-e-defice-em-2027
+    tipo: secundaria
+  - id: dn
+    entidade: Diário de Notícias
+    titulo: 'OE2027: Governo diz que medidas do PS levariam a défice de 0,2% do PIB no próximo ano'
+    data: 9 de novembro de 2026
+    url: https://www.dn.pt/economia/oe2027-governo-diz-que-medidas-do-ps-levariam-a-dfice-de-02-do-pib-no-prximo-ano
+    tipo: secundaria

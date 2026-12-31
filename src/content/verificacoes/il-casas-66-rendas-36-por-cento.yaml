@@ -1,0 +1,97 @@
+titulo: Os «66%» da IL não são a subida do preço das casas. Em dez anos, os preços subiram 164%
+tema: Habitação
+verificadoEm: 2026-12-31
+resumo: >-
+  Mariana Leitão disse que «o valor das casas se agravou em 66%». No documento da IL, os 66% medem outra coisa: quanto os
+  preços subiram face aos rendimentos, entre 2015 e 2025. O preço das casas subiu muito mais, 164%. A subida de 36% nas rendas
+  está certa e é quase o dobro da média europeia.
+artigo:
+  titulo: IL com 24 medidas para facilitar construção e criar “choque na oferta” na habitação
+  autor: Lusa
+  orgao: ECO
+  publicadoEm: 2026-11-06
+  url: https://eco.sapo.pt/2026/11/06/il-com-24-medidas-para-facilitar-construcao-e-criar-choque-na-oferta-na-habitacao/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo do artigo e a página da IL com as 24 medidas.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações da presidente da IL que o artigo cita. O artigo não indica o período dos 66% e dos 36%. O período vem do documento do partido.
+  - O limite de 6 no índice não se aplica. O título relata as medidas, e não os números.
+  - Só quatro afirmações contam para o índice. É uma base pequena.
+  - O índice de rendas inclui contratos antigos e novos. As rendas dos contratos novos podem subir mais.
+  - Não avaliámos as 24 medidas. São propostas políticas.
+afirmacoes:
+  - texto: «O valor das casas se agravou em 66%»
+    classificacao: enganadora
+    explicacao: >-
+      O documento da IL usa os 66% para a relação entre preços e rendimentos, de 2015 a 2025. Não é a subida dos preços. No
+      Eurostat, o preço das casas subiu 164% nesse período, contra 62% na União Europeia. A relação entre preços e rendimentos
+      piorou 61% nos dados do Eurostat, um valor próximo do da IL.
+    fontes: [il-documento, eurostat-precos, eurostat-esforco]
+    destaque: true
+  - texto: «As rendas subiram 36%, quase o dobro da média europeia»
+    classificacao: confirmada
+    explicacao: >-
+      Entre 2015 e 2025, as rendas subiram 36,4% em Portugal e 20,5% na União Europeia. É 1,8 vezes mais.
+    fontes: [eurostat-rendas, il-documento]
+    destaque: true
+  - texto: A população de Portugal aumentou em mais de um milhão de pessoas
+    classificacao: confirmada
+    explicacao: >-
+      Passou de 10,40 milhões no início de 2015 para 11,42 milhões no início de 2026, mais 1,03 milhões. Desde o início de 2005,
+      o aumento é um pouco menor: 0,93 milhões.
+    fontes: [eurostat-populacao, eurostat-populacao-idade]
+  - texto: A construção de habitação abrandou depois de 2005
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025 foram construídas cerca de 27 mil casas novas, menos de um quarto do valor do início do século. As maiores quebras
+      foram em 2012 e 2013.
+    fontes: [eco-numeros]
+fontes:
+  - id: il-documento
+    entidade: Iniciativa Liberal
+    titulo: Iniciativa para Construir
+    data: novembro de 2026
+    url: https://iniciativaliberal.pt/ideias/iniciativa-para-construir/
+    tipo: primaria
+  - id: eurostat-precos
+    entidade: Eurostat
+    titulo: House price index, annual data (prc_hpi_a)
+    data: outubro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-esforco
+    entidade: Eurostat
+    titulo: Standardised house price-to-income ratio (tipsho60)
+    data: novembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/tipsho60/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-rendas
+    entidade: Eurostat
+    titulo: HICP, annual data, rendas efetivas CP041 (prc_hicp_aind)
+    data: fevereiro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-populacao
+    entidade: Eurostat
+    titulo: Population on 1 January (tps00001)
+    data: novembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/tps00001/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-populacao-idade
+    entidade: Eurostat
+    titulo: Population on 1 January by age and sex, com dados desde 2005 (demo_pjan)
+    data: dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=en
+    tipo: primaria
+  - id: eco-numeros
+    entidade: ECO
+    titulo: Os números que precisa de saber para debater sobre a habitação (dados da Pordata e do INE)
+    data: 23 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/23/os-numeros-que-precisa-de-saber-para-debater-habitacao/
+    tipo: secundaria

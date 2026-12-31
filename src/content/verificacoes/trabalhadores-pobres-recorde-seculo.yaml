@@ -2,9 +2,10 @@ titulo: Há mais trabalhadores pobres do que em qualquer ano desde 2003, mas a t
 tema: Sociedade
 verificadoEm: 2026-12-31
 resumo: >-
-  O número é recorde, mas a percentagem não. Em 2025, 11,0% de quem trabalhava estava em risco de pobreza. A taxa foi mais alta em
+  Verificámos só o título, a entrada e o início do primeiro parágrafo, porque não tivemos acesso ao resto do artigo. O número é
+  recorde, mas a percentagem não. Em 2025, 11,0% de quem trabalhava estava em risco de pobreza. A taxa foi mais alta em
   2003, 2004, 2005, 2007 e 2020. Hoje há mais gente a trabalhar, e o INE usa novas estimativas da população, que aumentam o número
-  de pessoas. A subida num só ano, de 8,6% para 11,0%, é a maior da série. Só lemos o início do artigo.
+  de pessoas. A subida num só ano, de 8,6% para 11,0%, é a maior da série.
 artigo:
   titulo: 'Número de trabalhadores pobres em Portugal é o maior do século: “Estamos perante um retrocesso”'
   autor: Expresso
@@ -17,10 +18,10 @@ modelo:
 versaoMetodo: '1.3'
 acesso:
   tipo: parcial
-  nota: Lemos só o título, a entrada e o primeiro parágrafo, que está incompleto. O resto do artigo pode já dar parte do contexto que indicamos.
+  nota: Esta verificação é só da parte inicial do artigo, o título, a entrada e o início do primeiro parágrafo. Não tivemos acesso ao resto, que pode já dar parte do contexto que indicamos.
 dadosAte: 2026-12-31
 limites:
-  - A verificação cobre só o início do artigo. Não avalia o resto do texto nem os gráficos.
+  - A verificação e o índice referem-se só à parte inicial do artigo. Não avaliam o resto do texto nem os gráficos.
   - Os 617 mil e os 142 mil não aparecem no destaque do INE nem no Excel que o acompanha. Comparámo-los com contas nossas, feitas com percentagens arredondadas.
   - Os dados do INE resultam do inquérito de 2026, sobre os rendimentos de 2025. O primeiro inquérito desta série foi feito em 2004, sobre os rendimentos de 2003. Não verificámos os anos de 2001 e 2002.
   - O INE usa agora novas estimativas da população e pede cuidado ao comparar o número de pessoas com o de edições anteriores. As percentagens quase não mudam.

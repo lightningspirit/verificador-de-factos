@@ -22,18 +22,23 @@ limites:
   - "A ANSR ainda não publicou o total até 29 de dezembro. Somámos os seus dados até dia 27 aos da GNR e da PSP de 28 e 29."
   - "Os dados da PSP vêm de uma notícia da RTP."
   - "No choque em cadeia na A1, a GNR indica um morto e o SAPO indica dois. Não sabemos se a segunda morte entra nos totais oficiais."
-  - "Não classificámos os planos de fiscalização nem as declarações dos agentes ao jornal."
+  - "Não avaliámos a eficácia dos planos de fiscalização nem as declarações dos agentes ao jornal."
 pessoas:
   - nome: "Luís Neves"
     cargo: "ministro da Administração Interna"
     data: 2026-12-28
 afirmacoes:
+  - texto: "PSP e GNR apostam na “surpresa” para travar a sinistralidade na estrada"
+    classificacao: confirmada
+    explicacao: >-
+      A PSP e a GNR reforçam a fiscalização na operação Natal e Ano Novo, que termina a 3 de janeiro. A ideia de «elemento surpresa» vem de declarações da GNR ao jornal. Não avaliamos se a estratégia vai reduzir os acidentes.
+    fontes: [ansr-natal, rtp-18]
+    central: true
   - texto: "Até 29 de dezembro morreram 481 pessoas na estrada, mais do que as 450 de todo o ano de 2025"
     classificacao: confirmada
     explicacao: >-
       A ANSR indica 478 mortos até 27 de dezembro. A GNR registou mais dois a 28 e 29, e a PSP um. São 481. O relatório anual da ANSR indica 450 mortos em 2025. Os valores contam as mortes no local ou no transporte para o hospital.
     fontes: [ansr-diario, gnr-dois-dias, rtp-18, ansr-2025]
-    central: true
     destaque: true
   - texto: "2026 está a ser um dos piores anos nas estradas desde 2019"
     classificacao: confirmada
@@ -66,11 +71,6 @@ afirmacoes:
     explicacao: >-
       A RTP publica a mesma frase, dita a 28 de dezembro. Confirmamos a citação, não a opinião.
     fontes: [rtp-mai]
-  - texto: "A PSP e a GNR reforçam a fiscalização na passagem de ano, até 3 de janeiro"
-    classificacao: confirmada
-    explicacao: >-
-      A operação Natal e Ano Novo termina a 3 de janeiro. A ANSR indica essa data.
-    fontes: [ansr-natal, rtp-18]
   - texto: "Praça do Comércio: acesso condicionado às 16h00, fechado às 18h00 e reaberto às 19h30"
     classificacao: confirmada
     explicacao: >-

@@ -1,0 +1,89 @@
+titulo: O baldio de Covas do Barroso é da comunidade, mas a lei permite impor uma servidão
+tema: Ambiente
+verificadoEm: 2026-12-31
+resumo: >-
+  Os baldios têm razão no essencial: o terreno é comunitário e o Governo autorizou a entrada da Savannah sem o acordo dos compartes. Os números
+  de sondagens e poços batem certo. Mas os 217 hectares são a área da servidão, não a área ocupada pelos trabalhos, que o despacho estima em
+  pouco mais de um hectare.
+artigo:
+  titulo: Providência cautelar quer suspender servidão administrativa em Boticas
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-05-27
+  url: https://observador.pt/2026/05/27/providencia-cautelar-quer-suspender-servidao-administrativa-em-boticas/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado pelo Observador e o despacho no Diário da República.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações dos baldios de Covas do Barroso, não as da Savannah citadas no mesmo artigo.
+  - O tribunal admitiu a providência cautelar em 29 de maio de 2026. Não encontrámos uma decisão final sobre a legalidade da servidão.
+  - A ação dos baldios sobre os limites de seis propriedades, de 2022, esperava audiência em abril de 2026. Não sabemos quem tem razão nesse caso.
+  - Não avaliámos se a servidão é proporcional nem os efeitos na água e na biodiversidade.
+afirmacoes:
+  - texto: O baldio «não é nem do Estado nem privada. É da comunidade»
+    classificacao: confirmada
+    explicacao: >-
+      A Lei dos Baldios define-os como terrenos possuídos e geridos por comunidades locais. Ninguém os pode adquirir por usucapião e a venda só é
+      possível em casos limitados. A mesma lei permite, porém, servidões e expropriação por utilidade pública.
+    fontes: [lei-baldios]
+    central: true
+    destaque: true
+  - texto: A servidão permite «ocupar terrenos comunitários e privados à revelia da vontade dos proprietários e compartes»
+    classificacao: confirmada
+    explicacao: >-
+      O despacho impõe a servidão por utilidade pública a 24 parcelas, durante um ano, sem exigir acordo. A empresa paga indemnizações e tem de recuperar o
+      terreno no fim. A Lei dos Baldios admite estas servidões nos mesmos termos dos terrenos privados.
+    fontes: [despacho, lei-baldios]
+  - texto: A servidão prevê «a ocupação de cerca de 217 hectares de zona baldia»
+    classificacao: enganadora
+    explicacao: >-
+      O despacho indica 217,4 hectares de baldio abrangidos. Mas limita a servidão à área indispensável às sondagens, aos poços e aos acessos. A
+      área aproximada dos trabalhos no baldio é de 11.170 m², cerca de 1,1 hectares. O mapa não diz se este valor inclui os acessos.
+    fontes: [despacho]
+  - texto: Estão previstas 51 plataformas de sondagem e 194 poços geotécnicos no baldio
+    classificacao: confirmada
+    explicacao: São os números do despacho para a parcela dos baldios de Covas do Barroso.
+    fontes: [despacho]
+  - texto: A servidão abrange 228 hectares de terrenos privados e baldios
+    classificacao: confirmada
+    explicacao: >-
+      A soma das 24 parcelas dá 227,8 hectares. O baldio representa 95% dessa área. As outras 23 parcelas somam 10,5 hectares.
+    fontes: [despacho]
+  - texto: Há quem use o baldio para pastoreio, recolha de mato e colmeias
+    classificacao: confirmada
+    explicacao: >-
+      A lei reconhece o pastoreio e a recolha de matos como usos normais dos baldios. Na consulta pública de 2021, um apicultor declarou ter lá todos os
+      seus apiários.
+    fontes: [lei-baldios, consulta]
+  - texto: «A servidão administrativa tira-nos o acesso ao baldio»
+    classificacao: nao-verificavel
+    explicacao: >-
+      O despacho não proíbe o acesso geral ao baldio. Os trabalhos podem limitar a passagem em alguns locais, mas não encontrámos um
+      registo independente dessas restrições.
+  - texto: Quase metade da zona baldia, 102,2 hectares, fica fora da área de concessão
+    classificacao: nao-verificavel
+    explicacao: O quadro do despacho não separa a área dentro e fora da concessão. Os mapas anexos não permitem confirmar o valor.
+fontes:
+  - id: despacho
+    entidade: Diário da República
+    titulo: Despacho n.º 5823/2026, servidão administrativa na Mina do Barroso
+    data: 6 de maio de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/despacho/5823-2026-1110001657
+    tipo: primaria
+  - id: lei-baldios
+    entidade: Diário da República
+    titulo: Lei n.º 75/2017, regime dos baldios (artigos 2.º a 6.º, 40.º e 41.º)
+    data: 17 de agosto de 2017
+    url: https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871
+    tipo: primaria
+  - id: consulta
+    entidade: Agência Portuguesa do Ambiente
+    titulo: Relatório da consulta pública da ampliação da Mina do Barroso
+    data: '2021'
+    url: https://siaia.apambiente.pt/AIADOC/AIA3353/rcp_mina_%20barroso_%20aia3353202353111255.pdf
+    tipo: primaria

@@ -21,6 +21,7 @@ limites:
   - "Os dados de 2026 são preliminares e podem mudar."
   - "A ANSR ainda não publicou o total até 29 de dezembro. Somámos os seus dados até dia 27 aos da GNR e da PSP de 28 e 29."
   - "Os dados da PSP vêm de uma notícia da RTP."
+  - "No choque em cadeia na A1, a GNR indica um morto e o SAPO indica dois. Não sabemos se a segunda morte entra nos totais oficiais."
   - "Não classificámos os planos de fiscalização nem as declarações dos agentes ao jornal."
 pessoas:
   - nome: "Luís Neves"
@@ -52,8 +53,8 @@ afirmacoes:
   - texto: "Entre 18 e 29 de dezembro morreram 18 pessoas na operação Natal e Ano Novo"
     classificacao: confirmada
     explicacao: >-
-      São 15 mortos até dia 27, segundo a ANSR, dois da GNR e um da PSP a 28 e 29. O balanço até dia 30 já indica 19. A GNR conta só uma das duas vítimas do choque em cadeia de 18 de dezembro na A1.
-    fontes: [ansr-natal, gnr-dois-dias, rtp-18, forcas-tres-dias]
+      São 15 mortos até dia 27, segundo a ANSR, dois da GNR e um da PSP a 28 e 29. O balanço até dia 30 já indica 19. No choque em cadeia de 18 de dezembro na A1, a GNR indica um morto e o SAPO indica dois. Por isso, o total oficial pode ter menos um morto.
+    fontes: [ansr-natal, gnr-dois-dias, rtp-18, forcas-tres-dias, gnr-inicio, a1-dois-mortos]
   - texto: "A maioria das vítimas mortais regista-se nas localidades ou nas estradas municipais e nacionais, não nas autoestradas"
     classificacao: confirmada
     explicacao: >-
@@ -123,4 +124,16 @@ fontes:
     titulo: "Drones, fogo-de-artificio e Mizzy Miles dão boas vindas a 2027 em Lisboa"
     data: "29 de dezembro de 2026"
     url: https://observador.pt/2026/12/29/drones-fogo-de-artificio-e-mizzy-miles-dao-boas-vindas-a-2027-em-lisboa/
+    tipo: secundaria
+  - id: gnr-inicio
+    entidade: "GNR"
+    titulo: "Operação «Natal e Ano Novo 2026/2027»: dados provisórios de 18 a 21 de dezembro"
+    data: "dezembro de 2026"
+    url: https://www.gnr.pt/noticias.aspx?linha=32924
+    tipo: primaria
+  - id: a1-dois-mortos
+    entidade: "SAPO"
+    titulo: "Acidente em cadeia na A1 provoca dois mortos e sete feridos junto a Fátima"
+    data: "19 de dezembro de 2026"
+    url: https://sapo.pt/artigo/acidente-em-cadeia-na-a1-provoca-dois-mortos-e-sete-feridos-junto-a-fatima-6b268363b87d6f3c0575eba4
     tipo: secundaria

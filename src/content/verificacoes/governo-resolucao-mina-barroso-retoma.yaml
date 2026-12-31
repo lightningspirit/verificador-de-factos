@@ -14,13 +14,14 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado pelo Observador. Não tivemos acesso à resolução completa do Ministério.
 dadosAte: 2026-12-31
 limites:
-  - O índice avalia os argumentos do Ministério do Ambiente citados no artigo, não as declarações da Savannah.
+  - A página não tem índice. Quatro afirmações são do Ministério do Ambiente e a primeira é da notícia. Não avaliámos as declarações da Savannah.
+  - O Ministério diz que os terrenos vão ser repostos. O despacho obriga a empresa a fazê-lo, mas não verificámos se a recuperação foi feita.
   - Não avaliámos as previsões de emprego, investimento e fixação de população.
   - Não encontrámos uma decisão final do tribunal sobre esta servidão nem sobre as razões da resolução.
   - Os baldios dizem que a resolução ignora denúncias de corte de vegetação fora do período autorizado. A Savannah nega. Não encontrámos uma decisão das autoridades.
@@ -35,26 +36,24 @@ afirmacoes:
     central: true
     destaque: true
   - texto: A servidão temporária abrange 24 parcelas
+    autor: Ministério do Ambiente e Energia
     classificacao: confirmada
     explicacao: O despacho impõe a servidão a 24 parcelas durante um ano. Uma delas, o baldio de Covas do Barroso, representa 95% da área.
     fontes: [despacho]
   - texto: Os trabalhos estão ligados à declaração ambiental favorável condicionada de 2023
+    autor: Ministério do Ambiente e Energia
     classificacao: confirmada
     explicacao: >-
       O despacho diz que a declaração de 30 de maio de 2023 já previa estas atividades. Essa declaração está contestada em tribunal desde 2023 e o Ministério
       Público defendeu a sua anulação em 2024. Continua em vigor enquanto não houver sentença.
     fontes: [despacho, rtp-mp, ptgreen]
-  - texto: Os terrenos afetados vão ser repostos no fim dos trabalhos
-    classificacao: confirmada
-    explicacao: >-
-      É uma obrigação escrita no despacho: a empresa tem de retirar as instalações, tratar os resíduos e recuperar a paisagem. Não verificámos se
-      a recuperação foi feita.
-    fontes: [despacho]
   - texto: A região é marcada por «fenómenos de desertificação»
+    autor: Ministério do Ambiente e Energia
     classificacao: confirmada
     explicacao: O concelho de Boticas passou de 5.630 residentes em 2011 para 4.781 em 2023, segundo as estimativas do INE. É uma descida de 15%.
     fontes: [ine]
   - texto: A Comissão Europeia reconheceu a mina como projeto estratégico em 2025
+    autor: Ministério do Ambiente e Energia
     classificacao: confirmada
     explicacao: >-
       A Comissão manteve o estatuto em novembro de 2025, contra o pedido de três associações. Em outubro de 2026, lembrou que pode reavaliar os projetos em qualquer fase.
@@ -106,3 +105,7 @@ fontes:
     data: 21 de outubro de 2026
     url: https://www.noticiasaominuto.com/pais/3070563/ce-recorda-criterios-de-aceitacao-publica-apos-criticas-a-mina-em-boticas
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 9), porque as afirmações não são todas do mesmo autor. Retirámos a afirmação sobre a reposição dos terrenos, que é uma promessa para o futuro. As outras classificações não mudaram.

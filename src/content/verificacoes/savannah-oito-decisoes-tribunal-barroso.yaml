@@ -14,18 +14,20 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.2'
+versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado pelo Observador e o comunicado da empresa, com a lista das decisões.
 dadosAte: 2026-12-31
 limites:
-  - O índice avalia as afirmações da Savannah citadas no artigo.
+  - A página não tem índice. Quatro afirmações são da Savannah e duas são factos indicados pela Lusa.
+  - Não classificámos a previsão de iniciar a produção em 2027. A empresa aponta agora para 2028.
   - Não lemos as sentenças. Usámos o resumo de cada processo feito pela própria Savannah, que é parte interessada.
   - Não encontrámos informação pública sobre um recurso contra a decisão do contrato.
   - Não avaliámos se a mina deve avançar.
 afirmacoes:
   - texto: É a «oitava decisão judicial consecutiva favorável à Savannah, num total de oito»
+    autor: Savannah Resources
     classificacao: enganadora
     explicacao: >-
       A lista da empresa tem oito linhas, mas nem todas validam o projeto. Duas são sobre uma agressão a um ex-funcionário e uma queixa por difamação. Uma ação
@@ -35,22 +37,21 @@ afirmacoes:
     central: true
     destaque: true
   - texto: O tribunal julgou improcedente a ação para anular o contrato de concessão da mina
+    autor: Savannah Resources
     classificacao: confirmada
     explicacao: >-
       O comunicado da empresa e o relatório e contas dizem o mesmo: o Tribunal Administrativo e Fiscal de Mirandela rejeitou a ação da Junta de
       Freguesia. É uma decisão de primeira instância, que admitia recurso. Não decide a validade da declaração ambiental, contestada noutro processo.
     fontes: [savannah-tabela, savannah-contas]
   - texto: Os processos são «apresentados repetidamente pelo mesmo pequeno grupo de reclamantes»
+    autor: Savannah Resources
     classificacao: enganadora
     explicacao: >-
       A lista da empresa mostra três autores diferentes nas ações contra o projeto: a Junta de Freguesia, que é um órgão eleito, a comunidade
       dos baldios e três proprietários. O Ministério Público também defendeu, em 2024, a anulação da declaração ambiental.
     fontes: [savannah-tabela, rtp-mp]
-  - texto: A Savannah prevê iniciar a produção de lítio em 2027
-    classificacao: desatualizada
-    explicacao: A previsão mudou. A empresa aponta agora o início da construção para 2027 e a primeira produção para 2028.
-    fontes: [savannah-servidao]
   - texto: O recurso confirmado na área da mina é de 39 milhões de toneladas
+    autor: Savannah Resources
     classificacao: confirmada
     explicacao: >-
       O relatório da empresa indica 39,1 milhões de toneladas. É o peso da rocha com minério, não o do lítio. O teor é de 1,05%, o que dá
@@ -80,12 +81,6 @@ fontes:
     titulo: Relatório e contas de 2025
     data: abril de 2026
     url: https://savannahresources.com/wp-content/uploads/2026/05/Financial-Results-for-the-Year-Ended-31-Dec-2025.pdf
-    tipo: primaria
-  - id: savannah-servidao
-    entidade: Savannah Resources
-    titulo: Comunicado sobre a servidão administrativa
-    data: 6 de maio de 2026
-    url: https://savannahresources.com/wp-content/uploads/2026/05/Servidao-Administrativa-publicada-em-Diario-da-Republica.pdf
     tipo: primaria
   - id: despacho
     entidade: Diário da República
@@ -123,3 +118,7 @@ fontes:
     data: maio de 2026
     url: https://udcb.pt/comunicados/pressao-politica-na-inclusao-projetos-estrategicos-de-litio
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A página deixou de ter índice (era 6), porque as afirmações não são todas do mesmo autor. Retirámos a afirmação sobre o início da produção em 2027, que é uma previsão. As outras classificações não mudaram.

@@ -1,0 +1,111 @@
+titulo: Rui Tavares acerta nas cauções e nas europeias, mas arredonda os votos da esquerda
+tema: Política
+verificadoEm: 2026-12-31
+resumo: >-
+  A proposta do Governo permite cauções sem limite e três rendas antecipadas, mas ainda não é lei. O Livre falhou um lugar no Parlamento Europeu
+  por cerca de 9.900 votos. A esquerda não teve 60% dos votos em 2019: teve entre 53% e 57%, conforme os partidos que se contam. E António José
+  Seguro estava em quinto numa sondagem de novembro de 2025, mas em terceiro noutra.
+artigo:
+  titulo: 'Rui Tavares em entrevista: Isabel Mendes Lopes podia ser ministra dos Transportes e Jorge Pinto do Ambiente'
+  autor: Miguel Pinheiro, Miguel Pereira Santos e Rui Pedro Antunes
+  orgao: Observador
+  publicadoEm: 2026-07-10
+  url: https://observador.pt/especiais/rui-tavares-em-entrevista-isabel-mendes-lopes-podia-ser-ministra-dos-transportes-e-jorge-pinto-do-ambiente/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Observador.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia seis afirmações factuais de Rui Tavares na entrevista. O título do artigo é sobre escolhas do partido e não foi classificado.
+  - Não há uma definição oficial de «esquerda». Fizemos a conta com e sem o PAN.
+  - Não verificámos se já há senhorios a pedir cauções acima do limite legal, nem se o Livre é o único partido com primárias abertas.
+  - A proposta sobre o arrendamento pode mudar na discussão na especialidade.
+afirmacoes:
+  - texto: A esquerda «tinha tido 60% dos votos em 2019» e «passou a ter apenas um terço»
+    classificacao: enganadora
+    explicacao: >-
+      Em 2019, PS, BE, CDU e Livre somaram 53,3%. Com o PAN, 56,6%. Em 2025, os mesmos partidos somaram 31,8%, ou 33,2% com o PAN. O «terço» está
+      certo, e a queda foi grande. Os 60% estão acima de qualquer das somas.
+    fontes: [mai-2019, mai-2025]
+    destaque: true
+  - texto: «Dois meses antes, António José Seguro aparecia em quinto lugar»
+    classificacao: enganadora
+    explicacao: >-
+      Dependia da sondagem. Na da Intercampus, de novembro de 2025, tinha menos do que os 11,5% de Cotrim de Figueiredo e ficava atrás de quatro
+      candidatos. Na da Pitagórica, feita entre 5 e 14 de novembro, estava em terceiro, com 17,4%, em empate técnico com os dois primeiros.
+    fontes: [sabado-sondagem, eco-sondagem]
+  - texto: Com a proposta do Governo, as rendas antecipadas passam «de duas» para três e «a caução fica ilimitada»
+    classificacao: confirmada
+    explicacao: >-
+      É o que está na proposta. Hoje, o limite é de duas rendas antecipadas e duas de caução. Mas ainda não é lei, por isso os senhorios não podem
+      já pedir «as cauções que quiserem». A proposta foi aprovada na generalidade em 30 de setembro de 2026, depois da entrevista.
+    fontes: [lisboa-arrendamento]
+  - texto: O Livre falhou a eleição para o Parlamento Europeu em 2024 «por poucos milhares de votos»
+    classificacao: confirmada
+    explicacao: >-
+      O Livre teve 148.492 votos. O último dos 21 lugares exigia mais de 158.388, o quociente do oitavo eleito do PS (1.267.106 a dividir por
+      8). Faltaram cerca de 9.900 votos.
+    fontes: [mai-europeias]
+  - texto: A Convenção Europeia dos Direitos Humanos «define que a propriedade privada é um direito humano»
+    classificacao: confirmada
+    explicacao: >-
+      O direito à propriedade está no artigo 1.º do Protocolo n.º 1, que completa a Convenção. Não é absoluto: o Estado pode limitar este direito
+      por utilidade pública, nas condições da lei.
+    fontes: [tedh]
+  - texto: «Não existe constitucionalmente uma candidatura a primeiro-ministro»
+    classificacao: confirmada
+    explicacao: >-
+      Os portugueses elegem deputados. O artigo 187.º da Constituição diz que o Presidente da República nomeia o primeiro-ministro, ouvidos os
+      partidos com deputados e tendo em conta os resultados eleitorais.
+    fontes: [constituicao]
+fontes:
+  - id: mai-2019
+    entidade: Ministério da Administração Interna
+    titulo: Eleições legislativas de 2019, resultados globais
+    data: outubro de 2019
+    url: https://www.eleicoes.mai.gov.pt/legislativas2019/
+    tipo: primaria
+  - id: mai-2025
+    entidade: Ministério da Administração Interna
+    titulo: Eleições legislativas de 2025, resultados globais
+    data: maio de 2025
+    url: https://www.eleicoes.mai.gov.pt/legislativas2025/resultados/globais
+    tipo: primaria
+  - id: mai-europeias
+    entidade: Ministério da Administração Interna
+    titulo: Eleições europeias de 2024, resultados globais
+    data: junho de 2024
+    url: https://www.eleicoes.mai.gov.pt/europeias2024/resultados/globais
+    tipo: primaria
+  - id: sabado-sondagem
+    entidade: Sábado
+    titulo: 'Sondagem: Marques Mendes lidera primeira volta das Presidenciais e Seguro é ultrapassado por Cotrim'
+    data: novembro de 2025
+    url: https://www.sabado.pt/portugal/amp/sondagem-luis-marques-mendes-lidera-primeira-volta-das-presidenciais-e-seguro-e-ultrapassado-por-cotrim-de-figueiredo
+    tipo: secundaria
+  - id: eco-sondagem
+    entidade: ECO
+    titulo: Sondagem. Marques Mendes à frente pela primeira vez, mas em empate técnico com Gouveia e Melo
+    data: 17 de novembro de 2025
+    url: https://eco.sapo.pt/2025/11/17/sondagem-marques-mendes-a-frente-pela-primeira-vez-mas-em-empate-tecnico-com-gouveia-e-melo/
+    tipo: secundaria
+  - id: lisboa-arrendamento
+    entidade: Lisboa Para Pessoas
+    titulo: Notícia sobre a proposta de nova lei do arrendamento
+    data: 7 de outubro de 2026
+    url: https://lisboaparapessoas.pt/2026/10/07/nova-lei-arrendamento-habitacao/
+    tipo: secundaria
+  - id: tedh
+    entidade: Tribunal Europeu dos Direitos Humanos
+    titulo: Convenção Europeia dos Direitos Humanos e protocolos
+    url: https://www.echr.coe.int/documents/d/echr/convention_por
+    tipo: primaria
+  - id: constituicao
+    entidade: Diário da República
+    titulo: Constituição da República Portuguesa, texto consolidado
+    url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775
+    tipo: primaria

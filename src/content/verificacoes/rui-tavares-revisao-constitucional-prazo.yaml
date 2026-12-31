@@ -1,0 +1,85 @@
+titulo: A Constituição dá 30 dias para outros projetos de revisão, mas não há decisão sobre o adiamento
+tema: Política
+verificadoEm: 2026-12-31
+resumo: >-
+  A entrega de projetos de revisão constitucional ficou suspensa até dezembro, a pedido do PSD e do Chega. A Constituição fixa um prazo de 30
+  dias depois do primeiro projeto. Se o adiamento viola a Constituição, os partidos discordam e não encontrámos decisão de um tribunal. A derrota
+  da reforma laboral é verdadeira, mas só aconteceu porque o Chega também votou contra.
+artigo:
+  titulo: 'Livre/Congresso: Tavares diz que ser porta-voz foi “enorme privilégio” e critica “ideias desumanas” do Governo'
+  autor: Executive Digest com Lusa
+  orgao: Executive Digest
+  publicadoEm: 2026-07-11
+  url: https://executivedigest.sapo.pt/livre-congresso-tavares-diz-que-ser-porta-voz-foi-enorme-privilegio-e-critica-ideias-desumanas-do-governo/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Executive Digest.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Rui Tavares no congresso do Livre e uma informação da notícia. Não avalia opiniões, como «ideias desumanas».
+  - Uma das quatro afirmações é uma questão jurídica em aberto. Não conta para o índice.
+  - Em 30 de dezembro de 2026, o Chega disse que voltou a entregar o projeto. O prazo de 30 dias só começa se o presidente da Assembleia da República
+    o admitir.
+  - A votação da reforma laboral é a de 19 de junho de 2026. Não verificámos propostas posteriores.
+afirmacoes:
+  - texto: O processo de revisão começa «já a violar a letra e o espírito da Constituição»
+    classificacao: nao-verificavel
+    explicacao: >-
+      É uma interpretação jurídica em disputa. A Constituição diz que, apresentado um projeto, os outros têm de ser entregues em 30 dias. O presidente
+      da Assembleia entende que o prazo só conta depois de um projeto ser admitido, e o do Chega não o foi. A esquerda contestou esta decisão.
+      Não encontrámos decisão do Tribunal Constitucional.
+    fontes: [constituicao, eco-prazo, observador-chega]
+  - texto: A entrega de projetos de revisão constitucional está suspensa até dezembro, a pedido do PSD e do Chega
+    classificacao: confirmada
+    explicacao: >-
+      Os dois partidos entregaram um requerimento conjunto em junho de 2026, com prazo até 30 de dezembro. O presidente da Assembleia devolveu
+      ao Chega o projeto que este tinha entregado em 7 de maio.
+    fontes: [eco-prazo]
+  - texto: Se os constituintes quisessem usar a revisão como «moeda de troca», «tinham estabelecido prazos diferentes»
+    classificacao: confirmada
+    explicacao: >-
+      O que se pode verificar é o prazo, e ele existe. O artigo 285.º, n.º 2, diz que, apresentado um projeto de revisão, «quaisquer outros terão
+      de ser apresentados no prazo de trinta dias». O texto não prevê a suspensão desse prazo. Também não diz quanto tempo pode demorar a admissão
+      do primeiro projeto.
+    fontes: [constituicao]
+  - texto: «Derrotámos o pacote laboral»
+    classificacao: enganadora
+    explicacao: >-
+      A proposta foi rejeitada no Parlamento em 19 de junho de 2026, e o Livre votou contra. Mas o voto do Chega foi decisivo. PSD, CDS-PP e IL,
+      que votaram a favor, têm 100 deputados. Os partidos que votaram contra, sem o Chega, têm no máximo 70. O Chega tem 60.
+    fontes: [digest-laboral, mai-2025]
+    destaque: true
+fontes:
+  - id: constituicao
+    entidade: Diário da República
+    titulo: Constituição da República Portuguesa, texto consolidado
+    url: https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775
+    tipo: primaria
+  - id: eco-prazo
+    entidade: ECO
+    titulo: PSD e Chega acordam entrega de projetos de revisão constitucional até 30 de dezembro
+    data: 2 de junho de 2026
+    url: https://eco.sapo.pt/2026/06/02/psd-e-chega-acordam-entrega-de-projetos-de-revisao-constitucional-ate-30-de-dezembro/
+    tipo: secundaria
+  - id: observador-chega
+    entidade: Observador
+    titulo: Chega "já enviou" a Aguiar-Branco o projeto de revisão constitucional
+    data: 30 de dezembro de 2026
+    url: https://observador.pt/2026/12/30/chega-ja-enviou-a-aguiar-branco-o-projeto-de-revisao-constitucional/
+    tipo: secundaria
+  - id: digest-laboral
+    entidade: Executive Digest
+    titulo: 'Pacote laboral do Governo chumbado na generalidade: Chega vota contra'
+    data: 19 de junho de 2026
+    url: https://executivedigest.sapo.pt/?p=778811
+    tipo: secundaria
+  - id: mai-2025
+    entidade: Ministério da Administração Interna
+    titulo: Eleições legislativas de 2025, resultados globais
+    data: maio de 2025
+    url: https://www.eleicoes.mai.gov.pt/legislativas2025/resultados/globais
+    tipo: primaria

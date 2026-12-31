@@ -1,0 +1,85 @@
+titulo: Retrato do INE sobre a população cigana está certo, mas os 47,5 mil não são só os jovens
+tema: Sociedade
+verificadoEm: 2026-12-31
+resumo: >-
+  O artigo diz que os ciganos dos 18 aos 34 anos são 47,5 mil. Esse é o total dos 18 aos 74 anos, cerca de 0,6% da
+  população dessa idade. Os jovens são cerca de 16,6 mil. Os outros números conferem com o INE, incluindo o título: 72,6%
+  estão entre os 20% com menos rendimentos.
+artigo:
+  titulo: Três quartos dos ciganos estão entre os 20% de população mais pobre
+  autor: Joana Morais Fonseca
+  orgao: ECO
+  publicadoEm: 2024-06-24
+  url: https://eco.sapo.pt/2024/06/24/tres-quartos-dos-ciganos-estao-entre-os-20-de-populacao-mais-pobre/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no ECO.
+dadosAte: 2026-12-31
+limites:
+  - Não há um registo oficial da etnia em Portugal. Os Censos de 2021 não fizeram essa pergunta. Estes dados vêm de um inquérito do INE de 2023, em que cada pessoa indica o grupo a que sente pertencer.
+  - O inquérito teve 21.608 entrevistas e só abrange pessoas dos 18 aos 74 anos. Crianças e idosos com mais de 74 anos não entram na conta. Num grupo pequeno, a margem de erro é maior.
+  - Não encontrámos um inquérito do INE mais recente sobre a origem étnica.
+  - Etnia, nacionalidade e país de nascimento são coisas diferentes. Segundo o mesmo inquérito, 96,7% das pessoas ciganas têm nacionalidade portuguesa.
+  - Os números mostram diferenças entre grupos. Não explicam as causas.
+afirmacoes:
+  - texto: Três quartos das pessoas ciganas (72,6%) estão entre os 20% da população com rendimentos mais baixos
+    classificacao: confirmada
+    explicacao: >-
+      É o valor do INE, que também o descreve como «aproximadamente três quartos». Refere-se a pessoas dos 18 aos 74 anos, em
+      2023.
+    fontes: [ine-ciganos]
+    central: true
+    destaque: true
+  - texto: 35% das pessoas ciganas têm entre 18 e 34 anos, «o equivalente a 47,5 mil pessoas»
+    classificacao: incorreta
+    explicacao: >-
+      Os 35% estão certos, mas 47,5 mil é o total de pessoas ciganas dos 18 aos 74 anos. Os que têm entre 18 e 34 anos
+      são cerca de 16,6 mil. O total corresponde a 0,6% dos 7,6 milhões de residentes dessa idade. No mesmo inquérito, 6,4
+      milhões identificam-se como brancos, 262,3 mil com origem mista, 169,2 mil como negros e 56,6 mil como asiáticos.
+    fontes: [ine-ciganos, ine-icot]
+    destaque: true
+  - texto: 61,3% das pessoas ciganas estavam empregadas ou desempregadas, face a 70,8% na população total
+    classificacao: confirmada
+    explicacao: >-
+      Os valores conferem. Atenção ao significado: esta é a parte que trabalha ou procura trabalho, e não a que tem emprego.
+      No mesmo inquérito, 46,1% das pessoas ciganas tinham emprego, um valor que o INE considera pouco fiável. Na população total
+      eram 62,4%.
+    fontes: [ine-ciganos, ine-icot]
+    destaque: true
+  - texto: 88,1% nasceram em Portugal, tal como os pais e os avós, face a 81,5% na população total
+    classificacao: confirmada
+    explicacao: Os valores conferem. A maioria das pessoas ciganas não tem, por isso, um percurso de imigração recente na família.
+    fontes: [ine-ciganos]
+  - texto: 91,9% têm no máximo o 3.º ciclo do ensino básico, face a 45,7% na população total
+    classificacao: confirmada
+    explicacao: Os dois valores conferem com o INE.
+    fontes: [ine-ciganos]
+  - texto: As mulheres são 56,6% da população cigana, face a 51,7% na população total
+    classificacao: confirmada
+    explicacao: Os valores conferem. A diferença de 13,2 pontos entre mulheres e homens ciganos também está certa.
+    fontes: [ine-ciganos]
+  - texto: 53,1% consideram o rendimento suficiente para as despesas, com cuidado nos gastos, face a 76,3% na população total
+    classificacao: confirmada
+    explicacao: Os dois valores conferem com o INE. É a opinião de cada pessoa sobre a sua situação.
+    fontes: [ine-ciganos]
+  - texto: 51,3% das pessoas ciganas já sofreram discriminação em Portugal, face a 16,1% na população total
+    classificacao: confirmada
+    explicacao: Os valores conferem. São experiências relatadas pelos próprios, e não queixas apresentadas às autoridades.
+    fontes: [ine-ciganos, ine-icot]
+fontes:
+  - id: ine-ciganos
+    entidade: INE
+    titulo: Inquérito às Condições de Vida, Origens e Trajetórias da População Residente, Dia Nacional das Pessoas Ciganas
+    data: 24 de junho de 2024
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=673531125&att_display=n&att_download=y
+    tipo: primaria
+  - id: ine-icot
+    entidade: INE
+    titulo: Mais de 1,2 milhões de pessoas já sofreram discriminação em Portugal, resultados do inquérito de 2023
+    data: 22 de dezembro de 2023
+    url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=643800069&att_display=n&att_download=y
+    tipo: primaria

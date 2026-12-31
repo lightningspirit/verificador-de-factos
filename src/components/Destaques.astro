@@ -1,12 +1,10 @@
 ---
+import Contagem from './Contagem.astro';
 import Indice from './Indice.astro';
 import Origem from './Origem.astro';
-import { descreverContagem } from '../lib/indice';
 import type { Item } from '../lib/verificacoes';
 interface Props { lista: Item[] }
 const { lista } = Astro.props;
-// Mantém cada número junto da sua classificação na mudança de linha.
-const contagem = (v: Item) => descreverContagem(v.resultado.contagem).replace(/ (?=\D)/g, '\u00a0');
 // Separa as palavras com hífen («confirma-se»), que não devem partir no título.
 const partes = (titulo: string) => titulo.split(/(\S+-\S+)/);
 ---
@@ -18,7 +16,7 @@ const partes = (titulo: string) => titulo.split(/(\S+-\S+)/);
       <p class="lead">{v.data.resumo}</p>
       <div class="medida">
         <Indice valor={v.resultado.indice} />
-        <p class="nota">{contagem(v)}</p>
+        <Contagem contagem={v.resultado.contagem} />
       </div>
     </article>
   ))}

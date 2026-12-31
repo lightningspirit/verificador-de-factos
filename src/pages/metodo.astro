@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Classe from '../components/Classe.astro';
 import { SITE, VERSAO_METODO } from '../config';
 ---
 <Base titulo="Método" descricao="Como cada artigo é verificado e como se calcula o índice de rigor.">
@@ -22,11 +23,11 @@ import { SITE, VERSAO_METODO } from '../config';
       <table>
         <thead><tr><th scope="col">Classificação</th><th scope="col">Significado</th><th scope="col">Pontos</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Confirmada</th><td>A fonte confirma o valor e o contexto.</td><td>1</td></tr>
-          <tr><th scope="row">Desatualizada</th><td>Estava certa, mas já há dados mais recentes.</td><td>2/3</td></tr>
-          <tr><th scope="row">Enganadora</th><td>O número existe, mas o enquadramento induz em erro.</td><td>1/3</td></tr>
-          <tr><th scope="row">Incorreta</th><td>A fonte contradiz a afirmação.</td><td>0</td></tr>
-          <tr><th scope="row">Não verificável</th><td>Não há fonte suficiente, ou as fontes não são comparáveis.</td><td>Não conta</td></tr>
+          <tr><th scope="row"><Classe valor="confirmada" /></th><td>A fonte confirma o valor e o contexto.</td><td>1</td></tr>
+          <tr><th scope="row"><Classe valor="desatualizada" /></th><td>Estava certa, mas já há dados mais recentes.</td><td>2/3</td></tr>
+          <tr><th scope="row"><Classe valor="enganadora" /></th><td>O número existe, mas o enquadramento induz em erro.</td><td>1/3</td></tr>
+          <tr><th scope="row"><Classe valor="incorreta" /></th><td>A fonte contradiz a afirmação.</td><td>0</td></tr>
+          <tr><th scope="row"><Classe valor="nao-verificavel" /></th><td>Não há fonte suficiente, ou as fontes não são comparáveis.</td><td>Não conta</td></tr>
         </tbody>
       </table>
     </div>

@@ -35,7 +35,7 @@ const menu = [['/', 'Últimas'], ['/#afirmacoes', 'Afirmações'], ['/guardados/
           {capa ? <span class="nota">{nota}</span> : <a class="nome" href="/">{SITE.nome}</a>}
           <button type="button" id="tema" hidden>Modo escuro</button>
         </div>
-        {capa && <div class="capa"><a class="nome" href="/">{SITE.nome}</a><p class="nota">{SITE.lema}</p></div>}
+        {capa && <div class="capa"><h1><a class="nome" href="/">{SITE.nome}</a></h1><p class="nota">{SITE.lema}</p></div>}
         <nav class:list={['menu', { centro: capa }]} aria-label="Principal">
           {menu.map(([href, rotulo]) => <a href={href} aria-current={Astro.url.pathname === href ? 'page' : undefined}>{rotulo}</a>)}
         </nav>

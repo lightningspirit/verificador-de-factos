@@ -1,0 +1,128 @@
+titulo: Juros sobem no Orçamento para 2027, mas o aumento de 1.550 milhões é de outra série
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  O aumento de 1.550 milhões não corresponde aos 8.500 milhões do artigo. É a subida em contas nacionais, de 6.669 para 8.217
+  milhões. Nos totais que o artigo compara, em contabilidade pública, a subida é de 1.420 milhões, ou 20,1%. Os outros números
+  e as citações confirmam-se.
+artigo:
+  titulo: Perspetivas para 2027. Juros da dívida pública pressionam a execução do Orçamento do Estado
+  autor: Agência Lusa
+  orgao: CNN Portugal
+  publicadoEm: 2026-12-31
+  url: https://cnnportugal.iol.pt/juros-da-divida-publica/orcamento-do-estado-2027/perspetivas-para-2027-juros-da-divida-publica-pressionam-a-execucao-do-orcamento-do-estado/20261231/6b2bae770cf2c0fc744bac86
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página da CNN Portugal em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Os valores de 2026 e de 2027 são uma estimativa e uma previsão do Governo. A execução pode ser diferente.
+  - As palavras da presidente do Conselho das Finanças Públicas na audição vêm da Lusa, em outros dois órgãos. Não vimos a gravação.
+  - Não abrimos o Quadro de Políticas Invariantes. O valor de agosto vem do relatório do Conselho das Finanças Públicas.
+pessoas:
+  - nome: Nazaré da Costa Cabral
+    cargo: presidente do Conselho das Finanças Públicas
+    data: 2026-11-05
+  - nome: Luís Montenegro
+    cargo: primeiro-ministro
+    data: 2026-11-16
+afirmacoes:
+  - texto: Os juros da dívida pública pressionam o Orçamento do Estado para 2027
+    classificacao: confirmada
+    explicacao: >-
+      O relatório do Orçamento prevê uma subida forte dos juros. Em contas nacionais, passam de 2% para 2,4% do PIB. Segundo o
+      Conselho das Finanças Públicas, é o maior acréscimo desde 2011.
+    fontes: [oe, cfp]
+    central: true
+    destaque: true
+  - texto: O Governo prevê gastar 8.500 milhões de euros em juros em 2027, mais 20,1% do que em 2026
+    classificacao: confirmada
+    explicacao: >-
+      O quadro 5.14 do relatório indica 8.503,7 milhões em 2027 e 7.083,2 milhões em 2026. São valores em contabilidade pública
+      do programa de gestão da dívida pública.
+    fontes: [oe]
+  - texto: O Governo reviu em alta a despesa com juros devido à situação nos mercados de dívida
+    classificacao: confirmada
+    explicacao: >-
+      O relatório atribui a subida dos juros ao aumento previsto das taxas em todos os prazos e refere maior volatilidade nos
+      mercados. O Conselho das Finanças Públicas considera que pode haver uma sobrestimação.
+    fontes: [oe, cfp]
+  - texto: Em agosto, o Governo previa que os juros aumentassem 776 milhões de euros em 2027
+    classificacao: confirmada
+    explicacao: >-
+      É o valor do Quadro de Políticas Invariantes, entregue em 31 de agosto. O relatório do Conselho das Finanças Públicas e a
+      Lusa indicam os mesmos 776 milhões.
+    fontes: [cfp, rtp-qpi]
+  - texto: Com o Orçamento, a previsão passou para 8.500 milhões de euros, um aumento de 1.550 milhões
+    classificacao: enganadora
+    explicacao: >-
+      O artigo junta duas séries. Os 8.500 milhões são em contabilidade pública, e a subida correspondente é de 1.420 milhões.
+      Os 1.550 milhões são a subida em contas nacionais, de 6.669 para 8.217 milhões (1.548 milhões). Esta é a série que se
+      compara com os 776 milhões de agosto.
+    fontes: [oe, cfp]
+    destaque: true
+  - texto: Os juros são 8.503,7 milhões num programa com uma despesa total consolidada de 176.520,9 milhões
+    classificacao: confirmada
+    explicacao: A frase citada está no relatório do Orçamento, com os mesmos valores.
+    fontes: [oe]
+  - texto: Em 2026, o montante previsto para os juros é de 7.083,2 milhões de euros
+    classificacao: confirmada
+    explicacao: É a estimativa para 2026 no quadro 5.14 do relatório.
+    fontes: [oe]
+  - texto: O rácio da dívida pública deve recuar para 87,5% do PIB em 2026 e 84,5% em 2027
+    classificacao: confirmada
+    explicacao: São os valores do quadro 3.6 do relatório. Em 2025, o rácio foi de 89,2%.
+    fontes: [oe]
+  - texto: Em 2027, o PIB e o excedente primário reduzem o rácio em 3,9 e 2,5 pontos, e os juros e ajustamentos sobem-no em 2,4 e 0,9
+    classificacao: confirmada
+    explicacao: >-
+      Os quatro valores estão no relatório. A soma dá uma descida de 3,1 pontos, contra 3,0 no quadro, por arredondamento.
+    fontes: [oe]
+  - texto: A presidente do Conselho das Finanças Públicas questionou a revisão da despesa com juros e apontou falta de coerência
+    citado: Nazaré da Costa Cabral
+    classificacao: confirmada
+    explicacao: >-
+      Disse-o numa audição parlamentar, em 5 de novembro, segundo a Lusa. O relatório do Conselho também chama a atenção para a
+      revisão, que quase duplicou a subida num mês.
+    fontes: [sapo-cfp, cfp]
+  - texto: Montenegro avisou que, se o país perder o equilíbrio das contas, pagará mais juros no futuro
+    citado: Luís Montenegro
+    classificacao: confirmada
+    explicacao: >-
+      A citação está correta. Foi dita em 16 de novembro, numa cerimónia em Vila Nova de Gaia, durante os protestos pela
+      habitação.
+    fontes: [rtp-pm]
+fontes:
+  - id: oe
+    entidade: Ministério das Finanças
+    titulo: Relatório do Orçamento do Estado para 2027 (quadros 3.6 e 5.14, contas nacionais)
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc19_Relatorio.pdf
+    tipo: primaria
+  - id: cfp
+    entidade: Conselho das Finanças Públicas
+    titulo: Análise da Proposta de Orçamento do Estado para 2027
+    data: outubro de 2026
+    url: https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp-rel-08-2026_poe2027%5B1%5D.pdf
+    tipo: primaria
+  - id: rtp-qpi
+    entidade: RTP / Lusa
+    titulo: Despesa com juros da dívida deverá aumentar 776 ME no próximo ano
+    url: https://www.rtp.pt/noticias/economia/despesa-com-juros-da-divida-devera-aumentar-776-me-no-proximo-ano_n1762793
+    tipo: secundaria
+  - id: sapo-cfp
+    entidade: SAPO / Diário de Notícias / Lusa
+    titulo: Conselho das Finanças Públicas questiona revisão expressiva da despesa com juros
+    data: 5 de novembro de 2026
+    url: https://sapo.pt/artigo/oe2027-conselho-das-financas-publicas-questiona-revisao-expressiva-da-despesa-com-juros-6aec81b98c34e87b49ddf4e8
+    tipo: secundaria
+  - id: rtp-pm
+    entidade: RTP
+    titulo: Montenegro alerta que manifestações podem dar ideia errada do país
+    data: 16 de novembro de 2026
+    url: https://www.rtp.pt/noticias/politica/montenegro-alerta-que-manifestacoes-podem-dar-ideia-errada-do-pais_n1779518
+    tipo: secundaria

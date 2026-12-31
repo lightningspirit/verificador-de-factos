@@ -1,0 +1,107 @@
+titulo: O Portugal 2030 superou a meta de 2026 em 716 milhões, segundo os dados oficiais
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  Os valores do artigo coincidem com os da entidade que gere os fundos. Até 30 de dezembro, os pedidos de pagamento à Comissão
+  Europeia somavam 6.740,8 milhões de euros, 11,9% acima da meta. A taxa de execução de 26,7% é outra medida e vai até 30 de
+  novembro. A Comissão ainda não fez o apuramento final.
+artigo:
+  titulo: Portugal 2030 supera metas de execução em 2026 e evita perda de fundos europeus
+  autor: Alexandra Antunes
+  orgao: 24 Notícias
+  publicadoEm: 2026-12-31
+  url: https://24noticias.sapo.pt/atualidade/artigos/portugal-2030-supera-metas-de-execucao-em-2026-e-evita-perda-de-fundos-europeus
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no 24 Notícias.
+dadosAte: 2026-12-31
+limites:
+  - A meta de 6.024,8 milhões e o total dos pedidos vêm só do comunicado oficial. Não há uma tabela pública por programa e por fundo que permita refazer a soma.
+  - A Comissão Europeia apura os montantes a anular com a informação recebida até 31 de janeiro. Não lemos nenhum apuramento da Comissão sobre 2026.
+  - Lemos a versão original do Regulamento (UE) 2021/1060, sem as alterações posteriores. A deliberação de abril de 2026 descreve a mesma regra.
+  - Não avaliámos a previsão de mais 173 avisos até agosto de 2027.
+  - No fim de novembro, faltava executar cerca de 16,9 mil milhões dos 22,995 mil milhões programados.
+afirmacoes:
+  - texto: O Portugal 2030 superou as metas de execução de 2026 e evitou a perda de fundos europeus
+    classificacao: confirmada
+    explicacao: >-
+      A meta é a da regra N+3 e mede-se pelos pedidos de pagamento à Comissão: 6.740,8 milhões de euros até 30 de dezembro, para
+      uma meta de 6.024,8 milhões. Não é a mesma medida que a taxa de execução de 26,7%. O resultado vale para o prazo de 31 de
+      dezembro de 2026. A regra volta a aplicar-se nos anos seguintes.
+    fontes: [adc-n3, deliberacao-n3, regulamento]
+    central: true
+    destaque: true
+  - texto: Todos os programas do Portugal 2030 e do FAMI cumpriram os objetivos de 2026
+    classificacao: confirmada
+    explicacao: >-
+      É o que indica o comunicado oficial da Agência para o Desenvolvimento e Coesão e do ministério. O FAMI é o Fundo para o
+      Asilo, a Migração e a Integração. O comunicado não mostra os valores de cada programa.
+    fontes: [adc-n3]
+  - texto: Os pedidos de pagamento somam 6.740,8 milhões, mais 716 milhões do que a meta de 6.024,8 milhões
+    classificacao: confirmada
+    explicacao: >-
+      Os valores são os do comunicado, a 30 de dezembro. A diferença é de 716 milhões de euros, ou 11,9% da meta.
+    fontes: [adc-n3]
+    destaque: true
+  - texto: A regra N+3 fixa patamares de execução e, se não forem cumpridos, há cortes nas verbas
+    classificacao: confirmada
+    explicacao: >-
+      A Comissão anula o montante de um programa que não tenha servido para pré-financiamento ou pedidos de pagamento até 31 de
+      dezembro do terceiro ano depois do compromisso no orçamento. Há exceções, como processos judiciais e casos de força maior.
+      Em 2026 estavam em causa as verbas de 2023.
+    fontes: [regulamento, deliberacao-n3]
+  - texto: Foram transferidos mais de 6,5 mil milhões de euros para os beneficiários, incluindo adiantamentos
+    classificacao: confirmada
+    explicacao: >-
+      É o valor do boletim do Portugal 2030 com dados até 30 de novembro.
+    fontes: [p2030-novembro]
+  - texto: Os fundos executados ultrapassam 6,1 mil milhões de euros, uma taxa de execução de 26,7%
+    classificacao: confirmada
+    explicacao: >-
+      O boletim indica 6.137 milhões executados até 30 de novembro, para uma dotação de 22.995 milhões: 26,7%.
+    fontes: [p2030-novembro, boletim-42]
+  - texto: O financiamento aprovado é de cerca de 15,9 mil milhões de euros, uma taxa de 69,5%
+    classificacao: confirmada
+    explicacao: >-
+      O boletim indica 15.982 milhões aprovados até 30 de novembro, ou seja, quase 16 mil milhões. A taxa é de 69,5%.
+    fontes: [p2030-novembro, boletim-42]
+  - texto: Dos 22,9 mil milhões programados, 21,3 mil milhões já foram a concurso, 93% do total
+    classificacao: confirmada
+    explicacao: >-
+      A dotação é de 22.995 milhões, quase 23 mil milhões. Os avisos somam 21.320 milhões, ou 92,7%.
+    fontes: [adc-n3, p2030-novembro, boletim-42]
+fontes:
+  - id: adc-n3
+    titulo: Portugal 2030 supera metas de 2026 e cumpre a regra N+3
+    entidade: Agência para o Desenvolvimento e Coesão e Ministério da Economia e da Coesão Territorial
+    data: '2026-12-31'
+    url: https://portugal2030.pt/2026/12/31/portugal-2030-supera-metas-de-execucao-financeira-para-2026/
+    tipo: primaria
+  - id: deliberacao-n3
+    titulo: Deliberação n.º 10/2026/PL, cumprimento da regra N+3
+    entidade: Comissão Interministerial de Coordenação do Portugal 2030
+    data: '2026-04-24'
+    url: https://portugal2030.pt/wp-content/uploads/sites/3/2026/04/DLB-10_PL_Medidas-Execucao_2026_signMECT.pdf
+    tipo: primaria
+  - id: regulamento
+    titulo: Regulamento (UE) 2021/1060, artigos 105.º a 107.º
+    entidade: Parlamento Europeu e Conselho da União Europeia
+    data: '2021-06-24'
+    url: https://www.cig.gov.pt/wp-content/uploads/2024/06/Reg-UE-2021_1060_-Disposicoes-comuns.pdf
+    tipo: primaria
+  - id: p2030-novembro
+    titulo: Portugal 2030 com mais de 6,1 mil M€ de execução
+    entidade: Portugal 2030
+    data: '2026-12-15'
+    url: https://portugal2030.pt/2026/12/15/portugal-2030-com-mais-de-61-mil-me-de-execucao/
+    tipo: primaria
+  - id: boletim-42
+    titulo: Imagem do Boletim mensal n.º 42, dados a 30 de novembro de 2026
+    entidade: Portugal 2030
+    data: '2026-12-15'
+    url: https://portugal2030.pt/wp-content/uploads/sites/3/2026/12/PT2030_Boletimnov26.png
+    tipo: primaria

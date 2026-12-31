@@ -1,0 +1,78 @@
+titulo: 'Lei da Nacionalidade: a proposta era menos exigente nas penas, mas a notícia trocou os prazos'
+tema: Imigração
+verificadoEm: 2026-12-31
+resumo: >-
+  Cristina Rodrigues tinha razão num ponto: a proposta do PSD e do CDS-PP de março de 2026 era menos exigente com condenações do que a lei então
+  em vigor. A notícia troca os prazos. A lei em vigor falava em penas de 3 anos ou mais, e o decreto chumbado baixava o limite para 2 anos. O
+  texto diz o contrário. No dia seguinte, os partidos chegaram a acordo e a proposta mudou.
+artigo:
+  titulo: Lei da Nacionalidade. PSD pressiona Ventura para que se "aproxime", Chega teme que lei perca "essência"
+  autor: Mariana Lima Cunha
+  orgao: Observador
+  publicadoEm: 2026-03-31
+  url: https://observador.pt/2026/03/31/lei-da-nacionalidade-psd-pressiona-ventura-para-que-se-aproxime-chega-teme-que-lei-perca-essencia/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Observador. Não ouvimos o programa de rádio.
+dadosAte: 2026-12-31
+limites:
+- «Pior» é um juízo. Só verificámos o limite das condenações. Noutros pontos, como os anos de residência, a proposta era mais exigente do que
+  a lei em vigor.
+- O erro nos prazos está no texto da notícia. Não sabemos se Cristina Rodrigues usou esses números.
+- Não verificámos a contagem das normas em que o Tribunal Constitucional deu razão ao PS.
+afirmacoes:
+- texto: «Vamos ficar com uma lei pior do que a que tínhamos», sobre as condenações que impedem a nacionalidade
+  classificacao: confirmada
+  explicacao: >-
+    Neste ponto, a proposta era menos exigente. A lei em vigor afastava quem tivesse uma pena de prisão de 3 anos ou mais, por qualquer crime.
+    A proposta de 30 de março exigia uma pena efetiva de 5 anos, e só para alguns crimes. A lei publicada em maio ficou a meio: pena efetiva superior
+    a 3 anos, só para uma lista de crimes.
+  fontes: [tc-1133, cnn-lusa, lei-organica]
+  destaque: true
+- texto: A proposta chumbada alterava «para três anos o tempo atual (dois anos)» de prisão que impede a nacionalidade
+  classificacao: incorreta
+  explicacao: >-
+    É ao contrário. O acórdão do Tribunal Constitucional cita a regra em vigor, pena «igual ou superior a 3 anos», e o decreto, que baixava o
+    limite para 2 anos. O decreto apertava a regra. Pela notícia, parecia aliviá-la.
+  fontes: [tc-1133, cnn-lusa]
+- texto: O PSD retirou o tráfico de droga e de armas da lista de crimes que podem levar à perda da nacionalidade
+  classificacao: confirmada
+  explicacao: >-
+    A proposta de 30 de março deixava de fora o tráfico de droga e a posse de armas proibidas. No dia 1 de abril, o PSD e o CDS-PP aceitaram voltar
+    a incluí-los. Essa segunda lei não entrou em vigor nesses termos: o Tribunal Constitucional considerou-a inconstitucional.
+  fontes: [cnn-lusa, eco-acordo, tc-409]
+fontes:
+- id: tc-1133
+  entidade: Tribunal Constitucional
+  titulo: Acórdão n.º 1133/2025
+  data: dezembro de 2025
+  url: https://www.tribunalconstitucional.pt/tc/acordaos/20251133.html
+  tipo: primaria
+- id: cnn-lusa
+  entidade: CNN Portugal com Lusa
+  titulo: PSD espera ultrapassar chumbo do Constitucional sobre lei da nacionalidade com máximo consenso possível
+  data: 30 de março de 2026
+  url: https://cnnportugal.iol.pt/lei-da-nacionalidade/psd/psd-espera-ulrapassar-chumbo-do-constitucional-sobre-lei-da-nacionalidade-com-maximo-consenso-possivel/20260330/69caaa23d34edcee7c62791c
+  tipo: secundaria
+- id: lei-organica
+  entidade: Diário da República
+  titulo: Lei Orgânica n.º 1/2026
+  data: 18 de maio de 2026
+  url: https://files.diariodarepublica.pt/1s/2026/05/09500/0000200020.pdf
+  tipo: primaria
+- id: eco-acordo
+  entidade: ECO
+  titulo: Direita une-se e dá luz verde à nova Lei da Nacionalidade
+  data: 1 de abril de 2026
+  url: https://eco.sapo.pt/2026/04/01/direita-une-se-e-da-luz-verde-a-nova-lei-da-nacionalidade/
+  tipo: secundaria
+- id: tc-409
+  entidade: Tribunal Constitucional
+  titulo: Comunicado sobre o Acórdão n.º 409/2026
+  data: '2026'
+  url: https://www.tribunalconstitucional.pt/tc/imprensa0200-bd9300.html
+  tipo: primaria

@@ -1,0 +1,184 @@
+titulo: Lufthansa quer 100% da TAP, mas não falta «apenas» um acordo político
+tema: Transportes
+verificadoEm: 2026-12-31
+resumo: >-
+  Os valores e as datas do negócio estão certos. Mas a proposta para os restantes 50,1% não é vinculativa, e a venda precisa ainda de um
+  processo legislativo e do aval de Bruxelas. O prazo de 6 a 12 meses é a estimativa mais rápida: o calendário do Governo aponta para o
+  início de 2028. Recuperar 3.200 milhões até 2040 não depende só de dividendos.
+artigo:
+  titulo: Lufthansa prepara compra de 100% da TAP em 2027
+  autor: Maria Teixeira Alves
+  orgao: Jornal Económico
+  publicadoEm: 2026-12-31
+  url: https://jornaleconomico.sapo.pt/noticias/lufthansa-prepara-compra-de-100-da-tap-em-2027/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no Jornal Económico.
+dadosAte: 2026-12-31
+limites:
+  - A assinatura de um acordo em 2027 é um plano, e não um facto. Não avaliámos se vai acontecer.
+  - Não classificámos as opiniões sobre o negócio, como «oportunidade única» ou proposta «muito boa».
+  - Não classificámos a frase sobre a «quarta maior companhia aérea do mundo», porque não conseguimos abrir uma comparação internacional de receitas.
+  - A proposta da Lufthansa e o contrato assinado não são públicos na íntegra. Usámos documentos oficiais e notícias que os descrevem.
+  - Dois artigos do ECO são para assinantes. Lemos só a parte aberta.
+pessoas:
+  - nome: Miguel Pinto Luz
+    cargo: ministro das Infraestruturas e Habitação
+    data: 2026-12-16
+  - nome: Luís Montenegro
+    cargo: primeiro-ministro
+    data: 2026-12-10
+afirmacoes:
+  - texto: A venda de 100% está a ser preparada, «faltando apenas um acordo político»
+    classificacao: enganadora
+    explicacao: >-
+      Falta mais do que isso. A proposta para os restantes 50,1% não é vinculativa. O ministro das Infraestruturas disse que a venda exige
+      «um processo legislativo que o autorize». Depois, é preciso o aval da Comissão Europeia. O próprio artigo refere mais à
+      frente as autorizações regulatórias, mas nunca diz que a proposta não é vinculativa.
+    fontes: [eco-16dez, eco-9dez, eco-10dez]
+    destaque: true
+  - texto: O prazo previsto para as autorizações da primeira fase «pode ir de 6 a 12 meses»
+    classificacao: enganadora
+    explicacao: >-
+      É a estimativa que o ministro das Infraestruturas deu a 9 de dezembro. No dia seguinte, o ministro das Finanças disse esperar a decisão no
+      início de 2028, porque o caso da companhia italiana ITA demorou 18 meses. É também esse o calendário divulgado pelo Governo. O artigo
+      não refere estes prazos mais longos.
+    fontes: [eco-9dez, eco-10dez]
+  - texto: Com a venda total, Portugal pode recuperar até 2040 «a totalidade dos 3.200 milhões de euros»
+    citado: Luís Montenegro
+    classificacao: enganadora
+    explicacao: >-
+      A venda total vale 2.552 milhões, incluindo 488 milhões em ações da Lufthansa. O artigo remete a diferença para os dividendos. Mas a
+      conta do Governo soma dividendos e valorização das ações: 1.400 milhões no total. Aos valores atuais, 13 anos de dividendos dão
+      cerca de 271 milhões. Faltariam perto de 380 milhões.
+    fontes: [eco-proposta, lufthansa-acao]
+    destaque: true
+  - texto: O Estado, a Lufthansa e os assessores já estão a preparar a venda dos 100%
+    classificacao: nao-verificavel
+    explicacao: >-
+      O jornal atribui a informação ao que apurou, sem identificar as fontes. Não encontrámos confirmação oficial do trabalho dos
+      assessores. O interesse das duas partes na venda total é público.
+  - texto: Lufthansa prepara compra de 100% da TAP em 2027
+    classificacao: confirmada
+    explicacao: >-
+      A Lufthansa confirmou contactos com os partidos para chegar à maioria do capital. Segundo o ECO, quer fechar a segunda fase nos próximos três
+      meses. Mas 2027 é a data desejada para assinar o acordo, como o artigo explica no texto. A conclusão da compra depende
+      das autorizações e pode ficar para depois.
+    fontes: [eco-17dez, eco-25nov]
+    central: true
+  - texto: A Lufthansa venceu a primeira fase com 1.201 milhões por até 49,9%, e o acordo foi assinado a 3 de novembro
+    classificacao: confirmada
+    explicacao: >-
+      A compra garantida é de 44,9%, por 1.025 milhões. Somam-se 118 milhões pelos 5% reservados aos trabalhadores, que a Lufthansa compra
+      se eles não os quiserem, e 58 milhões ligados à venda de duas empresas, a Cateringpor e a SPdH. O total é 1.201 milhões.
+    fontes: [eco-vencedor, eco-10dez]
+  - texto: Pelos restantes 50,1% propõe 1.351 milhões, 863 em dinheiro e 488 numa participação de 5% na Lufthansa
+    classificacao: confirmada
+    explicacao: >-
+      A soma está certa. A participação seria criada com a emissão de novas ações, e o seu valor muda com a cotação. A proposta não é
+      vinculativa.
+    fontes: [eco-proposta, eco-16dez]
+  - texto: A proposta pela totalidade só vigora até as autoridades europeias se pronunciarem sobre a primeira fase
+    classificacao: confirmada
+    explicacao: >-
+      O ministro das Infraestruturas disse-o no Parlamento a 9 de dezembro. Em rigor, a proposta vale até ao fecho da primeira venda, que
+      ocorre depois da decisão europeia.
+    fontes: [eco-9dez, rtp]
+  - texto: O caderno de encargos já previa a possibilidade de vender a totalidade do capital
+    citado: Miguel Pinto Luz
+    classificacao: confirmada
+    explicacao: >-
+      O artigo 30.º admite que o Estado venda «parte ou a totalidade» das ações que mantiver e dá à Lufthansa o direito à primeira oferta. O artigo
+      5.º pede a perspetiva do concorrente sobre «um eventual reforço» da sua posição. Mas o texto não fala em «100%» nem decide a
+      segunda venda, que terá de cumprir as regras legais próprias.
+    fontes: [caderno]
+  - texto: Os dois concorrentes apresentaram uma proposta para 100% da TAP
+    citado: Miguel Pinto Luz
+    classificacao: confirmada
+    explicacao: >-
+      A Air France-KLM também propôs um caminho para os 100%, com troca de ações e uma parte em dinheiro por determinar. O Governo não
+      divulgou os valores dessa proposta.
+    fontes: [eco-proposta]
+  - texto: Representantes da Lufthansa e da direção do grupo parlamentar do PS reuniram-se, a pedido da Lufthansa
+    classificacao: confirmada
+    explicacao: >-
+      A reunião foi a 15 de dezembro, na Assembleia da República. Uma fonte socialista confirmou à Lusa o encontro e o tema, a «futura
+      parceria».
+    fontes: [eco-ps]
+  - texto: Bruxelas ainda não recebeu a notificação oficial da entrada da Lufthansa na TAP
+    classificacao: confirmada
+    explicacao: >-
+      A Comissão Europeia disse-o a 10 de dezembro, e não encontrámos notícia de uma notificação posterior. Mas a Lufthansa indicou em novembro que já tinha
+      iniciado a pré-notificação, a fase de contactos prévios. Prevê a notificação formal em 2027.
+    fontes: [eco-10dez, eco-25nov]
+fontes:
+  - id: caderno
+    entidade: Diário da República
+    titulo: Resolução do Conselho de Ministros n.º 141-B/2025, caderno de encargos da venda da TAP
+    data: 22 de setembro de 2025
+    url: https://files.diariodarepublica.pt/1s/2025/09/18202/0000200028.pdf
+    tipo: primaria
+  - id: lufthansa-acao
+    entidade: Lufthansa Group
+    titulo: Relatório anual de 2025, a ação da Lufthansa
+    data: março de 2026
+    url: https://report.lufthansagroup.com/2025/annual-report/en/company/lufthansa-share/
+    tipo: primaria
+  - id: eco-proposta
+    entidade: ECO
+    titulo: Lufthansa quer chegar a 100% da TAP por mais 1.351 milhões. Governo vê recuperação da injeção do Estado
+    data: 14 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/14/lufthansa-quer-chegar-a-100-da-tap-por-mais-1-351-milhoes-governo-ve-recuperacao-da-injecao-do-estado/
+    tipo: secundaria
+  - id: eco-vencedor
+    entidade: ECO
+    titulo: Lufthansa paga 1.201 milhões e vence privatização da TAP
+    data: 14 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/14/lufthansa-paga-1-201-milhoes-e-vence-privatizacao-da-tap/
+    tipo: secundaria
+  - id: eco-25nov
+    entidade: ECO
+    titulo: Lufthansa em contacto com partidos para chegar a 100% da TAP
+    data: 25 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/25/lufthansa-em-contacto-com-partidos-para-chegar-a-100-da-tap/
+    tipo: secundaria
+  - id: eco-9dez
+    entidade: ECO
+    titulo: Prazo de validade da proposta da Lufthansa torna “urgente” discussão sobre venda de 100% da TAP, diz Pinto Luz
+    data: 9 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/09/prazo-de-validade-da-proposta-da-lufthansa-torna-urgente-discussao-sobre-venda-de-100-da-tap-diz-pinto-luz/
+    tipo: secundaria
+  - id: rtp
+    entidade: RTP
+    titulo: Pinto Luz no Parlamento. Há "urgência" em decidir a privatização total da TAP
+    data: 9 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/economia/privatizacao-da-tap-proposta-para-100-so-estara-em-vigor-ate-que-autoridades-europeias-se-pronunciem_n1784234
+    tipo: secundaria
+  - id: eco-10dez
+    entidade: ECO
+    titulo: Ministro das Finanças espera aval de Bruxelas para venda parcial da TAP até início de 2028
+    data: 10 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/10/ministro-das-financas-espera-aval-de-bruxelas-para-venda-parcial-da-tap-ate-inicio-de-2028/
+    tipo: secundaria
+  - id: eco-ps
+    entidade: ECO
+    titulo: Lufthansa reuniu com PS sobre “futura parceria” com a TAP
+    data: 15 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/15/lufthansa-reuniu-com-ps-sobre-futura-parceria-com-a-tap/
+    tipo: secundaria
+  - id: eco-16dez
+    entidade: ECO
+    titulo: Pinto Luz pede aos partidos que clarifiquem posição sobre venda de 100% da TAP
+    data: 16 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/16/pinto-luz-pede-que-partidos-clarifiquem-posicao-sobre-venda-de-100-da-tap-ha-um-caminho-que-tem-de-ser-decidido/
+    tipo: secundaria
+  - id: eco-17dez
+    entidade: ECO
+    titulo: Lufthansa fica com 49,9% da TAP mesmo que não possa chegar aos 100%
+    data: 17 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/17/lufthansa-fica-com-499-da-tap-mesmo-que-nao-possa-chegar-aos-100/
+    tipo: secundaria

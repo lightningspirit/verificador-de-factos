@@ -2,21 +2,18 @@
 import Base from '../layouts/Base.astro';
 import Afirmacoes from '../components/Afirmacoes.astro';
 import Categorias from '../components/Categorias.astro';
-import Destaques from '../components/Destaques.astro';
+import Capa from '../components/Capa.astro';
 import { SITE } from '../config';
-import { paginar } from '../lib/paginas';
 import { afirmacoesEmDestaque, dataLonga, todas } from '../lib/verificacoes';
 const lista = await todas();
 const ultima = lista.length > 0 && new Date(Math.max(...lista.map((v) => +v.data.verificadoEm)));
-const [p] = paginar(lista);
-const afirmacoes = afirmacoesEmDestaque(lista).slice(0, 9);
+const afirmacoes = afirmacoesEmDestaque(lista).slice(0, 6);
 ---
 <Base capa descricao={SITE.lema} nota={ultima ? `Última verificação: ${dataLonga(ultima)}` : undefined}>
   {lista.length === 0 && <p class="sem-verificacoes">Ainda não há verificações publicadas.</p>}
   <Categorias />
-  <Destaques lista={p.itens} />
-  <p class="ver-todas"><a class="toque" href="/noticias/">Todas as notícias</a></p>
-  <section class="seccao">
+  <Capa lista={lista} />
+  <section class="seccao capa-afirmacoes">
     <h2>Afirmações verificadas</h2>
     <Afirmacoes lista={afirmacoes} />
     <a class="toque mais" href="/afirmacoes/">Todas as afirmações</a>

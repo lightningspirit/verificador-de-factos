@@ -1,0 +1,9 @@
+---
+import { INDICE_MAXIMO, numero, segmentos } from '../lib/indice';
+import type { Item } from '../lib/verificacoes';
+interface Props { v: Item }
+const { indice } = Astro.props.v.resultado;
+---
+<p class="rigor nota">
+  {indice === null ? 'Sem índice' : <><span>Índice {numero(indice)} de {INDICE_MAXIMO}</span><span class="segmentos" aria-hidden="true">{segmentos(indice).map((s) => <i class={s} />)}</span></>}
+</p>

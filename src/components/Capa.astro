@@ -1,0 +1,55 @@
+---
+import Classe from './Classe.astro';
+import Contagem from './Contagem.astro';
+import Indice from './Indice.astro';
+import Origem from './Origem.astro';
+import Rigor from './Rigor.astro';
+import { montarCapa } from '../lib/capa';
+import { dataLonga, type Item } from '../lib/verificacoes';
+interface Props { lista: Item[] }
+const { destaque: d, pontos, ultimas, seccoes } = montarCapa(Astro.props.lista);
+---
+<div class="primeira">
+  <article class="manchete">
+    <p class="nota"><Origem v={d} /></p>
+    <h2><a href={d.href}>{d.data.titulo}</a></h2>
+    <p class="lead">{d.data.resumo}</p>
+    <div class="medida">
+      <Indice valor={d.resultado.indice} motivo={d.resultado.semIndice} />
+      <Contagem contagem={d.resultado.contagem} />
+    </div>
+    <ul class="pontos">
+      {pontos.map((a) => <li><Classe valor={a.classificacao} /><a href={a.href}>{a.texto}</a></li>)}
+    </ul>
+  </article>
+  <section class="ultimas">
+    <h2>Últimas</h2>
+    <ul class="titulos">
+      {ultimas.map((v) => (
+        <li>
+          <a class="tema" href={v.hrefTema}>{v.data.tema}</a>
+          <h3><a href={v.href}>{v.data.titulo}</a></h3>
+          <Rigor v={v} />
+        </li>
+      ))}
+    </ul>
+    <a class="toque mais" href="/noticias/">Todas as notícias</a>
+  </section>
+</div>
+<div class="seccoes">
+  {seccoes.map(({ nome, href, total, itens: [primeiro, ...outros] }, i) => (
+    <section class:list={['tematica', { larga: i < 2 }]}>
+      <h2><a href={href}>{nome}</a></h2>
+      <article>
+        <h3><a href={primeiro.href}>{primeiro.data.titulo}</a></h3>
+        {i < 2 && <p class="lead">{primeiro.data.resumo}</p>}
+        <p class="nota">{primeiro.data.artigo.orgao}, {dataLonga(primeiro.data.artigo.publicadoEm)}</p>
+        <Rigor v={primeiro} />
+      </article>
+      <ul class="titulos">
+        {outros.map((v) => <li><h3><a href={v.href}>{v.data.titulo}</a></h3><Rigor v={v} /></li>)}
+      </ul>
+      <a class="toque mais" href={href}>As {total} verificações de {nome}</a>
+    </section>
+  ))}
+</div>

@@ -1,0 +1,133 @@
+titulo: Excedente de 2,1% até setembro está certo, mas não antecipa o resultado do ano
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  O INE confirma o excedente de 2,1% do PIB nos primeiros nove meses. São 5.061 milhões de euros, e não 5.016. O artigo erra também
+  nas previsões de três instituições para 2026, que são de excedente e não de défice. O saldo costuma piorar no quarto
+  trimestre: o Governo prevê zero no conjunto do ano.
+artigo:
+  titulo: Estado com excedente de 2,1% nos primeiros nove meses do ano
+  autor: Diogo Mendo Fernandes
+  orgao: ECO
+  publicadoEm: 2026-12-23
+  url: https://eco.sapo.pt/2026/12/23/saldo-das-administracoes-publicas-com-excedente-de-49-do-pib-no-terceiro-trimestre/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Os dados trimestrais do INE são provisórios e podem ser revistos.
+  - Lemos a versão inglesa do destaque do INE, com os mesmos quadros.
+  - Não confirmámos as previsões do FMI e da OCDE citadas no artigo.
+afirmacoes:
+  - texto: O Estado teve um excedente de 2,1% do PIB nos primeiros nove meses do ano
+    classificacao: confirmada
+    explicacao: >-
+      É o valor do INE, acima dos 2% do mesmo período de 2025. Não antecipa o resultado anual. Em 2025, o excedente era de
+      4.548 milhões até setembro e o quarto trimestre teve um défice de cerca de 2.500 milhões. Nos 12 meses até setembro de
+      2026, o excedente é de 0,8%.
+    fontes: [ine, eurostat]
+    central: true
+    destaque: true
+  - texto: O excedente até setembro corresponde a 5.016 milhões de euros
+    classificacao: incorreta
+    explicacao: >-
+      São 5.061 milhões. O quadro 6 do INE e a síntese oficial de dezembro dão o mesmo valor. Parece uma troca de algarismos. A
+      percentagem do PIB não muda.
+    fontes: [ine, sintese]
+  - texto: No terceiro trimestre, o saldo foi de 4.114 milhões, 4,9% do PIB, contra 4,1% um ano antes
+    classificacao: confirmada
+    explicacao: >-
+      Os valores são os do INE. A receita subiu 10,6% e a despesa 9,1%. Parte da subida da receita vem do calendário do IRS: a
+      redução das retenções foi no terceiro trimestre em 2025 e no quarto em 2026.
+    fontes: [ine]
+  - texto: Até setembro, a receita cresceu 8,5% e a despesa 8,4%
+    classificacao: confirmada
+    explicacao: >-
+      A receita passou de 96.844 para 105.068 milhões e a despesa de 92.296 para 100.007 milhões. A receita fiscal subiu 6,2% e
+      as contribuições sociais 7,4%, como diz o artigo.
+    fontes: [ine]
+  - texto: No primeiro semestre, o excedente foi de 0,5% do PIB, ou 803 milhões
+    classificacao: desatualizada
+    explicacao: >-
+      Era o valor divulgado antes. Os novos números do INE dão 947 milhões, cerca de 0,6% do PIB. É a diferença entre os 5.061
+      milhões até setembro e os 4.114 do terceiro trimestre.
+    fontes: [ine, eurostat]
+  - texto: Bruxelas e o Banco de Portugal preveem para 2026 um défice de 0,1% e o Conselho das Finanças Públicas um de 0,2%
+    classificacao: incorreta
+    explicacao: >-
+      As três instituições preveem excedentes. A Comissão Europeia passou para um excedente de 0,1% em novembro. O Banco de Portugal
+      fez o mesmo dois dias antes do artigo, como o próprio ECO noticiou. O Conselho das Finanças Públicas indicou um excedente de
+      0,2% em setembro e de 0,1% em outubro.
+    fontes: [governo-ce, cfp-set, cfp-out, eco-bdp]
+    destaque: true
+  - texto: O Governo estima um saldo nulo no final do ano
+    classificacao: confirmada
+    explicacao: >-
+      É a previsão do relatório do Orçamento para 2027. Em 2025, o excedente foi de 0,7% do PIB.
+    fontes: [oe2027]
+  - texto: Estes dados usam uma contabilidade diferente da execução orçamental mensal
+    classificacao: confirmada
+    explicacao: >-
+      O INE regista receitas e despesas quando são devidas. A execução mensal regista-as quando são pagas ou recebidas. Por isso, os
+      2.836 milhões da execução até novembro não se comparam diretamente com os 5.061 milhões do INE.
+    fontes: [ine, sintese]
+  - texto: A taxa de poupança das famílias caiu para 11%, de 11,9% no trimestre anterior e 12,3% um ano antes
+    classificacao: confirmada
+    explicacao: >-
+      São os valores do INE, para os 12 meses terminados em cada trimestre. O consumo cresceu 1,5% e o rendimento disponível só
+      0,4%.
+    fontes: [ine]
+fontes:
+  - id: ine
+    entidade: Instituto Nacional de Estatística
+    titulo: Contas nacionais trimestrais por setor institucional, 3.º trimestre de 2026 (quadros 5 e 6)
+    data: 23 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770403956&DESTAQUESmodo=2
+    tipo: primaria
+  - id: sintese
+    entidade: Entidade Orçamental
+    titulo: Síntese da Execução Orçamental de novembro de 2026 (caixa 1)
+    data: dezembro de 2026
+    url: https://www.eo.gov.pt/execucaoorcamental/SintesedaExecucaoOrcamentalMensal/2026/dezembro/1226-SinteseExecucaoOrcamental_novembro2026.pdf
+    tipo: primaria
+  - id: eurostat
+    entidade: Eurostat
+    titulo: Contas trimestrais das administrações públicas, Portugal (gov_10q_ggnfa)
+    data: outubro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggnfa/default/table?lang=en
+    tipo: primaria
+  - id: cfp-set
+    entidade: Conselho das Finanças Públicas
+    titulo: Perspetivas Económicas e Orçamentais 2026-2030 (atualização)
+    data: setembro de 2026
+    url: https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp-rel-07-2026_peo_2026-2030_atualizacao.pdf
+    tipo: primaria
+  - id: cfp-out
+    entidade: Conselho das Finanças Públicas
+    titulo: Análise da Proposta de Orçamento do Estado para 2027
+    data: outubro de 2026
+    url: https://www.cfp.pt/pt/publicacoes/orcamento-do-estado/analise-da-proposta-de-orcamento-do-estado-para-2027
+    tipo: primaria
+  - id: oe2027
+    entidade: Ministério das Finanças
+    titulo: Relatório do Orçamento do Estado para 2027
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc19_Relatorio.pdf
+    tipo: primaria
+  - id: governo-ce
+    entidade: Governo de Portugal
+    titulo: Comissão Europeia confirma previsões do Governo
+    data: 24 de novembro de 2026
+    url: https://portugal.gov.pt/gc25/comunicacao/comunicados/comissao-europeia-confirma-previsoes-do-governo
+    tipo: primaria
+  - id: eco-bdp
+    entidade: ECO
+    titulo: Banco de Portugal prevê que despesa líquida cresça em 2027 o dobro do estimado pelo Governo
+    data: 21 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/21/banco-de-portugal-preve-que-despesa-liquida-cresca-em-2027-o-dobro-do-estimado-pelo-governo/
+    tipo: secundaria

@@ -1,0 +1,86 @@
+titulo: Greve geral de 2025, os dados oficiais ficam muito abaixo dos três milhões
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  As centrais sindicais falaram em mais de três milhões de grevistas. Os dados oficiais, publicados em 2026, apontam
+  para cerca de 60 mil no Continente, sem a Administração Pública. Mesmo que todos os funcionários públicos tivessem
+  feito greve, o total ficaria perto de 830 mil. O artigo atribui bem as declarações a cada parte. Nem os sindicatos
+  nem o Governo mostraram o método das suas contas.
+artigo:
+  titulo: CGTP e UGT contam três milhões de trabalhadores em greve. “Uma minoria”, diz Montenegro
+  autor: Isabel Patrício e Fátima Castro
+  orgao: ECO
+  publicadoEm: 2025-12-11
+  url: https://eco.sapo.pt/2025/12/11/cgtp-ve-greve-geral-com-impacto-enormissimo-governo-desvaloriza/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do ECO em 31 de dezembro de 2026, na versão atualizada às 17h41 do dia da greve.
+dadosAte: 2026-12-31
+limites:
+  - Os dados oficiais são do Ministério do Trabalho e saíram em 20 de novembro de 2026. No dia da greve, ninguém os podia conhecer.
+  - Estes dados vêm do que as empresas declaram no Relatório Único. A resposta é obrigatória, mas pode haver greves por declarar.
+  - Os dados não incluem a Administração Pública, os Açores e a Madeira. Não encontrámos um número oficial de grevistas nesses casos.
+  - O número da greve geral é uma conta nossa. O ministério publica o total do ano (121 379) e o peso da greve geral (49,3%).
+  - Este artigo dá a mesma atenção às contas dos sindicatos e às do Governo. O índice avalia as afirmações citadas, não o trabalho do jornal.
+afirmacoes:
+  - texto: Mais de três milhões de trabalhadores aderiram à greve geral
+    classificacao: incorreta
+    explicacao: >-
+      A greve geral representou 49,3% dos 121 379 grevistas de 2025 no Continente, sem a Administração Pública. São
+      cerca de 60 mil. O Estado tinha cerca de 766 mil trabalhadores. Se todos tivessem aderido, o total seria cerca
+      de 826 mil. Para chegar a três milhões, faltariam mais de dois milhões de grevistas nas empresas e nas regiões
+      autónomas. Os sindicatos disseram que a estimativa usava dados da noite e da manhã, mas não mostraram as contas.
+    fontes: [dgcp-sintese, dgaep-eco]
+    central: true
+    destaque: true
+  - texto: Quem fez greve foi uma minoria dos trabalhadores
+    classificacao: confirmada
+    explicacao: >-
+      Portugal tinha cerca de 4,56 milhões de trabalhadores por conta de outrem em 2025. Mesmo no cálculo mais alto,
+      com todo o Estado em greve, os grevistas seriam cerca de 18%.
+    fontes: [dgcp-sintese, dgaep-eco, eurostat-emprego]
+    central: true
+  - texto: No setor privado e social, há relatos de adesões entre 0% e 10%
+    classificacao: confirmada
+    explicacao: >-
+      Como valor geral, está de acordo com os dados oficiais. Os cerca de 60 mil grevistas são perto de 1,8% dos 3,3
+      milhões de trabalhadores abrangidos. Algumas empresas podem ter tido uma adesão muito maior. O Governo não deu
+      números para a função pública.
+    fontes: [dgcp-sintese, dgcp-quadros]
+  - texto: A greve geral foi uma das maiores de sempre
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos uma série oficial que permita comparar todas as greves gerais. Em 2025, o número anual de
+      grevistas subiu 84% face a 2024, por causa desta greve. Isso não chega para a comparar com as mais antigas.
+    fontes: [dgcp-sintese]
+  - texto: A adesão passou de 80% na justiça e na saúde
+    classificacao: nao-verificavel
+    explicacao: É uma indicação da UGT. Os dados oficiais não incluem a Administração Pública, e o Governo não divulgou números para este setor.
+fontes:
+  - id: dgcp-sintese
+    entidade: Ministério do Trabalho (DGCP)
+    titulo: Greves 2025, Continente, estatísticas em síntese
+    data: 20 de novembro de 2026
+    url: https://www.dgcp.mtsss.gov.pt/documents/10182/25254/grv2025sint.pdf/95e1a2d9-2437-415c-a0b7-1681a5fe45c5
+    tipo: primaria
+  - id: dgcp-quadros
+    entidade: Ministério do Trabalho (DGCP)
+    titulo: Greves 2025, Continente, publicação com os quadros
+    url: https://www.dgcp.mtsss.gov.pt/documents/10182/25254/grv2025pub.pdf/7ff335f9-f0eb-4ca8-ad7e-8684a1626dfb
+    tipo: primaria
+  - id: dgaep-eco
+    entidade: ECO
+    titulo: Estado emprega mais de 766 mil trabalhadores, um novo recorde (dados da DGAEP)
+    data: 13 de fevereiro de 2026
+    url: https://eco.sapo.pt/2026/02/13/estado-emprega-mais-de-766-mil-trabalhadores-um-novo-recorde/
+    tipo: secundaria
+  - id: eurostat-emprego
+    entidade: Eurostat
+    titulo: Emprego por ramo de atividade, contas nacionais (nama_10_a10_e)
+    data: 18 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_a10_e/default/table?lang=en
+    tipo: primaria

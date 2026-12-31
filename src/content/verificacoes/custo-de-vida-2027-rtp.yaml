@@ -1,0 +1,352 @@
+titulo: Quase todas as subidas para 2027 estão certas, mas o salário mínimo da Madeira não é de 1.000 euros
+tema: Custo de vida
+verificadoEm: 2026-12-31
+resumo: >-
+  O artigo acerta em quase todos os valores: pensões, rendas, portagens, IRS e energia. Há duas falhas. O Governo da
+  Madeira aprovou um salário mínimo de 1.050 euros para 2027, não de 1.000. E o limite de mil euros na dedução das
+  rendas no IRS não vem do Orçamento: foi aprovado em maio, noutro diploma.
+artigo:
+  titulo: Quanto vai custar viver em 2027?
+  autor: Filipe Alexandre Gonçalves
+  orgao: RTP
+  publicadoEm: 2026-12-31
+  url: https://www.rtp.pt/noticias/economia/quanto-vai-custar-viver-em-2027_n1788061
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página da RTP em 31 de dezembro de 2026.
+dadosAte: 2026-12-31
+limites:
+  - Consultámos o Orçamento no decreto final do Parlamento. Na manhã de 31 de dezembro, não encontrámos a lei no Diário da República.
+  - Também não encontrámos publicados a portaria das pensões e os diplomas dos salários. Os valores podem ainda ter alterações formais.
+  - Não encontrámos a votação do salário mínimo da Madeira no parlamento regional. Não confirmámos o valor dos Açores.
+  - Não abrimos os sites da CP, da Transtejo Soflusa, do Andante e do Navegante. Usámos notícias com os preços anunciados.
+  - Não classificámos as previsões sobre viagens de avião, bacalhau, pão e pastelaria.
+  - Não verificámos os suplementos da PSP e da GNR, nem os preços das telecomunicações.
+afirmacoes:
+  - texto: Na Madeira, o salário mínimo aumenta para 1.000 euros
+    classificacao: incorreta
+    explicacao: >-
+      O Governo Regional aprovou 1.050 euros a 17 de dezembro, duas semanas antes do artigo. São mais 70 euros do que os
+      980 de 2026. Com o valor do artigo, a subida seria só de 20 euros. A própria RTP tinha noticiado os 1.050 euros.
+    fontes: [rtp-madeira]
+    destaque: true
+  - texto: O Orçamento do Estado aumenta para mil euros o limite da dedução das rendas no IRS
+    classificacao: enganadora
+    explicacao: >-
+      O limite está certo, mas não vem do Orçamento. Foi aprovado em maio, no Decreto-Lei n.º 97/2026: 900 euros em 2026 e
+      mil a partir de 2027. A dedução é de 15% das rendas. Em regra, só ganha com a subida quem paga mais de 6.000 euros por ano.
+    fontes: [dl-97, cirs-78e]
+    destaque: true
+  - texto: O salário mínimo passa de 920 para 970 euros no continente, mais 5,43%
+    classificacao: confirmada
+    explicacao: >-
+      O Presidente promulgou o diploma a 30 de dezembro. A subida é de 50 euros, ou 5,43%. Em 14 salários, são mais 700
+      euros brutos por ano.
+    fontes: [pr-salarios, eco-smn]
+  - texto: Na Função Pública, os salários sobem 60,52 euros ou 2,3%, e a base passa para 995,51 euros
+    classificacao: confirmada
+    explicacao: >-
+      São os valores aprovados em Conselho de Ministros a 16 de dezembro. A base sobe de 934,99 para 995,51 euros, ou 6,5%.
+    fontes: [eco-funcao-publica, pr-salarios]
+  - texto: As pensões sobem 3,4%, 2,89% ou 2,64%, conforme o valor
+    classificacao: confirmada
+    explicacao: >-
+      Os 2,89% são a inflação média de 12 meses, sem habitação, que o INE publicou para novembro. Os 3,4% aplicam-se até
+      1.111 euros e os 2,64% acima de 3.332. São cálculos da Lusa, que o Governo ainda tem de fixar em portaria.
+    fontes: [rtp-pensoes, ine-novembro]
+    destaque: true
+  - texto: Um eventual suplemento aos pensionistas em 2027 será convertido em atualização permanente
+    classificacao: confirmada
+    explicacao: >-
+      É o que diz o artigo 62.º do decreto do Orçamento. Mas o primeiro-ministro disse que entende a norma como uma
+      recomendação, sem consequências práticas. O artigo não o refere.
+    fontes: [decreto-oe, rtp-pensoes]
+  - texto: O valor de referência do Complemento Solidário para Idosos sobe de 670 para 720 euros
+    classificacao: confirmada
+    explicacao: O Governo anunciou a subida de 50 euros, ou 7,46%. É um valor de referência, não o valor que cada pessoa recebe.
+    fontes: [gov-csi]
+  - texto: Os nove escalões do IRS são atualizados em 3,88%, sem alteração das taxas marginais
+    classificacao: confirmada
+    explicacao: >-
+      O primeiro escalão passa de 8.342 para 8.666 euros, e o oitavo de 86.634 para 89.995. As subidas são de 3,88%. As taxas
+      de cada escalão não mudam. Quem tiver um aumento salarial acima de 3,88% pode pagar uma taxa média mais alta.
+    fontes: [decreto-oe, cirs-68]
+  - texto: O mínimo de existência aumenta de 12.880 para 13.580 euros
+    classificacao: confirmada
+    explicacao: O novo valor é igual a 14 salários mínimos de 970 euros. Quem ganha o salário mínimo no continente continua sem pagar IRS.
+    fontes: [decreto-oe, eco-irs]
+  - texto: A taxa adicional de solidariedade passa a aplicar-se a partir de 89.995 euros, em vez de 80 mil
+    classificacao: confirmada
+    explicacao: O limite sobe 12,5%, para o valor em que começa o último escalão do IRS. As taxas de 2,5% e 5% mantêm-se.
+    fontes: [decreto-oe, cirs-68a]
+  - texto: A taxa geral do IRC desce de 19% para 18% em 2027 e para 17% em 2028
+    classificacao: confirmada
+    explicacao: >-
+      Está na lei desde novembro de 2025. As pequenas e médias empresas pagam 15% nos primeiros 50 mil euros. O subtítulo do
+      artigo diz que o IRC «baixa 1%», mas é um ponto percentual.
+    fontes: [circ-87]
+  - texto: Os prémios de produtividade ficam isentos de IRS e de contribuições até 6% da remuneração base anual
+    classificacao: confirmada
+    explicacao: O artigo 124.º do decreto do Orçamento mantém a isenção. A empresa tem de aumentar os salários pelo menos 4,5%.
+    fontes: [decreto-oe]
+  - texto: Os senhorios podem aumentar as rendas em 2,56% em 2027
+    classificacao: confirmada
+    explicacao: >-
+      O coeficiente publicado no Diário da República é de 1,0256. Numa renda de 1.000 euros, são mais 25,60 por mês. O aumento
+      não é automático, como diz o artigo.
+    fontes: [aviso-rendas]
+    destaque: true
+  - texto: O limite de isenção total de IMT para jovens sobe de 330.539 para 338.141 euros
+    classificacao: confirmada
+    explicacao: O novo limite está no decreto do Orçamento. A subida é de 2,3%.
+    fontes: [decreto-oe, cimt-17]
+  - texto: A garantia pública para a compra de casa por jovens foi prorrogada até ao final de 2027
+    classificacao: confirmada
+    explicacao: >-
+      Uma portaria de 14 de dezembro prolongou o prazo. O alargamento à construção de casa ainda não está em vigor: o Orçamento
+      só manda o Governo apresentar uma proposta durante 2027.
+    fontes: [portaria-564, decreto-oe]
+  - texto: Acaba a comissão de amortização antecipada nos créditos à habitação com taxa variável
+    classificacao: confirmada
+    explicacao: >-
+      O artigo 367.º do decreto do Orçamento proíbe a comissão, sem prazo. Nos contratos de taxa mista, vale só no período de
+      taxa variável. Em 2026, os bancos podiam cobrar até 0,5%.
+    fontes: [decreto-oe, eco-amortizacao]
+  - texto: As propinas do ensino superior público ficam congeladas em 2027/2028
+    classificacao: confirmada
+    explicacao: >-
+      As propinas não podem passar os valores de 2026/2027. O artigo fala só de alguns mestrados, mas a norma abrange todos os
+      mestrados e também os doutoramentos.
+    fontes: [decreto-oe]
+  - texto: Os bolseiros recebem um adiantamento de 30% do valor anual estimado da bolsa, no prazo de 30 dias
+    classificacao: confirmada
+    explicacao: >-
+      O prazo conta a partir da matrícula ou da verificação da elegibilidade, a que ocorrer mais tarde. O valor é descontado nas
+      prestações seguintes.
+    fontes: [decreto-oe]
+  - texto: As portagens aumentam 3,83%, a partir de uma inflação de 3,73% em outubro, sem habitação
+    classificacao: confirmada
+    explicacao: >-
+      Os 3,73% são o valor do INE para todo o país. Somam-se 0,1 pontos do acordo com as concessionárias. No continente, o valor do
+      INE é de 3,74%, uma diferença sem efeito prático.
+    fontes: [ine-outubro, je-portagens]
+  - texto: Os passes Navegante e Andante mantêm os preços, mas os bilhetes ocasionais sobem
+    classificacao: confirmada
+    explicacao: >-
+      O Navegante continua a custar 30 ou 40 euros. Os bilhetes ocasionais sobem em média 2,66% em Lisboa. No Porto, o Z2 passa de
+      1,40 para 1,45 euros. O barco de Cacilhas passa de 2 para 2,50 euros.
+    fontes: [eco-navegante, obs-andante, eco-ttsl]
+  - texto: Os bilhetes da CP sobem em média 2,64%, e o Alfa Pendular Lisboa-Porto passa a custar 36,70 euros
+    classificacao: confirmada
+    explicacao: >-
+      Os valores são iguais aos noticiados pelo Jornal Económico. Na tabela da CP para 2026, a viagem em classe turística custava
+      35,70 euros. A subida nesta ligação é de 2,8%.
+    fontes: [je-precos, cp-2026]
+  - texto: A eletricidade no mercado regulado sobe 1,9% em janeiro e 4,2% na média anual
+    classificacao: confirmada
+    explicacao: >-
+      São os valores da ERSE. A fatura de um casal sem filhos passa para 38,50 euros, e a de um casal com dois filhos para 99,23.
+      A mudança abrange cerca de 775 mil clientes.
+    fontes: [erse-eletricidade]
+  - texto: O gás natural no mercado regulado sobe cerca de 2% em janeiro, depois dos 6,4% de outubro
+    classificacao: confirmada
+    explicacao: A ERSE indica faturas mensais de 17,71 e 33,23 euros para as duas famílias do exemplo, com taxas e impostos.
+    fontes: [erse-gas, erse-gas-outubro]
+  - texto: A EDP Comercial sobe a eletricidade 4%, e a Galp estima mais 4,40 euros por mês
+    classificacao: confirmada
+    explicacao: >-
+      As empresas anunciaram estes valores. No gás, a subida média é de 1,90 euros na EDP e de 2,90 na Galp. Os clientes do plano
+      Combina, da Galp, mantêm os preços até março, o que o artigo não diz.
+    fontes: [sapo-edp, sapo-galp, je-precos]
+  - texto: O Presidente promulgou o Orçamento a 23 de dezembro e pediu a fiscalização de três normas
+    classificacao: confirmada
+    explicacao: >-
+      A nota da Presidência indica as normas sobre o IVA a 0% e as rendas moderadas, as mais-valias da venda de casa e as touradas na RTP.
+      Até à decisão do Tribunal Constitucional, as normas aplicam-se.
+    fontes: [pr-orcamento]
+fontes:
+  - id: decreto-oe
+    entidade: Assembleia da República
+    titulo: Decreto n.º 124/XVII, Orçamento do Estado para 2027 (artigos 62.º, 92.º, 110.º, 124.º, 128.º, 217.º e 367.º)
+    data: dezembro de 2026
+    url: https://app.parlamento.pt/webutils/docs/doc.pdf?path=c445e5b2-5910-4d64-9897-25d116509b2f&fich=63024757-51ad-4792-a3d2-dc85ccfa198b.docx&Inline=true
+    tipo: primaria
+  - id: rtp-madeira
+    entidade: RTP
+    titulo: Governo da Madeira aprova aumento do salário mínimo regional para 1.050 euros em 2027
+    data: 17 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/economia/governo-da-madeira-aprova-aumento-do-salario-minimo-regional-para-1-050-euros-em-2027_n1786261
+    tipo: secundaria
+  - id: dl-97
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 97/2026, de 20 de maio (artigo 15.º, norma transitória)
+    data: 20 de maio de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227
+    tipo: primaria
+  - id: cirs-78e
+    entidade: Autoridade Tributária
+    titulo: Código do IRS, artigo 78.º-E, dedução de encargos com imóveis
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78e.aspx
+    tipo: primaria
+  - id: cirs-68
+    entidade: Autoridade Tributária
+    titulo: Código do IRS, artigo 68.º, escalões e taxas de 2026
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68.aspx
+    tipo: primaria
+  - id: cirs-68a
+    entidade: Autoridade Tributária
+    titulo: Código do IRS, artigo 68.º-A, taxa adicional de solidariedade
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68a.aspx
+    tipo: primaria
+  - id: circ-87
+    entidade: Autoridade Tributária
+    titulo: Código do IRC, artigo 87.º, taxas e norma transitória da Lei n.º 64/2025
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc87.aspx
+    tipo: primaria
+  - id: cimt-17
+    entidade: Autoridade Tributária
+    titulo: Código do IMT, artigo 17.º, taxas de 2026
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt17.aspx
+    tipo: primaria
+  - id: aviso-rendas
+    entidade: Diário da República
+    titulo: Aviso n.º 24199/2026/2, coeficiente de atualização das rendas para 2027
+    data: 1 de outubro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/aviso/24199-2026-1175645456
+    tipo: primaria
+  - id: portaria-564
+    entidade: Diário da República
+    titulo: Portaria n.º 564/2026/1, garantia pessoal do Estado no crédito à habitação
+    data: 14 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/portaria/564-2026-1204392196
+    tipo: primaria
+  - id: pr-orcamento
+    entidade: Presidência da República
+    titulo: Presidente da República promulga Lei do Orçamento do Estado para 2027 e requer a fiscalização sucessiva de normas
+    data: 23 de dezembro de 2026
+    url: https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/12/presidente-da-republica-promulga-lei-do-orcamento-do-estado-para-2027-e-requer-a-fiscalizacao-sucessiva-de-normas-ao-tribunal-constitucional/
+    tipo: primaria
+  - id: pr-salarios
+    entidade: Presidência da República
+    titulo: Presidente da República promulga três diplomas do Governo
+    data: 30 de dezembro de 2026
+    url: https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/12/presidente-da-republica-promulga-tres-diplomas-do-governo/
+    tipo: primaria
+  - id: gov-csi
+    entidade: Governo de Portugal
+    titulo: Complemento Solidário para Idosos aumenta 50 euros a partir de janeiro
+    data: 1 de outubro de 2026
+    url: https://portugal.gov.pt/gc25/comunicacao/noticias/complemento-solidario-para-idosos-aumenta-50-euros-a-partir-de-janeiro
+    tipo: primaria
+  - id: ine-outubro
+    entidade: INE
+    titulo: Índice de Preços no Consumidor, outubro de 2026 (quadros, total exceto habitação)
+    data: 11 de novembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770568089&DESTAQUESmodo=2&xlang=pt
+    tipo: primaria
+  - id: ine-novembro
+    entidade: INE
+    titulo: Índice de Preços no Consumidor, novembro de 2026 (quadros, total exceto habitação)
+    data: 14 de dezembro de 2026
+    url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=770570355&DESTAQUESmodo=2
+    tipo: primaria
+  - id: erse-eletricidade
+    entidade: ERSE
+    titulo: Tarifas e preços para a energia elétrica em 2027 (comunicado)
+    data: 15 de dezembro de 2026
+    url: https://www.erse.pt/media/wmymmsmy/comunicado_tse_2027_vfinal.pdf
+    tipo: primaria
+  - id: erse-gas
+    entidade: ERSE
+    titulo: Justificação da atualização da tarifa de energia do gás natural, janeiro de 2027
+    data: dezembro de 2026
+    url: https://www.erse.pt/media/rm5pr22n/justificativo-atualiza%C3%A7%C3%A3o-tenergia-gas-2027t1.pdf
+    tipo: primaria
+  - id: erse-gas-outubro
+    entidade: ERSE
+    titulo: Tarifas e preços de gás natural 2026-2027 (comunicado)
+    data: junho de 2026
+    url: https://www.erse.pt/media/aipj3ub0/comunicado-decis%C3%A3o-tarifas-g%C3%A1s-2026-2027.pdf
+    tipo: primaria
+  - id: cp-2026
+    entidade: CP
+    titulo: Preços do Alfa Pendular Lisboa-Porto-Braga em 2026
+    data: janeiro de 2026
+    url: https://www.cp.pt/info/documents/d/cp/precos-alfa-pendular-lisboa-porto-braga
+    tipo: primaria
+  - id: eco-smn
+    entidade: ECO
+    titulo: Seguro promulga aumento do salário mínimo para 970 euros em 2027
+    data: 30 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/30/seguro-promulga-aumento-do-salario-minimo-para-970-euros-em-2027/
+    tipo: secundaria
+  - id: eco-funcao-publica
+    entidade: ECO
+    titulo: Governo dá «luz verde» a aumentos da Função Pública e do salário mínimo para 970 euros
+    data: 16 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/16/governo-da-luz-verde-a-aumentos-da-funcao-publica-e-do-salario-minimo-para-970-euros/
+    tipo: secundaria
+  - id: rtp-pensoes
+    entidade: RTP e Lusa
+    titulo: Pensões até 1.111 euros aumentam 3,4% em 2027
+    data: 30 de novembro de 2026
+    url: https://www.rtp.pt/noticias/economia/pensoes-ate-1-111-euros-aumentam-3-4-em-2027_n1782509
+    tipo: secundaria
+  - id: eco-irs
+    entidade: ECO
+    titulo: Quem ganha até 970 euros não vai pagar IRS em 2027
+    data: 8 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/08/quem-ganha-ate-970-euros-nao-vai-pagar-irs-em-2027/
+    tipo: secundaria
+  - id: eco-amortizacao
+    entidade: ECO
+    titulo: Comissão de amortização antecipada do crédito à habitação chega ao fim
+    data: 18 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/18/credito-a-habitacao-sem-comissao-de-amortizacao-antecipada-ate-ao-fim-de-2027/
+    tipo: secundaria
+  - id: je-portagens
+    entidade: Jornal Económico
+    titulo: Portagens das autoestradas vão aumentar 3,83% em 2027
+    data: 11 de novembro de 2026
+    url: https://jornaleconomico.sapo.pt/noticias/portagens-das-autoestradas-vao-aumentar-383-em-2027/
+    tipo: secundaria
+  - id: je-precos
+    entidade: Jornal Económico
+    titulo: Do pão às viagens, o que fica mais caro em 2027
+    data: 27 de dezembro de 2026
+    url: https://jornaleconomico.sapo.pt/noticias/do-pao-as-viagens-o-que-fica-mais-caro-em-2027/
+    tipo: secundaria
+  - id: eco-navegante
+    entidade: ECO
+    titulo: Passes Navegante sem aumentos em 2027 na Área Metropolitana de Lisboa
+    data: 17 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/17/passes-navegante-sem-aumentos-em-2027-na-area-metropolitana-de-lisboa/
+    tipo: secundaria
+  - id: obs-andante
+    entidade: Observador
+    titulo: Passes mantêm preço na Área Metropolitana do Porto mas os títulos ocasionais sobem
+    data: 23 de dezembro de 2026
+    url: https://observador.pt/2026/12/23/passes-mantem-preco-na-area-metropolitana-do-porto-mas-os-titulos-ocasionais-sobem/
+    tipo: secundaria
+  - id: eco-ttsl
+    entidade: ECO
+    titulo: Transtejo Soflusa baixa preço dos passes próprios e encarece bilhetes ocasionais em 2027
+    data: 23 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/23/transtejo-soflusa-baixa-preco-dos-passes-proprios-e-encarece-bilhetes-ocasionais-em-2027/
+    tipo: secundaria
+  - id: sapo-edp
+    entidade: SAPO
+    titulo: EDP aumenta preços da eletricidade em 4% a partir de janeiro
+    data: 18 de novembro de 2026
+    url: https://sapo.pt/artigo/edp-aumenta-precos-da-eletricidade-em-4-a-partir-de-janeiro-6afdf6758caa48e7be6d1b70
+    tipo: secundaria
+  - id: sapo-galp
+    entidade: SAPO
+    titulo: 'Galp aumenta preços da luz e do gás em janeiro: famílias podem pagar mais 7,30 euros por mês'
+    data: 2 de dezembro de 2026
+    url: https://sapo.pt/artigo/galp-aumenta-precos-da-luz-e-do-gas-em-janeiro-familias-podem-pagar-mais-7-30-euros-por-mes-6b0fd399c5870b6e08cdd3ce
+    tipo: secundaria

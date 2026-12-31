@@ -1,0 +1,98 @@
+titulo: Recuperar os 3.200 milhões da TAP até 2040 depende de as ações da Lufthansa subirem muito
+tema: Transportes
+verificadoEm: 2026-12-31
+resumo: >-
+  A venda total da TAP vale 2.552 milhões de euros, dos quais 488 milhões em ações da Lufthansa. Aos dividendos atuais, faltariam ainda
+  cerca de 380 milhões para os 3.200 milhões em 2040. A conta só fecha se as ações subirem perto de 77%. E a Lufthansa não pagou
+  dividendos em quatro dos últimos dez anos.
+artigo:
+  titulo: Montenegro afasta imposição temporal mas quer agarrar “oportunidade de ouro” na venda de 100% da TAP
+  autor: Alberto Teixeira
+  orgao: ECO
+  publicadoEm: 2026-12-07
+  url: https://eco.sapo.pt/2026/12/07/montenegro-afasta-imposicao-temporal-mas-quer-agarrar-oportunidade-de-ouro-na-venda-de-100-da-tap/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no ECO.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Luís Montenegro que o artigo cita. O artigo atribui-as corretamente, mas não as confronta com dados.
+  - A recuperação até 2040 é uma previsão. Avaliámos as contas e os pressupostos, e não o que vai acontecer.
+  - O nosso cálculo usa 5% do grupo após a emissão de novas ações (63,1 milhões de ações), 0,33 euros por ação e 13 dividendos, de 2028 a 2040. Não inclui impostos.
+  - A proposta para os restantes 50,1% não é vinculativa e depende de aprovação no Parlamento.
+  - Não encontrámos publicado o cálculo completo dos assessores do Governo. Usámos o resumo feito pelo ECO.
+afirmacoes:
+  - texto: «Até 2040, grosso modo, podemos, efetivamente, recuperar os mais de 3.200 milhões de euros»
+    classificacao: enganadora
+    explicacao: >-
+      A venda total vale 2.552 milhões. Aos valores atuais, 13 anos de dividendos dão cerca de 271 milhões. Faltam 377 milhões. As
+      ações, avaliadas em 488 milhões, teriam de valer 865 milhões, mais 77%. O Governo conta com 1.400 milhões entre
+      ações e dividendos, mas o artigo não refere essa condição. A conta também ignora a inflação: 3.200 milhões em 2040 valem menos do que
+      quando foram pagos.
+    fontes: [eco-proposta, lufthansa-acao]
+    destaque: true
+  - texto: A Lufthansa «tem dado praticamente todos os anos dividendos»
+    classificacao: incorreta
+    explicacao: >-
+      Nos dez exercícios de 2016 a 2025, não houve dividendo em quatro: 2019, 2020, 2021 e 2022. Voltou a haver em 2023 e
+      2024, com 0,30 euros por ação. Para 2025, a proposta foi de 0,33 euros. A política do grupo é distribuir 20% a 40% do lucro, por isso o valor muda com os resultados.
+    fontes: [lufthansa-dez-anos, lufthansa-dividendo]
+    destaque: true
+  - texto: A venda de 100% rende «cerca de 2.500 milhões de euros em pagamento»
+    classificacao: confirmada
+    explicacao: >-
+      São 1.201 milhões por até 49,9% e 1.351 milhões pelos restantes 50,1%, num total de 2.552 milhões. Nem tudo é dinheiro: 488
+      milhões são ações da Lufthansa. Em dinheiro, são 2.064 milhões.
+    fontes: [eco-proposta]
+  - texto: Foram injetados na TAP «mais de 3.200 milhões de euros» dos contribuintes
+    classificacao: confirmada
+    explicacao: >-
+      O ECO soma 3.344 milhões: 1.259 milhões do empréstimo de 2020 convertido em capital, com juros, 569 milhões de compensações pela pandemia e
+      1.516 milhões de aumentos de capital. A TAP devolveu 25 milhões.
+    fontes: [eco-proposta]
+  - texto: O secretário de Estado «não disse nada de novo» ao defender a venda de 100% da TAP
+    classificacao: confirmada
+    explicacao: >-
+      Em 14 de outubro, o primeiro-ministro já tinha defendido a venda dos restantes 50,1% à Lufthansa até 2028. A
+      diferença está no prazo: o secretário de Estado pediu que avançasse já.
+    fontes: [eco-outubro, sapo24]
+fontes:
+  - id: eco-proposta
+    entidade: ECO
+    titulo: Lufthansa quer chegar a 100% da TAP por mais 1.351 milhões. Governo vê recuperação da injeção do Estado
+    data: 14 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/14/lufthansa-quer-chegar-a-100-da-tap-por-mais-1-351-milhoes-governo-ve-recuperacao-da-injecao-do-estado/
+    tipo: secundaria
+  - id: lufthansa-dez-anos
+    entidade: Lufthansa Group
+    titulo: Relatório anual de 2025, resumo de dez anos
+    data: março de 2026
+    url: https://report.lufthansagroup.com/2025/annual-report/en/further-information/ten-year-overview/
+    tipo: primaria
+  - id: lufthansa-acao
+    entidade: Lufthansa Group
+    titulo: Relatório anual de 2025, a ação da Lufthansa
+    data: março de 2026
+    url: https://report.lufthansagroup.com/2025/annual-report/en/company/lufthansa-share/
+    tipo: primaria
+  - id: lufthansa-dividendo
+    entidade: Lufthansa Group
+    titulo: Política de dividendos
+    url: https://investor-relations.lufthansagroup.com/en/share-bonds/dividend.html
+    tipo: primaria
+  - id: eco-outubro
+    entidade: ECO
+    titulo: Montenegro quer avançar para venda de 100% da TAP até 2028 com troca de participações com Lufthansa
+    data: 14 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/14/montenegro-quer-avancar-para-venda-de-100-da-tap-ate-2028-com-troca-de-participacoes-com-lufthansa/
+    tipo: secundaria
+  - id: sapo24
+    entidade: 24 Notícias
+    titulo: 'Montenegro defende privatização de 100% da TAP: "Se dependesse de mim ou do Governo, já estava decidido"'
+    data: 7 de dezembro de 2026
+    url: https://24noticias.sapo.pt/economia/artigos/montenegro-defende-privatizacao-de-100-da-tap-se-dependesse-de-mim-ou-do-governo-ja-estava-decidido
+    tipo: secundaria

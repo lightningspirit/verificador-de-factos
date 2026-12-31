@@ -1,0 +1,313 @@
+titulo: "Os países nórdicos travam centros de dados, mas há erros nos números da energia em Portugal"
+tema: Energia
+verificadoEm: 2026-12-31
+resumo: "O travão na Noruega e na Suécia confirma-se, e a Finlândia propõe o mesmo. Há dois erros de contexto sobre a energia em Portugal: a solar só foi a principal fonte num mês, julho, e as renováveis abasteceram 71% do consumo no 1.º semestre, não 66%. O investimento previsto é em euros, não em dólares. Algumas citações e números não foram verificados."
+artigo:
+  titulo: "Mar e sol de Portugal ganham terreno ao gelo nórdico na corrida aos centros de dados de IA"
+  autor: "Ricardo Simões Ferreira"
+  orgao: "Dinheiro Vivo"
+  publicadoEm: 2026-12-31
+  url: https://sapo.pt/artigo/mar-e-sol-de-portugal-ganham-terreno-ao-gelo-nordico-na-corrida-aos-centros-de-dados-de-ia-6b3677b4425707e5ab5c21ea
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: "Texto completo lido na página do SAPO em 31 de dezembro de 2026."
+dadosAte: 2026-12-31
+limites:
+  - "Não classificamos a tese de que Portugal ganha vantagem sobre os países nórdicos: é uma análise."
+  - "Não verificámos o pico de consumo da Suécia, a legenda sobre o centro da Google na Finlândia, nem a referência a centros de dados no espaço."
+  - "Os dados da CBRE e da proposta finlandesa foram lidos em fontes que os citam."
+pessoas:
+  - nome: Terje Aasland
+    cargo: ministro da Energia da Noruega
+  - nome: Maja Lundbäck
+    cargo: diretora-geral da Svenska kraftnät
+  - nome: Philippe Dumont
+    cargo: presidente executivo da EllaLink
+afirmacoes:
+  - texto: "A energia solar tornou-se, pela primeira vez, a principal fonte de produção de eletricidade no país"
+    classificacao: enganadora
+    explicacao: "Só foi assim no mês de julho de 2026. Nos primeiros dez meses do ano, a solar abasteceu 13% do consumo, atrás das hídricas e das eólicas, com 22% cada. O artigo não diz que se trata de um só mês."
+    fontes: [ren-julho, ren-outubro]
+    destaque: true
+  - texto: "As renováveis abasteceram 66% do consumo no 1.º semestre"
+    classificacao: enganadora
+    explicacao: "No 1.º semestre, as renováveis abasteceram 71% do consumo. O valor de 66% é o de janeiro a agosto e o do mês de novembro, não o do semestre."
+    fontes: [ren-semestre, ren-agosto]
+    destaque: true
+  - texto: "Noruega, Suécia e Finlândia estão a travar novas ligações de centros de dados à rede elétrica"
+    classificacao: confirmada
+    explicacao: "A Noruega e a Suécia suspenderam novas decisões. Na Finlândia, há uma proposta de lei que ainda não foi aprovada e que põe os grandes centros de dados mais atrás na fila. Na Noruega, a razão oficial é a segurança do sistema elétrico, não a subida dos preços."
+    fontes: [statnett, svk, maccus, yle]
+    central: true
+    destaque: true
+  - texto: "No 1.º semestre de 2026, os países nórdicos concentraram 66% da capacidade contratada de centros de dados de IA na Europa"
+    classificacao: confirmada
+    explicacao: "Segundo a CBRE, 66% da capacidade de IA contratada no semestre deverá ser entregue na região nórdica."
+    fontes: [cbre]
+  - texto: "A Statnett suspendeu, a 9 de novembro, as novas reservas de rede para centros de dados até, no máximo, 1 de agosto de 2027"
+    classificacao: confirmada
+    explicacao: "Confere com o comunicado da operadora e com a análise da Rystad Energy."
+    fontes: [statnett, rystad]
+  - texto: "Noruega: 800 MW ligados, 4,2 GW reservados, 9,1 GW em fila, mais 18 GW em pedidos e um pico de consumo de cerca de 25 GW"
+    classificacao: confirmada
+    explicacao: "São os valores da Statnett. A Rystad Energy indica 10,8 GW em fila."
+    fontes: [statnett, rystad]
+  - texto: "Segundo a Rystad Energy, as exportações líquidas de eletricidade da Noruega podem cair 71% entre 2027 e 2030"
+    classificacao: confirmada
+    explicacao: "A previsão vai de 14,3 para 4,1 TWh, com um ano hídrico normal. Num ano seco, o país pode passar a importador líquido."
+    fontes: [rystad]
+  - texto: "O ministro norueguês da Energia disse que não é desejável nem possível satisfazer a procura de todos os centros de dados"
+    citado: Terje Aasland
+    classificacao: nao-verificavel
+    explicacao: "O artigo cita o The Telegraph. Não abrimos essa notícia nem o comunicado do Governo norueguês."
+  - texto: "A 3 de dezembro, a Svenska kraftnät suspendeu até 30 de junho de 2027 as novas decisões de ligação para consumidores de 50 MW ou mais"
+    classificacao: confirmada
+    explicacao: "Confere com o comunicado de 3 de dezembro."
+    fontes: [svk]
+  - texto: "A suspensão sueca afeta 2,75 GW de pedidos, numa fila de cerca de 27 GW, dos quais cerca de 8 GW são de centros de dados"
+    classificacao: confirmada
+    explicacao: "Os valores são cerca de 2,75 GW, 26,7 GW e pouco mais de 8 GW."
+    fontes: [energise]
+  - texto: "A diretora-geral da operadora sueca avisou que mais grandes consumidores podem subir os preços e as importações de eletricidade"
+    citado: Maja Lundbäck
+    classificacao: nao-verificavel
+    explicacao: "O artigo cita a rádio pública sueca. Não encontrámos essa entrevista. O comunicado da operadora tem outra citação da diretora-geral."
+  - texto: "A 10 de dezembro, o Governo finlandês propôs uma lei, a vigorar a partir de 1 de março de 2027, que dá prioridade a famílias e hospitais"
+    classificacao: confirmada
+    explicacao: "É a proposta HE 354/2026. O Parlamento ainda tem de a aprovar."
+    fontes: [maccus, yle]
+  - texto: "Na proposta finlandesa, os centros de dados acima de 10 MW ficam no terceiro de quatro escalões, salvo com produção flexível de 80% do pico"
+    classificacao: confirmada
+    explicacao: "Os pedidos são avaliados duas vezes por ano. As energias eólica e solar não contam para os 80%. Lemos a proposta através de uma análise que a cita."
+    fontes: [maccus]
+  - texto: "A Fingrid indica pedidos de ligação acima de 100 GW e sete a oito anos para construir uma nova linha de transporte"
+    classificacao: confirmada
+    explicacao: "A proposta de lei refere mais de 100 GW. Até junho, a Fingrid contava mais de 145 GW em consultas acumuladas."
+    fontes: [maccus, fingrid]
+  - texto: "A Dinamarca já põe os centros de dados não críticos no fim da fila de ligação à rede"
+    classificacao: confirmada
+    explicacao: "Um decreto em vigor desde 19 de outubro cria quatro classes, com os centros de dados na última."
+    fontes: [maccus, yle-rascunho]
+  - texto: "O campus da Nscale em Glomfjord, na Noruega, está atrasado e só tem parte da infraestrutura a funcionar"
+    classificacao: nao-verificavel
+    explicacao: "O artigo cita o The Telegraph. Não conseguimos abrir nenhuma fonte sobre este atraso."
+  - texto: "Cerca de um quarto dos projetos escandinavos seguidos pela DC Spotter tem derrapagens de calendário"
+    classificacao: nao-verificavel
+    explicacao: "Não encontrámos os dados da DC Spotter."
+  - texto: "O campus da Start Campus em Sines prevê 1,2 GW de capacidade em seis edifícios e um investimento de 8,5 mil milhões de euros"
+    classificacao: confirmada
+    explicacao: "Confere com a empresa. O valor é uma previsão de investimento."
+    fontes: [start-faq, start-inauguracao]
+  - texto: "O SIN01 usa água do mar até 10 MW térmicos, aguarda licença para o sistema completo e tem um PUE calculado de 1,16"
+    classificacao: confirmada
+    explicacao: "O objetivo é um PUE de 1,1 e consumo líquido nulo de água doce, quando o sistema completo tiver licença. O valor de 1,16 é calculado para a configuração base de 15 MW."
+    fontes: [start-faq]
+  - texto: "68% do consumo de eletricidade em Portugal é assegurado por fontes limpas"
+    classificacao: confirmada
+    explicacao: "É a quota das renováveis em 2025, segundo a REN. Não é o valor de 2026: nos primeiros onze meses deste ano foi de 63%."
+    fontes: [ren-2025, ren-novembro]
+  - texto: "A produção solar atingiu novos máximos em 2026"
+    classificacao: confirmada
+    explicacao: "Em agosto, a produção solar chegou a um novo máximo de potência, com cerca de 3850 MW."
+    fontes: [ren-agosto]
+  - texto: "Ao fim de dez meses de 2026, as renováveis abasteceram 62% do consumo"
+    classificacao: confirmada
+    explicacao: "Confere com a REN."
+    fontes: [ren-outubro]
+  - texto: "Em julho de 2026, o cabo Nuvem, da Google, amarrou em Sines: tem cerca de 6900 km e deve entrar em operação em 2027"
+    classificacao: confirmada
+    explicacao: "O cabo liga a Carolina do Sul a Sines, pelas Bermudas e pelos Açores. O EllaLink já liga Portugal ao Brasil."
+    fontes: [tek-nuvem, rtp]
+  - texto: "Philippe Dumont: «Há 20 anos, os cabos submarinos ligavam cidades. Agora ligam centros de dados»"
+    citado: Philippe Dumont
+    classificacao: confirmada
+    explicacao: "A citação está na reportagem da RTP. Dumont é presidente executivo da EllaLink."
+    fontes: [rtp]
+  - texto: "O Plano Nacional de Centros de Dados, de março de 2026, prevê um crescimento da procura de 41% ao ano, cerca do dobro da média europeia"
+    classificacao: confirmada
+    explicacao: "Confere com o Governo. É uma estimativa."
+    fontes: [governo-plano, eco-plano]
+  - texto: "Um estudo da Portugal DC e da Pb7, de 3 de dezembro, prevê passar de 77 MW para 2 GW em 2032 e contribuir com 5,7 mil milhões de euros para o PIB"
+    classificacao: confirmada
+    explicacao: "2000 MW são 26 vezes 77 MW. É o cenário de consenso do estudo, que vai de 1,09 a 2,55 GW."
+    fontes: [eco-estudo]
+  - texto: "O estudo prevê 26 mil milhões de dólares de investimento até 2032"
+    classificacao: confirmada
+    explicacao: "O valor é de cerca de 26 mil milhões de euros, não de dólares. Ao câmbio de 3 de dezembro, 26 mil milhões de dólares são cerca de 24 mil milhões de euros, menos 8%."
+    fontes: [eco-estudo, cambio]
+  - texto: "O consumo dos centros de dados em Portugal pode passar de 0,4 TWh em 2026 para cerca de 11 TWh em 2032"
+    classificacao: nao-verificavel
+    explicacao: "Não abrimos o estudo, e as notícias que lemos não têm este número."
+  - texto: "Em janeiro de 2026, todo o território continental foi declarado Zona de Grande Procura"
+    classificacao: confirmada
+    explicacao: "A decisão foi anunciada no fim de janeiro."
+    fontes: [observador-zona]
+  - texto: "Foram admitidos pedidos de 4610,25 MVA, dos quais 4583 MVA para centros de dados"
+    classificacao: confirmada
+    explicacao: "O Observador indica 4583 MVA para centros de dados. O total confere com um artigo de opinião que indica cerca de 4610 MVA."
+    fontes: [observador-leilao, sapo-opiniao]
+  - texto: "Em outubro de 2026, o Governo recusou o plano de 419 milhões de euros da REN para reforçar a rede"
+    classificacao: confirmada
+    explicacao: "É o Despacho n.º 234/MAEN/2026. A razão é proteger os consumidores de pagar reforços que podem não ser usados."
+    fontes: [observador-leilao, sapo-opiniao]
+  - texto: "Vai a leilão cerca de 1500 MVA de capacidade até ao final de 2030, menos de um terço da procura"
+    classificacao: confirmada
+    explicacao: "1500 MVA são 33% dos 4583 MVA pedidos para centros de dados."
+    fontes: [observador-leilao, sapo-opiniao]
+fontes:
+  - id: statnett
+    entidade: "Statnett"
+    titulo: "Midlertidige tiltak for fortsatt forsvarlig systemdrift"
+    data: "9 de novembro de 2026"
+    url: https://www.statnett.no/om-statnett/nyheter-og-pressemeldinger/nyhetsarkiv-2026/midlertidige-tiltak-for-fortsatt-forsvarlig-systemdrift/
+    tipo: primaria
+  - id: rystad
+    entidade: "Rystad Energy"
+    titulo: "Norway pauses data center connections as requests outgrow its power system"
+    data: "26 de novembro de 2026"
+    url: https://www.rystadenergy.com/insights/norway-pauses-data-center-connections-as-requests-outgrow-its-power-system
+    tipo: secundaria
+  - id: svk
+    entidade: "Svenska kraftnät"
+    titulo: "Besked om nya stora elanslutningar pausas för att värna elförsörjningen"
+    data: "3 de dezembro de 2026"
+    url: https://www.svk.se/press-och-nyheter/nyheter/allmanna-nyheter/2026/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen/
+    tipo: primaria
+  - id: energise
+    entidade: "Energi.se"
+    titulo: "Svenska kraftnät pausar anslutningar för stora elanvändare"
+    data: "dezembro de 2026"
+    url: https://www.energi.se/artiklar/2026/december-2026/svenska-kraftnat-pausar-anslutningar-for-stora-elanvandare/
+    tipo: secundaria
+  - id: maccus
+    entidade: "Maccus"
+    titulo: "Finland asks parliament to make data centers wait behind homes for grid power"
+    data: "12 de dezembro de 2026"
+    url: https://maccus.fr/en/finland-data-centers-grid/
+    tipo: secundaria
+  - id: yle
+    entidade: "Yle"
+    titulo: "Datakeskukset jonon hännille sähköverkkoon liittämisjärjestyksessä"
+    data: "10 de dezembro de 2026"
+    url: https://yle.fi/a/74-20261786
+    tipo: secundaria
+  - id: yle-rascunho
+    entidade: "Yle"
+    titulo: "Datakeskukset siirretään sähköjonon hännille"
+    data: "10 de outubro de 2026"
+    url: https://yle.fi/a/74-20248277
+    tipo: secundaria
+  - id: fingrid
+    entidade: "Fingrid"
+    titulo: "Puolivuosikatsaus 1.1.−30.6.2026"
+    data: "2026"
+    url: https://www.fingrid.fi/globalassets/dokumentit/fi/sijoittajat/taloudelliset-julkaisut/2026/fingrid-oyj---puolivuosikatsaus-2026.pdf
+    tipo: primaria
+  - id: cbre
+    entidade: "IREI, sobre um estudo da CBRE"
+    titulo: "AI demand drives record data center signings across Europe"
+    data: "18 de agosto de 2026"
+    url: https://irei.com/news/ai-demand-drives-record-data-center-signings-across-europe-says-cbre/
+    tipo: secundaria
+  - id: start-faq
+    entidade: "Start Campus"
+    titulo: "Perguntas frequentes"
+    url: https://www.startcampus.pt/start-campus-faq
+    tipo: primaria
+  - id: start-inauguracao
+    entidade: "Start Campus"
+    titulo: "Start Campus inaugurates SIN01 Data Center"
+    url: https://www.startcampus.pt/start-campus-inaugurates-sin01-data-center
+    tipo: primaria
+  - id: ren-julho
+    entidade: "REN"
+    titulo: "Solar foi a principal fonte de produção de eletricidade pela primeira vez em Portugal"
+    data: "agosto de 2026"
+    url: https://www.ren.pt/media/noticias/solar-foi-a-principal-fonte-de-producao-de-eletricidade-pela-primeira-vez-em-portugal
+    tipo: primaria
+  - id: ren-semestre
+    entidade: "REN"
+    titulo: "Primeiros seis meses de 2026 com consumo recorde de eletricidade"
+    data: "julho de 2026"
+    url: https://www.ren.pt/media/noticias/primeiros-seis-meses-de-2026-com-consumo-recorde-de-eletricidade
+    tipo: primaria
+  - id: ren-agosto
+    entidade: "REN"
+    titulo: "Produção de energia solar atinge novos máximos"
+    data: "setembro de 2026"
+    url: https://www.ren.pt/media/noticias/producao-de-energia-solar-atinge-novos-maximos
+    tipo: primaria
+  - id: ren-outubro
+    entidade: "REN"
+    titulo: "Renováveis abastecem 62% do consumo de energia elétrica ao fim de 10 meses"
+    data: "novembro de 2026"
+    url: https://www.ren.pt/media/noticias/renovaveis-abastecem-62-do-consumo-de-energia-eletrica-ao-fim-de-10-meses
+    tipo: primaria
+  - id: ren-novembro
+    entidade: "REN"
+    titulo: "Consumo de energia elétrica sobe e renováveis abastecem 66%"
+    data: "dezembro de 2026"
+    url: https://www.ren.pt/media/noticias/consumo-de-energia-eletrica-sobe-e-renovaveis-abastecem-66
+    tipo: primaria
+  - id: ren-2025
+    entidade: "REN"
+    titulo: "Dados técnicos 2025"
+    data: "2026"
+    url: https://www.ren.pt/media/2cbfm5p4/ren-dados-te-cnicos-2025.pdf
+    tipo: primaria
+  - id: tek-nuvem
+    entidade: "Tek Notícias"
+    titulo: "Nuvem vai reforçar conectividade transatlântica com quase 7 mil km de fibra entre EUA e Sines"
+    data: "21 de julho de 2026"
+    url: https://tek.sapo.pt/noticias/telecomunicacoes/artigos/nuvem-vai-reforcar-conectividade-transatlantica-com-quase-7-mil-km-de-fibra-entre-eua-e-sines/
+    tipo: secundaria
+  - id: rtp
+    entidade: "RTP"
+    titulo: "Portugal no centro do Atlântico digital. Autoestrada de dados ou potência tecnológica?"
+    url: https://www.rtp.pt/noticias/pais/portugal-no-centro-do-atlantico-digital-autoestrada-de-dados-ou-potencia-tecnologica_es1769148
+    tipo: secundaria
+  - id: governo-plano
+    entidade: "Governo de Portugal"
+    titulo: "Perguntas e respostas sobre o Plano Nacional de Centros de Dados"
+    data: "2026"
+    url: https://portugal.gov.pt/gc25/comunicacao/comunicados/perguntas-e-respostas-plano-nacional-de-dados
+    tipo: primaria
+  - id: eco-plano
+    entidade: "ECO"
+    titulo: "Governo aprova Plano Nacional de Centros de Dados"
+    data: "19 de março de 2026"
+    url: https://eco.sapo.pt/2026/03/19/governo-aprova-plano-nacional-de-centro-de-dados/
+    tipo: secundaria
+  - id: eco-estudo
+    entidade: "ECO"
+    titulo: "Data centers podem contribuir com 5,7 mil milhões para a economia e criar 13 mil empregos até 2032"
+    data: "3 de dezembro de 2026"
+    url: https://eco.sapo.pt/2026/12/03/data-centers-podem-contribuir-com-57-mil-milhoes-para-a-economia-nacional-e-criar-13-mil-empregos-ate-2032/
+    tipo: secundaria
+  - id: cambio
+    entidade: "Eurostat"
+    titulo: "Taxas de câmbio diárias do euro (ert_bil_eur_d)"
+    data: "dezembro de 2026"
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ert_bil_eur_d?format=JSON&currency=USD&statinfo=AVG&unit=NAC&sinceTimePeriod=2026-12-01
+    tipo: primaria
+  - id: observador-zona
+    entidade: "Observador"
+    titulo: "Corrida à rede elétrica leva a zona única de grande procura"
+    data: "27 de janeiro de 2026"
+    url: https://observador.pt/2026/01/27/governo-vai-criar-zona-unica-de-grande-procura-para-responder-a-corrida-a-rede-eletrica/
+    tipo: secundaria
+  - id: observador-leilao
+    entidade: "Observador"
+    titulo: "Centros de dados. Governo trava reforço da rede e faz leilão"
+    data: "21 de dezembro de 2026"
+    url: https://observador.pt/2026/12/21/governo-trava-investimento-no-reforco-da-rede-eletrica-para-mais-centros-de-dados-e-atribui-1-500-megatwatts-por-leilao/
+    tipo: secundaria
+  - id: sapo-opiniao
+    entidade: "SAPO, artigo de opinião"
+    titulo: "O veado, a lebre e a regra 42"
+    url: https://sapo.pt/artigo/o-veado-a-lebre-e-a-regra-42-6b1265ac7663c142d78d1b5e
+    tipo: secundaria

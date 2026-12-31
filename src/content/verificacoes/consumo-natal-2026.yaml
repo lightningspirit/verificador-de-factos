@@ -1,0 +1,68 @@
+titulo: Compras de Natal subiram 8%, mas o valor não mede todos os gastos das famílias
+tema: Economia
+verificadoEm: 2026-12-31
+resumo: >-
+  O consumo no Natal aumentou, mas os 8% não são todos os gastos das famílias. São compras com meios de pagamento eletrónicos,
+  registadas pela SIBS entre 1 e 24 de dezembro. O dinheiro vivo fica de fora. Descontada a inflação de 3%, a subida é de cerca de 5%. O peso das
+  compras online, 23% do valor, está certo.
+artigo:
+  titulo: Consumo no Natal de 2026 aumentou em relação ao ano anterior
+  autor: RTP
+  orgao: RTP
+  publicadoEm: 2026-12-30
+  url: https://www.rtp.pt/noticias/economia/consumo-no-natal-de-2026-aumentou-em-relacao-ao-ano-anterior_v1788662
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: parcial
+  nota: Lemos o texto da página da RTP, que tem duas frases. Não vimos o vídeo, que pode explicar a origem dos dados.
+dadosAte: 2026-12-31
+limites:
+  - Só três afirmações contam para o índice. É uma base pequena.
+  - O texto da RTP não indica a fonte. Os valores são iguais aos da SIBS, que gere a rede Multibanco. Lemos o comunicado de 2026 através do Notícias ao Minuto.
+  - A descrição do que a SIBS conta vem da análise do Natal de 2025. Não encontrámos essa nota na edição de 2026.
+  - Parte da subida pode vir de pessoas que trocaram o dinheiro vivo pelo cartão ou pelo MB WAY. Os dados não permitem separar esse efeito.
+  - A inflação de dezembro é uma estimativa rápida do INE. O valor definitivo sai a 13 de janeiro de 2027. É uma média de todos os produtos, e não só das compras de Natal.
+afirmacoes:
+  - texto: O consumo no Natal de 2026 aumentou em relação ao ano anterior
+    classificacao: confirmada
+    explicacao: >-
+      Entre 1 e 24 de dezembro, o número de compras subiu 7% e o valor subiu 8%. Os preços subiram 3,0% num ano. Descontada a
+      inflação, o valor aumentou cerca de 5%.
+    fontes: [nam-sibs, cnn-inflacao]
+    central: true
+  - texto: «Os gastos das famílias portuguesas aumentaram oito por cento este Natal»
+    classificacao: enganadora
+    explicacao: >-
+      Os 8% referem-se a compras registadas pela SIBS, e não a todos os gastos das famílias. A análise conta compras com cartões portugueses em
+      lojas da rede Multibanco e pagamentos online, incluindo MB WAY. O dinheiro vivo não entra. O texto também não diz que a inflação
+      explica perto de três dos oito pontos.
+    fontes: [nam-sibs, eco-sibs-2025, cnn-inflacao]
+    destaque: true
+  - texto: As compras online representaram 23% do valor gasto neste período
+    classificacao: confirmada
+    explicacao: >-
+      É o valor da SIBS, acima dos 21% de 2025. Em número de compras, o peso é de 20%. A percentagem é sobre os pagamentos
+      eletrónicos. Se o dinheiro vivo entrasse na conta, seria mais baixa.
+    fontes: [nam-sibs, eco-sibs-2025]
+fontes:
+  - id: nam-sibs
+    entidade: Notícias ao Minuto
+    titulo: Compras de Natal crescem 8% em valor. Uma em cada cinco feita online
+    data: dezembro de 2026
+    url: https://www.noticiasaominuto.com/economia/3106789/compras-de-natal-crescem-8-em-valor-uma-em-cada-cinco-feita-online
+    tipo: secundaria
+  - id: eco-sibs-2025
+    entidade: ECO
+    titulo: Compras na época natalícia sobem 8% e comércio online cresce 19%
+    data: 31 de dezembro de 2025
+    url: https://eco.sapo.pt/2025/12/31/compras-na-epoca-natalicia-sobem-8-e-comercio-online-cresce-19/
+    tipo: secundaria
+  - id: cnn-inflacao
+    entidade: CNN Portugal
+    titulo: Taxa de inflação cai para 3% em dezembro com baixa dos combustíveis e alimentos
+    data: 30 de dezembro de 2026
+    url: https://cnnportugal.iol.pt/inflacao/precos/taxa-de-inflacao-cai-para-3-0-em-dezembro-com-baixa-dos-combustiveis-e-alimentos/20261230/6b34ebcd0cf2c49bb0c8f824
+    tipo: secundaria

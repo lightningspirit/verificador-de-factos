@@ -1,0 +1,207 @@
+titulo: Zelensky falou em mísseis norte-coreanos, mas o balanço de Lgov estava desatualizado
+tema: Internacional
+verificadoEm: 2026-12-31
+resumo: >-
+  O balanço de Lgov está desatualizado: o governador já tinha anunciado 18 mortos, não 15, mais de duas horas
+  antes da publicação. O artigo dá também como certa a versão russa sobre o fim da presença ucraniana em Kursk.
+  O título é fiel: Zelensky disse que a Rússia usou mísseis norte-coreanos. Não encontrámos provas públicas
+  que confirmem a origem. Os números do ataque coincidem com as fontes ucranianas.
+artigo:
+  titulo: Zelensky afirma que Rússia lançou mísseis norte-coreanos contra território ucraniano
+  autor: DN/Lusa
+  orgao: Diário de Notícias, via SAPO
+  publicadoEm: 2026-12-30
+  url: https://sapo.pt/artigo/zelensky-afirma-que-russia-lancou-misseis-norte-coreanos-contra-territorio-ucraniano-6b3570f44ecad1b7e504437f
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.1'
+acesso:
+  tipo: integral
+  nota: Texto integral lido na página da SAPO, na versão das 21:07 de 30 de dezembro (hora de Lisboa).
+dadosAte: 2026-12-30
+limites:
+  - Nas declarações, «confirmada» significa que a pessoa disse a frase. Não significa que o conteúdo é verdadeiro.
+  - Os números do ataque à Ucrânia vêm de fontes ucranianas. Os de Lgov vêm do governador russo. Não há confirmação independente.
+  - Os balanços são provisórios e podem mudar.
+  - As mensagens de Zelensky foram lidas em órgãos ucranianos que as citam. O site da presidência recusou o acesso.
+  - Não verificámos se Bélgorod, Briansk e Kursk foram as regiões mais afetadas por ataques ucranianos.
+afirmacoes:
+  - texto: O número de mortos em Lgov aumentou para 15
+    classificacao: desatualizada
+    explicacao: >-
+      O governador anunciou 15 mortos às 16:02 de Lisboa e 18 às 18:26. O artigo saiu às 20:59 e foi
+      alterado às 21:07, ainda com 15.
+    fontes: [governador-15, governador-canal, tass-18]
+    destaque: true
+  - texto: O Exército ucraniano controlou parte de Kursk até abril de 2025 e foi depois expulso
+    classificacao: enganadora
+    explicacao: >-
+      É a versão russa, e o artigo não o diz. Moscovo declarou a região «totalmente libertada» em 26 de abril
+      de 2025. Em maio, Kiev mantinha que ainda tinha forças em partes da região.
+    fontes: [mt-libertada, mt-cintura]
+  - texto: 'Alegação de Zelensky: os mísseis balísticos eram de fabrico norte-coreano'
+    classificacao: nao-verificavel
+    explicacao: >-
+      Nas mensagens citadas, Zelensky não apresentou provas. A Força Aérea ucraniana registou 15 mísseis
+      balísticos e juntou numa só categoria o Iskander-M, russo, e o KN-23, norte-coreano. Não indicou
+      quantos eram de cada tipo.
+    fontes: [fakty, lb]
+    destaque: true
+  - texto: Zelensky afirma que a Rússia lançou mísseis norte-coreanos contra território ucraniano
+    classificacao: confirmada
+    explicacao: Zelensky disse-o em 30 de dezembro. O título atribui-lhe a afirmação e não a dá como provada.
+    fontes: [lb, unn]
+    central: true
+  - texto: Até ao meio-dia, a Ucrânia abateu 42 dos 44 mísseis de cruzeiro e vários mísseis balísticos
+    classificacao: confirmada
+    explicacao: >-
+      É o que Zelensky disse. Até às 11:30, a Força Aérea contava 38 de 40 mísseis de cruzeiro abatidos.
+      Contava também só 2 dos 15 balísticos neutralizados, dado que o artigo não refere.
+    fontes: [lb, zmina]
+    destaque: true
+  - texto: Em menos de 24 horas houve 15 mísseis balísticos, mais de 40 de cruzeiro e 350 drones, 280 deles a jato
+    classificacao: confirmada
+    explicacao: Zelensky deu estes números depois de falar com Macron. A Força Aérea indica 15, 40, 350 e 280.
+    fontes: [uatv, zmina]
+  - texto: Os ataques provocaram mortos e feridos nas regiões de Kiev, Kherson, Odesa e Vinnytsia
+    classificacao: confirmada
+    explicacao: >-
+      A imprensa ucraniana refere mortos e feridos no conjunto destas quatro regiões. O balanço por região
+      não estava completo.
+    fontes: [fakty]
+  - texto: Os principais alvos foram as infraestruturas energéticas e as linhas entre regiões
+    classificacao: confirmada
+    explicacao: É a avaliação de Zelensky. O artigo não a atribui, mas os cortes de eletricidade são coerentes com ela.
+    fontes: [uatv, lb]
+  - texto: Houve cortes de eletricidade em Odesa, Kiev, Dnipro, Poltava, Sumy, Kharkiv, Zaporíjia e Kirovogrado
+    classificacao: confirmada
+    explicacao: A lista coincide com a de Zelensky. A operadora Ukrenergo também refere cortes nestas regiões.
+    fontes: [lb, noticias24]
+  - texto: Zelensky disse que é importante cumprir os acordos sobre intercetores de defesa antiaérea
+    classificacao: confirmada
+    explicacao: >-
+      A frase consta da mensagem. O atraso já tinha sido denunciado: em 16 de dezembro, Zelensky falou de
+      mísseis por entregar, com verbas já atribuídas por parceiros europeus.
+    fontes: [unn, lb-atrasos]
+  - texto: Zelensky disse que os russos provocam apagões «durante os cessar-fogos» porque desprezam a diplomacia
+    classificacao: confirmada
+    explicacao: >-
+      A citação é fiel. Falta contexto: o ataque foi antes da trégua de Ano Novo, que começava às 21:00 de
+      Lisboa de 30 de dezembro.
+    fontes: [unn, observador-trump]
+  - texto: Trump voltou a falar com Putin e escreveu na Truth Social que o líder russo quer a paz
+    classificacao: confirmada
+    explicacao: >-
+      A chamada foi em 30 de dezembro. Trump escreveu que tem «a forte sensação» de que Putin gostaria de
+      acabar com a guerra e ver a paz.
+    fontes: [observador-trump, noticias24]
+  - texto: Uma menina de 4 anos e a mãe morreram num supermercado de Lgov. Há 40 feridos
+    classificacao: confirmada
+    explicacao: O governador de Kursk deu estes dados. O número de feridos manteve-se no balanço seguinte.
+    fontes: [governador-15, tass-18]
+  - texto: Lgov e outros quatro distritos ficaram sem eletricidade
+    classificacao: confirmada
+    explicacao: >-
+      O governador indicou Lgov e os distritos de Lgov, Rilsk, Khomutovka e Konyshevka às 07:39 de Lisboa.
+      Às 09:12 deu uma lista diferente, com cinco distritos e quase 35 mil clientes.
+    fontes: [governador-canal, governador-cortes]
+  - texto: O Exército ucraniano invadiu a região de Kursk em agosto de 2024
+    classificacao: confirmada
+    explicacao: A incursão começou nesse mês.
+    fontes: [mt-cintura]
+  - texto: Putin ordenou a criação de uma «zona de segurança» para proteger as regiões fronteiriças
+    classificacao: confirmada
+    explicacao: Putin anunciou a decisão em 22 de maio de 2025. Já tinha proposto a ideia em março.
+    fontes: [tass-zona, mt-cintura]
+fontes:
+  - id: governador-15
+    entidade: Governador de Kursk, canal oficial no MAX
+    titulo: Balanço de 15 mortos em Lgov
+    data: 30 de dezembro de 2026, 16:02 de Lisboa
+    url: https://max.ru/Hinshtein/AaLHsBb3aD8
+    tipo: primaria
+  - id: governador-canal
+    entidade: Governador de Kursk, canal oficial no MAX
+    titulo: Mensagens de 30 de dezembro, com o balanço de 18 mortos e os primeiros cortes de eletricidade
+    data: 30 de dezembro de 2026
+    url: https://max.ru/Hinshtein/AaLGeIkVbUY
+    tipo: primaria
+  - id: governador-cortes
+    entidade: Governador de Kursk, canal oficial no MAX
+    titulo: Informação sobre o ataque a Lgov e os cortes de eletricidade
+    data: 30 de dezembro de 2026, 09:12 de Lisboa
+    url: https://max.ru/Hinshtein/AaLGOJJ8RFY
+    tipo: primaria
+  - id: tass-18
+    entidade: TASS
+    titulo: Death toll in Ukrainian attack on Lgov rises to 18
+    data: 30 de dezembro de 2026
+    url: https://tass.com/politics/2243709
+    tipo: secundaria
+  - id: tass-zona
+    entidade: TASS
+    titulo: Putin announces decision to create buffer zone along border with Ukraine
+    data: 22 de maio de 2025
+    url: https://tass.com/politics/1962089
+    tipo: secundaria
+  - id: lb
+    entidade: LB.ua
+    titulo: Ukraine Shoots Down 42 of 44 Russian Cruise Missiles
+    data: 30 de dezembro de 2026
+    url: https://en.lb.ua/news/2026/12/30/56866_ukraine_shoots_down_42_44.html
+    tipo: secundaria
+  - id: lb-atrasos
+    entidade: LB.ua
+    titulo: Zelenskyy Says Air Defence Missile Deliveries Have Been Delayed Since September
+    data: 16 de dezembro de 2026
+    url: https://en.lb.ua/news/2026/12/16/54754_zelenskyy_says_air_defence.html
+    tipo: secundaria
+  - id: unn
+    entidade: UNN
+    titulo: Zelenskyy announced a conversation with the US after Russia's attack and blackouts ahead of the ceasefire
+    data: 30 de dezembro de 2026
+    url: https://unn.ua/en/news/zelenskyy-announced-a-conversation-with-the-us-after-russias-attack-and-blackouts-ahead-of-the-ceasefire
+    tipo: secundaria
+  - id: uatv
+    entidade: UATV
+    titulo: Zelenskyy Briefs Macron on Massive Russian Strike
+    data: 30 de dezembro de 2026
+    url: https://uatv.ua/en/zelenskyy-briefs-macron-on-massive-russian-strike-with-15-ballistic-missiles-over-40-cruise-missiles-and-350-drones-says-ukraine-had-to-cut-nuclear-plant-output/
+    tipo: secundaria
+  - id: fakty
+    entidade: Fakty ICTV
+    titulo: Balanço do ataque de 30 de dezembro, com dados da Força Aérea ucraniana (em ucraniano)
+    data: 30 de dezembro de 2026
+    url: https://fakty.com.ua/ua/ukraine/20261230-nichna-ataka-ukrayiny-30-grudnya-2026-naslidky-ataky-droniv-ta-raket/
+    tipo: secundaria
+  - id: zmina
+    entidade: ZMINA
+    titulo: Balanço dos ataques na noite de 30 de dezembro (em ucraniano)
+    data: 30 de dezembro de 2026
+    url: https://zmina.info/news/u-nich-proty-30-grudnya-cherez-rosijski-obstrily-3-lyudej-zagynuly-shhe-shhonajmenshe-29-distaly-poranennya/
+    tipo: secundaria
+  - id: noticias24
+    entidade: 24 Notícias
+    titulo: Zelensky rejeita que Putin queira a paz e aponta ataques à rede elétrica
+    data: 30 de dezembro de 2026
+    url: https://24noticias.sapo.pt/atualidade/artigos/zelensky-rejeita-que-putin-queira-a-paz-e-aponta-ataques-a-rede-eletrica
+    tipo: secundaria
+  - id: observador-trump
+    entidade: Observador
+    titulo: Trump e Putin falam sobre Ucrânia e Cuba
+    data: 30 de dezembro de 2026
+    url: https://observador.pt/2026/12/30/tenho-a-forte-sensacao-de-que-putin-gostaria-de-por-fim-a-guerra-trump-e-putin-falam-sobre-ucrania-e-cuba/
+    tipo: secundaria
+  - id: mt-libertada
+    entidade: The Moscow Times
+    titulo: Russian Army Says Kursk Region 'Fully Liberated' From Ukraine
+    data: 26 de abril de 2025
+    url: https://www.themoscowtimes.com/2025/04/26/russian-army-says-kursk-region-fully-liberated-from-ukraine-a88879
+    tipo: secundaria
+  - id: mt-cintura
+    entidade: The Moscow Times
+    titulo: Russian Military Says Creating 'Security Belt' Around Border in Ukraine's Sumy Region
+    data: 2 de maio de 2025
+    url: https://www.themoscowtimes.com/2025/05/02/russian-military-says-creating-security-belt-around-border-in-ukraines-sumy-region-a88954
+    tipo: secundaria

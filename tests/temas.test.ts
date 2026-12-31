@@ -1,0 +1,22 @@
+import { expect, it } from 'vitest';
+import { categorias, redirecionamentos, slugTema } from '../src/lib/temas';
+
+it('faz o endereço da categoria sem acentos, espaços nem maiúsculas', () => {
+  expect(slugTema('Habitação')).toBe('habitacao');
+  expect(slugTema(' Ciência & Saúde ')).toBe('ciencia-saude');
+});
+it('conta os artigos de cada categoria, por ordem alfabética', () => {
+  expect(categorias(['Habitação', 'Educação', 'Água', 'Habitação'])).toEqual([
+    { nome: 'Água', slug: 'agua', total: 1 },
+    { nome: 'Educação', slug: 'educacao', total: 1 },
+    { nome: 'Habitação', slug: 'habitacao', total: 2 },
+  ]);
+});
+it('recusa duas grafias para o mesmo endereço', () => {
+  expect(() => categorias(['Habitação', 'habitacao'])).toThrow('«Habitação» e «habitacao»');
+});
+it('redireciona o endereço antigo de cada artigo e ignora as outras páginas', () => {
+  expect(redirecionamentos(['', 'metodo/', 'metodo/x/', 'habitacao/', 'habitacao/prr-1/'])).toBe(
+    '/verificacoes/prr-1 /habitacao/prr-1/ 302\n/verificacoes/prr-1/ /habitacao/prr-1/ 302\n',
+  );
+});

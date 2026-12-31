@@ -1,0 +1,12 @@
+---
+import { categorias } from '../lib/temas';
+import { todas } from '../lib/verificacoes';
+const lista = categorias((await todas()).map((v) => v.data.tema));
+const atual = (href: string) => (Astro.url.pathname === href ? 'page' : undefined);
+---
+{lista.length > 0 && (
+  <nav class:list={["categorias", { centro: Astro.url.pathname === "/" }]} aria-label="Categorias">
+    <a href="/" aria-current={atual('/')}>Todas</a>
+    {lista.map((c) => <a class="tema" href={`/${c.slug}/`} aria-current={atual(`/${c.slug}/`)}>{c.nome} <span class="nota">{c.total}</span></a>)}
+  </nav>
+)}

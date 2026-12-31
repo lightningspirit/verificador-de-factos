@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import Indice from '../components/Indice.astro';
+import Categorias from '../components/Categorias.astro';
+import Destaques from '../components/Destaques.astro';
+import Origem from '../components/Origem.astro';
 import Classe from '../components/Classe.astro';
 import { SITE } from '../config';
-import { descreverContagem } from '../lib/indice';
 import { dataLonga, todas } from '../lib/verificacoes';
 const lista = await todas();
 const EM_DESTAQUE = 8; // número par, para preencher as duas colunas
@@ -13,27 +14,11 @@ const afirmacoes = lista
   .flatMap((v) => v.data.afirmacoes.map((a, i) => ({ ...a, href: `${v.href}#afirmacao-${i + 1}`, orgao: v.data.artigo.orgao })))
   .filter((a) => a.destaque)
   .slice(0, 9);
-const origem = (v: (typeof lista)[number]) => `${v.data.tema} · ${v.data.artigo.orgao}, ${dataLonga(v.data.artigo.publicadoEm)}`;
-// Mantém cada número junto da sua classificação na mudança de linha.
-const contagem = (v: (typeof lista)[number]) => descreverContagem(v.resultado.contagem).replace(/ (?=\D)/g, '\u00a0');
-// Separa as palavras com hífen («confirma-se»), que não devem partir no título.
-const partes = (titulo: string) => titulo.split(/(\S+-\S+)/);
 ---
 <Base capa descricao={SITE.lema} nota={destaques[0] && `Última verificação: ${dataLonga(destaques[0].data.verificadoEm)}`}>
   {destaques.length === 0 && <p class="sem-verificacoes">Ainda não há verificações publicadas.</p>}
-  <div class="destaques">
-    {destaques.map((v) => (
-      <article class="destaque">
-        <p class="nota">{origem(v)}</p>
-        <h2><a href={v.href}>{partes(v.data.titulo).map((t, i) => (i % 2 ? <span class="junto">{t}</span> : t))}</a></h2>
-        <p class="lead">{v.data.resumo}</p>
-        <div class="medida">
-          <Indice valor={v.resultado.indice} />
-          <p class="nota">{contagem(v)}</p>
-        </div>
-      </article>
-    ))}
-  </div>
+  <Categorias />
+  <Destaques lista={destaques} />
   <section class="seccao" id="afirmacoes">
     <h2>Afirmações verificadas</h2>
     <div class="grelha">
@@ -51,7 +36,7 @@ const partes = (titulo: string) => titulo.split(/(\S+-\S+)/);
     {arquivo.length > 0 && (
       <section class="seccao" id="arquivo">
         <h2>Verificações anteriores</h2>
-        <ul class="lista">{arquivo.map((v) => <li><a href={v.href}>{v.data.titulo}</a><span class="nota">{origem(v)}</span></li>)}</ul>
+        <ul class="lista">{arquivo.map((v) => <li><a href={v.href}>{v.data.titulo}</a><span class="nota"><Origem v={v} /></span></li>)}</ul>
       </section>
     )}
     <section class="seccao" data-guardados="5">

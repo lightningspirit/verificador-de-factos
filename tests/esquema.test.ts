@@ -31,3 +31,8 @@ it('recusa links que não são http e campos desconhecidos', () => {
   const a = base(); a.artigo.url = 'javascript:alert(1)'; expect(mensagens(a)).not.toBe('');
   const b = base(); b.orientacao = 'x'; expect(mensagens(b)).not.toBe('');
 });
+it('recusa um tema sem endereço ou com o endereço de uma página do site', () => {
+  for (const tema of ['Método', 'Guardados', 'Verificações', '!?']) {
+    const a = base(); a.tema = tema; expect(mensagens(a)).toContain('Escolha outro tema');
+  }
+});

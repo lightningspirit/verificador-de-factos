@@ -1,0 +1,6 @@
+---
+import { dataLonga, type Item } from '../lib/verificacoes';
+interface Props { v: Item }
+const { v } = Astro.props;
+---
+<a class="tema" href={v.hrefTema}>{v.data.tema}</a> · {v.data.artigo.orgao}, {dataLonga(v.data.artigo.publicadoEm)}

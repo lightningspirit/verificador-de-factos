@@ -45,9 +45,15 @@ button:hover, button[aria-pressed='true'] { border-color: var(--tinta); }
   border-block: 1px solid var(--linha); border-top-color: var(--tinta);
   font-size: 15px; font-weight: 500;
 }
-.menu.centro { justify-content: center; }
+.menu.centro, .categorias.centro { justify-content: center; }
 .menu a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
 .menu a:hover, .menu a[aria-current] { text-decoration: underline; }
+
+.categorias { display: flex; flex-wrap: wrap; column-gap: clamp(16px, 2.4vw, 28px); border-bottom: 1px solid var(--linha); font-size: 14px; }
+.categorias a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; text-decoration: none; }
+.categorias a:hover, .categorias a[aria-current] { text-decoration: underline; }
+.categorias a[aria-current] { font-weight: 600; }
+.titulo-categoria { font: 700 clamp(32px, 4.2vw, 50px)/1.12 var(--serif); letter-spacing: -0.015em; padding-top: 32px; }
 
 /* Blocos comuns */
 .seccao { border-top: 1px solid var(--tinta); padding-top: 20px; }
@@ -77,9 +83,11 @@ button:hover, button[aria-pressed='true'] { border-color: var(--tinta); }
   content: ''; position: absolute; top: 20px; bottom: 40px; right: -32px; border-right: 1px solid var(--linha);
 }
 .destaque:first-child::after { top: 0; }
+.destaque:last-child::after { display: none; }
 .destaque h2 { font: 700 clamp(27px, 2.6vw, 32px)/1.18 var(--serif); letter-spacing: -0.01em; text-wrap: balance; }
 .destaque a, .cartao a { text-decoration: none; }
 .destaque a:hover, .cartao a:hover { text-decoration: underline; }
+.destaque a.tema { text-decoration: underline; }
 .junto { white-space: nowrap; }
 .lead { font: 20px/1.5 var(--serif); max-width: 38em; }
 .destaque .lead { font-size: 18px; }
@@ -149,4 +157,4 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 }
 .rodape p { max-width: 38em; }
 .rodape nav { display: flex; flex-wrap: wrap; gap: 0 20px; }
-@media print { .menu, .acoes, .rodape nav, #tema { display: none !important; } }
+@media print { .menu, .categorias, .acoes, .rodape nav, #tema { display: none !important; } }

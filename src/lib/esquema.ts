@@ -1,5 +1,6 @@
 import { z } from 'astro/zod';
 import { CLASSIFICACOES } from './indice';
+import { temaValido } from './temas';
 
 const texto = z.string().trim().min(1);
 const data = z.coerce.date();
@@ -8,7 +9,7 @@ const link = z.url({ protocol: /^https?$/ });
 export const esquemaVerificacao = z
   .strictObject({
     titulo: texto.max(120),
-    tema: texto,
+    tema: texto.refine(temaValido, 'Escolha outro tema: este não pode ser usado como endereço'),
     verificadoEm: data,
     resumo: texto.max(600),
     artigo: z.strictObject({

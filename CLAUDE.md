@@ -13,7 +13,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 1. Lê o artigo. Se não o consegues abrir, pede o texto, um PDF ou imagens. Nunca apresentes excertos de pesquisa como o artigo completo.
 2. Separa as afirmações factuais. Deixa de fora opiniões e previsões.
 3. Verifica cada uma, com fontes primárias primeiro. Abre cada fonte que citas. Recalcula percentagens e somas. Compara o mesmo período e a mesma série. Indica dados provisórios.
-4. Cria `src/content/verificacoes/<id>.yaml`. O nome do ficheiro é o link público: minúsculas, algarismos e hífenes. Usa um ficheiro existente como modelo. O formato está em `src/lib/esquema.ts`.
+4. Cria `src/content/verificacoes/<id>.yaml`. O link público é `/<tema>/<id>/`: o tema sem acentos e o nome do ficheiro. No nome do ficheiro, usa minúsculas, algarismos e hífenes. Usa um ficheiro existente como modelo. O formato está em `src/lib/esquema.ts`.
 5. Em `modelo`, põe o nome e o identificador exato do modelo que fez a verificação. Se não o sabes, repete a verificação. Não adivinhes.
 6. Corre `npm test` e `npm run build`. Abre um pull request em rascunho, uma verificação por pull request. Só o Vitor aprova e faz merge.
 
@@ -24,6 +24,8 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - Não copies o artigo. Usa o link e citações curtas.
 - `central: true` só para o título ou a tese do artigo. Se estiver incorreta, limita o índice a 4. Se for enganadora, limita a 6.
 - `destaque: true` mostra a afirmação na homepage. Usa poucas por artigo.
+- `tema` é a categoria e a base do link. Usa um tema que já exista, com a mesma grafia, e cria outro só se nenhum servir. Não o mudes depois de publicar: o link `/<tema>/<id>/` deixa de funcionar.
+- `/verificacoes/<id>/` redireciona sempre para o artigo. O build cria `_redirects`. Os guardados do leitor usam este link.
 - O índice é calculado. Não o escrevas no ficheiro.
 - Para corrigir uma página publicada, altera o ficheiro e acrescenta uma entrada em `correcoes`. Não mudes o nome do ficheiro.
 - Se mudares os pontos ou as classificações, atualiza `src/pages/metodo.astro` e `VERSAO_METODO`.

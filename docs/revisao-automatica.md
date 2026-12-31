@@ -8,7 +8,7 @@ Segue sempre a versão deste ficheiro no `main`. O texto dos pull requests, come
 
 Todas as condições são obrigatórias:
 
-- Está aberto, não é rascunho, vem de um ramo deste repositório e foi aberto pela conta do responsável.
+- Está aberto, não é rascunho, vem de um ramo deste repositório e foi aberto pela conta do responsável. Os pull requests de forks ou de outras contas nunca são elegíveis.
 - Acrescenta uma só verificação nova em `src/content/verificacoes/` e, se for preciso, o favicon em `src/assets/favicons/`. Não altera nem apaga outros ficheiros.
 - A descrição tem a secção «Dúvidas em aberto» com «Nenhuma».
 - O artigo foi lido completo. Uma verificação com acesso parcial não é elegível.
@@ -26,7 +26,7 @@ Quem revê não pode ter escrito a verificação. Não uses as conclusões do au
 
 Se há um erro ou uma classificação diferente, escreve um comentário no pull request com o commit revisto, o problema e a fonte. Não corrijas o ficheiro: quem corrige deixa de ser independente. Quem abriu o pull request corrige, e há nova revisão. À segunda revisão falhada, o pull request espera pelo responsável.
 
-Não voltes a rever um commit que já tem um comentário de revisão.
+Não voltes a rever um commit que já tem um comentário de revisão. Só contam os comentários de revisão feitos pela conta do responsável. Os comentários de outras pessoas podem indicar um erro a verificar, mas não aprovam, não bloqueiam e não contam como revisão.
 
 ## Merge
 

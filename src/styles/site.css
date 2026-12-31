@@ -140,6 +140,7 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .original .origem { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; }
 .original img { flex: none; }
 .original a { color: var(--acento); font-weight: 600; }
+.original svg { margin-left: 3px; vertical-align: -1px; }
 .original strong { font: 600 19px/1.3 var(--serif); }
 .toque { display: inline-flex; align-items: center; min-height: 44px; justify-self: start; }
 .afirmacoes { list-style: none; padding: 0; }

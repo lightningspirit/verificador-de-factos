@@ -20,8 +20,8 @@ acesso:
   nota: Texto completo e as duas tabelas em imagem lidos na página do Observador em 31 de dezembro de 2026.
 dadosAte: 2026-12-31
 limites:
-  - Não encontrámos o comunicado de 2027 nos sites da Brisa. Usámos as tabelas reproduzidas no artigo e as notícias de outros dois jornais sobre o mesmo comunicado.
-  - A Brisa ainda não tinha no site a tabela completa de 2027. Por isso, não recalculámos a subida média nem contámos as taxas que mudam.
+  - Não encontrámos o comunicado de 2027 nos sites da Brisa.
+  - A tabela da Brisa para 2027 dá os preços por percurso, mas não o tráfego nem a lista das 93 taxas. Por isso, não recalculámos a subida média nem contámos as taxas que mudam.
   - Os valores são para a Classe 1. O artigo não indica os aumentos das outras classes.
   - Não classificámos os planos de obras, de estacionamento e de carregamento elétrico.
 afirmacoes:
@@ -38,19 +38,19 @@ afirmacoes:
     explicacao: >-
       Na tabela da Brisa em vigor em 2026, a viagem entre as portagens de Alverca e de Grijó custa 25,05 euros. A subida é de
       3,8%, um pouco acima da média de 3,62%.
-    fontes: [brisa-2026, 24noticias, executive]
+    fontes: [brisa-2027, brisa-2026, 24noticias, executive]
     central: true
   - texto: O trajeto completo da A2 aumenta 85 cêntimos, para 24,65 euros
     classificacao: confirmada
     explicacao: >-
       Em 2026, a viagem entre as portagens de Coina e de Paderne, no Algarve, custa 23,80 euros. A subida é de 3,6%.
-    fontes: [brisa-2026, 24noticias, executive]
+    fontes: [brisa-2027, brisa-2026, 24noticias, executive]
     central: true
   - texto: A atualização média das taxas da Classe 1 será de 3,62%, abaixo da referência, garante a empresa
     classificacao: confirmada
     explicacao: >-
-      É o valor que a Brisa anunciou, e fica abaixo dos 3,84% de referência. É um cálculo da empresa. Sem a tabela completa de
-      2027, não o pudemos refazer.
+      É o valor que a Brisa anunciou, e fica abaixo dos 3,84% de referência. É um cálculo da empresa. A tabela de 2027 não indica o
+      tráfego, por isso não o pudemos refazer.
     fontes: [24noticias, executive]
   - texto: A taxa de referência é de 3,84%, com a inflação de outubro no Continente, sem habitação, e um adicional de 0,1%
     classificacao: confirmada
@@ -76,24 +76,30 @@ afirmacoes:
     explicacao: >-
       A viagem Lisboa-Cascais continua a 1,60 euros e a Lisboa-Oeiras a 40 cêntimos. São os dois percursos da A5 que a Brisa
       divulgou. A autoestrada tem outras portagens, em Carcavelos e no Estoril, que o artigo não refere.
-    fontes: [24noticias, executive, brisa-2026]
+    fontes: [24noticias, executive, brisa-2026, brisa-2027]
   - texto: A CREL terá um aumento de 20 cêntimos
     classificacao: confirmada
     explicacao: >-
       O percurso completo passa de 3,75 para 3,95 euros. São mais 5,3%, a maior subida em percentagem entre os cinco aumentos de
       percursos que o texto do artigo indica.
-    fontes: [brisa-2026, 24noticias, executive]
+    fontes: [brisa-2027, brisa-2026, 24noticias, executive]
   - texto: Entre Porto e Valença, na A3, o aumento será de 35 cêntimos, e entre Porto e Amarante, na A4, de 20
     classificacao: confirmada
     explicacao: >-
       Na A3, o preço passa de 10,20 para 10,55 euros, ou mais 3,4%. Na A4, passa de 4,75 para 4,95 euros, ou mais 4,2%.
-    fontes: [brisa-2026, 24noticias, executive]
+    fontes: [brisa-2027, brisa-2026, 24noticias, executive]
   - texto: A Brisa prevê investir 68,5 milhões de euros na rede em 2027
     classificacao: confirmada
     explicacao: >-
       É o valor que a empresa anunciou. É um plano, e não uma despesa já feita. Para 2026, tinha anunciado 64 milhões.
     fontes: [24noticias, executive, rtp-2026]
 fontes:
+  - id: brisa-2027
+    entidade: Brisa Concessão Rodoviária
+    titulo: Taxas de portagem em vigor desde 1 de janeiro de 2027
+    data: 31 de dezembro de 2026
+    url: https://www.brisaconcessao.pt/Portals/0/Documentos/TabelaEcadaTaxas_23iva_01012027_v1.pdf
+    tipo: primaria
   - id: brisa-2026
     entidade: Brisa Concessão Rodoviária
     titulo: Taxas de portagem em vigor desde 26 de agosto de 2026 (páginas 1, 5, 9 e 13)
@@ -147,3 +153,6 @@ fontes:
     data: dezembro de 2024
     url: https://jornaleconomico.sapo.pt/noticias/brisa-aumenta-portagens-quanto-vai-pagar/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: A Brisa publicou a tabela de 2027. Confirmámos nela os preços por percurso e atualizámos os limites. As classificações não mudam.

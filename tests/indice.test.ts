@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calcularIndice, itensContagem, numero, segmentos, type Classificacao } from '../src/lib/indice';
+import { calcularIndice, fracao, itensContagem, linhasCalculo, numero, segmentos, type Classificacao } from '../src/lib/indice';
 
 const lista = (o: Partial<Record<Classificacao, number>>) =>
   Object.entries(o).flatMap(([classificacao, n]) => Array.from({ length: n! }, () => ({ classificacao: classificacao as Classificacao })));
@@ -59,4 +59,20 @@ it('desenha um segmento por ponto, com metade para o meio ponto', () => {
 it('escreve o meio ponto com vírgula e o inteiro sem casas decimais', () => {
   expect(numero(8.5)).toBe('8,5');
   expect(numero(8)).toBe('8');
+});
+
+it('escreve os pontos em terços, sem arredondar', () => {
+  expect([0, 1 / 3, 2 / 3, 4, 17 / 3].map(fracao)).toEqual(['0', '1/3', '2/3', '4', '5 + 2/3']);
+});
+it('mostra as parcelas do cálculo, que somam os pontos do índice', () => {
+  const afirmacoes = lista({ enganadora: 2, confirmada: 1, 'nao-verificavel': 1, incorreta: 1 });
+  const linhas = linhasCalculo(afirmacoes);
+  expect(linhas.map((l) => [l.classificacao, l.numeros])).toEqual([
+    ['confirmada', [3]], ['enganadora', [1, 2]], ['incorreta', [5]], ['nao-verificavel', [4]],
+  ]);
+  expect(linhas.at(-1)!.parcela).toBeNull();
+  expect(linhas.reduce((t, l) => t + (l.parcela?.pontos ?? 0), 0)).toBeCloseTo(calcularIndice(afirmacoes).pontos);
+});
+it('guarda o valor arredondado antes do limite', () => {
+  expect(calcularIndice([...lista({ confirmada: 9 }), { classificacao: 'enganadora', central: true }])).toMatchObject({ arredondado: 8.5, indice: 6 });
 });

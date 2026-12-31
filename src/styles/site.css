@@ -217,6 +217,27 @@ mark::before {
 .ficha div { display: flex; flex-wrap: wrap; gap: 2px 16px; border-top: 1px solid var(--linha); padding: 10px 0; }
 .ficha dt { flex: 0 0 150px; color: var(--suave); }
 .ficha dd { flex: 1 1 220px; min-width: 0; overflow-wrap: anywhere; }
+.calculo { background: var(--caixa); border: 1px solid var(--linha); border-top: 2px solid var(--tinta); padding: 18px clamp(16px, 4vw, 24px) 20px; }
+.calculo > h2 { font-size: 15px; font-weight: 700; margin-bottom: 12px; }
+.calculo .classe:not(.incorreta) { background: var(--fundo); }
+.calculo table { font-variant-numeric: tabular-nums; }
+.calculo th { font-weight: 600; }
+.calculo thead th { font-size: 13px; font-weight: 400; color: var(--suave); }
+.calculo :is(th, td):last-child { padding-right: 0; text-align: right; white-space: nowrap; }
+.calculo tfoot :is(th, td) { border-bottom-color: var(--tinta); font-weight: 600; }
+@media (max-width: 420px) {
+  .calculo { padding-inline: 12px; }
+  .calculo table, .passos { font-size: 14px; }
+  .calculo :is(th, td) { padding-right: 8px; }
+  .calculo .classe { padding-inline: 5px; font-size: 12px; }
+}
+@media (max-width: 340px) { .calculo :is(th, td):last-child { white-space: normal; } }
+.contas { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 56px; }
+.contas > * { flex: 1 1 380px; min-width: 0; }
+.passos div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-bottom: 1px solid var(--linha); padding: 10px 0; }
+.passos dd { flex: none; text-align: right; font-variant-numeric: tabular-nums; }
+.passos .final { border-bottom: 0; padding-bottom: 0; font-weight: 600; }
+.passos .final strong { font: 600 32px/1 var(--serif); font-variant-numeric: lining-nums; }
 .texto { font-size: 15px; display: grid; gap: 12px; }
 .fontes, .texto ul { padding-left: 24px; font-size: 15px; display: grid; gap: 10px; }
 :target { outline: 1px solid var(--linha); outline-offset: 8px; }

@@ -3,8 +3,8 @@ tema: Economia
 verificadoEm: 2026-12-31
 resumo: >-
   O artigo diz que 2026 terá o maior crescimento desde 2023, mas o INE reviu o de 2024 para 2,7%, acima dos 2,3% a 2,4%
-  previstos. Também erra ao dizer que o país cresceu em linha com a Europa: cresceu mais. Há falhas no excedente até setembro,
-  no desemprego jovem e na população ativa. Inflação, dívida e poupança estão certas.
+  previstos. Também erra ao dizer que o país cresceu em linha com a Europa: cresceu mais. Há falhas no desemprego jovem
+  e na população ativa. Inflação, dívida e poupança estão certas.
 artigo:
   titulo: A evolução da economia portuguesa em 2026 em seis gráficos
   autor: Diogo Mendo Fernandes
@@ -91,9 +91,9 @@ afirmacoes:
       anual foi de 0,7%.
     fontes: [ine-setor, eurostat-divida]
   - texto: O excedente até setembro corresponde a 5.016 milhões de euros
-    classificacao: incorreta
+    classificacao: confirmada
     explicacao: >-
-      São 5.061 milhões, segundo o INE. Parece uma troca de algarismos, que já estava na notícia do ECO de 23 de dezembro. A
+      O valor exato é 5.061 milhões, segundo o INE, uma diferença de 0,9%. Parece uma troca de algarismos, que já estava na notícia do ECO de 23 de dezembro. A
       percentagem do PIB não muda.
     fontes: [ine-setor]
   - texto: O Governo prevê um saldo nulo em 2026 e o Banco de Portugal um excedente de 0,1%
@@ -248,3 +248,8 @@ fontes:
     data: 21 de dezembro de 2026
     url: https://eco.sapo.pt/2026/12/21/banco-de-portugal-coloca-racio-da-divida-abaixo-dos-80-do-pib-ja-em-2027/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A afirmação sobre os 5.016 milhões passou de incorreta para confirmada, com o valor exato. O desvio é de 0,9% e a regra do
+      método aceita até 10%. O índice subiu de 7 para 7,5.

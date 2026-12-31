@@ -2,8 +2,8 @@ titulo: Excedente de 2,1% até setembro está certo, mas não antecipa o resulta
 tema: Economia
 verificadoEm: 2026-12-31
 resumo: >-
-  O INE confirma o excedente de 2,1% do PIB nos primeiros nove meses. São 5.061 milhões de euros, e não 5.016. O artigo erra também
-  nas previsões de três instituições para 2026, que são de excedente e não de défice. O saldo costuma piorar no quarto
+  O INE confirma o excedente de 2,1% do PIB nos primeiros nove meses. O valor em euros tem dois algarismos trocados: são
+  5.061 milhões, e não 5.016. O artigo erra nas previsões de três instituições para 2026, que são de excedente e não de défice. O saldo costuma piorar no quarto
   trimestre: o Governo prevê zero no conjunto do ano.
 artigo:
   titulo: Estado com excedente de 2,1% nos primeiros nove meses do ano
@@ -34,9 +34,9 @@ afirmacoes:
     central: true
     destaque: true
   - texto: O excedente até setembro corresponde a 5.016 milhões de euros
-    classificacao: incorreta
+    classificacao: confirmada
     explicacao: >-
-      São 5.061 milhões. O quadro 6 do INE e a síntese oficial de dezembro dão o mesmo valor. Parece uma troca de algarismos. A
+      O valor exato é 5.061 milhões, uma diferença de 0,9%. O quadro 6 do INE e a síntese oficial de dezembro dão o mesmo valor. Parece uma troca de algarismos. A
       percentagem do PIB não muda.
     fontes: [ine, sintese]
   - texto: No terceiro trimestre, o saldo foi de 4.114 milhões, 4,9% do PIB, contra 4,1% um ano antes
@@ -131,3 +131,8 @@ fontes:
     data: 21 de dezembro de 2026
     url: https://eco.sapo.pt/2026/12/21/banco-de-portugal-preve-que-despesa-liquida-cresca-em-2027-o-dobro-do-estimado-pelo-governo/
     tipo: secundaria
+correcoes:
+  - data: 2026-12-31
+    descricao: >-
+      A afirmação sobre os 5.016 milhões passou de incorreta para confirmada, com o valor exato. O desvio é de 0,9% e a regra do
+      método aceita até 10%. O índice subiu de 6,5 para 7,5.

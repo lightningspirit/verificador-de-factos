@@ -37,7 +37,7 @@ afirmacoes:
   - texto: «Os lucros da TAP não são nada extraordinários» face aos de outras companhias
     classificacao: confirmada
     explicacao: >-
-      Em 2025, a TAP lucrou 4,1 milhões, 0,1% das receitas. A Lufthansa lucrou 3,4%, a Air France-KLM cerca de 5% e a IAG 3.342 milhões. O lucro da TAP foi
+      Em 2025, a TAP lucrou 4,1 milhões, cerca de 0,1% das receitas. A Lufthansa lucrou 3,4%, a Air France-KLM cerca de 5% e a IAG 3.342 milhões. O lucro da TAP foi
       reduzido por um efeito fiscal extraordinário. Sem ele, continuaria abaixo destes grupos.
     fontes: [eco-lucro, lufthansa, ed-iag, ed-afklm]
     destaque: true
@@ -55,8 +55,9 @@ afirmacoes:
   - texto: A Iniciativa Liberal defende há muito tempo a privatização da TAP
     classificacao: confirmada
     explicacao: >-
-      A privatização estava no programa eleitoral de 2025, a par da Caixa Geral de Depósitos e da RTP.
-    fontes: [eco-programa]
+      Em janeiro de 2020, o partido já propunha privatizar a TAP, a Caixa Geral de Depósitos e a RTP. A proposta voltou no programa
+      eleitoral de 2025.
+    fontes: [eco-2020, eco-programa]
 fontes:
   - id: eurostat-despesa
     entidade: Eurostat
@@ -99,6 +100,12 @@ fontes:
     titulo: Lufthansa quer chegar a 100% da TAP por mais 1.351 milhões. Governo vê recuperação da injeção do Estado
     data: 14 de outubro de 2026
     url: https://eco.sapo.pt/2026/10/14/lufthansa-quer-chegar-a-100-da-tap-por-mais-1-351-milhoes-governo-ve-recuperacao-da-injecao-do-estado/
+    tipo: secundaria
+  - id: eco-2020
+    entidade: ECO
+    titulo: 'OE2020: Iniciativa Liberal quer IVA da eletricidade nos 13% e RTP, CGD e TAP privatizadas'
+    data: 27 de janeiro de 2020
+    url: https://eco.sapo.pt/2020/01/27/oe2020-iniciativa-liberal-quer-iva-da-eletricidade-nos-13-e-rtp-cgd-e-tap-privatizadas/
     tipo: secundaria
   - id: eco-programa
     entidade: ECO

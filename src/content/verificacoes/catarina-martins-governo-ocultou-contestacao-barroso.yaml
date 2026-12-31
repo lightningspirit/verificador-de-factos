@@ -1,0 +1,136 @@
+titulo: Não há provas públicas de que o Governo escondeu de Bruxelas a contestação à mina do Barroso
+tema: Ambiente
+verificadoEm: 2026-12-31
+resumo: >-
+  A contestação existe e a Savannah não tem todos os terrenos. Mas não encontrámos provas de que o Governo escondeu isso de Bruxelas. A candidatura é
+  apresentada pela empresa, não pelo Governo. A Comissão recebeu em junho de 2025 uma queixa da associação local contra o estatuto da mina.
+artigo:
+  titulo: BE acusa Governo de ter ocultado a Bruxelas contestação popular à mina de Boticas
+  autor: Executive Digest com Lusa
+  orgao: Executive Digest
+  publicadoEm: 2026-10-13
+  url: https://executivedigest.sapo.pt/be-acusa-governo-de-ter-ocultado-a-bruxelas-contestacao-popular-a-mina-de-boticas/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.2'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado pelo Executive Digest.
+dadosAte: 2026-12-31
+limites:
+  - O índice avalia as afirmações de Catarina Martins sobre a mina do Barroso. Não avaliámos as que faz sobre a mina de San Juan, na Galiza.
+  - Não há registo público da reunião com a Comissão nem do que o Governo transmitiu a Bruxelas.
+  - A candidatura e as avaliações dos peritos não são públicas.
+afirmacoes:
+  - texto: «O Governo português ocultou» a contestação popular na avaliação do projeto
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos documentos que o provem ou desmintam. Questionada pela Lusa, a Comissão não respondeu se conhecia a contestação. Disse que a
+      candidatura foi avaliada por peritos independentes e teve parecer favorável do conselho dos Estados-membros.
+    fontes: [nm-ce]
+    central: true
+    destaque: true
+  - texto: A Comissão Europeia «não tinha nenhuma destas informações sobre a contestação popular»
+    classificacao: incorreta
+    explicacao: >-
+      Em junho de 2025, a associação de Covas do Barroso e outras duas organizações pediram à Comissão que reavaliasse o estatuto da mina. A Comissão
+      rejeitou o pedido em novembro de 2025. Não sabemos o que foi dito na reunião nem o que a Comissão sabia antes da escolha, em março de 2025.
+    fontes: [observador-queixa, cnn-estatuto]
+  - texto: O Governo é responsável por transmitir a Bruxelas «os dados de avaliação global» dos projetos
+    classificacao: enganadora
+    explicacao: >-
+      Pelo regulamento europeu, é o promotor do projeto que entrega a candidatura à Comissão, com provas e um plano para facilitar a aceitação
+      pública. O Governo tem outro papel: participa no conselho que dá parecer e pode opor-se a um projeto no seu território.
+    fontes: [regulamento]
+  - texto: Um projeto estratégico «tem de ser aceite pela comunidade local»
+    classificacao: enganadora
+    explicacao: >-
+      O regulamento exige um envolvimento sério das comunidades locais e um plano para facilitar a aceitação pública. Não dá às comunidades um direito de veto. A Comissão diz
+      que os projetos devem cumprir requisitos de aceitação pública e pode reavaliá-los em qualquer fase.
+    fontes: [regulamento, nm-ce]
+  - texto: A mina é alvo de «forte contestação popular»
+    classificacao: confirmada
+    explicacao: >-
+      O relatório da consulta pública de 2021 já registava «forte oposição». Em junho de 2026, a Assembleia Municipal de Boticas pediu a suspensão do
+      processo, por larga maioria. Em outubro, houve bloqueios aos trabalhos.
+    fontes: [consulta, observador-mocao, cnn-bloqueio]
+  - texto: «A população recusou vender terrenos privados e terrenos comuns baldios para a mina»
+    classificacao: enganadora
+    explicacao: >-
+      Os baldios de Covas do Barroso dizem que rejeitaram a proposta da empresa em assembleia. Mas parte dos proprietários vendeu: a Savannah indicava, em 2023, 90 propriedades
+      vendidas ou com venda acordada. É um número da empresa.
+    fontes: [observador-baldios, eco-terrenos]
+  - texto: A empresa «nem sequer tem os terrenos de que necessita para fazer a prospeção»
+    classificacao: confirmada
+    explicacao: >-
+      Por isso pediu a servidão administrativa. A própria Savannah disse que ela dava acesso a terrenos de que ainda não era proprietária. O despacho
+      abrange 24 parcelas e 228 hectares.
+    fontes: [savannah-servidao, despacho]
+fontes:
+  - id: regulamento
+    entidade: União Europeia
+    titulo: Regulamento (UE) 2024/1252, matérias-primas críticas, artigos 6.º e 7.º
+    data: 11 de abril de 2024
+    url: https://eur-lex.europa.eu/eli/reg/2024/1252/oj/por
+    tipo: primaria
+  - id: consulta
+    entidade: Agência Portuguesa do Ambiente
+    titulo: Relatório da consulta pública da ampliação da Mina do Barroso
+    data: '2021'
+    url: https://siaia.apambiente.pt/AIADOC/AIA3353/rcp_mina_%20barroso_%20aia3353202353111255.pdf
+    tipo: primaria
+  - id: despacho
+    entidade: Diário da República
+    titulo: Despacho n.º 5823/2026, servidão administrativa na Mina do Barroso
+    data: 6 de maio de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/despacho/5823-2026-1110001657
+    tipo: primaria
+  - id: savannah-servidao
+    entidade: Savannah Resources
+    titulo: Comunicado sobre a servidão administrativa
+    data: 6 de maio de 2026
+    url: https://savannahresources.com/wp-content/uploads/2026/05/Servidao-Administrativa-publicada-em-Diario-da-Republica.pdf
+    tipo: primaria
+  - id: nm-ce
+    entidade: Notícias ao Minuto
+    titulo: CE recorda critérios de aceitação pública após críticas a mina em Boticas
+    data: 21 de outubro de 2026
+    url: https://www.noticiasaominuto.com/pais/3070563/ce-recorda-criterios-de-aceitacao-publica-apos-criticas-a-mina-em-boticas
+    tipo: secundaria
+  - id: observador-queixa
+    entidade: Observador
+    titulo: Savannah lamenta mentiras e argumentos reciclados contra mina do Barroso
+    data: 13 de junho de 2025
+    url: https://observador.pt/2025/06/13/savannah-lamenta-mentiras-e-argumentos-reciclados-contra-mina-do-barroso/
+    tipo: secundaria
+  - id: cnn-estatuto
+    entidade: CNN Portugal
+    titulo: Savannah diz que Comissão Europeia reafirma e reforça mina do Barroso
+    data: 4 de dezembro de 2025
+    url: https://cnnportugal.iol.pt/litio/ong/savannah-diz-que-comissao-europeia-reafirma-e-reforca-mina-do-barroso/20251204/69315da1d34e3caad84c01af
+    tipo: secundaria
+  - id: observador-mocao
+    entidade: Observador
+    titulo: 'Lítio: moção aprovada pela Assembleia Municipal de Boticas pede suspensão da mina'
+    data: 30 de junho de 2026
+    url: https://observador.pt/2026/06/30/litio-mocao-aprovada-pela-assembleia-municipal-de-boticas-pede-suspensao-da-mina/
+    tipo: secundaria
+  - id: cnn-bloqueio
+    entidade: CNN Portugal
+    titulo: 'Lítio: opositores à mina repetem bloqueio aos trabalhos da Savannah em Boticas'
+    data: 27 de outubro de 2026
+    url: https://cnnportugal.iol.pt/litio/boticas/litio-opositores-a-mina-repetem-bloqueio-aos-trabalhos-da-savannah-em-boticas/20261027/6ae06e45d34e53c759c781fa
+    tipo: secundaria
+  - id: observador-baldios
+    entidade: Observador
+    titulo: 'Lítio: Baldios de Covas do Barroso dizem que acordos não significam "consentimento social"'
+    data: 14 de agosto de 2026
+    url: https://observador.pt/2026/08/14/litio-baldios-de-covas-do-barroso-dizem-que-acordos-nao-significam-consentimento-social/
+    tipo: secundaria
+  - id: eco-terrenos
+    entidade: ECO
+    titulo: 'Lítio: Savannah diz ser "totalmente falso" que esteja a usurpar terrenos em Boticas'
+    data: 20 de novembro de 2023
+    url: https://eco.sapo.pt/2023/11/20/litio-savannah-diz-ser-totalmente-falso-que-esteja-a-usurpar-terrenos-em-boticas/
+    tipo: secundaria

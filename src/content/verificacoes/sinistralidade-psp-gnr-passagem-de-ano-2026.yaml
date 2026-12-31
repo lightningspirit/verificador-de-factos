@@ -1,0 +1,126 @@
+titulo: "481 mortos na estrada até 29 de dezembro: os números do artigo batem certo"
+tema: Segurança
+verificadoEm: 2026-12-31
+resumo: >-
+  Não encontrámos erros. Os 481 mortos, 2.938 feridos graves e 45.217 feridos leves até 29 de dezembro correspondem aos dados preliminares da ANSR, da GNR e da PSP. Já superam os 450 mortos de todo o ano de 2025. A comparação dos feridos leves junta um ano incompleto a um ano inteiro, mas no mesmo período a descida mantém-se.
+artigo:
+  titulo: "PSP e GNR apostam na “surpresa” para travar sinistralidade na estrada"
+  autor: "Carlos Ferro"
+  orgao: "Diário de Notícias"
+  publicadoEm: 2026-12-31
+  url: https://sapo.pt/artigo/psp-e-gnr-apostam-na-surpresa-para-travar-sinistralidade-na-estrada-6b360fbe8a37cc8e25d9a751
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: "Texto completo lido na página do SAPO em 31 de dezembro de 2026."
+dadosAte: 2026-12-31
+limites:
+  - "Os dados de 2026 são preliminares e podem mudar."
+  - "A ANSR ainda não publicou o total até 29 de dezembro. Somámos os seus dados até dia 27 aos da GNR e da PSP de 28 e 29."
+  - "Os dados da PSP vêm de uma notícia da RTP."
+  - "Não classificámos os planos de fiscalização nem as declarações dos agentes ao jornal."
+pessoas:
+  - nome: "Luís Neves"
+    cargo: "ministro da Administração Interna"
+    data: 2026-12-28
+afirmacoes:
+  - texto: "Até 29 de dezembro morreram 481 pessoas na estrada, mais do que as 450 de todo o ano de 2025"
+    classificacao: confirmada
+    explicacao: >-
+      A ANSR indica 478 mortos até 27 de dezembro. A GNR registou mais dois a 28 e 29, e a PSP um. São 481. O relatório anual da ANSR indica 450 mortos em 2025. Os valores contam as mortes no local ou no transporte para o hospital.
+    fontes: [ansr-diario, gnr-dois-dias, rtp-18, ansr-2025]
+    central: true
+    destaque: true
+  - texto: "2026 está a ser um dos piores anos nas estradas desde 2019"
+    classificacao: confirmada
+    explicacao: >-
+      Os 481 mortos até 29 de dezembro já superam o total de cada ano de 2020 a 2025. O valor mais alto desse período foi 479, em 2023. Em 2019 morreram 520 pessoas.
+    fontes: [ansr-2025, ansr-diario]
+  - texto: "Há mais feridos graves: 2.938, contra 2.863 em todo o ano de 2025"
+    classificacao: confirmada
+    explicacao: >-
+      São 2.932 até 27 de dezembro, segundo a ANSR, mais cinco registados pela GNR e um pela PSP a 28 e 29. O total de 2025 é o do relatório anual.
+    fontes: [ansr-diario, gnr-dois-dias, rtp-18, ansr-2025]
+  - texto: "Os feridos leves são 45.217, uma descida face aos 45.724 do ano anterior"
+    classificacao: confirmada
+    explicacao: >-
+      Os dois números estão certos. O jornal compara 363 dias de 2026 com o ano inteiro de 2025. A conclusão não muda no mesmo período: até 27 de dezembro, a ANSR indica 45.024 em 2026 e 45.356 em 2025, menos 0,7%.
+    fontes: [ansr-diario, gnr-dois-dias, rtp-18, ansr-2025]
+  - texto: "Entre 18 e 29 de dezembro morreram 18 pessoas na operação Natal e Ano Novo"
+    classificacao: confirmada
+    explicacao: >-
+      São 15 mortos até dia 27, segundo a ANSR, dois da GNR e um da PSP a 28 e 29. O balanço até dia 30 já indica 19. A GNR conta só uma das duas vítimas do choque em cadeia de 18 de dezembro na A1.
+    fontes: [ansr-natal, gnr-dois-dias, rtp-18, forcas-tres-dias]
+  - texto: "A maioria das vítimas mortais regista-se nas localidades ou nas estradas municipais e nacionais, não nas autoestradas"
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025, os arruamentos, as estradas nacionais e as municipais somaram 332 dos 450 mortos, ou 74%. As autoestradas tiveram 44, ou 10%.
+    fontes: [ansr-2025]
+  - texto: "“Temos uma guerra civil, porque as pessoas não respeitam aquilo que são as regras mínimas”"
+    citado: "Luís Neves"
+    classificacao: confirmada
+    explicacao: >-
+      A RTP publica a mesma frase, dita a 28 de dezembro. Confirmamos a citação, não a opinião.
+    fontes: [rtp-mai]
+  - texto: "A PSP e a GNR reforçam a fiscalização na passagem de ano, até 3 de janeiro"
+    classificacao: confirmada
+    explicacao: >-
+      A operação Natal e Ano Novo termina a 3 de janeiro. A ANSR indica essa data.
+    fontes: [ansr-natal, rtp-18]
+  - texto: "Praça do Comércio: acesso condicionado às 16h00, fechado às 18h00 e reaberto às 19h30"
+    classificacao: confirmada
+    explicacao: >-
+      Os cortes de trânsito começam às 16h00. Às 18h00 a praça fecha a viaturas e peões para verificações de segurança. Reabre às 19h30, com revistas.
+    fontes: [observador-lisboa]
+fontes:
+  - id: ansr-diario
+    entidade: "ANSR"
+    titulo: "Relatório Diário de Sinistralidade: acumulado de 1 de janeiro a 27 de dezembro"
+    data: "28 de dezembro de 2026"
+    url: https://observatorioansr.pt/relatorio-diario/
+    tipo: primaria
+  - id: ansr-2025
+    entidade: "ANSR"
+    titulo: "Relatório Anual de Sinistralidade a 24 horas e fiscalização rodoviária de 2025"
+    data: "2026"
+    url: https://observatorioansr.pt/wp-content/uploads/2026/07/Relatorio-Anual-de-Sinistralidade-24h-e-fiscalizacao-rodoviaria-de-2025.pdf
+    tipo: primaria
+  - id: ansr-natal
+    entidade: "ANSR"
+    titulo: "ANSR divulga balanço da fase de Natal e reforça sensibilização para os riscos do álcool na condução"
+    data: "28 de dezembro de 2026"
+    url: https://ansr.pt/comunicacao/noticias/ansr-divulga-balanco-fase-natal-reforca-sensibilizacao
+    tipo: primaria
+  - id: gnr-dois-dias
+    entidade: "GNR"
+    titulo: "Operação «Natal e Ano Novo 2026/2027»: dados de 28 a 29 de dezembro"
+    data: "30 de dezembro de 2026"
+    url: https://www.gnr.pt/noticias.aspx?linha=32977
+    tipo: primaria
+  - id: rtp-18
+    entidade: "RTP"
+    titulo: "Sobe para 18 número de mortos nas estradas na operação Natal e Ano Novo"
+    data: "30 de dezembro de 2026"
+    url: https://www.rtp.pt/noticias/pais/sobe-para-18-numero-de-mortos-nas-estradas-na-operacao-natal-e-ano-novo_n1788525
+    tipo: secundaria
+  - id: forcas-tres-dias
+    entidade: "Infocul"
+    titulo: "Operações de Ano Novo registam quatro mortos e 984 acidentes em três dias"
+    data: "31 de dezembro de 2026"
+    url: https://infocul.pt/operacoes-de-ano-novo-registam-quatro-mortos-e-984-acidentes-em-tres-dias/
+    tipo: secundaria
+  - id: rtp-mai
+    entidade: "RTP"
+    titulo: "Ministro da Administração Interna diz que números da sinistralidade são «dramaticamente elevados»"
+    data: "28 de dezembro de 2026"
+    url: https://www.rtp.pt/noticias/pais/ministro-da-administracao-interna-diz-que-numeros-da-sinistralidade-sao-dramaticamente-elevados_n1788106
+    tipo: secundaria
+  - id: observador-lisboa
+    entidade: "Observador"
+    titulo: "Drones, fogo-de-artificio e Mizzy Miles dão boas vindas a 2027 em Lisboa"
+    data: "29 de dezembro de 2026"
+    url: https://observador.pt/2026/12/29/drones-fogo-de-artificio-e-mizzy-miles-dao-boas-vindas-a-2027-em-lisboa/
+    tipo: secundaria

@@ -1,0 +1,134 @@
+titulo: "A gripe e a Covid-19 aumentaram, mas as urgências hospitalares não: caíram 3,7%"
+tema: Saúde
+verificadoEm: 2027-01-01
+manchete: true
+resumo: >-
+  A notícia segue o relatório semanal da DGS e a maior parte está certa. Há um erro: os episódios de urgência
+  hospitalar não aumentaram na semana de 21 a 27 de dezembro, caíram de 115.854 para 111.538 (-3,7%). O próprio
+  relatório contradiz-se: o resumo diz que subiram. A média diária de vacinas contra a Covid-19 é 624, e não 642.
+artigo:
+  titulo: "DGS: Casos de gripe e de Covid-19 aumentaram"
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2026-12-31
+  url: https://observador.pt/2026/12/31/dgs-casos-de-gripe-e-de-covid-19-aumentaram/
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: "Lemos o texto completo no Observador e os relatórios da DGS citados em baixo."
+dadosAte: 2027-01-01
+limites:
+  - "Os dados são da semana de 21 a 27 de dezembro, que inclui o Natal. Podem ser revistos. Referem-se, em geral, a Portugal continental."
+  - "O relatório n.º 212 tem trocas de semana em algumas páginas: indica «semana 51» em valores que correspondem à semana 52. Comparámos com o relatório n.º 211."
+  - "Os dados de mortalidade por doenças respiratórias são da semana 51 e os da situação na Europa são da semana 50."
+  - "Não abrimos o boletim do INSA nem os dados originais das urgências. Usámos os relatórios da DGS."
+  - "As recomendações de saúde da DGS, como usar a Linha SNS24 ou máscara, não são afirmações de facto e não foram classificadas."
+afirmacoes:
+  - texto: "Os casos de gripe e de Covid-19 aumentaram na semana passada"
+    classificacao: confirmada
+    explicacao: >-
+      A DGS indica uma tendência crescente da atividade gripal e mais casos notificados de Covid-19: 1,7 por 100 mil
+      habitantes em sete dias, mais 30,8% do que na semana anterior. A incidência da Covid-19 continua baixa.
+    fontes: [r212]
+    central: true
+    destaque: true
+  - texto: "Houve menos consultas nos centros de saúde, mas subiu a proporção por infeção respiratória e por síndrome gripal"
+    classificacao: confirmada
+    explicacao: >-
+      As consultas médicas caíram 44,1%, para 417.117, numa semana com o feriado de Natal. A proporção por infeção
+      respiratória aguda subiu para 4,9% e por síndrome gripal para 1,01%.
+    fontes: [r212]
+  - texto: "Houve menos procura da Linha SNS24 e do INEM"
+    classificacao: confirmada
+    explicacao: >-
+      A Linha SNS24 fez 71.963 atendimentos (-7,5%). O INEM teve 32.805 chamadas (-4%), valor que o relatório indica
+      como da semana 51, mas que é inferior às 34.162 do relatório anterior.
+    fontes: [r212, r211]
+  - texto: "Na semana passada houve um aumento do número de episódios de urgência hospitalar"
+    classificacao: incorreta
+    explicacao: >-
+      Caíram 3,7%: 111.538 episódios na semana de 21 a 27 de dezembro, contra 115.854 na semana anterior. O relatório
+      da DGS afirma no resumo que aumentaram, mas a página das urgências, com os números e o gráfico, mostra a descida.
+    fontes: [r212, r211]
+    destaque: true
+  - texto: "Subiu a proporção de urgências por infeção respiratória aguda e por síndrome gripal"
+    classificacao: confirmada
+    explicacao: >-
+      Por infeção respiratória aguda passou de 7,8% para 9,0%. Por síndrome gripal passou de 0,64% para 1,01%.
+    fontes: [r212, r211]
+  - texto: "Subiu a proporção de urgências que acabaram em internamento, também nos casos de síndrome gripal"
+    classificacao: confirmada
+    explicacao: >-
+      No total passou para 10,5% (mais 0,1 pontos). Nos casos de síndrome gripal passou para 10,4% (mais 1,3 pontos).
+      A subida no total é muito pequena.
+    fontes: [r212]
+  - texto: "A proporção de casos de gripe em cuidados intensivos foi de 3,1%"
+    classificacao: confirmada
+    explicacao: "O valor é o do relatório da DGS, que usa uma rede de hospitais sentinela. Na semana anterior era 2,2%."
+    fontes: [r212, r211]
+  - texto: "A notificação de casos de Covid-19 aumentou, com destaque para a variante Ómicron BA.2.86"
+    classificacao: confirmada
+    explicacao: >-
+      A DGS indica que a BA.2.86 é a variante identificada com maior frequência desde a semana 21. Os dados sobre
+      variantes são mais antigos do que os dos casos.
+    fontes: [r212]
+  - texto: "A mortalidade geral esteve dentro do esperado para a época do ano"
+    classificacao: confirmada
+    explicacao: "A DGS diz que esteve dentro do esperado, mas com tendência crescente."
+    fontes: [r212]
+  - texto: "A mortalidade por doenças respiratórias esteve estável e a mortalidade por Covid-19 a subir"
+    classificacao: confirmada
+    explicacao: >-
+      A proporção de mortes por doenças do sistema respiratório ficou estável, em 11,40%, com dados da semana 51. A
+      mortalidade específica por Covid-19 mostra uma tendência crescente.
+    fontes: [r212]
+  - texto: "A cobertura vacinal a partir dos 60 anos era de cerca de 28% (Covid-19) e 59% (gripe)"
+    classificacao: confirmada
+    explicacao: "Os valores exatos a 27 de dezembro eram 27,82% e 58,97%."
+    fontes: [r212, v12]
+  - texto: "Na semana passada foram dadas 4.365 doses contra a Covid-19, num total de 1.016.248"
+    classificacao: confirmada
+    explicacao: "Os dois valores coincidem com o relatório de vacinação da DGS."
+    fontes: [v12]
+  - texto: "Contra a Covid-19, o ritmo foi de 642 doses por dia"
+    classificacao: confirmada
+    explicacao: >-
+      A conta certa é 4.365 ÷ 7 = 624 doses por dia. O valor de 642 está no relatório da DGS e parece ter os
+      algarismos trocados. A diferença é de 3% e não muda a conclusão.
+    fontes: [r212, v12]
+  - texto: "Contra a gripe foram dadas 23.727 doses, 3.390 por dia, num total de 2.465.576"
+    classificacao: confirmada
+    explicacao: "Os valores coincidem com o relatório da DGS. 23.727 ÷ 7 dá 3.390."
+    fontes: [r212, v12]
+  - texto: "Na Europa, a gripe apresenta uma tendência crescente"
+    classificacao: confirmada
+    explicacao: "O relatório cita o ECDC, o centro europeu de controlo de doenças, com dados da semana 50."
+    fontes: [r212]
+  - texto: "A vacina da Covid-19 é gratuita acima dos 70 anos e a da gripe acima dos 60, além dos grupos de risco"
+    classificacao: confirmada
+    explicacao: >-
+      É o que diz o relatório da DGS. Acrescenta que quem tem entre 60 e 69 anos também pode vacinar-se de graça contra
+      a Covid-19, sem declaração médica.
+    fontes: [r212]
+fontes:
+  - id: r212
+    entidade: DGS
+    titulo: "Relatório da Resposta Sazonal em Saúde n.º 212, semana 52 de 2026"
+    data: "30 de dezembro de 2026"
+    url: https://www.dgs.pt/em-destaque/relatorio-n-212-da-resposta-sazonal-em-saude-vigilancia-e-monitorizacao-pdf.aspx
+    tipo: primaria
+  - id: r211
+    entidade: DGS
+    titulo: "Relatório da Resposta Sazonal em Saúde n.º 211, semana 51 de 2026"
+    data: "dezembro de 2026"
+    url: https://www.dgs.pt/em-destaque/relatorio-n-211-da-resposta-sazonal-em-saude-vigilancia-e-monitorizacao-pdf.aspx
+    tipo: primaria
+  - id: v12
+    entidade: DGS
+    titulo: "Relatório de Vacinação Sazonal n.º 12, 2026/2027"
+    data: "29 de dezembro de 2026"
+    url: https://www.dgs.pt/em-destaque/relatorio-n-12-da-vacinacao-sazonal-20262027-pdf.aspx
+    tipo: primaria

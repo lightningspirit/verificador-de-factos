@@ -1,0 +1,161 @@
+titulo: 'Nacionalidade: o regulamento é de janeiro, mas as novas regras valem desde maio'
+tema: Imigração
+verificadoEm: 2027-01-01
+manchete: true
+resumo: >-
+  O regulamento entrou em vigor a 1 de janeiro de 2027, e os prazos de 7 e 10 anos estão certos. Há duas falhas. O artigo diz que «até agora»
+  bastava um ano de residência para os filhos de estrangeiros, mas a lei mudou a 19 de maio de 2026. E um ano de escola não é um dos novos
+  requisitos dos menores: a lei pede que estejam inscritos na escolaridade obrigatória, quando se aplica.
+artigo:
+  titulo: Novo regulamento da Nacionalidade entra hoje em vigor
+  autor: Lusa
+  orgao: RTP
+  publicadoEm: 2027-01-01
+  url: https://www.rtp.pt/noticias/pais/novo-regulamento-da-nacionalidade-entra-hoje-em-vigor_n1788855
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página da RTP em 1 de janeiro de 2027.
+dadosAte: 2027-01-01
+limites:
+- Comparámos os textos da lei e do regulamento. Não verificámos como os serviços decidem cada pedido. Esta página não é aconselhamento jurídico.
+- Os pedidos pendentes a 19 de maio de 2026 seguem as regras antigas. O artigo não o diz.
+- Não abrimos a nota original da Presidência da República. Usámos a notícia da RTP que a cita.
+- «Mais restritivas» é uma descrição geral. Verificámos cada regra que o artigo indica.
+pessoas:
+  - nome: António Leitão Amaro
+    cargo: ministro da Presidência
+    data: 2026-10-29
+  - nome: António José Seguro
+    cargo: Presidente da República
+    data: 2026-05-03
+afirmacoes:
+- texto: «Até agora», para os filhos de estrangeiros nascidos em Portugal, «exigia-se só um ano de residência» e não era precisa uma declaração
+  classificacao: enganadora
+  explicacao: >-
+    Essa regra existiu, mas acabou antes. Os cinco anos e a declaração estão na lei em vigor desde 19 de maio de 2026. O regulamento só mantém as
+    regras antigas para os processos pendentes nessa data. Além disso, a regra antiga tinha duas vias: um progenitor com residência legal, sem
+    prazo mínimo, ou um ano de residência, mesmo sem título.
+  fontes: [lei-2026, lei-2024, regulamento]
+  destaque: true
+- texto: Na naturalização de menores, os três critérios que existiam, incluindo «pelo menos um ano de frequência escolar», «passaram a ser cumulativos»
+  classificacao: enganadora
+  explicacao: >-
+    Antes bastava um de três critérios, e agora os requisitos são cumulativos. Mas não são os mesmos. O ano de frequência escolar desapareceu: o menor
+    tem de estar inscrito e a frequentar a escolaridade obrigatória, «quando aplicável». E os cinco anos de residência de um progenitor, que
+    contavam mesmo sem título, têm agora de ser de residência legal.
+  fontes: [lei-2026, lei-2024, regulamento]
+- texto: O novo regulamento da Nacionalidade entra em vigor a 1 de janeiro de 2027
+  classificacao: confirmada
+  explicacao: >-
+    O Decreto-Lei n.º 234/2026 foi publicado a 18 de dezembro e entra em vigor no primeiro dia do mês seguinte. A lei que ele regulamenta já estava
+    em vigor desde 19 de maio de 2026.
+  fontes: [regulamento, lei-2026]
+  central: true
+- texto: O regulamento «vai permitir a aplicação da lei» aprovada em abril
+  classificacao: confirmada
+  explicacao: >-
+    A lei já se aplicava aos pedidos novos, mas faltava definir como provar alguns requisitos. O próprio diploma prevê que os pedidos feitos depois
+    da nova lei fiquem pendentes até o regulamento permitir essa verificação.
+  fontes: [regulamento, lei-2026]
+- texto: Os filhos de estrangeiros nascidos em Portugal têm de declarar que querem ser portugueses e um progenitor tem de residir legalmente há pelo menos cinco anos
+  classificacao: confirmada
+  explicacao: >-
+    É o que dizem a lei e o regulamento. Os cinco anos contam-se à data do nascimento. Há exceções: por exemplo, se um progenitor também nasceu em
+    Portugal e cá residia, ou se a criança não tem outra nacionalidade.
+  fontes: [lei-2026, regulamento]
+- texto: Para os filhos de estrangeiros, deixa «de contar o período de residência sem título»
+  classificacao: confirmada
+  explicacao: >-
+    A lei anterior aceitava um ano de residência de um progenitor «independentemente do título». A nova exige residência legal. A residência sem título
+    só continua a contar quando um progenitor também nasceu em Portugal.
+  fontes: [lei-2026, lei-2024]
+- texto: A naturalização exige sete anos de residência legal aos nacionais de países de língua oficial portuguesa e da União Europeia
+  classificacao: confirmada
+  explicacao: >-
+    Está na lei e no regulamento. Antes eram cinco anos para todos. Este grupo também tem de cumprir os outros requisitos, como provar que conhece
+    a cultura e a história e que tem meios de subsistência.
+  fontes: [lei-2026, lei-2024, regulamento]
+  destaque: true
+- texto: Para os restantes, são 10 anos, com prova de língua, cultura, história e símbolos nacionais e de capacidade de subsistência
+  classificacao: confirmada
+  explicacao: >-
+    O prazo e as provas estão certos. Mas as provas não são só para este grupo: aplicam-se também a quem precisa de sete anos. A exceção é a língua,
+    que em regra se presume conhecida pelos nacionais de países de língua oficial portuguesa.
+  fontes: [lei-2026, regulamento]
+- texto: «Passa a ser também requisito» não estar sujeito a medidas restritivas das Nações Unidas ou da União Europeia
+  classificacao: confirmada
+  explicacao: >-
+    É um requisito novo na lista da naturalização. Antes, estas medidas já suspendiam o processo enquanto durassem.
+  fontes: [lei-2026, lei-2024, regulamento]
+- texto: O diploma, aprovado em Conselho de Ministros a 29 de outubro, permitirá a «aplicação plena» da Lei da Nacionalidade
+  citado: António Leitão Amaro
+  classificacao: confirmada
+  explicacao: >-
+    O decreto-lei indica a aprovação a 29 de outubro de 2026. O Diário de Notícias cita a mesma expressão do ministro.
+  fontes: [regulamento, dn-regulamento]
+- texto: A lei foi aprovada a 1 de abril por PSD, Chega, IL e CDS-PP, numa segunda versão, após inconstitucionalidades declaradas pelo Tribunal Constitucional
+  classificacao: confirmada
+  explicacao: >-
+    Teve 152 votos a favor, 64 contra e uma abstenção. O Tribunal tinha considerado inconstitucionais normas da primeira versão a 15 de dezembro
+    de 2025.
+  fontes: [eco-votacao, lei-2026, tc-1133]
+- texto: Os prazos e a restrição a quem nasce em Portugal já estavam na primeira versão e não foram questionados no Tribunal Constitucional
+  classificacao: confirmada
+  explicacao: >-
+    O pedido ao Tribunal abrangia sete normas. Nem os 7 e 10 anos, nem a regra para quem nasce em Portugal estavam entre elas. Mas o pedido
+    incluía a forma de contar o tempo: a lei deixou de somar a espera pela autorização de residência. O Tribunal não considerou essa mudança
+    inconstitucional.
+  fontes: [tc-1133]
+- texto: O Presidente promulgou a lei no início de maio, mas desejava que tivesse assentado «num maior consenso»
+  citado: António José Seguro
+  classificacao: confirmada
+  explicacao: >-
+    A lei indica a promulgação a 3 de maio de 2026. A RTP noticiou nesse dia a nota do Presidente, com a expressão «num maior consenso».
+  fontes: [lei-2026, rtp-promulgacao]
+fontes:
+- id: regulamento
+  entidade: Diário da República
+  titulo: Decreto-Lei n.º 234/2026, que altera o Regulamento da Nacionalidade Portuguesa
+  data: 18 de dezembro de 2026
+  url: https://files.diariodarepublica.pt/1s/2026/12/24400/0008900123.pdf
+  tipo: primaria
+- id: lei-2026
+  entidade: Diário da República
+  titulo: Lei Orgânica n.º 1/2026, que altera a Lei da Nacionalidade
+  data: 18 de maio de 2026
+  url: https://files.diariodarepublica.pt/1s/2026/05/09500/0000200020.pdf
+  tipo: primaria
+- id: lei-2024
+  entidade: Diário da República
+  titulo: Lei Orgânica n.º 1/2024, com a versão anterior da Lei da Nacionalidade
+  data: 5 de março de 2024
+  url: https://files.diariodarepublica.pt/1s/2024/03/04600/0000200019.pdf
+  tipo: primaria
+- id: tc-1133
+  entidade: Tribunal Constitucional
+  titulo: Acórdão n.º 1133/2025
+  data: 15 de dezembro de 2025
+  url: https://www.tribunalconstitucional.pt/tc/acordaos/20251133.html
+  tipo: primaria
+- id: eco-votacao
+  entidade: ECO
+  titulo: Direita une-se e dá luz verde à nova Lei da Nacionalidade
+  data: 1 de abril de 2026
+  url: https://eco.sapo.pt/2026/04/01/direita-une-se-e-da-luz-verde-a-nova-lei-da-nacionalidade/
+  tipo: secundaria
+- id: rtp-promulgacao
+  entidade: RTP
+  titulo: Presidente promulga decreto que altera Lei da Nacionalidade mas desejava maior consenso
+  data: 3 de maio de 2026
+  url: https://www.rtp.pt/noticias/politica/presidente-promulga-decreto-que-altera-lei-da-nacionalidade-mas-desejava-maior-consenso_n1738711
+  tipo: secundaria
+- id: dn-regulamento
+  entidade: Diário de Notícias
+  titulo: Presidente da República promulga diploma que regulamenta Lei da Nacionalidade
+  data: 13 de dezembro de 2026
+  url: https://www.dn.pt/sociedade/presidente-da-repblica-promulga-diploma-que-regulamenta-lei-da-nacionalidade
+  tipo: secundaria

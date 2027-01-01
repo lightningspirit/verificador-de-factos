@@ -1,0 +1,240 @@
+titulo: 'Opinião sobre Cuba: não emigrou um milhão este ano, e a China e a Rússia continuaram a ajudar'
+tema: Internacional
+verificadoEm: 2027-01-01
+resumo: >-
+  Há erros importantes. Não há um milhão de emigrantes num ano: o número oficial de 2025 é cerca de 245 mil.
+  A Rússia e a China continuaram a ajudar Cuba em 2026, e o país tem cobalto. Otero Alcántara, do Movimento
+  San Isidro, saiu da prisão em julho. A fome, os apagões e a falta de liberdade de imprensa confirmam-se.
+artigo:
+  titulo: E dos cubanos ninguém fala?
+  autor: João Marques de Almeida
+  orgao: Observador
+  publicadoEm: 2026-12-30
+  url: https://observador.pt/opiniao/e-dos-cubanos-ninguem-fala/
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto lido na página do artigo.
+dadosAte: 2027-01-01
+limites:
+  - É um texto de opinião. Não classificamos as opiniões, como a causa principal da crise ser o modelo socialista ou o papel do bloqueio dos Estados Unidos.
+  - Não classificamos as críticas às esquerdas, aos artistas e a quem defendeu a ilegalização de um partido, nem a descrição da elite cubana.
+  - Não há estatísticas oficiais de pobreza. Os números vêm de um inquérito do Observatório Cubano de Direitos Humanos, uma organização crítica do governo.
+  - A lista de presos políticos é da organização Prisoners Defenders, lida em notícia. O governo cubano não publica esta informação.
+  - Não há dados oficiais sobre a emigração em 2026.
+  - A situação em Cuba está em curso e os dados podem mudar.
+afirmacoes:
+  - texto: Os EUA atacaram uns estaleiros e um quartel com armas
+    classificacao: confirmada
+    explicacao: Em 28 de dezembro, os EUA atacaram em Havana uma instalação militar e um estaleiro naval.
+    fontes: [ataque]
+  - texto: O ataque não fez vítimas
+    classificacao: enganadora
+    explicacao: O presidente de Cuba indicou um ferido. Não foram noticiadas mortes.
+    fontes: [ataque]
+  - texto: Em Cuba, a maioria da população vive na miséria
+    classificacao: confirmada
+    explicacao: >-
+      O Observatório Cubano de Direitos Humanos estima que pelo menos 94% vivem em pobreza extrema. O inquérito
+      fez 1.318 entrevistas, entre 27 de junho e 29 de julho de 2026.
+    fontes: [ocdh]
+    destaque: true
+  - texto: Há fome em Cuba
+    classificacao: confirmada
+    explicacao: No mesmo inquérito, oito em cada dez pessoas deixaram de fazer uma refeição por falta de dinheiro ou de alimentos.
+    fontes: [ocdh]
+  - texto: Não há acesso a cuidados médicos essenciais e básicos
+    classificacao: confirmada
+    explicacao: >-
+      O acesso está muito limitado, mas não é nulo. Em julho de 2025, o ministro da Saúde disse que só havia 30%
+      dos medicamentos essenciais. Em abril de 2026, a ONU indicou mais de 96 mil cirurgias adiadas.
+    fontes: [hrw, onu]
+  - texto: Há cortes de água e de eletricidade que duram dias
+    classificacao: confirmada
+    explicacao: Em novembro, uma localidade de Villa Clara esteve mais de 72 horas sem eletricidade nem água potável.
+    fontes: [apagoes]
+  - texto: Não há gasolina
+    classificacao: confirmada
+    explicacao: >-
+      A falta é grave, mas há algumas vendas. Em janeiro, havia gasolina em postos que vendem em dólares. Em maio,
+      o ministro da Energia disse que o país tinha esgotado o petróleo.
+    fontes: [filas, china]
+  - texto: Este ano, um milhão de cubanos foram forçados a emigrar
+    classificacao: incorreta
+    explicacao: >-
+      Não há dados de 2026. Em 2025, o saldo migratório oficial foi de menos 245.264 pessoas. A Human Rights Watch
+      refere uma perda de cerca de 10% da população em vários anos, segundo o governo.
+    fontes: [emigracao, hrw]
+    destaque: true
+  - texto: Cerca de 40% da economia pertence à oligarquia comunista
+    classificacao: confirmada
+    explicacao: >-
+      Refere-se ao GAESA, o grupo empresarial controlado pelos militares. As estimativas vão de cerca de 40% a 70%
+      da economia. Não há contas publicadas que permitam confirmar o valor.
+    fontes: [gaesa]
+  - texto: O regime governa Cuba há quase sete décadas
+    classificacao: confirmada
+    explicacao: Fidel Castro tomou o poder em 1959, há cerca de 68 anos.
+    fontes: [rsf]
+  - texto: A causa imediata da miséria foi o fim do apoio da Venezuela desde que Maduro foi preso
+    classificacao: enganadora
+    explicacao: >-
+      O petróleo venezuelano acabou depois de 3 de janeiro. Mas, no fim de janeiro, os EUA também ameaçaram com
+      penalizações quem fornecesse petróleo a Cuba. E já havia fome em 2025: sete em cada dez
+      pessoas saltavam refeições.
+    fontes: [china, onu, hrw]
+  - texto: Acabou o apoio russo desde o início do ano
+    classificacao: incorreta
+    explicacao: >-
+      No fim de março, um petroleiro russo entregou 730 mil barris de petróleo a Cuba. A Rússia disse que continuaria
+      a ajudar.
+    fontes: [russia]
+    destaque: true
+  - texto: A China nunca se preocupou com Cuba
+    classificacao: incorreta
+    explicacao: >-
+      A China deu painéis solares a Cuba e, em maio de 2026, chegaram as primeiras 15 mil de cerca de 60 mil
+      toneladas de arroz doado.
+    fontes: [china]
+  - texto: Cuba não tem recursos naturais
+    classificacao: incorreta
+    explicacao: O serviço geológico dos EUA indica reservas de cobalto de 500 mil toneladas em Cuba.
+    fontes: [usgs]
+  - texto: Há milhares de presos políticos
+    classificacao: enganadora
+    explicacao: A Prisoners Defenders contava 1.360 presos políticos no fim de novembro. É um número recorde, mas pouco mais de um milhar.
+    fontes: [pd]
+  - texto: Há menores entre os presos políticos
+    classificacao: confirmada
+    explicacao: Dos 1.360 presos, 44 foram detidos quando eram menores.
+    fontes: [pd]
+  - texto: Não há liberdade de imprensa e o regime mantém o monopólio da comunicação social
+    classificacao: confirmada
+    explicacao: A Constituição proíbe meios de comunicação privados. A imprensa independente é perseguida.
+    fontes: [rsf, hrw]
+  - texto: Os membros do Movimento de San Isidro estão presos desde 2021
+    classificacao: desatualizada
+    explicacao: >-
+      Luis Manuel Otero Alcántara, fundador do movimento, cumpriu a pena e saiu para os EUA em julho de 2026.
+      Maykel Castillo continua preso.
+    fontes: [otero, osorbo]
+  - texto: O turismo teve uma enorme queda
+    classificacao: confirmada
+    explicacao: De janeiro a novembro de 2026, Cuba recebeu 537.828 turistas, menos 67% do que em 2025.
+    fontes: [turismo]
+  - texto: Cuba era um dos principais destinos de turismo sexual, com dezenas de milhares de jovens
+    classificacao: nao-verificavel
+    explicacao: Há relatos de turismo sexual em Cuba, mas não há dados fiáveis sobre a sua dimensão nem sobre a posição do país.
+  - texto: A idade para o sexo consentido é de 12 anos
+    classificacao: enganadora
+    explicacao: >-
+      No Código Penal, a relação com menores de 12 anos é sempre violação. Dos 12 aos 18, é crime se houver abuso de
+      autoridade ou engano. Mas usar um menor de 18 anos na prostituição tem pena de sete a quinze anos de prisão.
+    fontes: [codigo]
+  - texto: Há dez milhões de cubanos
+    classificacao: confirmada
+    explicacao: A população oficial no fim de 2025 era de 9.434.593 pessoas, menos 6%.
+    fontes: [emigracao]
+fontes:
+  - id: ataque
+    entidade: Al Jazeera
+    titulo: US launches military strike against Cuba
+    data: 28 de dezembro de 2026
+    url: https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba
+    tipo: secundaria
+  - id: ocdh
+    entidade: Observatório Cubano de Direitos Humanos
+    titulo: IX Estudio sobre Derechos Sociales en Cuba
+    data: 13 de agosto de 2026
+    url: https://observacuba.org/derechos-sociales-cuba-2026-extrema-pobreza-y-rechazo-gestion-gobierno-ascienden/
+    tipo: primaria
+  - id: hrw
+    entidade: Human Rights Watch
+    titulo: 'World Report 2026: Cuba'
+    url: https://www.hrw.org/world-report/2026/country-chapters/cuba
+    tipo: secundaria
+  - id: onu
+    entidade: ONU
+    titulo: 'Crisis energética en Cuba: las necesidades humanitarias persisten'
+    data: 6 de abril de 2026
+    url: https://news.un.org/es/story/2026/04/1541319
+    tipo: primaria
+  - id: apagoes
+    entidade: Infobae
+    titulo: Los apagones dejan a Villa Clara más de 72 horas sin electricidad ni agua potable
+    data: 16 de novembro de 2026
+    url: https://www.infobae.com/cuba/2026/11/16/los-apagones-dejan-a-villa-clara-mas-de-72-horas-sin-electricidad-ni-agua-potable/
+    tipo: secundaria
+  - id: filas
+    entidade: Infobae
+    titulo: el fin del petróleo venezolano provoca largas filas en las estaciones de servicio
+    data: 24 de janeiro de 2026
+    url: https://www.infobae.com/america/america-latina/2026/01/24/crisis-en-cuba-el-fin-del-petroleo-venezolano-provoca-largas-filas-en-las-estaciones-de-servicio-de-la-isla/
+    tipo: secundaria
+  - id: china
+    entidade: Al Jazeera
+    titulo: Cuba thanks China for rice shipment amid worsening humanitarian conditions
+    data: 24 de maio de 2026
+    url: https://www.aljazeera.com/news/2026/5/24/cuba-thanks-china-for-rice-shipment-amid-worsening-humanitarian-conditions
+    tipo: secundaria
+  - id: emigracao
+    entidade: EFE, via Infobae
+    titulo: Cerca de 250.000 personas emigraron de Cuba en 2025, según cifras oficiales
+    data: 21 de julho de 2026
+    url: https://www.infobae.com/america/agencias/2026/07/21/cerca-de-250000-personas-emigraron-de-cuba-en-2025-segun-cifras-oficiales/
+    tipo: secundaria
+  - id: gaesa
+    entidade: The World
+    titulo: Washington targets Cuba's military-run business empire
+    data: 28 de maio de 2026
+    url: https://theworld.org/stories/2026/05/28/washington-targets-cubas-military-run-business-empire
+    tipo: secundaria
+  - id: rsf
+    entidade: Repórteres sem Fronteiras
+    titulo: Cuba
+    url: https://rsf.org/en/country/cuba
+    tipo: secundaria
+  - id: russia
+    entidade: Al Jazeera
+    titulo: Russia says will continue helping Cuba after first oil shipment arrives
+    data: 1 de abril de 2026
+    url: https://www.aljazeera.com/news/2026/4/1/russia-to-continue-helping-cuba-after-first-oil-shipment-arrives-diplomat
+    tipo: secundaria
+  - id: usgs
+    entidade: U.S. Geological Survey
+    titulo: Mineral Commodity Summaries 2026, cobalto
+    url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-cobalt.pdf
+    tipo: primaria
+  - id: pd
+    entidade: Infobae
+    titulo: La dictadura cubana sigue sumando récords de presos políticos
+    data: 9 de dezembro de 2026
+    url: https://www.infobae.com/cuba/2026/12/09/la-dictadura-cubana-sigue-sumando-records-de-presos-politicos-en-noviembre-detuvo-a-quienes-repartian-comida-a-los-mas-vulnerables/
+    tipo: secundaria
+  - id: otero
+    entidade: OnCuba News
+    titulo: Luis Manuel Otero Alcántara fue liberado y salió de Cuba rumbo a Estados Unidos
+    data: julho de 2026
+    url: https://oncubanews.com/cuba/luis-manuel-otero-alcantara-fue-liberado-y-salio-de-cuba-rumbo-a-estados-unidos/
+    tipo: secundaria
+  - id: osorbo
+    entidade: CiberCuba
+    titulo: 'A seis años del Movimiento San Isidro: Maykel Osorbo sigue preso en Cuba'
+    data: 17 de novembro de 2026
+    url: https://www.cibercuba.com/noticias/2026-11-17-u1-e199291-s27061-nid345890-seis-anos-movimiento-san-isidro-maykel-osorbo-sigue
+    tipo: secundaria
+  - id: turismo
+    entidade: EFE, via Infobae
+    titulo: El turismo a Cuba se desploma un 67 % hasta noviembre
+    data: 23 de dezembro de 2026
+    url: https://www.infobae.com/america/agencias/2026/12/23/el-turismo-a-cuba-se-desploma-un-67-hasta-noviembre-por-la-crisis-y-la-presion-de-eeuu/
+    tipo: secundaria
+  - id: codigo
+    entidade: Gaceta Oficial de Cuba, cópia na CiberCuba
+    titulo: Ley 151/2022, Código Penal, artigos 395, 400 e 402
+    data: 1 de setembro de 2022
+    url: https://www.cibercuba.com/s/gacetaoficial/ley-151-de-2022-de-asamblea-nacional-del-poder-popular
+    tipo: primaria

@@ -75,6 +75,7 @@ Um mito é uma ideia que circula sem autor nem data. Uma verificação trata de 
 - Precisa de pelo menos uma fonte primária. Abre todas as fontes que citas.
 - `verdade` diz o que está certo na ideia. `origem` diz de onde vem: se não encontraste a origem, escreve isso.
 - `afirmacoes` liga afirmações já verificadas, como `<id da verificação>#<número>`. A verificação mostra a ligação ao mito. Se mudares a ordem ou a classificação dessas afirmações, procura o `<id>` também em `src/content/mitos/`.
+- `nascimento` (opcional) é a infografia interativa do mito da nacionalidade: as condições de cada país estão no ficheiro e a conta está em `src/lib/nascimento.ts`. Os estados distinguem-se por preto, linha dupla e cinzento, sempre com o nome escrito.
 - No telemóvel, «Método» sai do menu e fica no rodapé, para o menu caber numa linha.
 - Criar ou mudar um mito espera pelo responsável. Um mito por pull request, e não o juntes ao de uma verificação nova.
 

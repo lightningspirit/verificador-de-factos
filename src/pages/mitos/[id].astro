@@ -5,6 +5,7 @@ import Aviso from '../../components/Aviso.astro';
 import Classe from '../../components/Classe.astro';
 import ComTermos from '../../components/ComTermos.astro';
 import Definicoes from '../../components/Definicoes.astro';
+import Nascimento from '../../components/Nascimento.astro';
 import { ligador } from '../../lib/glossario';
 import { todosTermos } from '../../lib/glossario-site';
 import { todosMitos } from '../../lib/mitos-site';
@@ -50,6 +51,8 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
         ))}
       </ul>
     </section>
+
+    {d.nascimento && <Nascimento dados={d.nascimento} ordem={ordem} />}
 
     <div class="colunas">
       {blocos.map((b) => (

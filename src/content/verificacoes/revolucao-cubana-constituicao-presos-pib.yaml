@@ -1,0 +1,252 @@
+titulo: Opinião sobre a revolução cubana acerta nos factos, da Constituição aos presos de 2021
+tema: Internacional
+verificadoEm: 2027-01-01
+resumo: >-
+  Não encontrámos erros nos factos verificados. O governo cubano prevê uma queda do PIB de cerca de 12% em 2026. A
+  Constituição põe o Partido Comunista acima do Estado e proíbe mudar o sistema socialista. Centenas de manifestantes
+  de 2021 continuavam presos em julho de 2026. O título e as conclusões são opinião e não contam para o índice.
+artigo:
+  titulo: A revolução que sequestrou o futuro de Cuba
+  autor: Bruno Santos
+  orgao: Observador
+  publicadoEm: 2026-12-26
+  url: https://observador.pt/opiniao/a-revolucao-que-sequestrou-o-futuro-de-cuba/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do Observador em 1 de janeiro de 2027.
+dadosAte: 2027-01-01
+limites:
+  - É um artigo de opinião. O título, o juízo sobre o legado de Fidel Castro, a divisão de culpas entre o embargo e o governo cubano e a defesa de uma transição democrática não contam para o índice.
+  - O artigo saiu dois dias antes do ataque dos Estados Unidos a Havana, de 28 de dezembro de 2026. Por isso, diz que não se sabe se haverá uma intervenção militar.
+  - O valor do PIB de 2026 é uma estimativa do governo cubano, anunciada antes do fim do ano. Não é um resultado final. Lemos a declaração do ministro numa notícia, não no documento oficial.
+  - O número de presos é uma estimativa de organizações de direitos humanos. Não encontrámos um número oficial recente.
+  - O artigo não indica quantas pessoas foram executadas em La Cabaña. As estimativas variam muito e não as avaliámos.
+  - Não avaliámos a dimensão das desigualdades sociais antes de 1959 nem a produtividade da economia cubana.
+afirmacoes:
+  - texto: O governo cubano prevê uma contração de 12% do PIB em 2026
+    classificacao: confirmada
+    explicacao: >-
+      O ministro da Economia indicou uma queda de cerca de 12% à Assembleia Nacional, em dezembro. A comissão económica da ONU
+      para a América Latina (CEPAL) estima 11,5%. Um ano antes, o mesmo ministro previa um crescimento de 1%.
+    fontes: [catorceymedio]
+    destaque: true
+  - texto: Em Cuba, os apagões repetem-se e faltam bens essenciais
+    classificacao: confirmada
+    explicacao: >-
+      A Human Rights Watch descreve cortes de até 20 horas por dia em alguns locais e falta de alimentos e medicamentos.
+      O ministro da Economia indicou um défice médio de eletricidade superior a 1.400 megawatts por dia em 2026.
+    fontes: [hrw-relatorio-2026, catorceymedio]
+  - texto: A administração Trump anunciou sanções e Marco Rubio falou de uma mudança política na ilha
+    classificacao: confirmada
+    explicacao: >-
+      Em março, Rubio disse que o embargo «está ligado à mudança política na ilha» e que Cuba precisa de novos
+      dirigentes. Em 18 de dezembro, os Estados Unidos aplicaram sanções a mais cinco pessoas e 11 entidades.
+    fontes: [fox-rubio, aljazeera-dezembro]
+  - texto: O embargo dos Estados Unidos e as recentes restrições energéticas têm impacto na população
+    classificacao: confirmada
+    explicacao: >-
+      A Human Rights Watch escreve que o embargo prejudica o acesso a direitos económicos. Em 2026, os Estados Unidos
+      bloquearam o combustível da Venezuela para Cuba, o que agravou os apagões e a crise nos hospitais.
+    fontes: [hrw-relatorio-2026, aljazeera-dezembro]
+  - texto: Fidel Castro terminou a defesa com «A História me absolverá», em 1953, no julgamento pelo ataque a Moncada
+    classificacao: confirmada
+    explicacao: A frase é de 16 de outubro de 1953. O ataque ao quartel tinha sido em julho.
+    fontes: [nbc-frases, pbs-moncada]
+  - texto: A ditadura de Fulgencio Batista era marcada por corrupção e repressão
+    classificacao: confirmada
+    explicacao: >-
+      Batista tomou o poder em 1952 e cancelou as eleições. A Human Rights Watch descreve o seu governo como corrupto e
+      abusivo. A PBS refere a suspensão de garantias constitucionais e a violência da polícia.
+    fontes: [hrw-fidel, pbs-batista, aljazeera-cronologia]
+  - texto: Depois de 1959, a oposição foi afastada e o poder ficou concentrado num único partido
+    classificacao: confirmada
+    explicacao: >-
+      Na década seguinte, o governo de Fidel Castro criou um Estado de partido único. A Human Rights Watch diz que puniu
+      praticamente todas as formas de dissidência.
+    fontes: [aljazeera-perfil, hrw-fidel]
+  - texto: Che Guevara supervisionou execuções na fortaleza de La Cabaña
+    classificacao: confirmada
+    explicacao: >-
+      A PBS indica que dirigir as execuções nesta prisão foi a primeira tarefa de Guevara depois da revolução.
+    fontes: [pbs-guevara]
+  - texto: Entre 1965 e 1968, homossexuais, religiosos e outros foram internados em campos de trabalhos forçados
+    classificacao: confirmada
+    explicacao: >-
+      São os campos UMAP, na província de Camagüey, que funcionaram entre novembro de 1965 e julho de 1968. Entre os
+      internados havia homossexuais, Testemunhas de Jeová e católicos.
+    fontes: [umap]
+  - texto: O artigo 5.º da Constituição de 2019 coloca o Partido Comunista acima da sociedade e das outras instituições
+    classificacao: confirmada
+    explicacao: >-
+      O artigo define o partido, «único», como «la fuerza política dirigente superior de la sociedad y del Estado».
+    fontes: [constituicao]
+    destaque: true
+  - texto: A Constituição declara o socialismo irrevogável, o que limita a escolha de outro sistema político
+    classificacao: confirmada
+    explicacao: >-
+      O artigo 4.º diz que o sistema socialista «es irrevocable». O artigo 229.º proíbe reformar esse ponto em qualquer
+      caso.
+    fontes: [constituicao]
+  - texto: O poder passou de Fidel para Raúl Castro e, mais tarde, para Miguel Díaz-Canel, sem mudar o regime
+    classificacao: confirmada
+    explicacao: >-
+      Fidel entregou o poder a Raúl em 2006. Díaz-Canel é presidente desde 2018 e líder do partido desde 2021. Cuba
+      continua a ser um Estado de partido único.
+    fontes: [hrw-fidel, aljazeera-diaz-canel, aljazeera-poder]
+  - texto: As forças armadas controlam setores importantes da economia através do GAESA, sem transparência financeira
+    classificacao: confirmada
+    explicacao: >-
+      O conglomerado militar domina o turismo, o comércio e parte da banca. Segundo uma análise publicada pela
+      Universidade de Columbia, não é auditado pela Controladoria-Geral nem presta contas à Assembleia Nacional.
+    fontes: [gaesa]
+  - texto: Em julho de 2021, milhares de cubanos protestaram, e muitos foram detidos e condenados
+    classificacao: confirmada
+    explicacao: >-
+      Um ano depois, grupos cubanos contavam mais de 1.400 detidos. Os tribunais tinham confirmado a condenação de mais
+      de 380 pessoas.
+    fontes: [hrw-cinco-anos, hrw-2022]
+  - texto: Segundo a Human Rights Watch, cinco anos depois, centenas de participantes ainda estavam presos
+    classificacao: confirmada
+    explicacao: >-
+      É o título do texto da organização, de 10 de julho de 2026. Cita uma estimativa de dois grupos de direitos humanos:
+      cerca de 800 presos políticos, quase metade por causa destes protestos.
+    fontes: [hrw-cinco-anos]
+    destaque: true
+  - texto: Cuba passou da dependência da União Soviética para a dependência energética da Venezuela
+    classificacao: confirmada
+    explicacao: >-
+      O fim da União Soviética, em 1991, abriu o «Período Especial»: a produção caiu cerca de um terço. A Venezuela
+      tornou-se depois o principal fornecedor de petróleo barato. Os Estados Unidos bloquearam essas entregas em 2026.
+    fontes: [aljazeera-perfil, npr-venezuela, aljazeera-dezembro]
+  - texto: A Carta da ONU (artigo 2.º, n.º 4) proíbe a ameaça ou o uso da força, com exceções
+    classificacao: confirmada
+    explicacao: >-
+      O artigo 51.º admite a legítima defesa. O artigo 42.º permite ao Conselho de Segurança usar a força. O
+      secretário-geral da ONU invocou a proibição em 28 de dezembro, depois do ataque dos Estados Unidos a Cuba.
+    fontes: [carta-onu, onu-ataque]
+fontes:
+  - id: catorceymedio
+    entidade: 14ymedio
+    titulo: El régimen cubano admite una caída del PIB del 12% en 2026
+    data: 18 de dezembro de 2026
+    url: https://www.14ymedio.com/cuba/regimen-cubano-admite-caida-pib_1_1134685.html
+    tipo: secundaria
+  - id: hrw-relatorio-2026
+    entidade: Human Rights Watch
+    titulo: World Report 2026, capítulo sobre Cuba
+    data: '2026'
+    url: https://www.hrw.org/world-report/2026/country-chapters/cuba
+    tipo: primaria
+  - id: hrw-cinco-anos
+    entidade: Human Rights Watch
+    titulo: Five Years On, Hundreds of Cuban Protesters Still Behind Bars
+    data: 10 de julho de 2026
+    url: https://www.hrw.org/news/2026/07/10/five-years-on-hundreds-of-cuban-protesters-still-behind-bars
+    tipo: primaria
+  - id: hrw-2022
+    entidade: Human Rights Watch
+    titulo: Prison or Exile, relatório sobre a repressão dos protestos de julho de 2021
+    data: 11 de julho de 2022
+    url: https://www.hrw.org/report/2022/07/11/prison-or-exile/cubas-systematic-repression-july-2021-demonstrators
+    tipo: primaria
+  - id: hrw-fidel
+    entidade: Human Rights Watch
+    titulo: "Cuba: Fidel Castro's Record of Repression"
+    data: 26 de novembro de 2016
+    url: https://www.hrw.org/news/2016/11/26/cuba-fidel-castros-record-repression
+    tipo: secundaria
+  - id: fox-rubio
+    entidade: Fox News
+    titulo: Rubio links Cuba sanctions to regime change amid ongoing energy crisis
+    data: 17 de março de 2026
+    url: https://www.foxnews.com/world/rubio-says-cuba-needs-new-people-charge-blackouts-unrest-grip-island
+    tipo: secundaria
+  - id: aljazeera-dezembro
+    entidade: Al Jazeera
+    titulo: 'Cuba warns against US invasion: Will Trump topple its communist government?'
+    data: 20 de dezembro de 2026
+    url: https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government
+    tipo: secundaria
+  - id: aljazeera-poder
+    entidade: Al Jazeera
+    titulo: 'Cuba crisis explained: Who holds power, and could Diaz-Canel be replaced?'
+    data: 31 de março de 2026
+    url: https://www.aljazeera.com/news/2026/3/31/cuba-crisis-explained-who-holds-power-and-could-diaz-canel-be-replaced
+    tipo: secundaria
+  - id: aljazeera-diaz-canel
+    entidade: Al Jazeera
+    titulo: Cuba has a new leader and it’s not a Castro
+    data: 19 de abril de 2021
+    url: https://www.aljazeera.com/news/2021/4/19/cuba-has-a-new-leader-and-its-not-a-castro
+    tipo: secundaria
+  - id: aljazeera-perfil
+    entidade: Al Jazeera
+    titulo: 'Country profile: Cuba'
+    data: 19 de março de 2014
+    url: https://www.aljazeera.com/features/2014/3/19/country-profile-cuba
+    tipo: secundaria
+  - id: aljazeera-cronologia
+    entidade: Al Jazeera
+    titulo: 'Cuba: Timeline of a revolution'
+    data: 26 de julho de 2009
+    url: https://www.aljazeera.com/focus/2009/07/2009726104942190404.html
+    tipo: secundaria
+  - id: nbc-frases
+    entidade: NBC News
+    titulo: "Fidel Castro Death: 'History Will Absolve Me' and Other Quotes"
+    data: 26 de novembro de 2016
+    url: https://www.nbcnews.com/storyline/fidel-castros-death/fidel-castro-death-history-will-absolve-me-other-quotes-n688521
+    tipo: secundaria
+  - id: pbs-moncada
+    entidade: PBS
+    titulo: Castro's Failed Coup, sobre o ataque ao quartel de Moncada
+    url: https://www.pbs.org/wgbh/americanexperience/features/castro-failed-coup-moncada-barracks/
+    tipo: secundaria
+  - id: pbs-batista
+    entidade: PBS
+    titulo: Fulgencio Batista (1901-1973)
+    url: https://www.pbs.org/wgbh/americanexperience/features/castro-fulgencio-batista-1901-1973/
+    tipo: secundaria
+  - id: pbs-guevara
+    entidade: PBS
+    titulo: Che Guevara (1928-1967)
+    url: https://www.pbs.org/wgbh/americanexperience/features/castro-che-guevara-1928-1967
+    tipo: secundaria
+  - id: umap
+    entidade: Delaware Review of Latin American Studies
+    titulo: Estudo académico sobre os campos UMAP em Cuba, de Joseph Tahbaz
+    url: https://www1.udel.edu/LAS/Vol14-2Tahbaz.html
+    tipo: secundaria
+  - id: constituicao
+    entidade: Constitute Project
+    titulo: Constituição da República de Cuba de 2019, texto em espanhol
+    data: '2019'
+    url: https://www.constituteproject.org/constitution/Cuba_2019.html?lang=es
+    tipo: primaria
+  - id: gaesa
+    entidade: Horizonte Cubano, Universidade de Columbia
+    titulo: GAESA, the Invisible Elephant in Cuba’s Macroeconomic Stabilization
+    data: 19 de dezembro de 2025
+    url: https://horizontecubano.law.columbia.edu/news/gaesa-invisible-elephant-cubas-macroeconomic-stabilization
+    tipo: secundaria
+  - id: npr-venezuela
+    entidade: NPR
+    titulo: Austerity Measures In Cuba Spark Fears Of A Return To Dark Economic Times
+    data: 28 de setembro de 2016
+    url: https://www.npr.org/sections/parallels/2016/09/28/495816977/austerity-measures-in-cuba-spark-fears-of-a-return-to-dark-economic-times
+    tipo: secundaria
+  - id: carta-onu
+    entidade: Ministério Público, Portugal
+    titulo: Carta das Nações Unidas, texto em português
+    url: https://www.ministeriopublico.pt/sites/default/files/documentos/instrumentos/carta_das_nacoes_unidas.pdf
+    tipo: primaria
+  - id: onu-ataque
+    entidade: ONU
+    titulo: US military attack on Cuba violates international law says UN chief
+    data: 28 de dezembro de 2026
+    url: https://news.un.org/en/story/2026/12/1169081
+    tipo: primaria

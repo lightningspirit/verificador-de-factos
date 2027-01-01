@@ -36,7 +36,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: "«35% dos inquiridos» acreditam que é verdade que a vacina MMR causa autismo nas crianças"
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
       No total dos inquiridos são 26% (4% dizem «de certeza» e 22% «provavelmente» verdade). Os 35% são só de quem usa
       IA para a saúde pelo menos uma vez por semana. A pergunta também era diferente: se está «provado» que a vacina

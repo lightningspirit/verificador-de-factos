@@ -1,0 +1,19 @@
+titulo: Ciência, vacinas e esperança de vida
+apresentacao: Vivemos hoje muito mais anos do que em 1900, e o aumento tem várias causas. Juntamos aqui o que já verificámos sobre o papel da ciência, da esperança de vida no século XX aos tratamentos em teste.
+perguntas:
+  - pergunta: Quanto aumentou a esperança de vida?
+    resposta: No mundo, passou de cerca de 32 anos em 1900 para 66,4 em 2000 e cerca de 73 em 2019. O valor de 1900 é uma estimativa. Há mais mortes por doenças crónicas, mas em cada idade o risco de morrer de doença cardiovascular ou de cancro baixou.
+    afirmacoes: [viver-mais-esperanca-vida-rapamicina#3, vacinas-esperanca-de-vida-cruelty-free#6, viver-mais-esperanca-vida-rapamicina#6]
+  - pergunta: Que parte se deve às vacinas?
+    resposta: Não encontrámos um cálculo para todo o século XX. Cerca de três quartos do aumento ocorreram até 1974, quando poucos bebés tinham vacinação de rotina. Desde então, as vacinas evitaram 154 milhões de mortes e explicam 40% da descida da mortalidade infantil no mundo.
+    afirmacoes: [vacinas-esperanca-de-vida-cruelty-free#1, vacinas-esperanca-de-vida-cruelty-free#14]
+  - pergunta: As vacinas causam autismo?
+    resposta: Os estudos não encontram ligação causal. Um comité da OMS analisou 31 e chegou a essa conclusão. O estudo de 1998 que lançou a ideia tinha 12 crianças e foi retirado em 2010. O secretário da Saúde dos EUA defende a ligação, e o site do CDC mudou em 2025 para dizer que não está excluída.
+    afirmacoes: [autismo-vacinas-cdc-o-que-saber#1, autismo-vacinas-cdc-o-que-saber#2, autismo-vacinas-cdc-o-que-saber#8, autismo-vacinas-cdc-o-que-saber#9, ia-saude-mitos-vacinas-inquerito-kff#9, ia-saude-mitos-vacinas-inquerito-kff#10, ia-saude-mitos-vacinas-inquerito-kff#11]
+  - pergunta: O que mostram os tratamentos em teste?
+    resposta: Uma vacina de mRNA contra o melanoma, dada com outro medicamento, reduziu em 42% o risco de o cancro voltar ou de morte. Ainda não está aprovada. A rapamicina prolongou a vida de ratinhos, mas esse resultado não é em pessoas.
+    afirmacoes: [vacina-mrna-melanoma-ensaio-fase-3#1, vacina-mrna-melanoma-ensaio-fase-3#2, vacina-mrna-melanoma-ensaio-fase-3#6, viver-mais-esperanca-vida-rapamicina#4, viver-mais-esperanca-vida-rapamicina#1]
+porSaber:
+  - A evolução antes de 1900 e em Portugal. Ainda não verificámos afirmações sobre estes dados.
+  - Quanto se deve a cada causa, como o saneamento, a alimentação, os antibióticos e as vacinas.
+  - Se a vacina contra o melanoma faz os doentes viver mais tempo. Ainda não há resultados finais.

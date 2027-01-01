@@ -1,0 +1,43 @@
+pergunta: A NASA inventou o velcro e o micro-ondas?
+ideia: O velcro, o micro-ondas e o teflon foram inventados pela NASA.
+tema: Ciência
+verificadoEm: 2027-01-01
+dadosAte: 2027-01-01
+modelo: { nome: Claude Fable 5.2, id: claude-fable-5-2 }
+versaoMetodo: "1.3"
+classificacao: incorreta
+motivo: É incorreta porque os três são anteriores à NASA, que só começou a funcionar em outubro de 1958. A própria NASA diz que não os inventou.
+resposta: Não. O teflon é de 1938, a patente do micro-ondas foi pedida em 1945 e o velcro é dos anos 40. A NASA, a agência espacial dos Estados Unidos, só nasceu em 1958. Usou o velcro e o teflon, e por isso ficaram ligados ao espaço. Mas criou outras coisas que usamos todos os dias.
+provas:
+  - texto: A NASA começou a funcionar a 1 de outubro de 1958. Nessa data, o velcro, o micro-ondas e o teflon já existiam.
+    fontes: [fundacao, lista, microondas]
+  - texto: «O velcro é da NASA.» Não. Um engenheiro suíço, George de Mestral, inventou-o nos anos 40. O pedido de patente mais antigo que encontrámos é de 1951, na Suíça. As missões Apollo usaram muito velcro para prender objetos.
+    fontes: [lista, velcro]
+  - texto: «O micro-ondas é da NASA.» Não. Percy Spencer, da empresa Raytheon, pediu a patente em 8 de outubro de 1945. O título da patente é «método de tratar alimentos». Um estudo de 2010, publicado pela NASA, põe o micro-ondas entre os produtos que as pessoas lhe atribuem por engano.
+    fontes: [microondas, historia]
+  - texto: «O teflon é da NASA.» Não. A empresa DuPont inventou-o em 1938. A NASA usou-o em escudos térmicos e fatos espaciais.
+    fontes: [lista]
+  - texto: «O Tang é da NASA.» Não. A General Foods criou este sumo em pó em 1957. O astronauta John Glenn bebeu-o em órbita em 1962, e ficou famoso.
+    fontes: [lista]
+  - texto: «Os berbequins sem fios são da NASA.» Não. A Black & Decker apresentou as primeiras ferramentas sem fios em 1961. Só depois trabalhou num projeto da NASA.
+    fontes: [lista]
+  - texto: A NASA também não inventou o código de barras, o detetor de fumo, o relógio de quartzo, o painel solar nem a ressonância magnética. Melhorou ou adaptou alguns deles.
+    fontes: [lista]
+verdade:
+  texto: A NASA criou tecnologia que usamos. O sensor de imagem CMOS, de um laboratório da NASA, abriu caminho às câmaras dos telemóveis. A espuma com memória nasceu em 1966, num contrato da NASA para bancos de avião. As lentes resistentes a riscos e as mantas térmicas de emergência também vêm de materiais da NASA.
+  fontes: [sensor, espuma, lista]
+origem:
+  texto: A NASA usou estes produtos em público, e isso ligou-os ao espaço. Segundo um estudo de 2010 publicado pela NASA, muitos aparelhos novos chegaram às casas na mesma época da corrida espacial, e as pessoas confundiram as duas coisas.
+  fontes: [lista, historia]
+limites:
+  - A lista do que a NASA inventou, ou não, é da própria NASA. Confirmámos o velcro e o micro-ondas nas patentes. Não confirmámos os outros produtos em fontes independentes.
+  - «Inventar» é difícil de medir. Muitos destes produtos juntam o trabalho de várias pessoas e empresas.
+  - A lista não é completa. Escolhemos os exemplos mais repetidos.
+fontes:
+  - { id: lista, entidade: NASA Spinoff, titulo: "Frequently Asked Questions", url: "https://spinoff.nasa.gov/faq", tipo: primaria }
+  - { id: velcro, entidade: Google Patents, titulo: "US2717437A. Velvet type fabric and method of producing same", data: "1955-09-13", url: "https://patents.google.com/patent/US2717437A/en", tipo: primaria }
+  - { id: microondas, entidade: Google Patents, titulo: "US2495429A. Method of treating foodstuffs", data: "1950-01-24", url: "https://patents.google.com/patent/US2495429A/en", tipo: primaria }
+  - { id: historia, entidade: NASA, titulo: "NASA's Space Shuttle: Perspectives on Technology Transfer", data: "2010", url: "https://spinoff.nasa.gov/sites/default/files/2021-07/AIAA-2010-8885-305.pdf", tipo: primaria }
+  - { id: sensor, entidade: NASA Spinoff, titulo: "CMOS Sensors Enable Phone Cameras, HD Video", data: "2017", url: "https://spinoff.nasa.gov/Spinoff2017/cg_1.html", tipo: primaria }
+  - { id: espuma, entidade: NASA Spinoff, titulo: "Forty-Year-Old Foam Springs Back With New Benefits", data: "2005", url: "https://spinoff.nasa.gov/Spinoff2005/ch_6.html", tipo: primaria }
+  - { id: fundacao, entidade: NASA, titulo: "NASA History", url: "https://www.nasa.gov/history/", tipo: primaria }

@@ -16,8 +16,9 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 4. Cria `src/content/verificacoes/<id>.yaml`. O link público é `/<tema>/<id>/`: o tema sem acentos e o nome do ficheiro. No nome do ficheiro, usa minúsculas, algarismos e hífenes. Usa um ficheiro existente como modelo. O formato está em `src/lib/esquema.ts`.
 5. Em `modelo`, põe o nome e o identificador exato do modelo que fez a verificação. Se não o sabes, repete a verificação. Não adivinhes.
 6. Se o site do artigo ainda não tem ícone, junta o favicon oficial em `src/assets/favicons/<domínio sem www>.png`, de preferência com 48 px ou mais. É opcional: sem ficheiro, a página não mostra ícone.
-7. Corre `npm test` e `npm run build`. Abre um pull request em rascunho, uma verificação por pull request. A descrição tem a secção «Dúvidas em aberto»: escreve «Nenhuma» ou lista cada uma, incluindo partes do artigo ou fontes de que depende uma classificação e que não abriste. O que não afeta nenhuma classificação vai para a secção «Limites». Quando a verificação está pronta, tira o pull request de rascunho.
-8. Não faças merge do teu pull request. Se é uma verificação nova sem dúvidas, lança um revisor independente (um subagente novo), que o revê e faz merge se passar. Todos os outros pull requests esperam pelo responsável pelo projeto. As regras estão em `docs/revisao-automatica.md`.
+7. Vê se a verificação muda uma temática ou um mito. Segue a secção «Manter temáticas e mitos atualizados».
+8. Corre `npm test` e `npm run build`. Abre um pull request em rascunho, uma verificação por pull request. A descrição tem a secção «Dúvidas em aberto»: escreve «Nenhuma» ou lista cada uma, incluindo partes do artigo ou fontes de que depende uma classificação e que não abriste. O que não afeta nenhuma classificação vai para a secção «Limites». A secção «Temáticas e mitos» diz o que muda nessas páginas, ou «Nada a mudar». Quando a verificação está pronta, tira o pull request de rascunho.
+9. Não faças merge do teu pull request. Se é uma verificação nova sem dúvidas, lança um revisor independente (um subagente novo), que o revê e faz merge se passar. Todos os outros pull requests esperam pelo responsável pelo projeto. As regras estão em `docs/revisao-automatica.md`.
 
 ## Regras de conteúdo
 
@@ -76,6 +77,22 @@ Um mito é uma ideia que circula sem autor nem data. Uma verificação trata de 
 - `afirmacoes` liga afirmações já verificadas, como `<id da verificação>#<número>`. A verificação mostra a ligação ao mito. Se mudares a ordem ou a classificação dessas afirmações, procura o `<id>` também em `src/content/mitos/`.
 - No telemóvel, «Método» sai do menu e fica no rodapé, para o menu caber numa linha.
 - Criar ou mudar um mito espera pelo responsável. Um mito por pull request, e não o juntes ao de uma verificação nova.
+
+## Manter temáticas e mitos atualizados
+
+Faz isto em cada verificação nova. Na maior parte dos casos, a resposta é «Nada a mudar».
+
+1. Lê as perguntas e as ideias publicadas: `grep -rE '^(titulo|ideia|  - pergunta):' src/content/tematicas src/content/mitos`. Abre só os ficheiros sobre o mesmo assunto.
+2. Uma página muda só se a verificação faz pelo menos uma destas coisas:
+   - Torna errada ou desatualizada uma frase, um número ou uma classificação da página.
+   - Responde a um ponto de `porSaber` ou de `limites`.
+   - Traz uma posição ou um facto sem o qual a resposta fica incompleta.
+   - Verifica a própria ideia de um mito. Se a resposta do mito não muda, junta só a ligação em `afirmacoes`.
+3. Não muda se a verificação só trata do mesmo assunto, repete o que a página já diz ou mede outra coisa, como preços pedidos em vez de preços de venda. Na dúvida, não mudes e indica o caso no pull request.
+4. Se o mesmo facto tem outra classificação numa temática ou num mito, há um erro numa das páginas. É uma dúvida em aberto: a verificação espera pelo responsável.
+5. Nos outros casos, a atualização não atrasa a verificação. Abre outro pull request depois do merge, porque o build só aceita afirmações que já estão no `main`. Um pull request por página alterada. Diz na descrição que verificação o causou e mostra o texto antes e depois. Espera pelo responsável.
+6. Muda só o necessário. Numa temática, a `resposta` continua a usar só as verificações ligadas. Num mito, se mudas a resposta, os números ou a classificação, abre de novo as fontes, atualiza `verificadoEm`, `dadosAte` e `modelo`, e escreve em `correcoes` o que mudou e porquê.
+7. Se faz falta uma temática ou um mito novo, escreve só a sugestão no pull request da verificação. Não o cries sem pedido.
 
 ## Glossário
 

@@ -1,0 +1,171 @@
+titulo: 'Viver mais: a esperança de vida duplicou, mas a rapamicina não reprograma células velhas'
+tema: Ciência
+verificadoEm: 2027-01-01
+resumo: >-
+  Há um erro importante: a rapamicina não reprograma células velhas. Essa é outra técnica. O número de centenários
+  tem mais de dez anos: em 2023 era já uma pessoa em cada 3.300 nos países ricos, e não uma em cada seis mil.
+  Confirma-se que a esperança de vida mundial mais do que duplicou desde 1900. O valor de 73,4 anos é de 2019,
+  antes da pandemia.
+artigo:
+  titulo: Estamos preparados para viver mais?
+  autor: Inês Pina
+  orgao: Observador
+  publicadoEm: 2023-06-03
+  url: https://observador.pt/opiniao/estamos-preparados-para-viver-mais/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo no site do Observador.
+dadosAte: 2027-01-01
+limites:
+  - O artigo atribui à National Geographic a ideia de que as crianças nascidas em 2022 e a partir de 2050 vão viver até aos 100 anos ou mais. São previsões e não as classificámos. O site da revista recusou o acesso, por isso não confirmámos a citação.
+  - A esperança de vida mundial em 1900 é uma estimativa. Nessa data, muitos países não tinham registos completos.
+  - A proporção de pessoas com mais de 110 anos vem de um estudo de 2012. Não encontrámos uma contagem mais recente para o conjunto dos países industrializados.
+  - A vida dividida em 20 anos de estudo, 45 de trabalho e 20 de reforma é um esquema geral da autora. Não a classificámos.
+  - As frases sobre a qualidade de vida dos idosos em Portugal, a inteligência artificial e o futuro do trabalho são opiniões ou previsões.
+afirmacoes:
+  - texto: A rapamicina reprograma células velhas para assumirem um estado mais novo
+    classificacao: incorreta
+    explicacao: >-
+      A rapamicina inibe a mTOR, uma proteína que regula o crescimento das células e a autofagia, que é a
+      reciclagem dos seus componentes. Reprogramar células é outra técnica: ativa nas células os genes Oct4, Sox2,
+      Klf4 e c-Myc. O artigo junta as duas.
+    fontes: [mtor, reprogramacao]
+    destaque: true
+  - texto: Nos países industrializados, cerca de uma em cada seis mil pessoas chega aos 100 anos
+    classificacao: enganadora
+    explicacao: >-
+      O número existe, mas é de 2009: uma em cada 5.945 pessoas nos países de rendimento elevado, segundo os dados da ONU.
+      Em 2023, ano do artigo, era uma em cada 3.300, quase o dobro do que diz o artigo. Na União Europeia era uma em
+      cada 3.950. As contas são nossas: população total a dividir pelas pessoas com 100 ou mais anos.
+    fontes: [centenarios, populacao, eurostat]
+    destaque: true
+  - texto: Entre 1900 e 2020, a esperança de vida humana mais do que duplicou, de 33 para 73,4 anos
+    classificacao: confirmada
+    explicacao: >-
+      As estimativas apontam para 32 anos em 1900, no mundo. O valor de 73,4 é o que a OMS indica para 2019. Em
+      2020, com a pandemia, a esperança de vida desceu para 72,5 anos segundo a OMS e 71,9 segundo a ONU. Com
+      qualquer destes valores, mais do que duplicou.
+    fontes: [owid-longa, oms-ev, owid-oms]
+    destaque: true
+  - texto: A rapamicina, usada contra a rejeição de transplantes, aumenta até 60% a esperança de vida de ratos de meia-idade
+    classificacao: confirmada
+    explicacao: >-
+      É o resultado máximo de um estudo de 2016, em machos com uma dose alta durante três meses. Os 60% contam só
+      o tempo de vida depois do tratamento. Desde o nascimento, o aumento foi de 16%. Com essa dose, as fêmeas
+      não viveram mais. São resultados em ratinhos, não em pessoas.
+    fontes: [bitto, bitto-xml]
+  - texto: O envelhecimento é o maior fator de risco para o cancro, a doença cardíaca, a Alzheimer, a diabetes tipo 2 e outras doenças
+    classificacao: confirmada
+    explicacao: >-
+      Um estudo na eLife indica a idade avançada como o maior fator de risco para a doença cardíaca, a artrite, o
+      cancro e a demência. Outro trabalho diz que, a seguir à idade, a obesidade é o maior fator para a diabetes
+      tipo 2. Na doença pulmonar obstrutiva crónica, a OMS destaca o tabaco e a poluição dentro de casa.
+    fontes: [bitto, obesidade, oms-dpoc]
+  - texto: O aumento da esperança de vida trouxe um grande aumento das doenças crónicas e degenerativas
+    classificacao: confirmada
+    explicacao: >-
+      As mortes por doenças não transmissíveis subiram de 31 milhões em 2000 para 41 milhões em 2019, segundo a OMS.
+      Mas o risco em cada idade baixou: com as idades ajustadas, a mortalidade caiu 27% nas doenças
+      cardiovasculares e 16% no cancro. Na diabetes, subiu 3%.
+    fontes: [oms-dnt]
+  - texto: Crê-se que o tempo de vida natural máximo dos seres humanos é de 120 a 125 anos
+    classificacao: confirmada
+    explicacao: >-
+      Há investigadores que defendem um limite de 125 anos, e o recorde é de 122. Mas não há consenso, e o artigo
+      não o diz: outros propuseram 115 anos e outros não veem um limite fixo. Um estudo de 2021 calcula em 89% a
+      probabilidade de alguém chegar aos 126 anos até 2100.
+    fontes: [limite-vida]
+  - texto: Nos países industrializados, uma em cada cinco milhões de pessoas vive para lá dos 110 anos
+    classificacao: confirmada
+    explicacao: É a estimativa de um estudo de 2012 sobre pessoas com 110 ou mais anos.
+    fontes: [supercentenarios]
+fontes:
+  - id: mtor
+    entidade: Nature Aging, via PubMed Central
+    titulo: Targeting the biology of aging with mTOR inhibitors
+    data: '2023'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10330278/
+    tipo: secundaria
+  - id: reprogramacao
+    entidade: Cell, via PubMed Central
+    titulo: In Vivo Amelioration of Age-Associated Hallmarks by Partial Reprogramming
+    data: '2016'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5679279/
+    tipo: primaria
+  - id: centenarios
+    entidade: Our World in Data, com dados da ONU
+    titulo: Número de pessoas com 100 ou mais anos
+    data: World Population Prospects 2024
+    url: https://ourworldindata.org/grapher/population-and-demography?age=ages_100_plus&indicator=population&sex=all&variant=estimates
+    tipo: secundaria
+  - id: populacao
+    entidade: Our World in Data, com dados da ONU
+    titulo: População total
+    data: World Population Prospects 2024
+    url: https://ourworldindata.org/grapher/population-and-demography?age=all&indicator=population&sex=all&variant=estimates
+    tipo: secundaria
+  - id: eurostat
+    entidade: Eurostat
+    titulo: População em 1 de janeiro, total e com 100 ou mais anos (demo_pjan)
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&sex=T&age=TOTAL&age=Y_OPEN&geo=EU27_2020&sinceTimePeriod=2021
+    tipo: primaria
+  - id: owid-longa
+    entidade: Our World in Data, com dados de Riley e da ONU
+    titulo: Esperança de vida, série longa
+    url: https://ourworldindata.org/grapher/life-expectancy?country=~OWID_WRL
+    tipo: secundaria
+  - id: oms-ev
+    entidade: OMS
+    titulo: 'GHE: Life expectancy and healthy life expectancy'
+    url: https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-life-expectancy-and-healthy-life-expectancy
+    tipo: primaria
+  - id: owid-oms
+    entidade: Our World in Data, com dados da OMS
+    titulo: Esperança de vida à nascença, 2000-2021
+    url: https://ourworldindata.org/grapher/life-expectancy-at-birth-who-gho?country=~OWID_WRL
+    tipo: secundaria
+  - id: bitto
+    entidade: eLife, via PubMed Central
+    titulo: Transient rapamycin treatment can increase lifespan and healthspan in middle-aged mice
+    data: '2016'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4996648/
+    tipo: primaria
+  - id: bitto-xml
+    entidade: eLife, via Europe PMC
+    titulo: O mesmo estudo, texto completo em XML
+    data: '2016'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4996648/fullTextXML
+    tipo: primaria
+  - id: obesidade
+    entidade: Innovation in Aging, via PubMed Central
+    titulo: Geroscience approaches to obesity (resumo de conferência)
+    data: '2021'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8969642/
+    tipo: secundaria
+  - id: oms-dpoc
+    entidade: OMS
+    titulo: Chronic obstructive pulmonary disease (COPD)
+    url: https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)
+    tipo: primaria
+  - id: oms-dnt
+    entidade: OMS
+    titulo: 'World Health Statistics 2023: a visual summary'
+    data: '2023'
+    url: https://www.who.int/data/stories/world-health-statistics-2023-a-visual-summary
+    tipo: primaria
+  - id: limite-vida
+    entidade: Demographic Research
+    titulo: Probabilistic forecasting of maximum human lifespan by 2100 using Bayesian population projections
+    data: '2021'
+    url: https://www.demographic-research.org/volumes/vol44/52/44-52.pdf
+    tipo: primaria
+  - id: supercentenarios
+    entidade: The Journals of Gerontology, via PubMed Central
+    titulo: Health span approximates life span among many supercentenarians
+    data: '2012'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3309876/
+    tipo: primaria

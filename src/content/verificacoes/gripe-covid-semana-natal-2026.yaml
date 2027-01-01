@@ -24,7 +24,7 @@ limites:
   - "Os dados são da semana de 21 a 27 de dezembro, que inclui o Natal. Podem ser revistos. Referem-se, em geral, a Portugal continental."
   - "O relatório n.º 212 tem trocas de semana em algumas páginas: indica «semana 51» em valores que correspondem à semana 52. Comparámos com o relatório n.º 211."
   - "O relatório n.º 212 não mostra a proporção de consultas por síndrome gripal: repete por lapso os dados das urgências. A subida vem só da conclusão da DGS."
-  - "Os dados de mortalidade por doenças respiratórias são da semana 51 e os da situação na Europa são da semana 50."
+  - "Não é claro a que semana se referem os 11,40% de mortes por doenças respiratórias. Os dados da situação na Europa são da semana 50."
   - "Não abrimos o boletim do INSA nem os dados originais das urgências. Usámos os relatórios da DGS."
   - "As recomendações de saúde da DGS, como usar a Linha SNS24 ou máscara, não são afirmações de facto e não foram classificadas."
 afirmacoes:
@@ -79,14 +79,15 @@ afirmacoes:
     fontes: [r212]
   - texto: "A mortalidade geral esteve dentro do esperado para a época do ano"
     classificacao: confirmada
-    explicacao: "A DGS diz que esteve dentro do esperado, mas com tendência crescente."
+    explicacao: "A DGS diz que esteve dentro do esperado, mas com tendência crescente. O EuroMOMO, com outro método, indicou um excesso ligeiro na semana 50."
     fontes: [r212]
   - texto: "A mortalidade por doenças respiratórias esteve estável e a mortalidade por Covid-19 a subir"
     classificacao: confirmada
     explicacao: >-
-      A proporção de mortes por doenças do sistema respiratório ficou estável, em 11,40%, com dados da semana 51. A
-      mortalidade específica por Covid-19 mostra uma tendência crescente.
-    fontes: [r212]
+      A DGS indica que a proporção de mortes por doenças do sistema respiratório ficou estável, em 11,40%. O relatório
+      n.º 212 atribui este valor à semana 51, mas o n.º 211 dava 10,65% para essa semana: pode ser uma troca de semana
+      ou uma revisão. A mortalidade específica por Covid-19 mostra uma tendência crescente.
+    fontes: [r212, r211]
   - texto: "A cobertura vacinal a partir dos 60 anos era de cerca de 28% (Covid-19) e 59% (gripe)"
     classificacao: confirmada
     explicacao: "Os valores exatos a 27 de dezembro eram 27,82% e 58,97%."

@@ -62,6 +62,21 @@ Uma categoria diz de que área é o artigo. Uma temática responde a perguntas s
 - Se corrigires uma verificação e mudares a ordem, o número ou a classificação das afirmações, procura o `<id>` em `src/content/tematicas/` e revê os números e as respostas.
 - Criar ou mudar uma temática espera pelo responsável. Não a juntes ao pull request de uma verificação nova: esse deixa de poder ter merge automático.
 
+## Mitos
+
+Um mito é uma ideia que circula sem autor nem data. Uma verificação trata de um artigo.
+
+- Um ficheiro por mito: `src/content/mitos/<id>.yaml`. O link é `/mitos/<id>/`. O formato está em `src/lib/mitos.ts`. Usa um ficheiro existente como modelo.
+- O título é uma pergunta e não dá a conclusão. `ideia` é a frase como se ouve, na versão mais comum e não na mais fácil de desmentir.
+- Inclui também ideias populares que se confirmam. Escolhe ideias de áreas diferentes, sem favorecer nenhum lado político.
+- Usa as cinco classificações e as regras de conteúdo. `motivo` diz porque é essa e não outra. O mesmo facto tem a mesma classificação nas verificações.
+- Um mito não tem índice, `central`, `autor`, `citado` nem `pessoas`.
+- Precisa de pelo menos uma fonte primária. Abre todas as fontes que citas.
+- `verdade` diz o que está certo na ideia. `origem` diz de onde vem: se não encontraste a origem, escreve isso.
+- `afirmacoes` liga afirmações já verificadas, como `<id da verificação>#<número>`. A verificação mostra a ligação ao mito. Se mudares a ordem ou a classificação dessas afirmações, procura o `<id>` também em `src/content/mitos/`.
+- No telemóvel, «Método» sai do menu e fica no rodapé, para o menu caber numa linha.
+- Criar ou mudar um mito espera pelo responsável. Um mito por pull request, e não o juntes ao de uma verificação nova.
+
 ## Glossário
 
 O glossário explica siglas, instituições e conceitos que aparecem nas verificações. As ligações são automáticas: não as escrevas no texto.

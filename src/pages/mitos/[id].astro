@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Autoria from '../../components/Autoria.astro';
+import Aviso from '../../components/Aviso.astro';
 import Classe from '../../components/Classe.astro';
 import ComTermos from '../../components/ComTermos.astro';
 import Definicoes from '../../components/Definicoes.astro';
@@ -27,6 +28,7 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
       <div>
         <p class="nota"><a class="tema" href="/mitos/">Mitos</a> · {d.tema} · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
         <h1>{d.pergunta}</h1>
+        <Aviso publicadoEm={d.verificadoEm} mito />
         <section class="resumo"><h2><mark>Em resumo</mark></h2><p class="lead"><ComTermos pedacos={resposta} /></p></section>
       </div>
       <aside class="ideia" aria-label="A ideia e a classificação">

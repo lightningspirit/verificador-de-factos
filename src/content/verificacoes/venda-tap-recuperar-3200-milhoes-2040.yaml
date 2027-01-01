@@ -1,10 +1,10 @@
-titulo: Recuperar os 3.200 milhões da TAP até 2040 depende de as ações da Lufthansa subirem muito
+titulo: 'A Lufthansa não pagou dividendos em quatro dos últimos dez anos'
 tema: Transportes
 verificadoEm: 2026-12-31
 resumo: >-
-  A venda total da TAP vale 2.552 milhões de euros, dos quais 488 milhões em ações da Lufthansa. Aos dividendos atuais, faltariam ainda
-  cerca de 380 milhões para os 3.200 milhões em 2040. A conta só fecha se as ações subirem perto de 77%. E a Lufthansa não pagou
-  dividendos em quatro dos últimos dez anos.
+  O primeiro-ministro disse que a Lufthansa paga dividendos «praticamente todos os anos». Não pagou em quatro dos últimos
+  dez. Os valores da venda e da injeção na TAP estão certos: 2.552 milhões de euros pela venda total, dos quais 488 milhões
+  em ações, e mais de 3.200 milhões injetados. A recuperação desse valor até 2040 é uma previsão, e não a classificámos.
 artigo:
   titulo: Montenegro afasta imposição temporal mas quer agarrar “oportunidade de ouro” na venda de 100% da TAP
   autor: Alberto Teixeira
@@ -14,14 +14,19 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no ECO.
 dadosAte: 2026-12-31
 limites:
-  - O índice avalia as afirmações de Luís Montenegro que o artigo cita. O artigo atribui-as corretamente, mas não as confronta com dados.
-  - A recuperação até 2040 é uma previsão. Avaliámos as contas e os pressupostos, e não o que vai acontecer.
+  - >-
+    Verificámos as afirmações de Luís Montenegro que o artigo cita. O artigo atribui-as corretamente, mas não as confronta
+    com dados.
+  - >-
+    A frase «Até 2040, grosso modo, podemos, efetivamente, recuperar os mais de 3.200 milhões de euros» é uma previsão. Aos
+    valores atuais, a venda e 13 anos de dividendos ficam 377 milhões abaixo desse valor. Para a conta fechar, as ações teriam de valer mais
+    77%. O Governo conta com 1.400 milhões entre ações e dividendos. A conta não inclui a inflação.
   - O nosso cálculo usa 5% do grupo após a emissão de novas ações (63,1 milhões de ações), 0,33 euros por ação e 13 dividendos, de 2028 a 2040. Não inclui impostos.
   - A proposta para os restantes 50,1% não é vinculativa e depende de aprovação no Parlamento.
   - Não encontrámos publicado o cálculo completo dos assessores do Governo. Usámos o resumo feito pelo ECO.
@@ -30,25 +35,15 @@ pessoas:
     cargo: primeiro-ministro
     data: 2026-12-07
 afirmacoes:
-  - texto: «Até 2040, grosso modo, podemos, efetivamente, recuperar os mais de 3.200 milhões de euros»
-    autor: Luís Montenegro
-    classificacao: enganadora
-    explicacao: >-
-      A venda total vale 2.552 milhões. Aos valores atuais, 13 anos de dividendos dão cerca de 271 milhões. Faltam 377 milhões. As
-      ações, avaliadas em 488 milhões, teriam de valer 865 milhões, mais 77%. O Governo conta com 1.400 milhões entre
-      ações e dividendos, mas o artigo não refere essa condição. A conta também ignora a inflação: 3.200 milhões em 2040 valem menos do que
-      quando foram pagos.
-    fontes: [eco-proposta, lufthansa-acao]
-    central: true
-    destaque: true
   - texto: A Lufthansa «tem dado praticamente todos os anos dividendos»
     autor: Luís Montenegro
     classificacao: incorreta
     explicacao: >-
       Nos dez exercícios de 2016 a 2025, não houve dividendo em quatro: 2019, 2020, 2021 e 2022. Voltou a haver em 2023 e
       2024, com 0,30 euros por ação. Para 2025, a proposta foi de 0,33 euros. A política do grupo é distribuir 20% a 40% do lucro, por isso o valor muda com os resultados.
-    fontes: [lufthansa-dez-anos, lufthansa-dividendo]
+    fontes: [lufthansa-dez-anos, lufthansa-dividendo, lufthansa-acao]
     destaque: true
+    central: true
   - texto: A venda de 100% rende «cerca de 2.500 milhões de euros em pagamento»
     autor: Luís Montenegro
     classificacao: confirmada
@@ -106,3 +101,9 @@ fontes:
     data: 7 de dezembro de 2026
     url: https://24noticias.sapo.pt/economia/artigos/montenegro-defende-privatizacao-de-100-da-tap-se-dependesse-de-mim-ou-do-governo-ja-estava-decidido
     tipo: secundaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      Retirámos a afirmação sobre a recuperação de 3.200 milhões até 2040, que era enganadora. É uma previsão, e o método não
+      classifica previsões. A conta passou para os limites. Mudámos o título e o resumo. Ficam quatro afirmações, e a página
+      deixou de ter índice (era 6).

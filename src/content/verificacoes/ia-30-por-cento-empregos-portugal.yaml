@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Texto completo lido na página do SAPO em 31 de dezembro de 2026.
@@ -37,10 +37,11 @@ afirmacoes:
     central: true
     destaque: true
   - texto: Estudos da Fundação Francisco Manuel dos Santos e da Randstad indicam entre 28,8% e 29% dos empregos
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
-      Só a Fundação tem este valor: 28,8% no comunicado e 28,9% no estudo. O estudo da Randstad indica 9,7%. Nele, os
-      29% são outra coisa: o peso dos novos empregos criados pela IA no setor da informática e telecomunicações.
+      Só a Fundação tem este valor: 28,8% no comunicado e 28,9% no estudo. O estudo da Randstad indica 9,7%. Os 29% também
+      estão nesse estudo, mas são outra coisa: o peso dos novos empregos criados pela IA no setor da informática e
+      telecomunicações.
     fontes: [ffms, ffms-comunicado, randstad]
     destaque: true
   - texto: As funções mais vulneráveis são as administrativas e as de processamento de linguagem
@@ -70,16 +71,16 @@ afirmacoes:
     classificacao: enganadora
     explicacao: >-
       Os cortes são reais: cerca de 16 mil na Amazon, em janeiro, e 8 mil anunciados na Meta. Mas a Amazon falou em
-      reduzir burocracia e níveis de chefia. O presidente da Meta ligou os cortes ao custo do investimento em IA. Gastar
+      reduzir burocracia e níveis de chefia. A Meta disse que os cortes servem para gerir a empresa com mais eficiência e compensar outros investimentos, como os da IA. Gastar
       mais em IA não é o mesmo que substituir pessoas por IA.
-    fontes: [eco-amazon, forbes-meta]
+    fontes: [eco-amazon, observador-meta]
   - texto: Mais de 38 mil postos foram eliminados globalmente devido à IA generativa, segundo o The Wall Street Journal
     classificacao: nao-verificavel
     explicacao: >-
-      Não encontrámos a notícia original. Em março, o Dinheiro Vivo indicou 38.645 despedimentos em empresas
-      tecnológicas, até meados desse mês, sem separar os que resultam da IA. Nos Estados Unidos, a IA foi citada em
-      121.401 cortes anunciados até outubro, cerca de 20% do total.
-    fontes: [dv-38mil, challenger]
+      Não encontrámos a notícia original. O valor mais próximo que encontrámos é outro: 38.579 cortes anunciados em maio de
+      2026 com a IA como motivo, mas só nos Estados Unidos e num só mês. Não sabemos se é este o valor do artigo. Até
+      outubro, foram 121.401 nos Estados Unidos, cerca de 20% do total.
+    fontes: [challenger-maio, challenger]
 fontes:
   - id: ffms
     entidade: Fundação Francisco Manuel dos Santos
@@ -104,6 +105,12 @@ fontes:
     titulo: Job Cut Announcement Report, October 2026
     data: novembro de 2026
     url: https://www.challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf
+    tipo: primaria
+  - id: challenger-maio
+    entidade: Challenger, Gray & Christmas
+    titulo: Job Cut Announcement Report, May 2026
+    data: 4 de junho de 2026
+    url: https://www.challengergray.com/wp-content/uploads/2026/06/Challenger-Report-May-2026.pdf
     tipo: primaria
   - id: eco-algoritmos
     entidade: ECO
@@ -141,15 +148,15 @@ fontes:
     data: 28 de janeiro de 2026
     url: https://eco.sapo.pt/2026/01/28/amazon-vai-despedir-mais-16-mil-funcionarios-corporate-face-ao-avanco-da-ia/
     tipo: secundaria
-  - id: forbes-meta
-    entidade: Forbes Portugal, via SAPO
-    titulo: Mark Zuckerberg afirma que os custos com IA contribuíram para o despedimento de 8 mil funcionários
-    data: 3 de maio de 2026
-    url: https://sapo.pt/artigo/mark-zuckerberg-afirma-que-os-custos-com-ia-contribuiram-para-o-despedimento-de-8-mil-funcionarios-69f70439a64bf33626118241
+  - id: observador-meta
+    entidade: Observador
+    titulo: Meta coloca cerca de 8 mil trabalhadores em lay-off no âmbito de aposta em Inteligência Artificial
+    data: 24 de abril de 2026
+    url: https://observador.pt/2026/04/24/meta-coloca-cerca-de-8-mil-trabalhadores-em-lay-off-no-ambito-de-aposta-em-inteligencia-artificial/
     tipo: secundaria
-  - id: dv-38mil
-    entidade: Dinheiro Vivo, via SAPO
-    titulo: 'Despedimentos em massa: IA substitui 38 mil trabalhadores desde o início do ano'
-    data: 19 de março de 2026
-    url: https://sapo.pt/artigo/despedimentos-em-massa-ia-substitui-38-mil-trabalhadores-desde-o-inicio-do-ano-69bbee4d6e34c9d62a43ec02
-    tipo: secundaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      A afirmação sobre a Fundação Francisco Manuel dos Santos e a Randstad passou de incorreta a enganadora: os números
+      existem nos dois estudos, mas no da Randstad medem outra coisa. Trocámos uma fonte e retirámos outra, porque os links deixaram de funcionar. O índice
+      passou de 2 para 2,5.

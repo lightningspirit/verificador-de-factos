@@ -1,10 +1,9 @@
-titulo: Brasileiros são 31% dos estrangeiros, mas há mais 42 mil residentes, e não 38 mil
+titulo: 'Brasileiros são 31% dos estrangeiros, mas o artigo erra no número e no sexo dos menores'
 tema: Imigração
 verificadoEm: 2026-12-31
 resumo: >-
-  O título está certo: os brasileiros são 31,1% dos 1.585.854 estrangeiros que a AIMA conta, e o crescimento
-  abrandou. Mas o aumento num ano foi de 42.157 pessoas, e não de 38 mil. O artigo erra também o número e o sexo dos
-  menores e três valores por país e por local. Os dados sobre idade ativa e distritos conferem.
+  O título está certo: os brasileiros são 31,1% dos 1.585.854 estrangeiros que a AIMA conta, e o crescimento abrandou. O
+  aumento num ano foi de 42.157 pessoas: o artigo diz 38 mil. O artigo erra o número e o sexo dos menores. Há também erros pequenos em três valores por país e por local. Os dados sobre idade ativa e distritos conferem.
 artigo:
   titulo: Brasileiros são quase um terço dos 1,58 milhões de estrangeiros em Portugal. Crescimento abranda face a anos anteriores, diz AIMA
   autor: Agência Lusa
@@ -14,7 +13,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Observador.
@@ -44,10 +43,10 @@ afirmacoes:
     fontes: [aima-2025, eco-ine]
     central: true
   - texto: Há mais 38 mil residentes estrangeiros do que em 2024
-    classificacao: incorreta
+    classificacao: confirmada
     explicacao: >-
-      São mais 42.157. A AIMA indica 1.543.697 no fim de 2024 e 1.585.854 no fim de 2025. O próprio artigo apresenta os dois
-      totais, e a diferença entre eles não é 38 mil.
+      O valor exato é 42.157, um desvio de 9,9%. A AIMA indica 1.543.697 no fim de 2024 e 1.585.854 no fim de 2025. O próprio
+      artigo apresenta os dois totais, e a diferença entre eles não é 38 mil. O crescimento abrandou, como o artigo diz.
     fontes: [aima-2025]
     destaque: true
   - texto: 84,6% dos estrangeiros têm entre 18 e 64 anos, 9,1% são menores e 6,3% têm 65 ou mais anos
@@ -64,10 +63,10 @@ afirmacoes:
       do sexo masculino, com 73.994 rapazes e 70.352 raparigas.
     fontes: [aima-2025]
   - texto: Vivem em Portugal 53.304 nepaleses. Há 53.683 estrangeiros em Cascais e 166.124 no distrito de Faro
-    classificacao: incorreta
+    classificacao: confirmada
     explicacao: >-
-      Os três números estão errados. O relatório indica 56.304 nepaleses, 56.383 estrangeiros em Cascais e 167.124 em Faro.
-      Só com o valor certo de Faro é que os quatro maiores distritos somam o total que o artigo apresenta.
+      Os três números têm algarismos errados, com desvios até 5,3%. Os valores exatos são 56.304 nepaleses, 56.383
+      estrangeiros em Cascais e 167.124 em Faro. A ideia não muda.
     fontes: [aima-2025]
   - texto: O total de 1.543.697 estrangeiros em 2024 é o quádruplo do de 2017
     classificacao: confirmada
@@ -123,3 +122,7 @@ correcoes:
     descricao: >-
       «O quádruplo de 2017» passou de enganadora a confirmada: o valor exato é 3,7 vezes, um desvio inferior a
       10%. O índice passou de 6 para 6,5.
+  - data: 2027-01-01
+    descricao: >-
+      «Mais 38 mil residentes» e os valores do Nepal, de Cascais e de Faro passaram de incorretas a confirmadas. Os desvios
+      são até 10% e a conclusão não muda. Os valores exatos estão nas explicações. Mudámos o título. O índice passou de 6,5 para 8.

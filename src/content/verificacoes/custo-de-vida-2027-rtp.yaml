@@ -15,7 +15,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Texto completo lido na página da RTP em 31 de dezembro de 2026.
@@ -31,8 +31,9 @@ afirmacoes:
   - texto: Na Madeira, o salário mínimo aumenta para 1.000 euros
     classificacao: incorreta
     explicacao: >-
-      O Governo Regional aprovou 1.050 euros a 17 de dezembro, duas semanas antes do artigo. São mais 70 euros do que os
-      980 de 2026. Com o valor do artigo, a subida seria só de 20 euros. A própria RTP tinha noticiado os 1.050 euros.
+      O Governo Regional aprovou 1.050 euros a 17 de dezembro, duas semanas antes do artigo. São mais 70 euros do que os 980
+      de 2026. Com o valor do artigo, a subida seria só de 20 euros. A própria RTP tinha noticiado os 1.050 euros. É um valor
+      fixado por lei, e por isso a tolerância de 10% não se aplica.
     fontes: [rtp-madeira]
     destaque: true
   - texto: O Orçamento do Estado aumenta para mil euros o limite da dedução das rendas no IRS
@@ -351,3 +352,8 @@ fontes:
     data: 2 de dezembro de 2026
     url: https://sapo.pt/artigo/galp-aumenta-precos-da-luz-e-do-gas-em-janeiro-familias-podem-pagar-mais-7-30-euros-por-mes-6b0fd399c5870b6e08cdd3ce
     tipo: secundaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      Explicámos porque o salário mínimo da Madeira é incorreta, apesar de o desvio ser inferior a 10%: o valor é fixado por
+      lei. As classificações e o índice não mudaram.

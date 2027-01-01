@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado pela RTP. Não vimos o vídeo da entrevista.
@@ -34,9 +34,10 @@ afirmacoes:
     autor: Carlos Guimarães Pinto
     classificacao: confirmada
     explicacao: >-
-      De 2015 a 2023, a despesa subiu 27,0 mil milhões, de 86,7 para 113,6. De 2023 a 2027, sobe 29,4 mil milhões, para 143,1. Em
-      percentagem é o contrário: 31% em oito anos e 26% em quatro, embora o ritmo anual seja agora maior. Os valores não descontam a inflação. Face ao
-      PIB, a despesa desceu de 48,3% para 42,0% com Costa e volta a 42,0% em 2027.
+      De 2015 a 2023, a despesa subiu 27,0 mil milhões, de 86,7 para 113,6. De 2023 a 2027, sobe 29,4 mil milhões, para
+      143,1. Em percentagem é o contrário: 31% em oito anos e 26% em quatro, embora o ritmo anual seja agora maior. Fica
+      confirmada porque a frase fala de quanto sobe a despesa, e em euros está certa. Os valores não descontam a inflação.
+      Face ao PIB, a despesa desceu de 48,3% para 42,0% com Costa e volta a 42,0% em 2027.
     fontes: [eurostat-despesa, oe2027]
     central: true
     destaque: true
@@ -123,3 +124,7 @@ fontes:
     data: 10 de abril de 2025
     url: https://eco.sapo.pt/2025/04/10/programa-eleitoral-il-quer-privatizar-tap-caixa-geral-de-depositos-rtp-e-cp
     tipo: secundaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      Explicámos porque a afirmação sobre a despesa pública fica confirmada. As classificações não mudaram.

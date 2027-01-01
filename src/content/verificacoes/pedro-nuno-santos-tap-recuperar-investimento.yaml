@@ -1,10 +1,10 @@
-titulo: Montenegro falou mesmo em «crime» na TAP, mas recuperar o investimento ainda não é certo
+titulo: 'Montenegro falou mesmo em «crime político e financeiro» na TAP'
 tema: Transportes
 verificadoEm: 2026-12-31
 resumo: >-
-  Luís Montenegro disse, em 2022 e em 2023, que o que foi feito na TAP era um «crime político e financeiro». A Comissão Europeia concluiu que,
-  sem o auxílio do Estado, a companhia teria de declarar insolvência. Mas a venda já decidida vale 1.201 milhões de euros, cerca de um terço do
-  que o Estado pôs na TAP. Recuperar tudo depende de uma segunda venda, das ações da Lufthansa e dos dividendos.
+  Luís Montenegro disse, em 2022 e em 2023, que o que foi feito na TAP era um «crime político e financeiro». A Comissão
+  Europeia concluiu que, sem o auxílio do Estado, a companhia teria de declarar insolvência. Não encontrámos a frase de que
+  era «impossível» recuperar o investimento. Recuperar o investimento é uma previsão, e não a classificámos.
 artigo:
   titulo: 'Pedro Nuno Santos sobre a TAP: “Foi um dia divertido. Montenegro disse que era crime político e financeiro”'
   autor: Jornal Económico
@@ -14,32 +14,26 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Jornal Económico.
 dadosAte: 2026-12-31
 limites:
-  - O índice avalia as afirmações de Pedro Nuno Santos numa entrevista à CNN Portugal, citadas no artigo, e os números que o artigo acrescenta.
-    A entrevista completa não foi vista.
+  - >-
+    Verificámos as afirmações de Pedro Nuno Santos numa entrevista à CNN Portugal, citadas no artigo, e os números que o
+    artigo acrescenta. Não vimos a entrevista completa.
   - O que teria acontecido sem o resgate não se pode observar. Usámos a conclusão da Comissão Europeia, feita na altura com as contas da empresa.
   - Não avaliámos se o resgate foi uma boa decisão. É uma opinião.
-  - A proposta para os restantes 50,1% da TAP não é vinculativa e precisa de aprovação.
+  - >-
+    A frase «nós vamos recuperar o investimento que foi feito na TAP» é uma previsão. A venda decidida, de 49,9%, vale 1.201 milhões de
+    euros, ou 36% dos 3.344 milhões que o Estado pôs na TAP. Com a segunda fase, o total sobe para 2.552 milhões, ou 76%. O resto depende
+    de dividendos e da subida das ações da Lufthansa. A proposta para os restantes 50,1% não é vinculativa e precisa de aprovação.
 pessoas:
   - nome: Pedro Nuno Santos
     cargo: antigo ministro das Infraestruturas
     data: 2026-10-15
 afirmacoes:
-  - texto: «Nos termos deles, nós vamos recuperar o investimento que foi feito na TAP»
-    autor: Pedro Nuno Santos
-    classificacao: enganadora
-    explicacao: >-
-      O Estado pôs 3.344 milhões de euros na TAP. A venda decidida, de 49,9%, vale 1.201 milhões, ou 36%. Com a segunda fase, que não está decidida,
-      o total sobe para 2.552 milhões, ou 76%, e inclui 488 milhões em ações da Lufthansa. O resto depende de dividendos e da subida dessas ações.
-      É o cenário do Governo, não um resultado garantido.
-    fontes: [eco-proposta]
-    central: true
-    destaque: true
   - texto: «Luís Montenegro disse que era um crime político e financeiro»
     autor: Pedro Nuno Santos
     classificacao: confirmada
@@ -47,11 +41,14 @@ afirmacoes:
       Disse-o em 1 de outubro de 2022, em Montemor-o-Velho: «Foi um crime político e financeiro, que tem custos». Voltou a acusar o Governo de
       «crime político e crime financeiro» em outubro de 2023. Falava da forma como o Governo conduziu todo o processo da TAP.
     fontes: [observador-2022, eco-2023]
+    central: true
+    destaque: true
   - texto: Luís Montenegro disse «que era impossível algum dia recuperar o investimento»
     autor: Pedro Nuno Santos
     classificacao: nao-verificavel
     explicacao: >-
-      Não encontrámos esta frase nem uma equivalente nas declarações de Luís Montenegro que consultámos. Isso não prova que não a tenha dito.
+      Não encontrámos esta frase nem uma equivalente nas declarações de Luís Montenegro que consultámos. Isso não prova que
+      não a tenha dito. Sem uma declaração para comparar, não é possível confirmar nem desmentir.
     fontes: []
   - texto: A venda «só existiu porque […] houve um Governo que resgatou e salvou a TAP»
     autor: Pedro Nuno Santos
@@ -97,3 +94,7 @@ correcoes:
     descricao: >-
       A página deixou de ter índice (era 7,5). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
       classificações não mudaram.
+  - data: 2027-01-01
+    descricao: >-
+      Retirámos a afirmação sobre a recuperação do investimento, que era enganadora. É uma previsão, e o método não
+      classifica previsões. A conta passou para os limites. Mudámos o título e o resumo. A página continua sem índice.

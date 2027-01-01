@@ -25,7 +25,8 @@ limites:
   - Os dados de 2025 das contas nacionais são provisórios.
   - O Eurostat não separa aqui o setor privado. Retirámos a administração pública, a educação e a saúde do total. É uma aproximação, porque há empresas privadas nestas áreas.
   - Os dados de outubro dos Estados Unidos saíram depois da conferência. Não sabemos que fonte o orador usou.
-  - As opiniões sobre a habitação, a imigração e as políticas dos Estados Unidos não contam para o índice.
+  - >-
+    As opiniões sobre a habitação, a imigração e as políticas dos Estados Unidos não foram classificadas.
 pessoas:
   - nome: Mário Centeno
     cargo: antigo governador do Banco de Portugal

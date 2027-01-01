@@ -12,7 +12,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o artigo completo. Não ouvimos o discurso.
@@ -32,7 +32,7 @@ afirmacoes:
     classificacao: enganadora
     explicacao: >-
       A diferença é real, mas menor. Em agosto de 2026, a botija de butano de 13 kg tinha um preço médio anunciado de 35,96 euros. Tinha sido de 37,31 em maio. Em Espanha, o máximo desde 21 de julho era de 1,1757 euros por quilo sem impostos. Com IVA de 21%, uma botija de 12,5 kg fica perto de 18 euros. Por quilo, o preço português era quase o dobro.
-    fontes: [erse, boe]
+    fontes: [erse, erse-junho, boe]
     central: true
     destaque: true
   - texto: "As parcerias público-privadas custam 1.500 milhões de euros"
@@ -71,6 +71,12 @@ fontes:
     titulo: "GPL engarrafado: relatório mensal de supervisão de preços, setembro de 2026"
     data: "setembro de 2026"
     url: https://www.erse.pt/media/wfpniy2h/relat%C3%B3rio-mensal-set2026.pdf
+    tipo: primaria
+  - id: erse-junho
+    entidade: ERSE
+    titulo: "GPL engarrafado: relatório mensal de supervisão de preços, junho de 2026"
+    data: "junho de 2026"
+    url: https://www.erse.pt/media/1evosild/relat%C3%B3rio-mensal-jun2026.pdf
     tipo: primaria
   - id: boe
     entidade: Boletín Oficial del Estado
@@ -120,3 +126,7 @@ fontes:
     data: "2026"
     url: https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp_rel-05-2026.pdf
     tipo: primaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      Juntámos a fonte do preço de 37,31 euros em maio. As classificações e o índice não mudaram.

@@ -14,13 +14,13 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Observador.
 dadosAte: 2026-12-31
 limites:
-  - O índice avalia as afirmações sobre habitação que Pedro Nuno Santos fez numa entrevista à SIC e que o artigo cita. Não avalia o trabalho do
+  - Verificámos as afirmações sobre habitação que Pedro Nuno Santos fez numa entrevista à SIC e que o artigo cita. Não avaliámos o trabalho do
     jornalista nem as opiniões sobre as acampadas.
   - Não encontrámos uma contagem oficial de todas as casas em obra em abril de 2024. Usámos as casas com financiamento contratado ou aprovado
     e a contagem de abril de 2025, que é das casas contratadas com os municípios.
@@ -62,9 +62,12 @@ afirmacoes:
     autor: Luís Montenegro
     classificacao: enganadora
     explicacao: >-
-      Em agosto de 2026 estavam concluídas 31.792 casas. Concluída não é o mesmo que entregue a uma família: no fim de 2025, só 2.401 de 18.778
-      casas concluídas tinham sido entregues. Além disso, só cerca de 12.000 são novas soluções de habitação. As outras são sobretudo reabilitações.
-    fontes: [eco-outubro, eco-maio, cna-2026]
+      Uma notícia no site do Governo, de 30 de setembro de 2026, diz que o plano «já permitiu entregar 32 mil habitações este
+      ano». É o texto do site, e não uma citação do primeiro-ministro. Na véspera, Luís Montenegro tinha dito «já terminámos
+      cerca de 32/33 mil». Em agosto estavam concluídas 31.792 casas. Concluída não é o mesmo que entregue a uma família: no
+      fim de 2025, só 2.401 de 18.778 casas concluídas tinham sido entregues. Além disso, só cerca de 12.000 são novas
+      soluções de habitação. As outras são sobretudo reabilitações.
+    fontes: [governo-setembro, eco-setembro, eco-outubro, eco-maio, cna-2026]
 fontes:
   - id: cna-2024
     entidade: Comissão Nacional de Acompanhamento do PRR
@@ -84,6 +87,18 @@ fontes:
     data: abril de 2026
     url: https://cnaprr.pt/wp-content/uploads/2026/04/CNAPRR-Relatorio-1_2026.pdf
     tipo: primaria
+  - id: governo-setembro
+    entidade: Governo de Portugal
+    titulo: Primeiro-Ministro reafirma a prioridade de aumentar a oferta de habitação em Portugal
+    data: 30 de setembro de 2026
+    url: https://portugal.gov.pt/pt/gc25/comunicacao/noticias/primeiro-ministro-reafirma-a-prioridade-de-aumentar-a-oferta-de-habitacao-em-portugal
+    tipo: primaria
+  - id: eco-setembro
+    entidade: ECO
+    titulo: Montenegro promete levar política de habitação até ao fim sem se deixar intimidar
+    data: 29 de setembro de 2026
+    url: https://eco.sapo.pt/2026/09/29/montenegro-promete-levar-politica-de-habitacao-ate-ao-fim-sem-se-deixar-intimidar/
+    tipo: secundaria
   - id: eco-outubro
     entidade: ECO
     titulo: Há 31.792 casas concluídas no PRR. Só 12 mil são novas
@@ -107,3 +122,6 @@ correcoes:
     descricao: >-
       A página deixou de ter índice (era 3). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
       classificações não mudaram.
+  - data: 2027-01-01
+    descricao: >-
+      Juntámos duas fontes sobre as 32 mil casas: uma notícia do site do Governo e uma declaração de Luís Montenegro. As classificações não mudaram.

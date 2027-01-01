@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Fable 5.2
   id: claude-fable-5-2
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo em 31 de dezembro de 2026. Os gráficos são imagens e não foram verificados.
@@ -60,10 +60,10 @@ afirmacoes:
       São 123.053 casas em 2021, cerca de 2% de todos os alojamentos. Se contarmos só as residências habituais, são 3%.
     fontes: [eco-publica, housing-europe]
   - texto: Nos 50 anos do 25 de Abril havia apenas 1.400 casas construídas
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
-      O número é de setembro de 2023, não de abril de 2024. Em novembro de 2023 já havia 2.100 casas
-      entregues, mais 50%.
+      O número existe, mas é de setembro de 2023, não de abril de 2024. Em novembro de 2023 já havia 2.100 casas entregues,
+      mais 50%.
     fontes: [poligrafo-1400, negocios-2100]
     destaque: true
   - texto: O pacote Mais Habitação foi apresentado em fevereiro de 2023
@@ -82,8 +82,10 @@ afirmacoes:
     fontes: [ine-fogos]
     destaque: true
   - texto: Mais de 26 mil casas entraram no mercado em 2025
-    classificacao: desatualizada
-    explicacao: O INE atualizou o valor em julho de 2026, antes do artigo. São 27.301 casas.
+    classificacao: confirmada
+    explicacao: >-
+      O valor atualizado é de 27.301 casas. O INE publicou-o em julho de 2026, antes do artigo. O desvio é de cerca de 5% e a
+      conclusão não muda.
     fontes: [ine-fogos]
     destaque: true
   - texto: Outras 42 mil casas foram licenciadas em 2025
@@ -258,3 +260,7 @@ correcoes:
       Refizemos a verificação com o texto completo do artigo e com as tabelas do INE. Juntámos sete
       afirmações. «109.720 casas» passou de incorreta a confirmada, pela regra nova dos números (desvio de 7%).
       O índice passou de 7 para 7,5.
+  - data: 2027-01-01
+    descricao: >-
+      «Mais de 26 mil casas» passou de desatualizada a confirmada. Pela regra nova, um dado revisto até 10%, sem mudar a
+      conclusão, fica confirmado com o valor novo. «1.400 casas» passou de incorreta a enganadora: o número existe, mas é de outra data. O índice passou de 7,5 para 8.

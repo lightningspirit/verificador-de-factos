@@ -70,7 +70,7 @@ afirmacoes:
       A Construção Pública tinha em carteira 3.606 casas, com conclusão prevista até 2028. Foi alvo de um processo
       de execução fiscal e pagou impostos em 2026. O valor e a origem da dívida não são conhecidos. O prazo
       das obras ainda não terminou.
-    fontes: [cnn-construcao, construir]
+    fontes: [cnn-construcao]
   - texto: O debate foi no parlamento, com o ministro Miguel Pinto Luz
     classificacao: confirmada
     explicacao: O debate setorial foi a 16 de dezembro, na véspera da publicação do artigo.
@@ -81,7 +81,7 @@ afirmacoes:
     explicacao: >-
       Não encontrámos a origem do número 50. A execução é de facto baixa: em 2025, a empresa gastou 3,7 dos 249,1
       milhões de euros previstos para habitação, ou 1,5%. Nesse ano, assinou contratos relativos a 187 casas.
-    fontes: [cnn-construcao, construir]
+    fontes: [cnn-construcao]
     destaque: true
   - texto: O aumento da população estrangeira, sem mais casas, agrava as dificuldades de acesso à habitação
     citado: Francisco Gomes
@@ -134,12 +134,6 @@ fontes:
     data: 16 de dezembro de 2026
     url: https://cnnportugal.iol.pt/construcao-publica/habitacao-publica/empresa-publica-com-3-600-casas-em-carteira-previa-investir-249-milhoes-em-habitacao-executou-1-5/20261216/6b1c19010cf29f111c0f68e3
     tipo: secundaria
-  - id: construir
-    entidade: Construir, no SAPO
-    titulo: Construção Pública EPE executou 1,5% do investimento que tinha estipulado
-    data: 16 de dezembro de 2026
-    url: https://sapo.pt/artigo/construcao-publica-epe-executou-1-5-do-investimento-que-tinha-estipulado-6b22dbf8fe173f2a74bf336a
-    tipo: secundaria
   - id: cnn-mateus
     entidade: CNN Portugal
     titulo: Notícia sobre o estudo «Turismo, imigração e habitação em Lisboa e no Porto»
@@ -161,3 +155,7 @@ correcoes:
     descricao: >-
       «Dois milhões de imigrantes» passou de enganadora a incorreta: o desvio face ao número oficial é de 25%,
       superior a 20%. É a afirmação do nosso título e limita o índice a 4. O índice passou de 6,5 para 4.
+  - data: 2027-01-01
+    descricao: >-
+      Retirámos uma fonte sobre a Construção Pública, porque o link deixou de funcionar. A outra fonte tem os mesmos dados.
+      As classificações e o índice não mudaram.

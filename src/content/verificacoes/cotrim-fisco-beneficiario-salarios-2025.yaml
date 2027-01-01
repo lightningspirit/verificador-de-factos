@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo do artigo. Não vimos o comentário na SIC Notícias.
@@ -49,10 +49,10 @@ afirmacoes:
     destaque: true
   - texto: A carga fiscal devia ficar em 34,8% do PIB e «acabou por ficar nos 35,4%»
     autor: João Cotrim de Figueiredo
-    classificacao: desatualizada
+    classificacao: confirmada
     explicacao: >-
-      O valor de 34,8% era a estimativa do Governo em outubro de 2025. O Instituto Nacional de Estatística apurou 35,4% em março de 2026 e
-      reviu o número para 35,3% em setembro.
+      O valor de 34,8% era a estimativa do Governo em outubro de 2025. O Instituto Nacional de Estatística apurou 35,4% em
+      março de 2026 e reviu o número para 35,3% em setembro. A conclusão não muda.
     fontes: [eco-previsao, eco-carga]
   - texto: A receita do IRS «era suposto ser de 16.600 milhões» e será «cerca de 18 mil milhões»
     autor: João Cotrim de Figueiredo
@@ -117,3 +117,8 @@ fontes:
     data: 23 de setembro de 2026
     url: https://eco.sapo.pt/2026/09/23/carga-fiscal-aumentou-para-353-do-pib-em-2025/
     tipo: secundaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      A carga fiscal de 35,4% passou de desatualizada a confirmada: o valor revisto é de 35,3% e a conclusão é a mesma. O
+      índice não mudou.

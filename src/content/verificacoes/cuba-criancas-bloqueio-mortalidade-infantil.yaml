@@ -1,0 +1,160 @@
+titulo: Crianças cubanas e bloqueio, os números são do Governo de Cuba e falta contexto
+tema: Internacional
+verificadoEm: 2027-01-01
+resumo: >-
+  A mortalidade infantil subiu de facto de 4,0 em 2018 para 9,9 em 2025, segundo o Ministério da Saúde de Cuba.
+  Mas é enganador apresentar essa subida como efeito do cerco petrolífero: este começou em 2026.
+  A queda de 85% para 65% na sobrevivência de crianças com cancro só tem fontes do Governo cubano.
+artigo:
+  titulo: Crianças cubanas são «vítimas directas» do bloqueio norte-americano
+  autor: AbrilAbril
+  orgao: AbrilAbril
+  publicadoEm: 2026-06-08
+  url: https://www.abrilabril.pt/internacional/criancas-cubanas-sao-vitimas-directas-do-bloqueio-norte-americano
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo no site do AbrilAbril.
+dadosAte: 2027-01-01
+limites:
+  - Nas declarações, «confirmada» significa que a pessoa disse a frase. Não significa que o conteúdo é verdadeiro.
+  - Os tweets foram lidos no serviço oficial de incorporação do X, que corta o texto longo.
+  - Não abrimos o estudo do CEPR, que atribui a subida da mortalidade infantil sobretudo às sanções impostas desde 2017.
+  - O Governo cubano usa 9,2 no discurso na ONU, em maio, e 9,9 em junho e em dezembro.
+  - «Castigo colectivo» e outras apreciações de Rodríguez são opiniões e não foram classificadas.
+pessoas:
+  - nome: Bruno Rodríguez
+    cargo: ministro dos Negócios Estrangeiros de Cuba
+    data: 2026-06-06
+afirmacoes:
+  - texto: Crianças cubanas são «vítimas directas» do bloqueio norte-americano
+    classificacao: confirmada
+    explicacao: >-
+      O título atribui bem a frase. Em 6 de junho, Rodríguez escreveu que as crianças cubanas são «víctimas
+      directas» da ganância, da asfixia económica e da agressão dos EUA, e referiu o bloqueio no mesmo texto.
+    fontes: [tweet-6-junho]
+    central: true
+  - texto: A mortalidade infantil duplicou, de 4,0 para 9,9 por mil nados-vivos
+    citado: Bruno Rodríguez
+    classificacao: confirmada
+    explicacao: >-
+      O Ministério da Saúde de Cuba indicou 4,0 em 2018 e 9,9 em 2025. São quase duas vezes e meia, mais do que
+      o dobro. Em 2024 a taxa era de 7,1.
+    fontes: [minsap-2018, minsap-2025]
+    destaque: true
+  - texto: A subida da mortalidade infantil é exemplo do efeito do cerco petrolífero e do bloqueio
+    citado: Bruno Rodríguez
+    classificacao: enganadora
+    explicacao: >-
+      A taxa de 9,9 é de 2025 e o cerco petrolífero começou em 2026, por isso não a explica. A subida já vinha
+      de trás: 4,9 em 2020 e 7,1 em 2024. Nesse período, Cuba teve também forte emigração e perdeu 24,8% dos
+      profissionais de saúde entre 2021 e 2024. As sanções dos EUA anteriores podem ter contribuído, mas o
+      artigo não separa os efeitos.
+    fontes: [pmc, minsap-2025, ordem-14380]
+    destaque: true
+  - texto: A sobrevivência das crianças com cancro caiu de 85% para 65%
+    citado: Bruno Rodríguez
+    classificacao: nao-verificavel
+    explicacao: >-
+      O artigo escreve «esperança de vida», mas o número é uma taxa de sobrevivência. Só o Governo cubano o
+      publicou, e o diretor da OMS repetiu-o. Não encontrámos a série de dados. Em junho, uma oncologista cubana
+      falou numa queda de mais de 75% para cerca de 65%.
+    fontes: [relatorio-minrex, aljazeera, oncologista]
+    destaque: true
+  - texto: Marco Rubio afirma que os EUA não bloqueiam a entrada de petróleo em Cuba
+    citado: Bruno Rodríguez
+    classificacao: confirmada
+    explicacao: >-
+      Rubio negou várias vezes um bloqueio petrolífero, por exemplo num vídeo de 20 de maio. Um fact-check do
+      PolitiFact classifica essa frase como meia verdade.
+    fontes: [wral, tweet-5-junho]
+  - texto: A ordem executiva de 29 de janeiro autorizou tarifas contra países que forneçam petróleo a Cuba
+    citado: Bruno Rodríguez
+    classificacao: confirmada
+    explicacao: >-
+      A ordem 14380 criou esse sistema de tarifas. Falta no artigo que essas tarifas foram revogadas em 20 de
+      fevereiro, por outra ordem. Outras medidas mantiveram-se, como as sanções de 1 de maio, por isso a
+      conclusão não muda.
+    fontes: [ordem-14380, fim-tarifas, sancoes-maio]
+    destaque: true
+  - texto: Rodríguez alertou na ONU para uma possível «catástrofe humanitária» em Cuba
+    classificacao: confirmada
+    explicacao: Foi em 26 de maio, num debate aberto do Conselho de Segurança.
+    fontes: [discurso-onu]
+fontes:
+  - id: tweet-6-junho
+    entidade: Bruno Rodríguez, na rede X
+    titulo: Publicação sobre as crianças cubanas
+    data: 6 de junho de 2026
+    url: https://x.com/BrunoRguezP/status/2063287140767740333
+    tipo: primaria
+  - id: tweet-5-junho
+    entidade: Bruno Rodríguez, na rede X
+    titulo: Publicação sobre Marco Rubio e o petróleo
+    data: 5 de junho de 2026
+    url: https://x.com/BrunoRguezP/status/2062905528611651647
+    tipo: primaria
+  - id: minsap-2018
+    entidade: OnCubaNews, com dados do Ministério da Saúde de Cuba
+    titulo: Cuba repite tasa de mortalidad infantil más baja de su historia en 2018
+    url: https://oncubanews.com/cuba/cuba-repite-tasa-de-mortalidad-infantil-mas-baja-de-su-historia-en-2018
+    tipo: secundaria
+  - id: minsap-2025
+    entidade: OnCubaNews, com dados do Ministério da Saúde de Cuba
+    titulo: 'Cuba reporta otro año de aumento en la tasa de mortalidad infantil: 9,9 al cierre de 2025'
+    url: https://oncubanews.com/cuba/ciencia/salud-en-cuba/cuba-reporta-otro-ano-de-aumento-en-la-tasa-de-mortalidad-infantil/
+    tipo: secundaria
+  - id: pmc
+    entidade: PubMed Central
+    titulo: The Cuban health system amidst historic emigration, rapid demographic change, and increased international threats
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13887640/
+    tipo: secundaria
+  - id: relatorio-minrex
+    entidade: Ministério das Relações Exteriores de Cuba
+    titulo: Cuba denuncia ante las Naciones Unidas el impacto devastador de las medidas coercitivas unilaterales
+    data: 4 de dezembro de 2026
+    url: https://cubaminrex.cu/es/cuba-denuncia-ante-las-naciones-unidas-el-impacto-devastador-de-las-medidas-coercitivas
+    tipo: primaria
+  - id: aljazeera
+    entidade: Al Jazeera
+    titulo: WHO chief visits Cuba as healthcare system deteriorates
+    data: 24 de novembro de 2026
+    url: https://www.aljazeera.com/news/2026/11/24/who-chief-visits-cuba-as-healthcare-system-deteriorates
+    tipo: secundaria
+  - id: oncologista
+    entidade: OnCubaNews
+    titulo: 'Doctora cubana denuncia aumento de muertes de niños con cáncer'
+    url: https://oncubanews.com/cuba/ciencia/salud-en-cuba/doctora-cubana-denuncia-aumento-de-muertes-de-ninos-con-cancer-los-perdimos-pudiendolo-evitar/
+    tipo: secundaria
+  - id: wral
+    entidade: PolitiFact, via WRAL
+    titulo: Rubio says Cuba electricity blackouts due to mismanagement, not U.S. oil blockade
+    url: https://www.wral.com/news/state/fact-check-marco-rubio-cuba-electricity-blackout-oil-blockade-june-1/
+    tipo: secundaria
+  - id: ordem-14380
+    entidade: Casa Branca
+    titulo: Addressing Threats to the United States by the Government of Cuba
+    data: 29 de janeiro de 2026
+    url: https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/
+    tipo: primaria
+  - id: fim-tarifas
+    entidade: Casa Branca
+    titulo: Ending Certain Tariff Actions
+    data: 20 de fevereiro de 2026
+    url: https://www.whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions/
+    tipo: primaria
+  - id: sancoes-maio
+    entidade: Casa Branca
+    titulo: Imposing Sanctions on Those Responsible for Repression in Cuba
+    data: 1 de maio de 2026
+    url: https://www.whitehouse.gov/presidential-actions/2026/05/imposing-sanctions-on-those-responsible-for-repression-in-cuba-and-for-threats-to-united-states-national-security-and-foreign-policy/
+    tipo: primaria
+  - id: discurso-onu
+    entidade: Ministério das Relações Exteriores de Cuba
+    titulo: Denuncia Ministro de Relaciones Exteriores ante la ONU una posible agresión militar
+    data: 26 de maio de 2026
+    url: https://cubaminrex.cu/es/denuncia-ministro-de-relaciones-exteriores-bruno-rodriguez-ante-la-onu-una-posible-agresion-militar
+    tipo: primaria

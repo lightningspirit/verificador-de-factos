@@ -2,7 +2,7 @@ import type { Item } from './verificacoes';
 import type { Classificacao } from './indice';
 
 /** As categorias da homepage, por ordem e duas por linha: use um número par. */
-export const CATEGORIAS_CAPA = ['Economia', 'Habitação', 'Saúde', 'Imigração', 'Transportes', 'Energia'];
+export const CATEGORIAS_CAPA = ['Economia', 'Habitação', 'Saúde', 'Ciência', 'Imigração', 'Ambiente', 'Transportes', 'Energia'];
 const ULTIMAS = 4;
 const POR_CATEGORIA = 3;
 

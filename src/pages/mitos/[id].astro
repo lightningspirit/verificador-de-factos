@@ -1,0 +1,107 @@
+---
+import Base from '../../layouts/Base.astro';
+import Autoria from '../../components/Autoria.astro';
+import Aviso from '../../components/Aviso.astro';
+import Classe from '../../components/Classe.astro';
+import ComTermos from '../../components/ComTermos.astro';
+import Definicoes from '../../components/Definicoes.astro';
+import { ligador } from '../../lib/glossario';
+import { todosTermos } from '../../lib/glossario-site';
+import { todosMitos } from '../../lib/mitos-site';
+import { dataISO, dataLonga } from '../../lib/verificacoes';
+export async function getStaticPaths() {
+  return (await todosMitos()).map((m) => ({ params: { id: m.id }, props: { m } }));
+}
+const { m } = Astro.props;
+const d = m.data;
+const { cortar, usados } = ligador(await todosTermos(), m.id);
+const resposta = cortar(d.resposta);
+const provas = d.provas.map((p) => ({ ...p, pedacos: cortar(p.texto) }));
+const contexto = [['O que há de verdade', d.verdade], ['De onde vem a ideia', d.origem]] as const;
+const blocos = contexto.map(([titulo, c]) => ({ titulo, fontes: c.fontes, pedacos: cortar(c.texto) }));
+const limites = d.limites.map(cortar);
+const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
+---
+<Base seccao="/mitos/" titulo={d.pergunta} descricao={d.resposta} tipo="article">
+  <div class="pagina">
+    <div class="abertura">
+      <div>
+        <p class="nota"><a class="tema" href="/mitos/">Mitos</a> · {d.tema} · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
+        <h1>{d.pergunta}</h1>
+        <Aviso publicadoEm={d.verificadoEm} mito />
+        <section class="resumo"><h2><mark>Em resumo</mark></h2><p class="lead"><ComTermos pedacos={resposta} /></p></section>
+      </div>
+      <aside class="ideia" aria-label="A ideia e a classificação">
+        <h2>O que se ouve</h2>
+        <blockquote>«{d.ideia}»</blockquote>
+        <Classe valor={d.classificacao} />
+        <p>{d.motivo}</p>
+      </aside>
+    </div>
+
+    <section class="seccao">
+      <h2>O que mostram os dados</h2>
+      <ul class="provas">
+        {provas.map((p) => (
+          <li>
+            <p><ComTermos pedacos={p.pedacos} /></p>
+            <p class="nota">{p.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {p.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#fonte-${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <div class="colunas">
+      {blocos.map((b) => (
+        <section class="seccao">
+          <h2>{b.titulo}</h2>
+          <div class="verdade"><p><ComTermos pedacos={b.pedacos} /></p>{b.fontes.length > 0 && <p class="nota">{b.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {b.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#fonte-${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>}</div>
+        </section>
+      ))}
+    </div>
+
+    {m.afirmacoes.length > 0 && (
+      <section class="questao">
+        <div class="resposta"><h2>Já verificámos</h2><p class="nota">Afirmações de artigos sobre a mesma ideia, da mais recente para a mais antiga. Cada classificação é da frase escrita, não do mito.</p></div>
+        <ul>
+          {m.afirmacoes.map((a) => (
+            <li>
+              <Classe valor={a.classificacao} />
+              <div><h3><a href={a.href}>{a.texto}</a></h3><Autoria pessoa={a.pessoa} orgao={a.v.data.artigo.orgao} publicadoEm={a.v.data.artigo.publicadoEm} curta /></div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <div class="colunas">
+      <section class="seccao">
+        <h2>Ficha da verificação</h2>
+        <dl class="ficha">
+          <div><dt>Modelo</dt><dd>{d.modelo.nome}</dd></div>
+          <div><dt>Identificador</dt><dd>{d.modelo.id}</dd></div>
+          <div><dt>Método</dt><dd><a href="/metodo/">Versão {d.versaoMetodo}</a></dd></div>
+          <div><dt>Dados até</dt><dd>{dataLonga(d.dadosAte)}</dd></div>
+          <div><dt>Revisão da página</dt><dd>{d.correcoes.length + 1}</dd></div>
+        </dl>
+        <p class="nota">Um mito não tem índice. O índice mede o rigor de um artigo com várias afirmações, e aqui há uma só ideia.</p>
+      </section>
+      <section class="seccao"><h2>Limites</h2><div class="texto"><ul>{limites.map((l) => <li><ComTermos pedacos={l} /></li>)}</ul></div></section>
+    </div>
+
+    <section class="seccao">
+      <h2>Fontes</h2>
+      <ol class="fontes">
+        {d.fontes.map((f, i) => (
+          <li id={`fonte-${i + 1}`}><a href={f.url} rel="noopener">{f.entidade}. {f.titulo}</a>{f.data && `, ${f.data}`}. <span class="nota">Fonte {f.tipo === 'primaria' ? 'primária' : 'secundária'}.</span></li>
+        ))}
+      </ol>
+    </section>
+
+    <section class="seccao">
+      <h2>Correções</h2>
+      {d.correcoes.length === 0 ? <p class="nota">Sem correções.</p> : <ul class="lista">{d.correcoes.map((c) => <li><span class="nota">{dataLonga(c.data)}</span><span>{c.descricao}</span></li>)}</ul>}
+    </section>
+    <Definicoes termos={usados} />
+  </div>
+</Base>

@@ -12,7 +12,7 @@ export const esquemaTermo = z.strictObject({
   grupo: z.enum(GRUPOS),
   /** Como o termo aparece escrito nas verificações, com maiúsculas e minúsculas. */
   formas: z.array(texto).min(1),
-  /** Verificações onde a mesma palavra quer dizer outra coisa. */
+  /** Verificações ou mitos onde a mesma palavra quer dizer outra coisa. */
   exceto: z.array(texto).default([]),
   curta: texto.max(160),
   texto: texto.max(400).optional(),

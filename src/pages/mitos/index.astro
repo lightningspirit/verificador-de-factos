@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import Classe from '../../components/Classe.astro';
+import { dataLonga } from '../../lib/verificacoes';
+import { todosMitos } from '../../lib/mitos-site';
+const lista = await todosMitos();
+const descricao = 'Ideias que toda a gente já ouviu, sem autor nem data. Vemos quais se confirmam, quais estão erradas e o que há de verdade em cada uma.';
+---
+<Base titulo="Mitos" descricao={descricao}>
+  <div class="entrada-tematicas">
+    <h1 class="titulo-categoria">Mitos</h1>
+    <p class="lead">{descricao}</p>
+  </div>
+  <div class="lista-mitos">
+    {lista.map(({ href, data: m }) => (
+      <article>
+        <p class="nota"><span class="tema">{m.tema}</span> · {dataLonga(m.verificadoEm)}</p>
+        <h2><a href={href}>{m.pergunta}</a></h2>
+        <Classe valor={m.classificacao} />
+        <p class="lead">{m.resposta}</p>
+      </article>
+    ))}
+  </div>
+</Base>

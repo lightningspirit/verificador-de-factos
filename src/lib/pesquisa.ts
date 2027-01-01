@@ -43,6 +43,19 @@ export function registos({ href, resultado, data: d }: Verificacao): Registo[] {
   ];
 }
 
+interface Mito {
+  href: string;
+  data: { pergunta: string; ideia: string; resposta: string; tema: string; verificadoEm: Date; classificacao: Classificacao };
+}
+
+/** Um mito é um só resultado, com a sua classificação. Não tem jornal nem índice. */
+export const registoMito = ({ href, data: m }: Mito): Registo => ({
+  url: href,
+  titulo: m.pergunta,
+  conteudo: `${m.pergunta} ${[m.ideia, m.resposta, m.tema].map(semPonto).join('. ')}`,
+  filtros: { tipo: 'mito', tema: m.tema, data: m.verificadoEm.toISOString().slice(0, 10), classificacao: ROTULOS[m.classificacao][0] },
+});
+
 const simples = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 
 /**

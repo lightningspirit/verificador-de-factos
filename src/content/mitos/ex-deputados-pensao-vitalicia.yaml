@@ -1,0 +1,31 @@
+pergunta: Todos os ex-deputados recebem uma pensão vitalícia?
+ideia: Os ex-deputados recebem todos uma pensão para o resto da vida.
+tema: Política
+verificadoEm: 2027-01-01
+dadosAte: 2027-01-01
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.3"
+classificacao: incorreta
+motivo: É incorreta por causa de «todos». Nunca bastou ter sido deputado, e o regime que dava este direito acabou em 2005.
+resposta: Não. A subvenção vitalícia acabou em 2005. Antes, exigia oito anos no cargo e, desde 1995, doze. Quem já cumpria as condições manteve o direito. Em junho de 2026, a lista tinha 285 pessoas, e nem todas foram deputadas.
+provas:
+  - texto: A Lei n.º 4/85 criou a subvenção para quem tivesse oito ou mais anos em cargos políticos. Em 1995, o mínimo passou para doze anos.
+    fontes: [tc]
+  - texto: A Lei n.º 52-A/2005 acabou com este regime. Só ficou com o direito quem cumprisse as condições até ao fim do mandato que estava em curso.
+    fontes: [tc]
+  - texto: Em junho de 2026, a lista de beneficiários tinha 285 pessoas, entre políticos e antigos juízes do Tribunal Constitucional. Em dez anos, entraram só 17.
+    fontes: [eco]
+verdade:
+  texto: A subvenção existiu durante 20 anos e ainda é paga. Quem já tinha o direito em 2005 pode pedi-la mais tarde. Por isso, a lista ainda recebe nomes novos.
+  fontes: [tc, observador, eco]
+origem:
+  texto: Não encontrámos a origem da ideia. A subvenção existiu mesmo para deputados, membros do Governo e outros cargos.
+  fontes: [observador]
+limites:
+  - A lista junta vários cargos, como antigos membros do Governo e juízes do Tribunal Constitucional. Não encontrámos o número só de deputados.
+  - Não abrimos a lista da Caixa Geral de Aposentações. Os números de 2026 vêm do ECO, que cita o Público. Estar na lista não quer dizer receber. A subvenção pode estar suspensa.
+  - Não avaliamos se a subvenção era justa. É uma opinião.
+fontes:
+  - { id: tc, entidade: Tribunal Constitucional, titulo: "Acórdão n.º 3/2016", data: "2016", url: "https://www.tribunalconstitucional.pt/tc/acordaos/20160003.html", tipo: primaria }
+  - { id: observador, entidade: Observador, titulo: "Subvenção vitalícia. Números, factos e mitos", data: "2016-01-20", url: "https://observador.pt/explicadores/subvencao-vitalicia-numeros-factos-mitos/", tipo: secundaria }
+  - { id: eco, entidade: ECO, titulo: "Número de subvenções vitalícias de políticos cai para 285. Em dez anos entraram 17", data: "2026-06-30", url: "https://eco.sapo.pt/2026/06/30/numero-de-subvencoes-vitalicias-de-politicos-cai-para-285-em-dez-anos-entraram-17/", tipo: secundaria }

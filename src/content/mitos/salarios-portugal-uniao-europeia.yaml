@@ -1,0 +1,29 @@
+pergunta: Em Portugal ganha-se menos do que na maior parte da UE?
+ideia: Em Portugal ganha-se menos do que na maior parte dos países da União Europeia.
+tema: Economia
+verificadoEm: 2027-01-01
+dadosAte: 2027-01-01
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.3"
+classificacao: confirmada
+motivo: É confirmada porque, em 2025, 17 dos outros 25 países com dados tinham um salário médio mais alto.
+resposta: Sim. Em 2025, o salário médio a tempo inteiro em Portugal foi de 26 202 euros por ano, antes de impostos. É o nono mais baixo entre os 26 países da União com dados e fica 36,8% abaixo da média.
+provas:
+  - texto: Dos 26 países com dados, 17 pagam mais do que Portugal e oito pagam menos.
+    fontes: [eurostat]
+  - texto: A média da União é de 41 464 euros por ano. Em Portugal, são menos 15 262 euros.
+    fontes: [eurostat]
+verdade:
+  texto: A ideia está certa. Os preços também contam. Com o poder de compra, a diferença para a média desce para cerca de 26%, mas Portugal perde um lugar na lista.
+  fontes: [eurostat, precos]
+origem:
+  texto: Não encontrámos a origem da ideia. Os dados do Eurostat permitem fazer esta comparação todos os anos.
+afirmacoes: ["salarios-europa-portugal-nono-mais-baixo#1", "salarios-europa-portugal-nono-mais-baixo#2", "salarios-europa-portugal-nono-mais-baixo#3"]
+limites:
+  - São salários brutos. Quem trabalha a tempo parcial conta como se trabalhasse a tempo inteiro.
+  - A média sobe com os salários mais altos. Não indica o que ganha um trabalhador típico.
+  - Não comparámos com os países de fora da União Europeia.
+  - Os Países Baixos não têm dados em 2025.
+fontes:
+  - { id: eurostat, entidade: Eurostat, titulo: "Salário médio por trabalhador, ajustado a tempo inteiro (nama_10_fte)", data: "2026-11-06", url: "https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table?lang=en", tipo: primaria }
+  - { id: precos, entidade: Eurostat, titulo: "Paridades de poder de compra, consumo das famílias (prc_ppp_ind_1)", data: "2026-12-17", url: "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table?lang=en", tipo: primaria }

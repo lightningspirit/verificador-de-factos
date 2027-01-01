@@ -11,7 +11,7 @@ type Filtros = Record<string, string>;
 
 const MINIMO = 2;
 const POR_VEZ = 20;
-const GRUPOS = [['verificacao', 'Verificações'], ['afirmacao', 'Afirmações']] as const;
+const GRUPOS = [['mito', 'Mitos'], ['verificacao', 'Verificações'], ['afirmacao', 'Afirmações']] as const;
 // Erros primeiro, como no resto do site.
 const ORDEM: Classificacao[] = ['incorreta', 'enganadora', 'desatualizada', 'confirmada', 'nao-verificavel'];
 const POR_ROTULO = new Map(CLASSIFICACOES.map((c) => [ROTULOS[c][0], c]));
@@ -40,7 +40,7 @@ const contar = (n: number, um: string, varios: string) => `${n} ${n === 1 ? um :
 
 interface Grupo { nome: string; total: number; primeiros: Dados[]; mais(desde: number): Promise<Dados[]> }
 
-async function procurar(q: string, filtros: Filtros, quantos: readonly [number, number]): Promise<Grupo[]> {
+async function procurar(q: string, filtros: Filtros, quantos: readonly number[]): Promise<Grupo[]> {
   const pagefind = await carregar();
   return Promise.all(
     GRUPOS.map(async ([tipo, nome], i) => {
@@ -73,13 +73,17 @@ function linha(d: Dados, curta: boolean) {
   corpo.append(titulo);
   if (!curta) corpo.append(excerto(d.excerpt));
   const origem = [f('orgao'), data(f('data'))];
-  if (f('tipo') === 'verificacao') {
+  const classe = () => el('span', `classe ${POR_ROTULO.get(f('classificacao'))}`, f('classificacao'));
+  if (f('tipo') === 'mito') {
+    lado.append(classe());
+    corpo.append(el('p', 'nota', `${f('tema')} · Verificado a ${data(f('data'))}`));
+  } else if (f('tipo') === 'verificacao') {
     const indice = el('p', 'r-indice', f('indice') ? '' : 'Sem índice');
     if (f('indice')) indice.append(el('span', 'so-leitor', 'Índice de rigor: '), el('strong', '', f('indice')), ` de ${INDICE_MAXIMO}`);
     lado.append(indice);
     corpo.append(el('p', 'nota', [f('tema'), ...origem].join(' · ')));
   } else {
-    lado.append(el('span', `classe ${POR_ROTULO.get(f('classificacao'))}`, f('classificacao')));
+    lado.append(classe());
     corpo.append(el('p', 'nota', curta ? f('orgao') : [`Em «${f('artigo')}»`, ...origem].join(' · ')));
   }
   li.append(lado, corpo);
@@ -109,11 +113,12 @@ function seccao(g: Grupo, curta: boolean) {
   return s;
 }
 
-const resumo = (q: string, [v, a]: Grupo[]) => {
+const resumo = (q: string, [m, v, a]: Grupo[]) => {
   const termo = `«${q.replace(/[«»]/g, '')}»`;
-  return v.total + a.total === 0
+  const mitos = m.total ? `${contar(m.total, 'mito', 'mitos')}, ` : '';
+  return m.total + v.total + a.total === 0
     ? `Sem resultados para ${termo}.`
-    : `${contar(v.total, 'verificação', 'verificações')} e ${contar(a.total, 'afirmação', 'afirmações')} para ${termo}.`;
+    : `${mitos}${contar(v.total, 'verificação', 'verificações')} e ${contar(a.total, 'afirmação', 'afirmações')} para ${termo}.`;
 };
 const INDISPONIVEL = 'A pesquisa não está disponível. Recarregue a página para tentar de novo.';
 
@@ -151,9 +156,9 @@ function painel(form: HTMLFormElement, input: HTMLInputElement) {
         fechar();
         return;
       }
-      const grupos = await procurar(q, {}, [2, 4]);
+      const grupos = await procurar(q, {}, [1, 2, 4]);
       if (!atual()) return;
-      const total = grupos[0].total + grupos[1].total;
+      const total = grupos.reduce((s, g) => s + g.total, 0);
       if (total === 0) return dizer(resumo(q, grupos));
       const todos = el('a', 'ver-todos', total === 1 ? 'Ver o resultado' : `Ver os ${total} resultados`) as HTMLAnchorElement;
       todos.href = destino();
@@ -228,7 +233,7 @@ function pagina(form: HTMLFormElement, input: HTMLInputElement) {
       }
       const pagefind = await carregar();
       const [resultados, ...contagens] = await Promise.all([
-        procurar(q, escolhas, [POR_VEZ, POR_VEZ]),
+        procurar(q, escolhas, GRUPOS.map(() => POR_VEZ)),
         // Cada grupo conta com os filtros dos outros grupos, para o leitor poder trocar de opção.
         ...grupos.map(async ({ chave }) => {
           const { [chave]: _, ...outros } = escolhas;

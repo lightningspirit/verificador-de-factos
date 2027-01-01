@@ -9,7 +9,7 @@ interface Props { titulo?: string; descricao: string; capa?: boolean; nota?: str
 const { titulo, descricao, capa = false, nota, tipo = 'website', semBarra = false, seccao } = Astro.props;
 const completo = titulo ? `${titulo} · ${SITE.nome}` : SITE.nome;
 const url = new URL(Astro.url.pathname, Astro.site);
-const menu = [['/noticias/', 'Notícias'], ['/tematicas/', 'Temáticas'], ['/afirmacoes/', 'Afirmações'], ['/guardados/', 'Guardados'], ['/metodo/', 'Método']];
+const menu = [['/noticias/', 'Notícias'], ['/tematicas/', 'Temáticas'], ['/mitos/', 'Mitos'], ['/afirmacoes/', 'Afirmações'], ['/guardados/', 'Guardados'], ['/metodo/', 'Método']];
 ---
 <!doctype html>
 <html lang="pt-PT">

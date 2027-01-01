@@ -8,7 +8,7 @@ export const todosTermos = async (): Promise<Termo[]> =>
 export async function glossario() {
   const lista = await todas();
   const termos = await todosTermos();
-  conferir(termos, new Set(lista.map((v) => v.id)));
+  conferir(termos, new Set([...lista, ...(await getCollection('mitos'))].map((v) => v.id)));
   return termos
     .map((t) => ({ ...t, verificacoes: ondeAparece(t, lista) }))
     .sort((a, b) => a.data.termo.localeCompare(b.data.termo, 'pt'))

@@ -575,8 +575,35 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
   .questao li:first-child { border-top: 1px solid var(--linha); padding-top: 14px; }
 }
 @media (max-width: 480px) { .questao li { grid-template-columns: minmax(0, 1fr); } }
-/* Cinco entradas no menu cabem numa linha nos telemóveis mais comuns. */
-@media (max-width: 430px) { .menu { justify-content: space-between; column-gap: 10px; font-size: 13px; } }
+/* As entradas do menu cabem numa linha nos telemóveis mais comuns. */
+@media (max-width: 430px) { .menu { justify-content: space-between; column-gap: 10px; font-size: 13px; }
+  /* O método fica no rodapé, para o menu caber numa linha. */
+  .menu a[href$='/metodo/'] { display: none; } }
+
+/* Mitos */
+.lista-mitos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
+.lista-mitos article { position: relative; display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 12px; justify-items: start; border-top: 1px solid var(--tinta); padding: 20px 0 36px; }
+.lista-mitos article:nth-child(odd):not(:last-child)::after { content: ''; position: absolute; inset: 20px -32px 36px auto; border-right: 1px solid var(--linha); }
+.lista-mitos h2 { font: 700 clamp(27px, 2.6vw, 32px)/1.18 var(--serif); letter-spacing: -0.01em; text-wrap: balance; }
+.lista-mitos a { text-decoration: none; }
+.lista-mitos a:hover { text-decoration: underline; }
+.lista-mitos .lead { font-size: 18px; }
+.ideia { background: var(--caixa); border: 1px solid var(--linha); border-top: 2px solid var(--tinta); padding: 18px 20px 20px; display: grid; gap: 14px; justify-items: start; }
+.ideia h2 { font-size: 14px; font-weight: 600; }
+.ideia blockquote { margin: 0; font: 600 22px/1.3 var(--serif); text-wrap: pretty; }
+.ideia .classe { font-size: 16px; padding: 5px 12px; }
+.ideia .classe:not(.incorreta) { background: var(--fundo); }
+.ideia p { font-size: 15px; }
+.provas { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 40px; }
+.provas li { border-top: 1px solid var(--linha); padding: 14px 0 20px; display: grid; gap: 8px; align-content: start; }
+.provas li > p:first-child { font: 18px/1.5 var(--serif); }
+.verdade { display: grid; gap: 8px; }
+.verdade > p:first-child { font: 18px/1.5 var(--serif); }
+@media (max-width: 800px) {
+  .lista-mitos { grid-template-columns: minmax(0, 1fr); }
+  .lista-mitos article { grid-row: auto; grid-template-rows: none; }
+  .lista-mitos article:nth-child(odd)::after { display: none; }
+}
 
 /* Glossário */
 .termo { text-decoration: underline dotted var(--suave); text-decoration-thickness: 1px; }

@@ -1,0 +1,121 @@
+titulo: "Vacina de mRNA contra o melanoma reduziu o risco de o cancro voltar ou se espalhar"
+tema: Ciência
+verificadoEm: 2027-01-01
+manchete: false
+resumo: >-
+  Não encontrámos erros. A notícia de agosto está certa sobre o ensaio e sobre os 49% do estudo anterior, mais pequeno.
+  Os resultados detalhados, publicados em outubro, mostram menos 42% de risco de recorrência ou morte do que só com
+  Keytruda. A vacina ainda não está aprovada. Não confirmámos os valores das ações antes da abertura da bolsa.
+artigo:
+  titulo: "Primeira vacina mRNA contra o melanoma tem sucesso em ensaio clínico. Reduz propagação do cancro"
+  autor: Nuno Tibiriçá
+  orgao: Diário de Notícias
+  publicadoEm: 2026-08-19
+  url: https://www.dn.pt/sociedade/primeira-vacina-mrna-contra-o-melanoma-tem-sucesso-em-ensaio-clnico-reduz-propagao-do-cancro
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: "Lemos o texto completo no Diário de Notícias e os comunicados das duas empresas citados em baixo."
+dadosAte: 2027-01-01
+limites:
+  - "Os resultados do ensaio vêm das empresas que desenvolvem a vacina. Não abrimos o artigo publicado no New England Journal of Medicine."
+  - "Ainda não há resultados finais sobre a sobrevivência global, isto é, se os doentes vivem mais tempo."
+  - "Segundo as empresas, nos primeiros seis meses não houve diferença entre os dois grupos no risco de recorrência ou morte."
+  - "Não abrimos uma fonte com os valores das ações antes da abertura da bolsa indicados pela notícia."
+afirmacoes:
+  - texto: "A primeira vacina de mRNA contra o melanoma teve sucesso num ensaio clínico e reduz a propagação do cancro"
+    classificacao: confirmada
+    explicacao: >-
+      No ensaio de fase 3, a vacina com Keytruda reduziu em 38% o risco de metástases à distância ou morte, face a só
+      Keytruda. As empresas indicam que é o primeiro resultado positivo de fase 3 de um tratamento de mRNA contra o
+      cancro. É um tratamento experimental: em dezembro, a agência dos EUA (FDA) aceitou o pedido de aprovação, com
+      decisão prevista até 28 de junho de 2027.
+    fontes: [ago, out, fda]
+    central: true
+    destaque: true
+  - texto: "A combinação atingiu o objetivo principal, reduzir a recorrência, e o secundário, impedir que o cancro se espalhasse"
+    classificacao: confirmada
+    explicacao: >-
+      Os dois objetivos foram atingidos. Os valores, publicados depois da notícia, são menos 42% de risco de
+      recorrência ou morte e menos 38% de risco de metástases à distância ou morte, após 24,6 meses de seguimento
+      (mediana). O risco desce, mas o cancro ainda pode voltar ou espalhar-se.
+    fontes: [ago, out]
+    destaque: true
+  - texto: "O ensaio envolveu 1137 doentes de alto risco com melanoma nos estádios IIB a IV, já operados"
+    classificacao: confirmada
+    explicacao: "O número e os critérios coincidem com o comunicado das empresas."
+    fontes: [ago]
+  - texto: "Parte dos doentes recebeu até nove doses da vacina com Keytruda, durante cerca de um ano, e os restantes só Keytruda"
+    classificacao: confirmada
+    explicacao: >-
+      Os doentes foram distribuídos ao acaso, dois para a combinação por cada um no grupo de comparação. O tratamento
+      durou cerca de um ano, até um máximo de cerca de 56 semanas.
+    fontes: [ago]
+  - texto: "A vacina usa mRNA e é produzida para cada doente a partir das mutações do tumor"
+    classificacao: confirmada
+    explicacao: "Cada vacina codifica até 34 alvos (neoantigénios) escolhidos a partir das mutações do tumor do doente."
+    fontes: [ago]
+  - texto: "Num ensaio de fase intermédia, a combinação reduziu em 49% o risco de recorrência ou morte ao fim de cinco anos"
+    classificacao: confirmada
+    explicacao: >-
+      O valor foi anunciado em janeiro de 2026 (intervalo de confiança de 95%: 11% a 71%). Vem de um ensaio de fase 2b
+      com 157 doentes nos estádios III e IV, com seguimento mediano de cinco anos. No ensaio maior, de fase 3, o valor
+      foi 42%, com seguimento mais curto. Os dois ensaios não são diretamente comparáveis.
+    fontes: [jan, out]
+  - texto: "As empresas vão apresentar os resultados detalhados numa reunião médica e partilhá-los com os reguladores"
+    classificacao: confirmada
+    explicacao: >-
+      Foi o que anunciaram a 19 de agosto. Entretanto já o fizeram: apresentaram os dados no congresso europeu de
+      oncologia (ESMO), em outubro, e a FDA aceitou o pedido de aprovação em dezembro.
+    fontes: [ago, out, fda]
+  - texto: "Antes da abertura da bolsa, as ações da Moderna subiam cerca de 60% e as da Merck 7,5%"
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não abrimos uma fonte com estes dois valores, e os valores antes da abertura mudam ao longo da manhã. O Irish
+      Times indica que a Moderna mais do que duplicou e que a Merck subia quase 9%. Durante a sessão, a Reuters
+      indicou subidas até 160% na Moderna e de 12% na Merck.
+    fontes: [irish, reuters]
+  - texto: "A tecnologia de mRNA é a mesma usada nas vacinas contra a Covid-19"
+    classificacao: confirmada
+    explicacao: "É a tecnologia de mRNA usada na vacina da Moderna contra a Covid-19. Aqui, cada tratamento é feito para um doente."
+    fontes: [irish]
+fontes:
+  - id: ago
+    entidade: Merck e Moderna
+    titulo: "Merck and Moderna Announce Phase 3 INTerpath-001 Trial Met Endpoints of RFS and DMFS"
+    data: "19 de agosto de 2026"
+    url: https://www.merck.com/news/merck-and-moderna-announce-phase-3-interpath-001-trial-of-intismeran-autogene-plus-keytruda-met-endpoints-of-recurrence-free-survival-rfs-and-distant-metastasis-free-survival-dmfs-in-patient/
+    tipo: primaria
+  - id: out
+    entidade: Merck e Moderna
+    titulo: "Resultados detalhados do ensaio INTerpath-001, apresentados no ESMO 2026"
+    data: "22 de outubro de 2026"
+    url: https://www.merck.com/news/merck-and-moderna-will-present-results-from-landmark-phase-3-interpath-001-trial-for-intismeran-autogene-plus-keytruda-pembrolizumab-at-esmo-2026-presidential-symposium/
+    tipo: primaria
+  - id: fda
+    entidade: Merck e Moderna
+    titulo: "Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA"
+    data: "22 de dezembro de 2026"
+    url: https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/
+    tipo: primaria
+  - id: jan
+    entidade: Moderna e Merck
+    titulo: "Moderna & Merck Announce 5-Year Data for Intismeran Autogene in Combination With KEYTRUDA"
+    data: "20 de janeiro de 2026"
+    url: https://www.merck.com/news/moderna-merck-announce-5-year-data-for-intismeran-autogene-in-combination-with-keytruda-pembrolizumab-demonstrated-sustained-improvement-in-the-primary-endpoint-of-recurrence-free-survival-i/
+    tipo: primaria
+  - id: irish
+    entidade: The Irish Times
+    titulo: "Melanoma vaccine success boosts Moderna and Merck"
+    data: "19 de agosto de 2026"
+    url: https://www.irishtimes.com/business/2026/08/19/melanoma-vaccine-success-boosts-moderna-and-merck/
+    tipo: secundaria
+  - id: reuters
+    entidade: Reuters, no AOL
+    titulo: "Moderna, Merck vaccine cuts recurrence and spread of melanoma, raising new treatment hope"
+    data: "19 de agosto de 2026"
+    url: https://www.aol.com/articles/moderna-shares-surge-melanoma-vaccine-104748000.html
+    tipo: secundaria

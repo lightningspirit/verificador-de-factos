@@ -1,0 +1,18 @@
+titulo: A crise em Cuba
+apresentacao: Cuba vive uma crise económica e energética. Em dezembro de 2026, os Estados Unidos atacaram instalações militares em Havana. Uns atribuem a crise ao regime cubano, outros às sanções norte-americanas.
+perguntas:
+  - pergunta: O que causou a crise?
+    resposta: Há várias causas e os dados não permitem separar o peso de cada uma. A fome e a subida da mortalidade infantil já existiam antes de 2026. As restrições norte-americanas ao petróleo agravaram os apagões.
+    afirmacoes: [cubanos-ninguem-fala-opiniao#11, cuba-criancas-bloqueio-mortalidade-infantil#3, revolucao-cubana-constituicao-presos-pib#1, revolucao-cubana-constituicao-presos-pib#4]
+  - pergunta: Como vive a população?
+    resposta: Faltam alimentos, medicamentos e eletricidade. A mortalidade infantil passou de 4,0 por mil em 2018 para 9,9 em 2025, segundo o Governo cubano.
+    afirmacoes: [cubanos-ninguem-fala-opiniao#4, cubanos-ninguem-fala-opiniao#8, cuba-criancas-bloqueio-mortalidade-infantil#2, cuba-criancas-bloqueio-mortalidade-infantil#4, revolucao-cubana-constituicao-presos-pib#2]
+  - pergunta: Há presos políticos e liberdade de imprensa?
+    resposta: A Prisoners Defenders contava 1.360 presos políticos no fim de novembro. A Constituição proíbe meios de comunicação privados e declara o socialismo irrevogável.
+    afirmacoes: [cubanos-ninguem-fala-opiniao#15, cubanos-ninguem-fala-opiniao#17, revolucao-cubana-constituicao-presos-pib#11, revolucao-cubana-constituicao-presos-pib#15]
+  - pergunta: Como justificaram os Estados Unidos o ataque?
+    resposta: Washington invocou um programa cubano de drones e mísseis, que Cuba nega. Trump não apresentou provas.
+    afirmacoes: [trump-armas-cuba-irao#1, trump-armas-cuba-irao#3, trump-armas-cuba-irao#9, trump-armas-cuba-irao#11, trump-armas-cuba-irao#13]
+porSaber:
+  - A origem das armas que Trump referiu.
+  - O efeito das sanções de 2026 na saúde. Ainda não há dados publicados.

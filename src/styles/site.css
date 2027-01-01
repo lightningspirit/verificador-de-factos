@@ -302,6 +302,8 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
   .tematica:nth-child(odd)::after { display: none; }
 }
 @media (max-width: 640px) {
+  .tematica .destaque h3 { font-size: 24px; }
+  .tematica .destaque .lead { -webkit-line-clamp: 3; }
   .tematica .titulos { grid-template-columns: minmax(0, 1fr); }
   .tematica .titulos li + li { border-top: 1px solid var(--linha); }
   .tematica .titulos li { padding-bottom: 16px; }

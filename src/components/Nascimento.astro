@@ -1,0 +1,40 @@
+---
+import { aoNascer, ESTADOS } from '../lib/nascimento';
+import type { Mito } from '../lib/mitos';
+const { dados, ordem } = Astro.props as { dados: NonNullable<Mito['nascimento']>; ordem: Map<string, number> };
+const inicio = { anos: 0, permanente: false, progenitorNascido: false };
+const estados = dados.paises.map((p) => aoNascer(p, inicio));
+const conta = (e: string) => estados.filter((x) => x === e).length;
+---
+<section class="seccao nascimento" data-nascimento>
+  <h2>E nos outros países?</h2>
+  <p class="lead">Uma criança nasce no país e os pais são estrangeiros. Tem logo a nacionalidade?</p>
+  <div class="calculadora situacao" data-situacao hidden>
+    <div>
+      <label for="anos-residencia">Um dos pais vive legalmente no país há <output for="anos-residencia" data-anos>0 anos</output></label>
+      <input id="anos-residencia" type="range" min="0" max="10" step="1" value="0" autocomplete="off" />
+      <div class="escala nota" aria-hidden="true"><span>0</span><span>5</span><span>10</span></div>
+      <div class="opcoes">
+        <label><input type="checkbox" data-permanente autocomplete="off" /> Tem residência permanente</label>
+        <label><input type="checkbox" data-progenitor autocomplete="off" /> Também nasceu no país</label>
+      </div>
+    </div>
+    <p class="total" aria-live="polite"><strong data-total>{conta('sim')}</strong> de {dados.paises.length} países dão logo a nacionalidade a esta criança<span data-com-declaracao hidden={conta('declarar') === 0}>, e mais <b data-declarar>{conta('declarar')}</b> se for declarado</span></p>
+    <ul class="resumo-paises" aria-label="Ir para um país">
+      {dados.paises.map((p, i) => <li><a class={estados[i]} href={`#pais-${i + 1}`}>{p.nome}</a></li>)}
+    </ul>
+  </div>
+  <ul class="paises">
+    {dados.paises.map((p, i) => (
+      <li id={`pais-${i + 1}`} class={estados[i]} data-pais={JSON.stringify({ sempre: p.sempre, residencia: p.residencia, progenitorNascido: p.progenitorNascido, declaracao: p.declaracao })}>
+        <h3>{p.nome}</h3>
+        <p class="estado" data-estado hidden>{ESTADOS[estados[i]]}</p>
+        <p>{p.regra}</p>
+        {p.depois && <details><summary>E mais tarde?</summary><p>{p.depois}</p></details>}
+        <p class="nota">{p.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {p.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#fonte-${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>
+      </li>
+    ))}
+  </ul>
+  <p class="nota">{dados.criterio}</p>
+</section>
+<script>import '../scripts/nascimento';</script>

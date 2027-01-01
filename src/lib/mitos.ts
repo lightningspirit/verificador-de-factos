@@ -1,6 +1,7 @@
 import { z } from 'astro/zod';
 import { quemDisse } from './autoria';
 import { esquemaVerificacao } from './esquema';
+import { esquemaNascimento } from './nascimento';
 import type { Item } from './verificacoes';
 
 const texto = z.string().trim().min(1);
@@ -23,6 +24,8 @@ export const esquemaMito = z
     provas: z.array(comFontes).min(2),
     verdade: contexto,
     origem: contexto,
+    /** Infografia interativa: quem é cidadão ao nascer, em cada país. Só no mito da nacionalidade. */
+    nascimento: esquemaNascimento.optional(),
     /** Afirmações já verificadas sobre a mesma ideia, como `<id da verificação>#<número>`. */
     afirmacoes: z.array(z.string().regex(/^[a-z0-9-]+#[1-9]\d*$/, 'Use <id da verificação>#<número da afirmação>')).default([]),
     modelo,
@@ -33,7 +36,7 @@ export const esquemaMito = z
   })
   .superRefine((m, ctx) => {
     const ids = m.fontes.map((f) => f.id);
-    const usadas = [...m.provas.flatMap((p) => p.fontes), ...m.verdade.fontes, ...m.origem.fontes];
+    const usadas = [...m.provas.flatMap((p) => p.fontes), ...m.verdade.fontes, ...m.origem.fontes, ...(m.nascimento?.paises.flatMap((p) => p.fontes) ?? [])];
     const erro = (message: string) => ctx.addIssue({ code: 'custom', path: ['fontes'], message });
     if (new Set(ids).size !== ids.length) erro('Há fontes com o mesmo id');
     for (const id of usadas) if (!ids.includes(id)) erro(`A fonte «${id}» não existe`);

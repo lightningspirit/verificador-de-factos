@@ -57,7 +57,7 @@ afirmacoes:
       É o resultado máximo de um estudo de 2016, em machos com uma dose alta durante três meses. Os 60% contam só
       o tempo de vida depois do tratamento. Desde o nascimento, o aumento foi de 16%. Com essa dose, as fêmeas
       não viveram mais. São resultados em ratinhos, não em pessoas.
-    fontes: [bitto]
+    fontes: [bitto, bitto-xml]
   - texto: O envelhecimento é o maior fator de risco para o cancro, a doença cardíaca, a Alzheimer, a diabetes tipo 2 e outras doenças
     classificacao: confirmada
     explicacao: >-
@@ -129,10 +129,16 @@ fontes:
     url: https://ourworldindata.org/grapher/life-expectancy-at-birth-who-gho?country=~OWID_WRL
     tipo: secundaria
   - id: bitto
-    entidade: eLife
+    entidade: eLife, via PubMed Central
     titulo: Transient rapamycin treatment can increase lifespan and healthspan in middle-aged mice
     data: '2016'
-    url: https://elifesciences.org/articles/16351
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4996648/
+    tipo: primaria
+  - id: bitto-xml
+    entidade: eLife, via Europe PMC
+    titulo: O mesmo estudo, texto completo em XML
+    data: '2016'
+    url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4996648/fullTextXML
     tipo: primaria
   - id: obesidade
     entidade: Innovation in Aging, via PubMed Central

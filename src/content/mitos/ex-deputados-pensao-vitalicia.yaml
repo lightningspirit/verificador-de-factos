@@ -23,7 +23,7 @@ origem:
   fontes: [observador]
 limites:
   - A lista junta vários cargos, como antigos membros do Governo e juízes do Tribunal Constitucional. Não encontrámos o número só de deputados.
-  - Não abrimos a lista da Caixa Geral de Aposentações. Os números de 2026 vêm do ECO, que cita o Público. Estar na lista não quer dizer receber: a subvenção pode estar suspensa.
+  - Não abrimos a lista da Caixa Geral de Aposentações. Os números de 2026 vêm do ECO, que cita o Público. Estar na lista não quer dizer receber. A subvenção pode estar suspensa.
   - Não avaliamos se a subvenção era justa. É uma opinião.
 fontes:
   - { id: tc, entidade: Tribunal Constitucional, titulo: "Acórdão n.º 3/2016", data: "2016", url: "https://www.tribunalconstitucional.pt/tc/acordaos/20160003.html", tipo: primaria }

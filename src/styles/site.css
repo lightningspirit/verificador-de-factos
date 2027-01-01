@@ -17,6 +17,7 @@
   --marcador: light-dark(#ffe66b, #f0d650);
   --marcador-texto: #171717; /* escuro nos dois modos: o traço é sempre claro */
   --serif: 'Source Serif 4 Variable', Georgia, serif;
+  --fio: 1px dashed var(--suave); /* separa artigos dentro de uma categoria da homepage */
 }
 :root[data-tema='claro'] { color-scheme: light; }
 :root[data-tema='escuro'] { color-scheme: dark; }
@@ -70,6 +71,11 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .categorias a .nota { font-size: 10.5px; line-height: 1; transform: translateY(-4px); }
 .categorias a:hover { text-decoration: underline; }
 .categorias a[aria-current] { color: var(--acento); font-weight: 600; box-shadow: inset 0 -2px var(--acento); }
+/* Com ecrã tátil, as categorias ficam numa linha que desliza com o dedo, em todas as páginas. */
+@media (pointer: coarse) {
+  .categorias, .categorias.centro { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }
+  .categorias a { flex: none; }
+}
 .titulo-categoria .nota { font: 400 14px/1.5 'Libre Franklin Variable', Arial, sans-serif; letter-spacing: 0; white-space: nowrap; }
 .titulo-categoria { font: 700 clamp(32px, 4.2vw, 50px)/1.12 var(--serif); letter-spacing: -0.015em; padding-top: 32px; }
 
@@ -214,13 +220,13 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
   position: relative; display: grid; grid-row: span 4; grid-template: subgrid / minmax(0, 1fr); row-gap: 14px;
   border-top: 1px solid var(--tinta); padding: 20px 0 40px;
 }
-.destaque:nth-child(-n + 2) { border-top: 0; padding-top: 0; }
-.destaque:nth-child(odd)::after {
+.destaques > :nth-child(-n + 2) { border-top: 0; padding-top: 0; }
+.destaques > :nth-child(odd)::after, .tematica:nth-child(odd)::after {
   content: ''; position: absolute; top: 20px; bottom: 40px; right: -32px; border-right: 1px solid var(--linha);
 }
-.destaque:first-child::after { top: 0; }
-.destaque:last-child::after { display: none; }
-.destaque h2 { font: 700 clamp(27px, 2.6vw, 32px)/1.18 var(--serif); letter-spacing: -0.01em; text-wrap: balance; }
+.destaques > :first-child::after { top: 0; }
+.destaques > :last-child::after { display: none; }
+.destaque :is(h2, h3) { font: 700 clamp(27px, 2.6vw, 32px)/1.18 var(--serif); letter-spacing: -0.01em; text-wrap: balance; }
 .destaque a, .cartao a { text-decoration: none; }
 .destaque a:hover, .cartao a:hover { text-decoration: underline; }
 .destaque a.tema { text-decoration: underline; }
@@ -244,8 +250,7 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .paginador .recentes { grid-column: 1; justify-self: start; }
 .paginador .anteriores { grid-column: 3; justify-self: end; }
 .fim { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 64px; margin-top: 16px; }
-.ver-todas { border-top: 1px solid var(--tinta); margin-bottom: 40px; }
-.ver-todas a, .mais { font-weight: 600; }
+.mais { font-weight: 600; }
 .lista-afirmacoes { padding: 32px 0 16px; }
 .sem-verificacoes { padding-top: 32px; }
 @media (max-width: 800px) {
@@ -254,9 +259,71 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
   .paginador ol { grid-column: 1 / -1; grid-row: 2; justify-content: center; }
   .paginador .anteriores { grid-column: 2; }
   .destaque { grid-row: auto; grid-template-rows: none; padding-bottom: 32px; }
-  .destaque:nth-child(2) { border-top: 1px solid var(--tinta); padding-top: 20px; }
-  .destaque:nth-child(odd)::after { display: none; }
+  .destaques > :nth-child(2) { border-top: 1px solid var(--tinta); padding-top: 20px; }
+  .destaques > :nth-child(odd)::after { display: none; }
   .destaque .lead { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; }
+}
+/* Destaque, últimas e grandes categorias */
+.primeira { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 40px 64px; padding: 32px 0 48px; }
+.primeira a, .seccoes a { text-decoration: none; }
+.primeira a:hover, .seccoes a:hover, .primeira a.tema { text-decoration: underline; }
+.manchete { position: relative; display: grid; gap: 18px; align-content: start; }
+.manchete::after { content: ''; position: absolute; inset: 0 -32px 0 auto; border-right: 1px solid var(--linha); }
+.manchete h2 { font: 700 clamp(32px, 4.2vw, 50px)/1.1 var(--serif); letter-spacing: -0.015em; text-wrap: balance; }
+.manchete .indice strong { font-size: 64px; }
+.pontos { list-style: none; padding: 0; }
+.pontos li { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 6px 16px; align-items: baseline; border-top: 1px solid var(--linha); padding: 12px 0; }
+.pontos .classe { justify-self: start; }
+.pontos a { font: 600 18px/1.35 var(--serif); }
+.ultimas > h2 { font-size: 15px; font-weight: 700; }
+.titulos { list-style: none; padding: 0; }
+.titulos li { display: grid; gap: 6px; justify-items: start; border-top: 1px solid var(--linha); padding: 14px 0 16px; }
+.ultimas .titulos li:first-child { border-top: 0; padding-top: 10px; }
+.titulos .tema { font-size: 13px; }
+.titulos h3 { font: 600 18px/1.3 var(--serif); text-wrap: pretty; }
+/* O índice dos títulos pequenos: o mesmo desenho do índice do artigo, em ponto pequeno. */
+.rigor { font-size: 13px; white-space: nowrap; }
+.indice.rigor { gap: 5px; max-width: none; margin-top: 2px; }
+.indice.rigor p { gap: 6px; }
+.indice.rigor strong { font-size: 22px; }
+.indice.rigor .segmentos { gap: 2px; width: 132px; }
+.indice.rigor .segmentos i { height: 5px; }
+.seccoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
+/* Cabeçalho, as quatro linhas do artigo e os outros títulos alinham com os da categoria ao lado. */
+.tematica { position: relative; display: grid; grid-row: span 6; grid-template: subgrid / minmax(0, 1fr); border-top: 1px solid var(--tinta); padding: 6px 0 40px; }
+.cabeca-tema { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 4px; }
+.cabeca-tema h2 { font: 700 22px/1.2 var(--serif); }
+.cabeca-tema h2 a { color: var(--acento); }
+.tematica .destaque { border-top: 0; padding: 0 0 20px; }
+/* A linha tracejada separa os artigos de uma categoria. A linha clara fica para dentro de cada artigo. */
+.tematica .titulos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; column-gap: 48px; border-top: var(--fio); }
+.tematica .titulos li { position: relative; grid-row: span 3; grid-template-rows: subgrid; row-gap: 6px; border-top: 0; padding-bottom: 0; }
+.tematica .titulos li:nth-child(even)::before { content: ''; position: absolute; inset: 14px auto 0 -24px; border-left: var(--fio); }
+.tematica .titulos .nota { font-size: 13px; }
+.tematica .titulos h3 { font-size: 17px; }
+.tematica:last-child::after { display: none; }
+@media (max-width: 1000px) {
+  .primeira { grid-template-columns: minmax(0, 1fr); }
+  .manchete::after { display: none; }
+  .ultimas { border-top: 1px solid var(--tinta); padding-top: 14px; }
+}
+@media (max-width: 800px) {
+  .seccoes { grid-template-columns: minmax(0, 1fr); }
+  .tematica { grid-row: auto; grid-template-rows: none; padding-bottom: 28px; }
+  .tematica:nth-child(odd)::after { display: none; }
+}
+/* Os outros títulos só ficam lado a lado quando a coluna é larga. */
+@media (max-width: 640px), (min-width: 801px) and (max-width: 1099px) {
+  .tematica .titulos { grid-template-columns: minmax(0, 1fr); }
+  .tematica .titulos li + li { border-top: var(--fio); }
+  .tematica .titulos li { padding-bottom: 16px; }
+  .tematica .titulos li:nth-child(even)::before { display: none; }
+}
+@media (max-width: 640px) {
+  .tematica .destaque h3 { font-size: 24px; }
+  .tematica .destaque .lead { -webkit-line-clamp: 3; }
+  .pontos li { grid-template-columns: minmax(0, 1fr); }
+  .capa-afirmacoes .cartao:nth-child(n + 4) { display: none; }
 }
 .grelha { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); column-gap: 40px; }
 .cartao { border-top: 1px solid var(--linha); padding: 16px 0 24px; display: grid; gap: 10px; align-content: start; justify-items: start; }

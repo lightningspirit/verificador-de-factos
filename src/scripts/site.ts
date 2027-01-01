@@ -29,6 +29,14 @@ if (botaoTema) {
   });
 }
 
+// Na linha de categorias que desliza, a categoria da página fica à vista
+const categorias = $('.categorias');
+const atual = categorias?.querySelector<HTMLElement>('[aria-current]');
+if (categorias && atual) {
+  const desvio = atual.getBoundingClientRect().left - categorias.getBoundingClientRect().left;
+  categorias.scrollLeft += desvio - (categorias.clientWidth - atual.offsetWidth) / 2;
+}
+
 // Aviso de artigo antigo: a idade conta-se no dia da visita, não no dia do build
 document.querySelectorAll<HTMLElement>('[data-publicado]').forEach((aviso) => {
   if (maisDeUmAno(new Date(aviso.dataset.publicado!))) aviso.hidden = false;

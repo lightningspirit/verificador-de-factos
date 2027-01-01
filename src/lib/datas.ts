@@ -12,3 +12,7 @@ export const porArtigo = (a: Datado, b: Datado) =>
 /** Verdadeiro a partir do dia seguinte àquele em que o artigo faz um ano (UTC). */
 export const maisDeUmAno = (publicado: Date, agora = new Date()) =>
   +agora >= Date.UTC(publicado.getUTCFullYear() + 1, publicado.getUTCMonth(), publicado.getUTCDate() + 1);
+
+/** Data curta, para linhas estreitas: «30 dez. 2026». */
+export const dataCurta = (d: Date) =>
+  `${d.getUTCDate()} ${d.toLocaleDateString('pt-PT', { month: 'short', timeZone: 'UTC' })} ${d.getUTCFullYear()}`;

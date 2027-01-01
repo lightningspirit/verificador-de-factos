@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { maisDeUmAno, porArtigo } from '../src/lib/datas';
+import { dataCurta, maisDeUmAno, porArtigo } from '../src/lib/datas';
 
 const v = (id: string, publicadoEm: string, verificadoEm: string) => ({
   id,
@@ -19,4 +19,8 @@ it('só considera antigo o artigo depois do dia em que faz um ano', () => {
   const publicado = new Date('2025-12-31');
   expect(maisDeUmAno(publicado, new Date('2026-12-31T23:59:59Z'))).toBe(false);
   expect(maisDeUmAno(publicado, new Date('2027-01-01T00:00:00Z'))).toBe(true);
+});
+it('escreve a data curta com o mês abreviado', () => {
+  expect(dataCurta(new Date('2026-12-30'))).toBe('30 dez. 2026');
+  expect(dataCurta(new Date('2026-05-01'))).toBe('1 mai. 2026');
 });

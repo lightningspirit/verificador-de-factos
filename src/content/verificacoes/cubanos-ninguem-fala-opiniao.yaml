@@ -1,8 +1,8 @@
-titulo: 'Opinião sobre Cuba: não emigrou um milhão este ano, e a China e a Rússia continuaram a ajudar'
+titulo: 'Opinião sobre Cuba: nada mostra um milhão de emigrantes este ano, e a Rússia e a China ajudaram'
 tema: Internacional
 verificadoEm: 2027-01-01
 resumo: >-
-  Há erros importantes. Não há um milhão de emigrantes num ano: o número oficial de 2025 é cerca de 245 mil.
+  Há erros importantes. Nada mostra um milhão de emigrantes num ano: o número oficial de 2025 é cerca de 245 mil.
   A Rússia e a China continuaram a ajudar Cuba em 2026, e o país tem cobalto. Otero Alcántara, do Movimento
   San Isidro, saiu da prisão em julho. A fome, os apagões e a falta de liberdade de imprensa confirmam-se.
 artigo:
@@ -33,7 +33,7 @@ afirmacoes:
     fontes: [ataque]
   - texto: O ataque não fez vítimas
     classificacao: enganadora
-    explicacao: O presidente de Cuba indicou um ferido. Não foram noticiadas mortes.
+    explicacao: Houve pelo menos um ferido, segundo o presidente de Cuba. A fonte não refere mortes.
     fontes: [ataque]
   - texto: Em Cuba, a maioria da população vive na miséria
     classificacao: confirmada
@@ -105,11 +105,11 @@ afirmacoes:
     fontes: [usgs]
   - texto: Há milhares de presos políticos
     classificacao: enganadora
-    explicacao: A Prisoners Defenders contava 1.360 presos políticos no fim de novembro. É um número recorde, mas pouco mais de um milhar.
+    explicacao: A Prisoners Defenders contava 1.360 presos políticos no fim de novembro. É um número recorde, mas pouco mais de um milhar. A lista pode incluir penas sem prisão.
     fontes: [pd]
   - texto: Há menores entre os presos políticos
     classificacao: confirmada
-    explicacao: Dos 1.360 presos, 44 foram detidos quando eram menores.
+    explicacao: Dos 1.360 presos, 44 foram detidos quando eram menores. A fonte não diz quantos ainda o são.
     fontes: [pd]
   - texto: Não há liberdade de imprensa e o regime mantém o monopólio da comunicação social
     classificacao: confirmada
@@ -131,7 +131,7 @@ afirmacoes:
   - texto: A idade para o sexo consentido é de 12 anos
     classificacao: enganadora
     explicacao: >-
-      No Código Penal, a relação com menores de 12 anos é sempre violação. Dos 12 aos 18, é crime se houver abuso de
+      No Código Penal, a relação com menores de 12 anos é sempre um crime grave. Dos 12 aos 18, é crime se houver abuso de
       autoridade ou engano. Mas usar um menor de 18 anos na prostituição tem pena de sete a quinze anos de prisão.
     fontes: [codigo]
   - texto: Há dez milhões de cubanos
@@ -223,7 +223,7 @@ fontes:
   - id: osorbo
     entidade: CiberCuba
     titulo: 'A seis años del Movimiento San Isidro: Maykel Osorbo sigue preso en Cuba'
-    data: 17 de novembro de 2026
+    data: 16 de novembro de 2026
     url: https://www.cibercuba.com/noticias/2026-11-17-u1-e199291-s27061-nid345890-seis-anos-movimiento-san-isidro-maykel-osorbo-sigue
     tipo: secundaria
   - id: turismo

@@ -12,7 +12,7 @@ const afirmacoes = afirmacoesEmDestaque(lista).slice(0, 6);
 <Base capa descricao={SITE.lema} nota={ultima ? `Última verificação: ${dataLonga(ultima)}` : undefined}>
   {lista.length === 0 && <p class="sem-verificacoes">Ainda não há verificações publicadas.</p>}
   <Categorias />
-  <Capa lista={lista} />
+  {lista.length > 0 && <Capa lista={lista} />}
   <section class="seccao capa-afirmacoes">
     <h2>Afirmações verificadas</h2>
     <Afirmacoes lista={afirmacoes} />

@@ -12,6 +12,10 @@ const base = () => ({
 const mensagens = (v: unknown) => esquemaVerificacao.safeParse(v).error?.issues.map((i) => i.message).join('|') ?? '';
 
 it('aceita uma verificação completa', () => expect(mensagens(base())).toBe(''));
+it('a manchete é opcional e fica desligada por omissão', () => {
+  expect(esquemaVerificacao.parse(base()).manchete).toBe(false);
+  expect(esquemaVerificacao.parse({ ...base(), manchete: true }).manchete).toBe(true);
+});
 it('recusa sem modelo, sem versão no identificador ou sem fontes', () => {
   const a = base(); delete a.modelo; expect(mensagens(a)).not.toBe('');
   const b = base(); b.modelo.id = 'claude'; expect(mensagens(b)).toContain('identificador exato');

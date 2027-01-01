@@ -23,7 +23,6 @@ dadosAte: 2027-01-01
 limites:
   - Não classificámos as previsões sobre viagens de avião, TAP, pão e pastelaria.
   - Não abrimos os sites da Transtejo Soflusa, do Andante e do Navegante. Usámos notícias com os preços anunciados.
-  - Não encontrámos a tabela da CP de 2027 para o Intercidades. O valor de 2027 vem de uma notícia.
   - Os preços das portagens são para a Classe 1. Não contámos as 93 taxas da Brisa.
   - Não verificámos os preços exatos de cada tarifário de telecomunicações.
 afirmacoes:
@@ -75,12 +74,12 @@ afirmacoes:
     fontes: [eco-navegante, obs-andante]
   - texto: "Os bilhetes da CP sobem em média 2,64%"
     classificacao: confirmada
-    explicacao: "É o valor anunciado para 2027. Os passes mantêm o preço."
+    explicacao: "É o valor anunciado para 2027."
     fontes: [24-precos]
   - texto: "No Intercidades, Lisboa-Porto em 2.ª classe passa a custar 28,75 euros"
     classificacao: confirmada
-    explicacao: "Na tabela da CP para 2026, custava 28,05 euros. A subida é de 70 cêntimos, ou 2,5%."
-    fontes: [24-precos, cp-ic-2026]
+    explicacao: "É o preço na tabela da CP para 2027. Em 2026, custava 28,05 euros. A subida é de 70 cêntimos, ou 2,5%."
+    fontes: [cp-ic-2027, cp-ic-2026]
   - texto: "No Alfa Pendular, Lisboa-Porto em classe turística passa a custar 36,70 euros"
     classificacao: confirmada
     explicacao: "É o preço na tabela da CP para 2027."
@@ -210,6 +209,12 @@ fontes:
     titulo: "Preços do Intercidades Lisboa-Porto-Braga em 2026"
     data: "janeiro de 2026"
     url: https://www.cp.pt/info/documents/d/cp/precos-intercidades-lisboa-porto-braga-guimaraes-valenca
+    tipo: primaria
+  - id: cp-ic-2027
+    entidade: "CP"
+    titulo: "Preços do Intercidades Lisboa-Porto-Braga em 2027"
+    data: "janeiro de 2027"
+    url: https://www.cp.pt/info/documents/d/cp/precos-intercidades-lisboa-porto-braga-guimaraes-valenca-2
     tipo: primaria
   - id: cp-alfa-2027
     entidade: "CP"

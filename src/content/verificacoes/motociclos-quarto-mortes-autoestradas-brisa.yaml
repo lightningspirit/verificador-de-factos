@@ -1,0 +1,152 @@
+titulo: "Motas são 30% das mortes na estrada, mas a Brisa não reduziu as mortes para metade"
+tema: Segurança
+verificadoEm: 2027-01-01
+resumo: >-
+  A principal concessão da Brisa passou de 32 mortes em 2019 para 18 em 2025: menos 44%, e não metade. Os dados do título são da empresa e não encontrámos números públicos que os confirmem. A nível nacional, os valores sobre motas estão certos. Em 2025 morreram 175 pessoas em motociclos e ciclomotores e 267 em automóveis ligeiros. Por cada 1.000 vítimas de acidentes, morreram 14 nas motas e 10 nos ligeiros.
+artigo:
+  titulo: "Motociclos representam um quarto das mortes nas autoestradas da Brisa"
+  autor: "Alexandra Costa"
+  orgao: "Diário de Notícias"
+  publicadoEm: 2026-11-29
+  url: https://www.dn.pt/portugal-mobi-summit/motociclos-representam-um-quarto-das-mortes-nas-autoestradas-da-brisa
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: "Texto completo lido na página do Diário de Notícias em 1 de janeiro de 2027."
+dadosAte: 2026-12-16
+limites:
+  - "As opiniões sobre educação, campanhas e condução autónoma não são classificadas. O teste de um veículo autónomo em 2027 é uma previsão."
+  - "O Relatório Integrado de 2025 do Grupo Brisa só é enviado por email e não o lemos. Os valores de 2025 vêm de uma notícia sobre as contas da concessão."
+  - "O artigo fala nas autoestradas da Brisa. Os números de mortes que encontrámos são da Brisa Concessão Rodoviária, a maior concessão do grupo, e da ANSR."
+  - "Não comparamos o risco de motas e automóveis por quilómetro no país. As estimativas de quilómetros do INE não incluem motociclos."
+  - "Nos dados da ANSR, os automóveis ligeiros incluem os de passageiros e os de mercadorias."
+pessoas:
+  - nome: António Pires de Lima
+    cargo: presidente executivo da Brisa
+    data: 2026-11-25
+  - nome: Alain Areal
+    cargo: presidente da Prevenção Rodoviária Portuguesa
+afirmacoes:
+  - texto: "A Brisa reduziu para metade as mortes nas suas autoestradas entre 2019 e 2025, apesar de um aumento de mais de 20% no tráfego"
+    classificacao: enganadora
+    explicacao: >-
+      Houve uma grande descida, mas menor. Na principal concessão, as mortes passaram de 32 para 18, menos 44%. Nos dados da ANSR, que contam as mortes até 24 horas, passaram de 32 para 20, menos 37,5%. A descida foi maior do que metade só até 2024, com 14 mortes. O tráfego também cresceu menos: pelas taxas publicadas pela empresa, calculamos mais 16% de quilómetros percorridos na principal concessão.
+    fontes: [bcr-2024, je-bcr, ansr-24h]
+    destaque: true
+  - texto: "Os motociclos foram 0,5% do tráfego e 5% das colisões nas autoestradas da Brisa, mas um quarto das mortes, entre janeiro e setembro de 2026"
+    citado: António Pires de Lima
+    classificacao: nao-verificavel
+    explicacao: >-
+      Os números são da empresa. Não encontrámos um documento público com a contagem por tipo de veículo. Numa entrevista de agosto, o mesmo responsável indicou 0,5% do tráfego, 5% dos acidentes e 20% das mortes. O total de mortes é pequeno, por isso poucos casos mudam muito a percentagem: a ANSR conta 7 mortes na rede da Brisa no primeiro semestre de 2026.
+    fontes: [je-entrevista, ansr-junho]
+    central: true
+  - texto: "Os veículos de duas rodas a motor representam cerca de 30% das mortes na estrada em Portugal"
+    citado: Alain Areal
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025 morreram 159 pessoas em motociclos e 16 em ciclomotores: 175 em 586, ou 29,9%. Nos automóveis ligeiros morreram 267, ou 45,6%. Mas os acidentes de mota são mais graves. Em cada 1.000 vítimas, morreram 14 nas motas e 10 nos ligeiros, e ficaram feridas com gravidade 75 e 41. Estes números contam as mortes até 30 dias.
+    fontes: [ansr-2025]
+    destaque: true
+  - texto: "São 18 mortos por milhão de habitantes em veículos de duas rodas a motor, o dobro da média da União Europeia"
+    citado: Alain Areal
+    classificacao: confirmada
+    explicacao: >-
+      Com os dados do Eurostat, calculamos 17,5 mortes por milhão em Portugal e 8,9 na União em 2023. Em 2024, a diferença foi um pouco menor: 16,8 e 9,3, ou 1,8 vezes. Nos automóveis de passageiros, Portugal está perto da média: 19,9 e 19,3 em 2024.
+    fontes: [eurostat-veiculos, eurostat-populacao]
+  - texto: "As principais concessões da Brisa registaram mais 20% de mortos e mais 40% de feridos graves entre janeiro e setembro de 2026"
+    classificacao: nao-verificavel
+    explicacao: >-
+      São dados da empresa, apresentados na mesma cimeira. Não encontrámos a contagem. A ANSR só publicou o primeiro semestre: 7 mortes na rede da Brisa, sem comparação com 2025. Em todas as autoestradas do país, houve nesse semestre mais 39% de mortos, de 18 para 25, e mais 16% de feridos graves.
+    fontes: [dn-brisa, ansr-junho]
+  - texto: "Cerca de um quarto das mortes nas autoestradas do grupo este ano ocorreu com pessoas expostas a uma segunda colisão"
+    citado: António Pires de Lima
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos a contagem só de 2026. A Brisa publicou um total para um período mais longo: 10 mortes em atropelamentos após acidentes ou avarias, entre 2024 e agosto de 2026, na principal concessão.
+    fontes: [brisa-agir]
+  - texto: "Cerca de 54% das mortes na estrada em Portugal acontecem dentro das localidades"
+    citado: Alain Areal
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025 foram 324 em 586 mortes, ou 55,3%. Em 2024 foram 57,4%.
+    fontes: [ansr-2025]
+  - texto: "Em 40 cidades europeias, os limites de 30 km/h reduziram 23% os acidentes, 37% as mortes e 38% os feridos graves"
+    citado: Alain Areal
+    classificacao: confirmada
+    explicacao: >-
+      São os valores médios de um estudo de 2024 da Universidade Técnica Nacional de Atenas. Uma apresentação dos autores indica 38% para os feridos graves, mas o resumo do artigo fala só em feridos. O estudo reviu 40 cidades. Segundo a apresentação, as médias vêm de 17 cidades. São comparações entre antes e depois da mudança.
+    fontes: [estudo-resumo, estudo-autores]
+fontes:
+  - id: bcr-2024
+    entidade: "Brisa Concessão Rodoviária"
+    titulo: "Relatório Integrado 2024: indicadores de sinistralidade 2019-2024"
+    url: https://cgov.pt/images/ficheiros/cgs-nacionais/2024/Brisa.pdf
+    tipo: primaria
+  - id: je-bcr
+    entidade: "Jornal Económico"
+    titulo: "Lucro da BCR cresce 9,5% para 356,8 milhões de euros em 2025"
+    data: "27 de março de 2026"
+    url: https://jornaleconomico.sapo.pt/noticias/lucro-da-bcr-cresce-95-para-3568-milhoes-de-euros-em-2025/
+    tipo: secundaria
+  - id: ansr-24h
+    entidade: "ANSR"
+    titulo: "Relatório anual 2025: sinistralidade a 24 horas e fiscalização rodoviária"
+    data: "julho de 2026"
+    url: https://observatorioansr.pt/wp-content/uploads/2026/07/Relatorio-Anual-de-Sinistralidade-24h-e-fiscalizacao-rodoviaria-de-2025.pdf
+    tipo: primaria
+  - id: ansr-junho
+    entidade: "ANSR"
+    titulo: "Relatório de sinistralidade a 24 horas, fiscalização e contraordenações rodoviárias, junho de 2026"
+    data: "dezembro de 2026"
+    url: https://observatorioansr.pt/wp-content/uploads/2026/12/Relatorio-de-Sinistralidade-24h-fiscalizacao-e-contraordenacoes-rodoviarias-de-junho-de-2026-1.pdf
+    tipo: primaria
+  - id: ansr-2025
+    entidade: "ANSR"
+    titulo: "Relatório anual 2025: sinistralidade a 30 dias e fiscalização rodoviária, edição síntese"
+    data: "dezembro de 2026"
+    url: https://observatorioansr.pt/wp-content/uploads/2026/12/Relatorio-Anual-de-Sinistralidade-a-30-dias-e-fiscalizacao-rodoviaria-de-2025-Edicao-Sintese-1.pdf
+    tipo: primaria
+  - id: je-entrevista
+    entidade: "Jornal Económico"
+    titulo: "Pires de Lima: «A Brisa não existe para policiar as pessoas»"
+    data: "entrevista de 8 de agosto de 2026, republicada em 29 de dezembro"
+    url: https://jornaleconomico.sapo.pt/noticias/pires-de-lima-a-brisa-nao-existe-para-policiar-as-pessoas/
+    tipo: secundaria
+  - id: dn-brisa
+    entidade: "Diário de Notícias"
+    titulo: "Brisa avança com testes de veículos autónomos em 2027 para travar acidentes causados por falha humana"
+    data: "26 de novembro de 2026"
+    url: https://www.dn.pt/portugal-mobi-summit/brisa-avana-com-testes-de-veculos-autnomos-em-2027-para-travar-acidentes-causados-por-falha-humana
+    tipo: secundaria
+  - id: brisa-agir
+    entidade: "Grupo Brisa"
+    titulo: "AGIR: guia prático em caso de acidente ou avaria na autoestrada"
+    url: https://grupobrisa.pt/sustentabilidade/seguranca-rodoviaria/agir-guia-pratico/
+    tipo: primaria
+  - id: eurostat-veiculos
+    entidade: "Eurostat"
+    titulo: "Mortes em acidentes rodoviários por tipo de veículo (tran_sf_roadve), 2023 e 2024"
+    data: "25 de agosto de 2026"
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_sf_roadve?geo=PT&geo=EU27_2020&sinceTimePeriod=2023
+    tipo: primaria
+  - id: eurostat-populacao
+    entidade: "Eurostat"
+    titulo: "População média (demo_gind), 2023 e 2024"
+    data: "26 de novembro de 2026"
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_gind?geo=PT&geo=EU27_2020&indic_de=AVG&sinceTimePeriod=2023
+    tipo: primaria
+  - id: estudo-resumo
+    entidade: "Yannis e Michelaraki, revista Sustainability"
+    titulo: "Review of City-Wide 30 km/h Speed Limit Benefits in Europe (resumo)"
+    data: "2024"
+    url: https://ideas.repec.org/a/gam/jsusta/v16y2024i11p4382-d1399519.html
+    tipo: primaria
+  - id: estudo-autores
+    entidade: "Universidade Técnica Nacional de Atenas"
+    titulo: "Assessing the effectiveness of 30km/h speed limit in cities (apresentação dos autores)"
+    data: "17 de outubro de 2024"
+    url: https://nrso.ntua.gr/geyannis/wp-content/uploads/geyannis-pc552c-1.pdf
+    tipo: primaria

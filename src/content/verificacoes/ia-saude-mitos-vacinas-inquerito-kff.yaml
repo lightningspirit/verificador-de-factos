@@ -1,0 +1,138 @@
+titulo: "IA na saúde e mitos sobre vacinas: números certos, mas os 35% não são de todos os inquiridos"
+tema: Ciência
+verificadoEm: 2027-01-01
+resumo: >-
+  O subtítulo diz que 35% dos inquiridos acreditam que a vacina MMR causa autismo. No total são 26%: os 35% são só de
+  quem usa IA todas as semanas para a saúde. Os restantes números conferem com o estudo da KFF, que mostra uma
+  associação, não uma causa.
+artigo:
+  titulo: "Estudo conclui que quem usa IA para dicas de saúde têm maior probabilidade de acreditar em mitos sobre vacinas"
+  autor: Ricardo Reis
+  orgao: Observador
+  publicadoEm: 2026-06-30
+  url: https://observador.pt/2026/06/30/estudo-conclui-que-quem-usa-ia-para-dicas-de-saude-tem-maior-probabilidade-de-acreditar-em-mitos-sobre-vacinas/
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: "Lemos o título, o subtítulo e o texto do artigo."
+dadosAte: 2027-01-01
+limites:
+  - "O inquérito é de adultos dos Estados Unidos, feito de 7 a 31 de maio de 2026. Não mostra o que se passa em Portugal."
+  - "O inquérito mostra uma associação entre usar IA e acreditar em mitos. Não prova que a IA seja a causa. A KFF diz que a associação se mantém quando se controlam idade, origem, escolaridade e partido."
+  - "O título da página no navegador diz que o uso para a saúde «aumenta risco de crença em mitos». Essa frase sugere uma causa, que o estudo não prova."
+  - "O artigo cita o The Guardian sobre diferenças de desinformação entre chatbots. Não abrimos essa notícia."
+  - "A diferença entre os totais e os grupos usa os valores publicados pela KFF, arredondados."
+afirmacoes:
+  - texto: "Quem usa IA para dicas de saúde tem maior probabilidade de acreditar em mitos sobre vacinas"
+    classificacao: confirmada
+    explicacao: >-
+      A KFF mostra que quem usa IA para a saúde pelo menos uma vez por semana acredita mais do que quem nunca usa,
+      sobretudo nos mitos sobre o autismo (35% contra 20%), o ADN (29% contra 20%) e o sarampo (22% contra 15%). Quem
+      usa com menos frequência também fica acima de quem nunca usa. É uma associação, não uma causa.
+    fontes: [kff]
+    central: true
+    destaque: true
+  - texto: "«35% dos inquiridos» acreditam que é verdade que a vacina MMR causa autismo nas crianças"
+    classificacao: enganadora
+    explicacao: >-
+      No total dos inquiridos são 26% (4% dizem «de certeza» e 22% «provavelmente» verdade). Os 35% são só de quem usa
+      IA para a saúde pelo menos uma vez por semana. A pergunta também era diferente: se está «provado» que a vacina
+      causa autismo.
+    fontes: [topline, kff]
+    destaque: true
+  - texto: "A KFF inquiriu uma amostra representativa de 2.480 adultos"
+    classificacao: confirmada
+    explicacao: >-
+      A nota metodológica indica 2.480 adultos dos Estados Unidos, numa amostra representativa, com margem de erro de 3
+      pontos.
+    fontes: [kff]
+  - texto: "20% de todos os adultos usam IA ou chatbots para aconselhamento de saúde pelo menos semanalmente"
+    classificacao: confirmada
+    explicacao: >-
+      O estudo indica 20% dos adultos.
+    fontes: [topline, kff]
+  - texto: "Entre quem usa IA, 35% acreditam no mito MMR e autismo, 29% no das mortes pela vacina da Covid, 29% no do ADN e 22% no do sarampo"
+    classificacao: confirmada
+    explicacao: >-
+      Os quatro valores são os de quem usa IA para a saúde pelo menos uma vez por semana. O artigo não repete esta
+      condição na frase, mas cita-a no parágrafo anterior. No mito sobre a Covid, a diferença para quem nunca usa é
+      pequena (29% contra 25%) e a KFF não a destaca.
+    fontes: [kff, dw]
+  - texto: "Entre quem não usa IA: 25% acreditam no mito da Covid, 20% nos da MMR e do ADN, 15% no do sarampo"
+    classificacao: confirmada
+    explicacao: >-
+      São os valores de quem nunca usa IA para a saúde.
+    fontes: [dw]
+  - texto: "O estudo não indica que chatbots foram usados para os conselhos de saúde"
+    classificacao: confirmada
+    explicacao: >-
+      A KFF pergunta por ferramentas como ChatGPT, Gemini ou Claude, mas não separa os resultados por ferramenta.
+    fontes: [topline]
+  - texto: "A OpenAI lançou o ChatGPT Health em janeiro"
+    classificacao: confirmada
+    explicacao: >-
+      A OpenAI apresentou o ChatGPT Health a 7 de janeiro de 2026. No início, o acesso foi limitado a um grupo pequeno.
+    fontes: [openai]
+  - texto: "Robert F. Kennedy Jr., secretário da Saúde dos EUA, defende a ligação entre vacinas e autismo"
+    classificacao: confirmada
+    explicacao: >-
+      Kennedy é secretário da Saúde desde 2025. Em setembro de 2025, ele e o governo repetiram, sem provas, que as
+      vacinas contribuem para o autismo.
+    fontes: [pbs]
+  - texto: "Em 1998, Andrew Wakefield publicou um estudo que ligava a vacina MMR ao autismo"
+    classificacao: confirmada
+    explicacao: >-
+      O estudo saiu na revista The Lancet em 1998. A revista retirou-o em 2010.
+    fontes: [cmaj]
+  - texto: "A ligação entre vacinas e autismo tem sido sucessivamente refutada por estudos científicos"
+    classificacao: confirmada
+    explicacao: >-
+      Em dezembro de 2025, o comité de segurança das vacinas da OMS analisou 31 estudos e concluiu que não há ligação
+      causal entre vacinas e autismo.
+    fontes: [oms]
+fontes:
+  - id: kff
+    entidade: "KFF"
+    titulo: "KFF Tracking Poll on Health Information and Trust: Update on Common Vaccine Myths"
+    data: "2026"
+    url: https://www.kff.org/public-opinion/kff-tracking-poll-on-health-information-and-trust-update-on-common-vaccine-myths/
+    tipo: primaria
+  - id: topline
+    entidade: "KFF"
+    titulo: "Topline e metodologia do inquérito de maio de 2026"
+    data: "junho de 2026"
+    url: https://files.kff.org/attachment/topline-kff-health-tracking-poll-june-2026.pdf
+    tipo: primaria
+  - id: dw
+    entidade: "KFF"
+    titulo: "Gráfico: crença nos mitos por uso de redes sociais e de IA para a saúde"
+    data: "2026"
+    url: https://datawrapper.dwcdn.net/ZSFra/
+    tipo: primaria
+  - id: openai
+    entidade: "OpenAI"
+    titulo: "Apresentamos o ChatGPT Health"
+    data: "7 de janeiro de 2026"
+    url: https://openai.com/pt-PT/index/introducing-chatgpt-health/
+    tipo: primaria
+  - id: pbs
+    entidade: "PBS NewsHour"
+    titulo: "12 ways RFK Jr. has undercut vaccine confidence as health secretary"
+    data: "2025"
+    url: https://www.pbs.org/newshour/health/12-ways-rfk-jr-has-undercut-vaccine-confidence-as-health-secretary
+    tipo: secundaria
+  - id: cmaj
+    entidade: "CMAJ (PubMed Central)"
+    titulo: "Lancet retracts 12-year-old article linking autism to MMR vaccines"
+    data: "março de 2010"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2831678/
+    tipo: secundaria
+  - id: oms
+    entidade: "OMS"
+    titulo: "WHO expert group's new analysis reaffirms there is no link between vaccines and autism"
+    data: "dezembro de 2025"
+    url: https://www.who.int/news/item/11-12-2025-who-expert-group-s-new-analysis-reaffirms-there-is-no-link-between-vaccines-and-autism
+    tipo: primaria

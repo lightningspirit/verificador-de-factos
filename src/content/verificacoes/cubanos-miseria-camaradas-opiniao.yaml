@@ -35,9 +35,9 @@ afirmacoes:
       A Constituição de 2019 diz que o Partido Comunista é o único e a força dirigente da sociedade e do Estado, e que o sistema socialista é irrevogável.
     fontes: [constituicao]
   - texto: 'Em Cuba, perto de 1.500 pessoas foram presas por manifestarem oposição ao regime'
-    classificacao: enganadora
+    classificacao: confirmada
     explicacao: >-
-      A Prisoners Defenders contava 1.360 presos políticos em 30 de novembro. O número inclui pessoas com outras restrições de liberdade, sem prisão. Em doze meses, passaram pela lista 1.544 pessoas, o que mede outro período.
+      A Prisoners Defenders indica que 1.544 presos políticos passaram pela lista de dezembro de 2025 a novembro de 2026. No fim de novembro eram 1.360. A lista inclui pessoas com outras restrições de liberdade, sem prisão.
     fontes: [pd]
     destaque: true
   - texto: 'Quase 400 presos políticos são do último ano, incluindo 44 menores'
@@ -59,7 +59,7 @@ afirmacoes:
   - texto: 'O salário mínimo de Cuba equivale a 5 euros por mês'
     classificacao: incorreta
     explicacao: >-
-      O salário mínimo é de 3.210 pesos desde julho. Em 28 de dezembro, o euro valia 1.006 pesos no mercado informal: são cerca de 3,2 euros.
+      O salário mínimo é de 3.210 pesos, decretado em julho e pago desde agosto. Em 28 de dezembro, o euro valia 1.006 pesos no mercado informal: são cerca de 3,2 euros.
     fontes: [salario, cambio]
     destaque: true
   - texto: 'O cabaz básico para um adulto custa 30 vezes o salário mínimo'
@@ -147,14 +147,14 @@ afirmacoes:
       Em 28 de dezembro, Guterres disse que o ataque violou o direito internacional.
     fontes: [onu-ataque]
   - texto: 'Guterres dá os parabéns ao líder do Irão pela revolução'
-    classificacao: confirmada
+    classificacao: enganadora
     explicacao: >-
-      Em fevereiro de 2026, felicitou o presidente iraniano pelo dia nacional, que assinala a revolução. A ONU diz que envia a mesma carta a todos os Estados no respetivo dia nacional.
+      Em fevereiro de 2026, felicitou o presidente iraniano pelo dia nacional, que assinala a revolução. O artigo não diz que a ONU envia a mesma carta a todos os Estados no respetivo dia nacional.
     fontes: [fox-irao]
   - texto: 'Guterres aperta calorosamente a mão a Putin'
-    classificacao: confirmada
+    classificacao: enganadora
     explicacao: >-
-      Os dois encontraram-se em outubro de 2024, na cimeira dos BRICS. Na reunião, Guterres disse a Putin que a invasão da Ucrânia viola a Carta da ONU.
+      Os dois apertaram a mão na cimeira dos BRICS, em outubro de 2024. O artigo não diz que, nessa reunião, Guterres disse a Putin que a invasão da Ucrânia viola a Carta da ONU.
     fontes: [onu-putin, nav]
   - texto: 'Guterres relativiza o terrorismo do Hamas ao dizer que o 7 de Outubro «não aconteceu no vácuo»'
     classificacao: enganadora

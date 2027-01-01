@@ -1,0 +1,69 @@
+pergunta: Um copo de vinho à refeição faz bem à saúde?
+ideia: Um copo de vinho à refeição ajuda a digestão e faz bem à saúde.
+tema: Ciência
+verificadoEm: 2027-01-01
+dadosAte: 2027-01-01
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.3"
+classificacao: enganadora
+motivo: É enganadora e não incorreta porque há estudos que associam pouco vinho a menos mortes. Mas essa ligação não prova que o vinho seja a causa, e a ideia deixa de fora o risco de cancro.
+resposta: Não está provado. Alguns estudos associam pouco vinho a menos mortes, sobretudo do coração, mas a causa pode ser outra. Mesmo em pequenas quantidades, o álcool aumenta o risco de cancro. Na digestão, dois ensaios pequenos viram a comida sair mais devagar do estômago.
+provas:
+  - texto: Porque parece fazer bem. Muitos estudos observam pessoas durante anos e comparam quem bebe com quem não bebe. Não decidem quem bebe. Em 371 463 britânicos, quem bebia pouco também fumava menos, mexia-se mais e comia mais legumes do que quem não bebia. Tendo em conta estes hábitos, a vantagem para o coração ficou mais pequena.
+    fontes: [genes]
+  - texto: Quem não bebe pode já estar doente. Algumas pessoas deixaram de beber por motivos de saúde e contam como abstémias. Uma revisão de 107 estudos corrigiu este e outros erros. Entre quem bebia de 1,3 a 24 gramas de álcool por dia, a mortalidade foi 7% mais baixa do que entre quem nunca bebeu, mas a diferença não é estatisticamente significativa. Um copo de 125 ml de vinho com 13% de álcool tem cerca de 13 gramas.
+    fontes: [mortalidade]
+  - texto: Os genes ajudam a separar as causas. Há pessoas que bebem menos por causa dos genes que herdaram. Na China, os homens que diziam beber um a dois copos por dia tinham menos AVC. Quando os investigadores usaram os genes, a vantagem desapareceu e o risco de AVC subia com o álcool. No enfarte, não viram efeito claro, nem bom nem mau.
+    fontes: [china]
+  - texto: No estudo britânico, a análise dos genes ligou qualquer quantidade de álcool a mais risco para o coração e os vasos. Com pouco álcool, o aumento era mínimo. Uma análise alternativa só encontrou aumento a partir de cerca de 7 a 14 bebidas por semana, e algumas análises secundárias viram até pequenas descidas.
+    fontes: [genes]
+  - texto: Num ensaio, é o sorteio que decide quem bebe. Em Israel, 224 pessoas com diabetes que não bebiam receberam 150 ml de água, vinho branco ou vinho tinto ao jantar durante dois anos, todas com dieta mediterrânica. O tinto subiu um pouco o colesterol «bom» (HDL). Nas pessoas que metabolizam o álcool devagar, os dois vinhos melhoraram o açúcar no sangue. Os autores falam de uma redução modesta do risco. O ensaio avaliou sobretudo as gorduras e o açúcar no sangue. Não foi feito para contar enfartes, cancros ou mortes.
+    fontes: [israel]
+  - texto: Falta o ensaio decisivo. Nos Estados Unidos, um ensaio com 7800 pessoas previstas parou em 2018, com 32 sorteadas. O instituto público que o dirigia apontou falhas na forma como foi preparado, com dinheiro de empresas de álcool. Em Espanha, outro ensaio quer comparar deixar de beber com beber com moderação, em mais de 10 mil pessoas que já bebem, durante quatro anos. Não testa se começar a beber faz bem.
+    fontes: [ensaioeua, industria, unati]
+  - texto: O álcool causa pelo menos sete tipos de cancro, entre eles o da mama e o do intestino. Conta o álcool, não a bebida. Na União Europeia, beber menos de 20 gramas por dia foi associado a quase 23 mil novos casos de cancro em 2017. Cerca de 8500 eram de pessoas que bebiam menos de 10 gramas, ou seja, menos de um copo de vinho.
+    fontes: [oms, omslancet]
+  - texto: A Organização Mundial da Saúde (OMS) diz que não há uma quantidade segura. Não quer dizer que um copo seja muito perigoso. Quer dizer que não se conhece um nível abaixo do qual o risco de cancro seja zero, e que o risco sobe com a quantidade.
+    fontes: [oms, omslancet]
+  - texto: «Ajuda a digestão.» Nos ensaios que encontrámos com vinho e comida, o estômago demorou mais a esvaziar. Com uma refeição de 740 calorias, metade da comida saiu do estômago em 131 minutos com água e em 186 minutos com 300 ml de vinho tinto. Foram oito homens saudáveis.
+    fontes: [estomago]
+  - texto: Noutro ensaio, 20 pessoas comeram fondue de queijo com 300 ml de vinho branco ou de chá preto. Com vinho, o estômago também demorou mais a esvaziar. Isto não quer dizer digerir pior. Não se viu diferença nos sintomas digestivos. Uma análise de 29 estudos associa ainda o álcool a mais refluxo, sem provar que é a causa.
+    fontes: [fondue, refluxo]
+  - texto: A idade conta. Um estudo mundial juntou 22 problemas de saúde. Dos 15 aos 39 anos, o menor risco está em zero ou perto disso. A partir dos 40, pequenas quantidades podem baixar o risco total, e o valor muda muito com a região e a idade. Entre os 40 e os 64 anos, em média, o risco só ultrapassa o de quem não bebe a partir de quase duas bebidas de 10 gramas por dia.
+    fontes: [idade]
+  - texto: Beber à refeição é melhor do que beber sem comer? Talvez. Em 135 103 britânicos com 60 anos ou mais, que já bebiam, beber só às refeições e preferir vinho estavam ligados a menos mortes, quase só em pessoas com pior saúde ou menos recursos. Os autores dizem que pode dever-se a hábitos mais saudáveis, à absorção mais lenta do álcool ou a outras substâncias da bebida. Mesmo quem bebia pouco tinha, no conjunto, mais mortes por cancro do que quem bebia raramente.
+    fontes: [refeicoes]
+verdade:
+  texto: Há sinais a favor. Na Noruega, quem bebia 1 a 9 copos em 14 dias morreu menos do que quem não bebia. Com 10 a 19, não houve diferença. Em 2025, a associação americana do coração escreveu que uma ou duas bebidas por dia não aumentam o risco de doença coronária e AVC, ou talvez o reduzam. Mas pediu mais ensaios.
+  fontes: [noruega, coracao]
+origem:
+  texto: Não encontrámos a primeira vez. Em 1992, um artigo na Lancet propôs o vinho como possível razão para haver poucas mortes do coração em França, apesar da gordura na comida. É o «paradoxo francês». Em Portugal, o hábito é real. Em 2019, 20,7% bebiam álcool todos os dias, o valor mais alto da União Europeia. O INE indica 15,3% em 2025.
+  fontes: [paradoxo, eurostat, ine]
+limites:
+  - Esta página trata de adultos saudáveis e de pequenas quantidades. Não é um conselho médico. Grávidas, menores, quem toma certos medicamentos ou tem dependência são outros casos.
+  - Lemos só os resumos da declaração da associação americana do coração, do ensaio de Israel, dos dois artigos sobre o ensaio americano, do estudo da Noruega, do «paradoxo francês», da refeição com vinho tinto e do refluxo.
+  - Não conseguimos abrir o relatório de 2025 das Academias Nacionais dos Estados Unidos. Segundo uma revisão publicada em 2026 na European Cardiology (PMC13595266), associa o consumo moderado a menos mortes, com certeza moderada, e diz que ninguém deve começar a beber.
+  - Não conseguimos abrir o site da Direção-Geral da Saúde sobre alimentação. Não sabemos qual é hoje a recomendação oficial portuguesa sobre vinho à refeição.
+  - Os ensaios sobre o estômago são pequenos e usaram 300 ml de vinho, mais do que um copo. Não encontrámos ensaios sobre o resto da digestão.
+  - Os valores de 2019 e de 2025 vêm de publicações diferentes e podem não incluir as mesmas idades. Medem qualquer bebida com álcool, e não só vinho.
+fontes:
+  - { id: oms, entidade: OMS, titulo: "No level of alcohol consumption is safe for our health", data: "2023-01-04", url: "https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health", tipo: primaria }
+  - { id: omslancet, entidade: The Lancet Public Health, titulo: "Health and cancer risks associated with low levels of alcohol consumption", data: "2023-01", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9831798/", tipo: primaria }
+  - { id: mortalidade, entidade: JAMA Network Open, titulo: "Association Between Daily Alcohol Intake and Risk of All-Cause Mortality", data: "2023-03", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066463/", tipo: primaria }
+  - { id: genes, entidade: JAMA Network Open, titulo: "Association of Habitual Alcohol Intake With Risk of Cardiovascular Disease", data: "2022-03", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956974/", tipo: primaria }
+  - { id: china, entidade: The Lancet, titulo: "Conventional and genetic evidence on alcohol and vascular disease aetiology", data: "2019-04-04", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6497989/", tipo: primaria }
+  - { id: idade, entidade: The Lancet, titulo: "Population-level risks of alcohol consumption by amount, geography, age, sex, and year", data: "2022-07", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9289789/", tipo: primaria }
+  - { id: refeicoes, entidade: JAMA Network Open, titulo: "Alcohol Consumption Patterns and Mortality Among Older Adults With Health-Related or Socioeconomic Risk Factors", data: "2024-08", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11320169/", tipo: primaria }
+  - { id: noruega, entidade: Scandinavian Journal of Public Health, titulo: "Associations between beer, wine, and spirits consumption and major mortality outcomes in 187,294 Norwegian men and women", data: "2026-07-03", url: "https://europepmc.org/article/MED/42396751", tipo: primaria }
+  - { id: coracao, entidade: American Heart Association, titulo: "Alcohol Use and Cardiovascular Disease: A Scientific Statement", data: "2025-06-09", url: "https://europepmc.org/article/MED/40485439", tipo: primaria }
+  - { id: israel, entidade: Annals of Internal Medicine, titulo: "Effects of Initiating Moderate Alcohol Intake on Cardiometabolic Risk in Adults With Type 2 Diabetes", data: "2015-10-13", url: "https://europepmc.org/article/MED/26458258", tipo: primaria }
+  - { id: ensaioeua, entidade: European Journal of Preventive Cardiology, titulo: "The Moderate Alcohol and Cardiovascular Health Trial (MACH15): Design and methods", data: "2020-04-06", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7541556/", tipo: primaria }
+  - { id: industria, entidade: American Journal of Public Health, titulo: "Alcohol Industry Involvement in the Moderate Alcohol and Cardiovascular Health Trial", data: "2020-02-20", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7067094/", tipo: primaria }
+  - { id: unati, entidade: European Journal of Epidemiology, titulo: "A large randomized trial assessing alcohol cessation versus moderation on clinical events: UNATI", data: "2026-06", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13424216/", tipo: primaria }
+  - { id: estomago, entidade: Alcohol and Alcoholism, titulo: "The effect of ethanol and alcoholic beverages on gastric emptying of solid meals in humans", data: "2005-02-07", url: "https://europepmc.org/article/MED/15699055", tipo: primaria }
+  - { id: fondue, entidade: BMJ, titulo: "Effect on gastric function and symptoms of drinking wine, black tea, or schnapps with a Swiss cheese fondue", data: "2010-12-14", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3272707/", tipo: primaria }
+  - { id: refluxo, entidade: Alcohol and Alcoholism, titulo: "Alcohol Consumption and the Risk of Gastroesophageal Reflux Disease", data: "2019-01", url: "https://europepmc.org/article/MED/30184159", tipo: primaria }
+  - { id: paradoxo, entidade: The Lancet, titulo: "Wine, alcohol, platelets, and the French paradox for coronary heart disease", data: "1992-06", url: "https://pubmed.ncbi.nlm.nih.gov/1351198/", tipo: primaria }
+  - { id: eurostat, entidade: Eurostat, titulo: "Frequency of alcohol consumption by sex, age and educational attainment level (hlth_ehis_al1e)", data: "2024-01-03", url: "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_al1e/default/table?lang=en", tipo: primaria }
+  - { id: ine, entidade: INE, titulo: "Revista Eletrónica do INE, julho de 2026: Inquérito Nacional de Saúde 2025", data: "2026-07", url: "https://www.ine.pt/ine_novidades/semin/INEWS66/13/", tipo: primaria }
+correcoes: []

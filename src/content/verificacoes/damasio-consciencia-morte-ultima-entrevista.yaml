@@ -53,12 +53,12 @@ afirmacoes:
     fontes: [aware2, elsevier, martial]
   - texto: O que os doentes dizem ter visto fora do corpo, em experiências de quase-morte, está confirmado
     citado: Luís Portela
-    classificacao: enganadora
+    classificacao: incorreta
     explicacao: >-
-      Há casos isolados em que o relato bateu certo: no estudo AWARE, de 2014, um caso foi verificável. Mas os testes
-      controlados não confirmam a regra. No AWARE-II, de 2023, nenhum dos 28 sobreviventes entrevistados identificou a
-      imagem escondida. Um identificou o som.
-    fontes: [aware1, aware2]
+      Não está confirmado como facto geral. No estudo AWARE, de 2014, só um caso foi verificável. No AWARE-II, de 2023,
+      nenhum dos 28 sobreviventes entrevistados identificou a imagem escondida, e um identificou o som. Os autores dizem
+      que a investigação não provou nem refutou o significado destes relatos.
+    fontes: [aware1, aware2, elsevier]
     destaque: true
   - texto: As experiências de quase-morte têm um quadro semelhante, independentemente do país, da cultura e da religião
     citado: Luís Portela
@@ -92,7 +92,7 @@ afirmacoes:
     explicacao: >-
       Não está demonstrado. Na revisão por pares, o ensaio de Pádua teve um parecer a favor e um contra. Uma nova análise de dados do mesmo
       grupo acertou cerca de 51% nos parceiros sem estímulo, quase o acaso. Uma revisão de 2020 sobre fenómenos psi
-      considera a evidência inconclusiva. O trabalho da Universidade de Washington liga cérebros por elétrodos, internet
+      mostra que não há consenso sobre o significado dos resultados. O trabalho da Universidade de Washington liga cérebros por elétrodos, internet
       e estimulação magnética: não é telepatia.
     fontes: [tressoldi, reanalise, rabeyron, washington]
     destaque: true

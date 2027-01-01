@@ -1,0 +1,42 @@
+pergunta: Os filhos de imigrantes têm prioridade nas escolas?
+ideia: Os filhos de imigrantes passam à frente dos portugueses nas vagas das escolas.
+tema: Imigração
+verificadoEm: 2027-01-01
+dadosAte: 2027-01-01
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.3"
+classificacao: incorreta
+motivo: É incorreta porque nenhuma das prioridades legais para preencher as vagas depende da nacionalidade do aluno ou dos pais. No básico e no secundário, ter andado no mesmo agrupamento dá vantagem sobre quem chega de novo.
+resposta: Não. As regras das escolas públicas olham para as necessidades educativas, a escola do ano anterior, os irmãos, os apoios sociais, a morada, o trabalho dos pais e a idade. A nacionalidade não conta, nem a favor nem contra.
+provas:
+  - texto: O despacho de abril de 2026 fixa as prioridades no pré-escolar, no básico e no secundário. Nenhuma fala da nacionalidade, do país de origem ou da data de chegada a Portugal.
+    fontes: [despacho]
+  - texto: No ensino básico, a primeira prioridade é dos alunos com necessidades educativas específicas. A segunda é de quem já frequentou o mesmo agrupamento no ano anterior. Um aluno que acaba de chegar ao país não cumpre esta segunda regra.
+    fontes: [despacho]
+  - texto: Seguem-se os irmãos no mesmo agrupamento e os alunos com ação social escolar que vivem na zona da escola, ou cujos pais trabalham lá. Depois, contam a morada, a frequência de um pré-escolar social da zona, o trabalho dos pais e a idade.
+    fontes: [despacho]
+  - texto: Numa matrícula nova no pré-escolar, a idade conta primeiro. Passam à frente as crianças que fazem 5 anos até 31 de dezembro e depois as que fazem 4. Na renovação, tem prioridade quem já lá andava.
+    fontes: [despacho]
+  - texto: Em 2024, o Ministério da Educação disse ao Observador que a nacionalidade «não é critério nas matrículas dos alunos».
+    fontes: [boato2024]
+  - texto: Em agosto de 2026, o Chega entregou no Parlamento um projeto para dar prioridade a crianças portuguesas e a filhos de cidadãos da União Europeia. Nas regras atuais, essa prioridade também não existe.
+    fontes: [projeto, despacho]
+verdade:
+  texto: Pelas regras, um aluno estrangeiro pode ficar à frente de um português, e o contrário também. Por exemplo, se os critérios anteriores não os separam, quem tem ação social escolar passa à frente de outros da mesma zona, seja qual for a nacionalidade. Também é verdade que há falta de vagas em algumas escolas.
+  fontes: [despacho, eco]
+origem:
+  texto: Não encontrámos a origem. A ideia circulou no Facebook em agosto de 2024. Voltou em julho de 2025, numa publicação de um deputado no Instagram. O observatório europeu EDMO incluiu-a no relatório desse mês sobre desinformação.
+  fontes: [boato2024, rtp, je]
+limites:
+  - Lemos as regras, e não as listas de colocação de cada escola. Uma escola pode aplicar mal as regras, e isso não se vê no despacho.
+  - Não encontrámos alterações às prioridades depois de abril de 2026. Não abrimos o relatório do EDMO, que lemos na RTP e no Jornal Económico.
+  - Não encontrámos dados que comparem a colocação de alunos portugueses e estrangeiros.
+  - Tratámos do pré-escolar, do básico e do secundário públicos. As creches têm outras regras, que não verificámos. Também não verificámos as regras dos Açores e da Madeira.
+  - Não avaliámos o projeto do Chega, que é uma opção política. Não encontrámos o resultado de uma votação.
+fontes:
+  - { id: despacho, entidade: Diário da República, titulo: "Despacho Normativo n.º 7/2026, matrículas (artigos 10.º a 12.º)", data: "2026-04-14", url: "https://files.diariodarepublica.pt/2s/2026/04/072000000/0009600114.pdf", tipo: primaria }
+  - { id: boato2024, entidade: Observador, titulo: "Filhos de imigrantes têm prioridade no acesso às escolas portuguesas?", data: "2024-08-30", url: "https://observador.pt/factchecks/filhos-de-imigrantes-tem-prioridade-no-acesso-as-escolas-portuguesas/", tipo: secundaria }
+  - { id: rtp, entidade: RTP, titulo: "Desinformação sobre imigração bate recorde com ajuda de Portugal", data: "agosto de 2025", url: "https://www.rtp.pt/noticias/politica/desinformacao-sobre-imigracao-bate-recorde-com-ajuda-de-portugal_n1678479", tipo: secundaria }
+  - { id: je, entidade: Jornal Económico, titulo: "Desinformação sobre imigração bate recorde com ajuda de Portugal", data: "2025-08-23", url: "https://jornaleconomico.sapo.pt/?p=1328746", tipo: secundaria }
+  - { id: eco, entidade: "Lusa, via ECO", titulo: "Escolas receberam 380 pedidos de matrícula na última semana", data: "2026-10-06", url: "https://eco.sapo.pt/2026/10/06/escolas-receberam-380-pedidos-de-matricula-na-ultima-semana/", tipo: secundaria }
+  - { id: projeto, entidade: "Lusa, via Observador", titulo: "Chega propõe prioridade de portugueses e europeus no acesso a escolas públicas quando não há vagas para todos", data: "2026-08-27", url: "https://observador.pt/2026/08/27/chega-propoe-prioridade-de-portugueses-e-europeus-no-acesso-a-escolas-publicas-quando-nao-ha-vagas-para-todos/", tipo: secundaria }

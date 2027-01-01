@@ -1,0 +1,47 @@
+pergunta: A eleição é anulada se ganharem os votos em branco?
+ideia: Se os votos em branco forem a maioria, a eleição é anulada.
+tema: Política
+verificadoEm: 2027-01-01
+dadosAte: 2027-01-01
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.3"
+classificacao: incorreta
+motivo: É incorreta porque as leis eleitorais só contam os votos nos candidatos ou nas listas. Nenhuma manda anular ou repetir uma eleição por haver muitos votos em branco.
+resposta: Não. Em Portugal, a eleição é válida mesmo que a maioria dos votos seja em branco. Para escolher quem ganha, só contam os votos nos candidatos ou nas listas. Uma votação só é anulada se houver ilegalidades que possam mudar o resultado.
+provas:
+  - texto: "Presidente da República: é eleito quem tiver mais de metade dos votos validamente expressos. A Constituição diz que os votos em branco não entram nessa conta. Se ninguém chegar a metade, há uma segunda volta com os dois mais votados que não desistam."
+    fontes: [crp, lei-pr]
+  - texto: "Assembleia da República: os lugares são distribuídos só com os votos em cada lista. O Tribunal Constitucional confirmou em 2019 que os votos em branco e os nulos não contam para isso."
+    fontes: [lei-ar, tc]
+  - texto: "Parlamento Europeu: no que a sua lei e as regras europeias não preveem, aplicam-se as regras da Assembleia da República. Nas autarquias e nas assembleias dos Açores e da Madeira, a lei também só usa os votos em cada lista."
+    fontes: [lei-pe, lei-ar, lei-al, lei-acores, lei-madeira]
+  - texto: A Comissão Nacional de Eleições (CNE) respondeu a esta ideia em 2009. Disse que a eleição é válida ainda que os votos em branco sejam a maioria, porque só contam os votos validamente expressos.
+    fontes: [tvi2009]
+  - texto: "Um caso real: em outubro de 2025, na freguesia de Moimenta da Beira, só havia uma lista. Houve 812 votos em branco, 305 nulos e 674 na lista. A candidata foi eleita."
+    fontes: [dn]
+verdade:
+  texto: Os votos em branco são contados e publicados à parte. Também baixam a percentagem de cada lista no total de votos, mas não lhe tiram lugares. E uma votação pode ser anulada, e depois repetida, mas só por ilegalidades que possam mudar o resultado.
+  fontes: [lei-ar, tc, lei-pr, lei-al, lei-acores, lei-madeira]
+origem:
+  texto: Não encontrámos o primeiro autor. Em junho de 2009, antes das europeias, circulou um e-mail com esta ideia. Em dezembro de 2010, antes das presidenciais, circulou na Internet uma mensagem com a mesma ideia. A CNE desmentiu as duas.
+  fontes: [tvi2009, tvi2010]
+limites:
+  - Esta página trata das eleições em Portugal. Num referendo há outra regra, sobre o número de votantes. Só obriga a cumprir o resultado se votar mais de metade dos inscritos.
+  - Uma votação também pode ser repetida por outros motivos, como não se ter realizado no dia marcado. Nenhum é o número de votos em branco.
+  - Em Moimenta da Beira, os votos em branco foram mais do que os da lista, mas não mais de metade do total. Só passam de metade se somados aos nulos.
+  - Não avaliamos o significado político de muitos votos em branco, nem se a lei devia ser diferente.
+  - Não encontrámos nas leis uma regra para o caso de todos os votos serem em branco ou nulos. Em 2009, a CNE disse que a eleição é válida «na medida em que existem votos validamente expressos».
+  - Não conseguimos abrir o site da CNE. Lemos as suas respostas de 2009 e de 2010 nas notícias da época.
+  - Não encontrámos exemplos recentes desta mensagem em Portugal. Os que indicamos são de 2009 e de 2010.
+fontes:
+  - { id: crp, entidade: Tribunal Constitucional, titulo: "Constituição da República Portuguesa, artigos 115.º e 126.º", url: "https://www.tribunalconstitucional.pt/tc/crp.html", tipo: primaria }
+  - { id: lei-pr, entidade: Diário da República, titulo: "Lei Eleitoral do Presidente da República, artigos 10.º e 116.º", url: "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1976-34568075", tipo: primaria }
+  - { id: lei-ar, entidade: Diário da República, titulo: "Lei Eleitoral para a Assembleia da República, artigos 16.º, 102.º, 115.º e 119.º", url: "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1979-34485975", tipo: primaria }
+  - { id: lei-pe, entidade: Diário da República, titulo: "Lei Eleitoral para o Parlamento Europeu, artigo 1.º", url: "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1987-34527475", tipo: primaria }
+  - { id: lei-al, entidade: Diário da República, titulo: "Lei Eleitoral dos Órgãos das Autarquias Locais, artigos 13.º e 160.º", url: "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2001-34526875", tipo: primaria }
+  - { id: lei-acores, entidade: Diário da República, titulo: "Lei Eleitoral para a Assembleia Legislativa dos Açores, artigos 16.º e 122.º", url: "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1980-67428908", tipo: primaria }
+  - { id: lei-madeira, entidade: Diário da República, titulo: "Lei Eleitoral para a Assembleia Legislativa da Madeira, artigos 16.º e 126.º", url: "https://diariodarepublica.pt/dr/legislacao-consolidada/lei-organica/2006-34576075", tipo: primaria }
+  - { id: tc, entidade: Tribunal Constitucional, titulo: "Acórdão n.º 604/2019, ponto 8", data: "2019-10-22", url: "https://diariodarepublica.pt/dr/detalhe/acordao/977-2019-879488275", tipo: primaria }
+  - { id: dn, entidade: Diário de Notícias, titulo: "Autárquicas 2025. Maria Emília não tinha oposição, mas foi derrotada pelos votos em branco", data: "2025-10-15", url: "https://www.dn.pt/pol%C3%ADtica/autrquicas-2025-maria-emlia-no-tinha-oposio-mas-foi-derrotada-pelos-votos-em-branco", tipo: secundaria }
+  - { id: tvi2009, entidade: CNN Portugal, titulo: "Mensagem na net apela ao voto em branco", data: "2009-06-05", url: "https://cnnportugal.iol.pt/politica/eleicoes/mensagem-na-net-apela-ao-voto-em-branco", tipo: secundaria }
+  - { id: tvi2010, entidade: CNN Portugal, titulo: "Votos em branco não têm influência no apuramento dos resultados eleitorais", data: "2010-12-07", url: "https://cnnportugal.iol.pt/politica/tvi24/votos-em-branco-nao-tem-influencia-no-apuramento-dos-resultados-eleitorais", tipo: secundaria }

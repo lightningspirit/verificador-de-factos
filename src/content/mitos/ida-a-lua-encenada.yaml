@@ -3,47 +3,47 @@ ideia: O homem nunca foi à Lua. As imagens foram filmadas num estúdio.
 tema: Ciência
 verificadoEm: 2027-01-01
 dadosAte: 2027-01-01
-modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+modelo: { nome: Claude Fable 5.2, id: claude-fable-5-2 }
 versaoMetodo: "1.3"
 classificacao: incorreta
 motivo: É incorreta porque há provas físicas das seis alunagens, algumas vistas por outros países. Os argumentos mais repetidos têm explicação.
 resposta: Não. Doze astronautas andaram na Lua, em seis missões, entre 1969 e 1972. Trouxeram 382 kg de rochas e solo. Os módulos que deixaram veem-se em imagens tiradas da órbita, também por uma sonda da Índia. Não há provas de que Stanley Kubrick tenha filmado uma encenação.
 provas:
-  - texto: «Não há provas independentes.» Há. Em 2021, uma sonda da Índia fotografou os locais da Apollo 11 e da Apollo 12. Cientistas chineses compararam o solo trazido pela sonda Chang'e-5 com as amostras da Apollo e encontraram semelhanças e diferenças.
+  - texto: «Não há provas independentes.» Há. Em abril de 2021, uma sonda da Índia fotografou os locais da Apollo 11 e da Apollo 12. Cientistas chineses compararam o solo trazido pela sonda Chang'e-5 com as amostras da Apollo e encontraram semelhanças e diferenças.
     fontes: [india, china]
-  - texto: «Ninguém vê lá nada.» Uma sonda da NASA, a agência espacial dos Estados Unidos, fotografou o módulo da Apollo 11 e os trilhos das pegadas. Na Apollo 12, 14 e 17, também se veem os caminhos dos astronautas.
+  - texto: «Ninguém vê lá nada.» Uma sonda da NASA, a agência espacial dos Estados Unidos, fotografou a parte do módulo da Apollo 11 que ficou na Lua e os trilhos das pegadas. Na Apollo 12, 14 e 17, também se veem os caminhos dos astronautas.
     fontes: [lro11, lro12]
-  - texto: «As rochas podiam ser da Terra.» Os astronautas trouxeram 2196 amostras, com 382 kg. São muito mais secas do que as rochas da Terra, sem sinais de água em quantidade. Ainda são estudadas.
+  - texto: «As rochas podiam ser da Terra.» Os astronautas trouxeram 2196 amostras, com 382 kg. Segundo a NASA, têm uma composição química parecida com a das rochas da Terra, mas são muito mais secas. Ainda são estudadas.
     fontes: [amostras, historia]
-  - texto: «As sombras não são paralelas.» Numa fotografia, podem não parecer. O terreno é inclinado e as câmaras tinham lentes de grande ângulo, que deformam a imagem. O solo também reflete a luz do Sol, e por isso vê-se o que está à sombra. Com um projetor por perto, as sombras abririam a partir de um ponto.
-    fontes: [cnn, pbs, dossie]
-  - texto: «A bandeira abana, e na Lua não há vento.» Uma vara segurava o pano na horizontal. A bandeira mexe-se quando os astronautas mexem no mastro. Sem ar para a travar, oscila durante mais tempo. Depois fica parada.
-    fontes: [cnn, nbc, pbs]
-  - texto: «Não há estrelas nas fotografias.» O solo e os fatos eram muito claros, e as câmaras usavam exposições curtas. As estrelas eram demasiado fracas para aparecer. Em 1972, a Apollo 16 levou um telescópio próprio, que fotografou nebulosas e grupos de estrelas.
+  - texto: «As sombras não são paralelas.» Numa fotografia, podem não parecer. Segundo a NASA, o terreno inclinado e as lentes de grande ângulo deformam as sombras. O solo também reflete a luz do Sol, e por isso vê-se o que está à sombra. Com um projetor por perto, as sombras abririam a partir de um ponto.
+    fontes: [cnn, pbs]
+  - texto: «A bandeira abana, e na Lua não há vento.» Uma vara horizontal, metida numa bainha no cimo do pano, segurava a bandeira aberta. Na Apollo 11, a vara não abriu toda, e o pano ficou em parte dobrado. A bandeira mexe-se quando os astronautas mexem no mastro. Sem ar para a travar, oscila durante mais tempo. Depois fica parada.
+    fontes: [passo, cnn, nbc, pbs]
+  - texto: «Não há estrelas nas fotografias.» O solo e os fatos eram muito claros, e as câmaras usavam exposições curtas. As estrelas eram demasiado fracas para aparecer. Em 1972, a Apollo 16 levou um telescópio próprio, que fotografou nebulosas e grupos de estrelas em luz ultravioleta.
     fontes: [nbc, telescopio]
-  - texto: «Quem filmou o primeiro passo de Armstrong?» Uma câmara de televisão montada no lado de fora do módulo lunar.
-    fontes: [pbs]
-  - texto: «Como saíram de lá?» O módulo tinha duas partes. A de baixo ficou na Lua e serviu de plataforma. A de cima tinha motor próprio, com 1589 kg de impulso, e subiu até à nave que esperava em órbita. A gravidade na Lua é um sexto da gravidade na Terra. Na Apollo 17, em 1972, a câmara do veículo lunar ficou apontada ao módulo, para o mundo ver a partida.
-    fontes: [foguetoes, dossie, partida]
-  - texto: «Foi tudo de repente.» Não. A União Soviética pousou a sonda Luna 9 em 1966, e os Estados Unidos pousaram a Surveyor 1 no mesmo ano. Em dezembro de 1968, a Apollo 8 levou pessoas à órbita da Lua. Em maio de 1969, a Apollo 10 ensaiou a alunagem, sem pousar. A Apollo 11 pousou a 20 de julho.
-    fontes: [historia]
-  - texto: «A tecnologia da época não chegava.» O computador de bordo tinha cerca de 72 KB de memória permanente, mas só tratava da navegação e do controlo da nave. Um especialista em cinema diz que o difícil era fingir. O direto da Apollo 11 durou 143 minutos, e os gravadores da época só guardavam 30 segundos para câmara lenta.
+  - texto: «Quem filmou o primeiro passo de Armstrong?» Ninguém estava lá fora. A câmara de televisão ia presa a um painel, no lado de fora do módulo lunar. Ao sair, Armstrong puxou uma argola que baixou o painel. Aldrin, dentro do módulo, ligou a câmara.
+    fontes: [passo, pbs]
+  - texto: «Como saíram de lá?» O módulo tinha duas partes. A de baixo ficou na Lua e serviu de plataforma de lançamento. A de cima tinha motor próprio e subiu até à nave que esperava em órbita. No dossiê da Apollo 12, esse motor tem 1589 kg de força. A gravidade na Lua é um sexto da gravidade na Terra. Na Apollo 17, em 1972, a câmara do veículo lunar ficou apontada ao módulo, para o mundo ver a partida.
+    fontes: [foguetoes, locais, dossie, partida]
+  - texto: «Foi tudo de repente.» Não. A União Soviética pousou a sonda Luna 9 em 1966, e os Estados Unidos pousaram a Surveyor 1 no mesmo ano. Em dezembro de 1968, a Apollo 8 levou pessoas à órbita da Lua. Em maio de 1969, a Apollo 10 ensaiou a alunagem, sem pousar. A Apollo 11 pousou a 20 de julho. Seguiram-se mais cinco alunagens, até 1972. Ao todo, seis pares de astronautas andaram na Lua.
+    fontes: [historia, programa]
+  - texto: «A tecnologia da época não chegava.» O computador de bordo tinha cerca de 72 KB de memória permanente, mas só tratava da navegação e do controlo da nave. Um especialista em cinema diz que era impossível fingir com os meios da época. As imagens da Apollo 11 duram 143 minutos, e os gravadores da época só guardavam 30 segundos para câmara lenta.
     fontes: [computador, pbs]
-  - texto: «A radiação matava-os.» As naves passaram depressa pelas cinturas de Van Allen, a zona de radiação à volta da Terra. Um estudo de 2016 indica doses entre 0,18 e 1,14 cGy em sete astronautas da Apollo. Abaixo de 50 cGy, não se esperam sintomas imediatos.
-    fontes: [cnn, radiacao, sintomas]
+  - texto: «A radiação matava-os.» Cerca de dez horas depois do lançamento, as naves já tinham passado as cinturas de Van Allen, a zona de radiação à volta da Terra. Nas nove missões que foram até à Lua, a dose média na pele ficou entre 0,16 e 1,14 rad. Nenhuma tripulação passou o limite anual recomendado para quem trabalha com radiação. O risco existia. Em agosto de 1972, entre duas missões, uma tempestade solar podia ter posto uma tripulação em perigo.
+    fontes: [radiacao, cnn]
   - texto: "«Foi Kubrick que filmou.» Não há provas. A ideia apoia-se no realismo de «2001: Odisseia no Espaço», de 1968, e em supostas pistas no filme «The Shining». A filha do realizador chamou-lhe uma «mentira grotesca»."
     fontes: [infobae, entrevista]
-  - texto: "«Kubrick confessou num vídeo.» O vídeo vem de um filme de 2015, e tudo indica que o homem é um ator. O realizador disse ter feito a entrevista em maio de 1999, mas Kubrick morreu em março desse ano. A porta-voz da viúva disse que a história é inventada."
+  - texto: "«Kubrick confessou num vídeo.» O vídeo vem de um filme de 2015, e tudo indica que o homem é um ator. O realizador desse filme disse ter feito a entrevista em maio de 1999, mas Kubrick morreu em março desse ano. Através de um porta-voz, a viúva de Kubrick disse que a história é inventada."
     fontes: [entrevista]
-  - texto: "«Até há um documentário.» É a brincar. «Dark Side of the Moon», de William Karel, junta imagens reais fora do contexto com falas escritas e ditas por atores, por funcionários da NASA e pela viúva de Kubrick. Algumas pessoas acreditaram."
+  - texto: "«Até há um documentário.» É um falso documentário, feito a brincar. «Dark Side of the Moon», de William Karel, junta imagens reais fora do contexto com falas escritas e ditas por atores, por funcionários da NASA e pela viúva de Kubrick. Algumas pessoas acreditaram."
     fontes: [documentario]
   - texto: «Se foram, porque não voltaram?» O programa acabou por cortes no orçamento, e os planos seguintes mudaram com os governos. Em abril de 2026, a Artemis II levou quatro pessoas à volta da Lua, sem pousar.
-    fontes: [regresso, artemis]
+    fontes: [regresso, artemis, amaragem]
 verdade:
-  texto: Muitas observações estão certas. Há sombras que não parecem paralelas, a bandeira mexe-se, faltam estrelas e não se vê uma grande cratera sob o módulo. O erro está na conclusão. Também é verdade que se perderam as fitas originais da Apollo 11, com melhor imagem.
-  fontes: [cnn, nbc, observador]
+  texto: Muitas observações estão certas. Há sombras que não parecem paralelas, a bandeira mexe-se, faltam estrelas e não se vê uma grande cratera sob o módulo. O erro está na conclusão. Também é verdade que as fitas originais da Apollo 11, com melhor imagem, já não existem. Uma busca da NASA concluiu, em 2009, que foram provavelmente apagadas e reutilizadas. Ficaram as gravações da emissão de televisão.
+  fontes: [cnn, nbc, fitas, npr]
 origem:
-  texto: A ideia espalhou-se nos anos 70 com um livro de Bill Kaysing, que tinha trabalhado numa empresa que fazia motores para a Apollo. Em 2001, um programa da televisão Fox repetiu os argumentos. Numa sondagem de 1999, 6% dos norte-americanos duvidavam da alunagem.
+  texto: A ideia espalhou-se nos anos 70 com um livro de Bill Kaysing, que tinha trabalhado numa empresa que fazia motores para a Apollo. Em 2001, um programa da televisão Fox repetiu os argumentos. Numa sondagem da Gallup de 1999, 6% dos norte-americanos duvidavam da alunagem.
   fontes: [cnn, observador]
 limites:
   - Juntámos os argumentos mais repetidos. Não verificámos todos os que circulam.
@@ -51,7 +51,8 @@ limites:
   - As imagens da Índia vêm de uma notícia. Não abrimos a página da agência espacial indiana.
   - Não vimos o filme de 2015 nem o falso documentário. Usámos o que escreveram o Full Fact e o Open Culture.
   - As fontes não concordam no ano do livro de Kaysing. A CNN diz 1974 e o Observador diz 1976.
-  - Do estudo da China e dos dois artigos médicos, lemos só excertos.
+  - Do estudo da China, lemos só excertos. Do relatório da NASA sobre as fitas, lemos metade das páginas.
+  - As doses de radiação vêm de um resumo no arquivo da NASA, que cita um relatório de 1975. Não abrimos esse relatório.
   - Esta página não trata das invenções atribuídas à NASA, como o velcro.
 fontes:
   - { id: india, entidade: Fox News, titulo: "Orbiter photos show lunar modules from first 2 moon landings more than 50 years later", data: "2025-01-02", url: "https://www.foxnews.com/science/orbiter-photos-show-lunar-modules-from-first-2-moon-landings-more-than-50-years-later", tipo: secundaria }
@@ -59,20 +60,25 @@ fontes:
   - { id: lro11, entidade: NASA, titulo: "Apollo 11 Landing Site", url: "https://science.nasa.gov/resource/apollo-11-landing-site/", tipo: primaria }
   - { id: lro12, entidade: NASA, titulo: "New LRO Images Offer Sharper Views of Apollo 12, 14, and 17 Sites", url: "https://science.nasa.gov/svs/new-lro-images-offer-sharper-views-of-apollo-12-14-and-17-sites/", tipo: primaria }
   - { id: cnn, entidade: CNN, titulo: "Could moon landings have been faked? Some still think so", data: "2009-07-17", url: "https://edition.cnn.com/2009/TECH/space/07/17/moon.landing.hoax/", tipo: secundaria }
-  - { id: pbs, entidade: PBS, titulo: "Apollo landing footage would have been impossible to fake. A film expert explains why", data: "2019-07-10", url: "https://www.pbs.org/newshour/science/apollo-landing-footage-would-have-been-impossible-to-fake-a-film-expert-explains-why", tipo: secundaria }
+  - { id: pbs, entidade: PBS News, titulo: "Apollo landing footage would have been impossible to fake. A film expert explains why", data: "2019-07-10", url: "https://www.pbs.org/newshour/science/apollo-landing-footage-would-have-been-impossible-to-fake-a-film-expert-explains-why", tipo: secundaria }
   - { id: dossie, entidade: NASA, titulo: "Apollo 12 Press Kit", data: "1969", url: "https://science.nasa.gov/wp-content/uploads/2023/09/Apollo_12.pdf", tipo: primaria }
-  - { id: nbc, entidade: NBC News, titulo: "No hoax: Moon landing stands as NASA's finest hour", data: "2011", url: "https://www.nbcnews.com/id/wbna43826355", tipo: secundaria }
+  - { id: nbc, entidade: NBC News, titulo: "No hoax: Moon landing stands as NASA's finest hour", data: "2011-07-20", url: "https://www.nbcnews.com/id/wbna43826355", tipo: secundaria }
   - { id: telescopio, entidade: NASA, titulo: "The First Lunar Observatory", data: "1996-06-08", url: "https://science.nasa.gov/image-article/apod-1996-june-08-the-first-lunar-observatory/", tipo: primaria }
-  - { id: foguetoes, entidade: NASA, titulo: "Brief History of Rockets (guia para professores)", url: "https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf", tipo: primaria }
+  - { id: foguetoes, entidade: NASA, titulo: "Rockets Educator Guide: A Pictorial History of Rockets", url: "https://science.nasa.gov/wp-content/uploads/2026/02/153410main-rockets-history.pdf", tipo: primaria }
   - { id: partida, entidade: NASA, titulo: "Apollo 17 VIP Site Anaglyph", data: "2008-07-06", url: "https://science.nasa.gov/image-article/apod-2008-july-6-apollo-17-vip-site-anaglyph/", tipo: primaria }
   - { id: historia, entidade: NASA, titulo: "History of Lunar Exploration", url: "https://science.nasa.gov/solar-system/moon/history-of-lunar-exploration/", tipo: primaria }
   - { id: computador, entidade: arXiv, titulo: "A Brief Analysis of the Apollo Guidance Computer", data: "2022", url: "https://arxiv.org/abs/2201.08230", tipo: secundaria }
-  - { id: radiacao, entidade: Scientific Reports, titulo: "Apollo Lunar Astronauts Show Higher Cardiovascular Disease Mortality", data: "2016", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4964660/", tipo: primaria }
-  - { id: sintomas, entidade: PMC, titulo: "Medical management of the acute radiation syndrome", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3863169/", tipo: secundaria }
+  - { id: radiacao, entidade: NASA, titulo: "Working on the Moon: Radiation Environment (Apollo Lunar Surface Journal)", data: "2008-02-08", url: "https://www.nasa.gov/wp-content/uploads/static/history/alsj/WOTM/WOTM-Radiation.html", tipo: secundaria }
   - { id: infobae, entidade: Infobae, titulo: "¿Cómo nació la leyenda del falso alunizaje de la NASA dirigido por Stanley Kubrick?", data: "2026-04-01", url: "https://www.infobae.com/entretenimiento/2026/04/01/como-nacio-la-leyenda-del-falso-alunizaje-de-la-nasa-dirigido-por-stanley-kubrick/", tipo: secundaria }
-  - { id: entrevista, entidade: Full Fact, titulo: "No evidence Stanley Kubrick faked the moon landing", url: "https://fullfact.org/online/stanley-kubrick-moon-landing-fake/", tipo: secundaria }
-  - { id: documentario, entidade: Open Culture, titulo: "Dark Side of the Moon: A Mockumentary on Stanley Kubrick and the Moon Landing Hoax", data: "2012-06", url: "https://www.openculture.com/2012/06/idark_side_of_the_mooni_a_mockumentary_on_stanley_kubrick_and_the_moon_landing_hoax.html", tipo: secundaria }
+  - { id: entrevista, entidade: Full Fact, titulo: "No evidence Stanley Kubrick faked the moon landing", data: "2023-04-03", url: "https://fullfact.org/online/stanley-kubrick-moon-landing-fake/", tipo: secundaria }
+  - { id: documentario, entidade: Open Culture, titulo: "Dark Side of the Moon: A Mockumentary on Stanley Kubrick and the Moon Landing Hoax", data: "2012-06-04", url: "https://www.openculture.com/2012/06/idark_side_of_the_mooni_a_mockumentary_on_stanley_kubrick_and_the_moon_landing_hoax.html", tipo: secundaria }
   - { id: regresso, entidade: CNN, titulo: "Why haven't humans been back to the moon in over 50 years?", data: "2026-02-13", url: "https://edition.cnn.com/2026/02/13/science/why-humans-have-not-been-back-to-moon", tipo: secundaria }
   - { id: artemis, entidade: NASA, titulo: "NASA's Artemis II Moon Mission Research Continues on Earth", data: "2026-06-05", url: "https://science.nasa.gov/missions/artemis/artemis-2/nasas-artemis-ii-moon-mission-research-continues-on-earth/", tipo: primaria }
   - { id: observador, entidade: Observador, titulo: "O Homem foi mesmo à Lua? 11 teorias da conspiração, 11 formas de as arruinar", data: "2019-07-20", url: "https://observador.pt/especiais/o-homem-foi-mesmo-a-lua-11-teorias-da-conspiracao-11-formas-de-as-arruinar/", tipo: secundaria }
   - { id: amostras, entidade: NASA, titulo: "NASA's Apollo Samples Yield New Information about the Moon", data: "2025-01-22", url: "https://science.nasa.gov/science-research/planetary-science/astrobiology/nasas-apollo-samples-yield-new-information-about-the-moon/", tipo: primaria }
+  - { id: passo, entidade: NASA, titulo: "Apollo 11 Lunar Surface Journal: One Small Step (transcrição comentada)", data: "2018-04-18", url: "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.step.html", tipo: primaria }
+  - { id: programa, entidade: NASA, titulo: "The Apollo Program", url: "https://www.nasa.gov/the-apollo-program/", tipo: primaria }
+  - { id: locais, entidade: NASA, titulo: "Apollo Landing Sites, with Shadows", data: "2009-07-16", url: "https://science.nasa.gov/svs/apollo-landing-sites-with-shadows/", tipo: primaria }
+  - { id: fitas, entidade: NASA, titulo: "The Apollo 11 Telemetry Data Recordings: A Final Report", data: "2009", url: "https://www.nasa.gov/wp-content/uploads/2015/01/398311main_Apollo_11_Report.pdf", tipo: primaria }
+  - { id: npr, entidade: NPR, titulo: "Houston, We Erased The Apollo 11 Tapes", data: "2009-07-16", url: "https://www.npr.org/2009/07/16/106637066/houston-we-erased-the-apollo-11-tapes", tipo: secundaria }
+  - { id: amaragem, entidade: PBS News, titulo: "Artemis II crew splashes down on Earth after historic trip around the moon", data: "2026-04-09", url: "https://www.pbs.org/newshour/science/watch-live-artemis-ii-crew-splashes-down-on-earth-after-historic-trip-around-the-moon", tipo: secundaria }

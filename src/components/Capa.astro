@@ -42,7 +42,7 @@ const { destaque: d, pontos, ultimas, seccoes } = montarCapa(Astro.props.lista);
     <section class="tematica">
       <div class="cabeca-tema">
         <h2><a href={href}>{nome}</a></h2>
-        <a class="toque nota" href={href} aria-label={`As ${total} verificações de ${nome}`}>Todas ({total})</a>
+        <a class="toque nota" href={href}>Todas ({total})<span class="so-leitor">: verificações de {nome}</span></a>
       </div>
       <Destaque v={primeiro} titulo="h3" semTema />
       <ul class="titulos">

@@ -244,8 +244,7 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .paginador .recentes { grid-column: 1; justify-self: start; }
 .paginador .anteriores { grid-column: 3; justify-self: end; }
 .fim { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px 64px; margin-top: 16px; }
-.ver-todas { border-top: 1px solid var(--tinta); margin-bottom: 40px; }
-.ver-todas a, .mais { font-weight: 600; }
+.mais { font-weight: 600; }
 .lista-afirmacoes { padding: 32px 0 16px; }
 .sem-verificacoes { padding-top: 32px; }
 @media (max-width: 800px) {
@@ -276,7 +275,7 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .ultimas .titulos li:first-child { border-top: 0; padding-top: 10px; }
 .titulos .tema { font-size: 13px; }
 .titulos h3 { font: 600 18px/1.3 var(--serif); text-wrap: pretty; }
-.rigor { display: flex; align-items: center; gap: 10px; font-size: 13px; white-space: nowrap; }
+.rigor { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: 13px; white-space: nowrap; }
 .rigor .segmentos { gap: 2px; }
 .rigor .segmentos i { flex: none; width: 8px; height: 6px; border-color: var(--suave); }
 .rigor .segmentos i.cheio { background: var(--suave); }
@@ -288,9 +287,10 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .cabeca-tema h2 { font: 700 22px/1.2 var(--serif); }
 .cabeca-tema h2 a { color: var(--acento); }
 .tematica .destaque { border-top: 0; padding: 0 0 20px; }
-.tematica .titulos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; border-top: 1px solid var(--linha); }
+.tematica .titulos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; column-gap: 32px; border-top: 1px solid var(--linha); }
 .tematica .titulos li { align-content: start; border-top: 0; padding-bottom: 0; }
 .tematica .titulos h3 { font-size: 17px; }
+.tematica:last-child::after { display: none; }
 @media (max-width: 1000px) {
   .primeira { grid-template-columns: minmax(0, 1fr); }
   .manchete::after { display: none; }
@@ -301,12 +301,15 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
   .tematica { grid-row: auto; grid-template-rows: none; padding-bottom: 28px; }
   .tematica:nth-child(odd)::after { display: none; }
 }
-@media (max-width: 640px) {
-  .tematica .destaque h3 { font-size: 24px; }
-  .tematica .destaque .lead { -webkit-line-clamp: 3; }
+/* Os outros títulos só ficam lado a lado quando a coluna é larga. */
+@media (max-width: 640px), (min-width: 801px) and (max-width: 1099px) {
   .tematica .titulos { grid-template-columns: minmax(0, 1fr); }
   .tematica .titulos li + li { border-top: 1px solid var(--linha); }
   .tematica .titulos li { padding-bottom: 16px; }
+}
+@media (max-width: 640px) {
+  .tematica .destaque h3 { font-size: 24px; }
+  .tematica .destaque .lead { -webkit-line-clamp: 3; }
   .pontos li { grid-template-columns: minmax(0, 1fr); }
   /* No telemóvel, as categorias ficam numa linha que desliza, para o destaque aparecer logo. */
   .categorias.centro { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }

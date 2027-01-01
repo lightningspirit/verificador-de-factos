@@ -47,6 +47,7 @@ limites:
   - As imagens da Índia vêm de uma notícia. Não abrimos a página da agência espacial indiana.
   - Circulam também um falso documentário e uma falsa entrevista de Kubrick. Não conseguimos abrir as fontes sobre eles e não os avaliamos.
   - As fontes não concordam no ano do livro de Kaysing. A CNN diz 1974 e o Observador diz 1976.
+  - Do estudo da China e dos dois artigos médicos, lemos só excertos.
   - Esta página não trata das invenções atribuídas à NASA, como o velcro.
 fontes:
   - { id: india, entidade: Fox News, titulo: "Orbiter photos show lunar modules from first 2 moon landings more than 50 years later", data: "2025-01-02", url: "https://www.foxnews.com/science/orbiter-photos-show-lunar-modules-from-first-2-moon-landings-more-than-50-years-later", tipo: secundaria }

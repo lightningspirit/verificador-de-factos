@@ -1,0 +1,48 @@
+pergunta: Os imigrantes em Portugal vivem de subsídios?
+ideia: Os imigrantes vivem de subsídios.
+tema: Imigração
+verificadoEm: 2027-01-01
+dadosAte: 2027-01-01
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.3"
+classificacao: incorreta
+motivo: É incorreta porque, em 2025, só cerca de um em cada cinco estrangeiros recebeu prestações, sem contar pensões. As contribuições sobre o seu trabalho foram cinco vezes maiores.
+resposta: Não. Em 2025, 324,6 mil estrangeiros receberam prestações da Segurança Social, cerca de 20% dos residentes. Foram 822 milhões de euros, sem contar pensões. As contribuições sobre o seu trabalho foram de 4149 milhões. A taxa de emprego é quase igual à dos portugueses.
+provas:
+  - texto: Em 2025, 324,6 mil estrangeiros receberam pelo menos uma prestação. São 20,5% dos 1 585 854 estrangeiros residentes. Só em dezembro, foram 213 mil, ou 13,4%.
+    fontes: [om, rtp, aima]
+  - texto: Em dezembro de 2025, os estrangeiros eram 12,2% de todas as pessoas com prestações pagas pela Segurança Social. No mesmo mês, eram 17,6% das pessoas com contribuições pagas.
+    fontes: [rtp]
+  - texto: As contribuições sobre o trabalho de estrangeiros somaram 4149 milhões de euros em 2025, com a parte das empresas. As prestações somaram 822 milhões, sem contar pensões. Mais de metade, 430 milhões, foi para desemprego, parentalidade e doença, que dependem de descontos.
+    fontes: [cfp, om]
+  - texto: O Rendimento Social de Inserção (RSI) chegou a 11 756 estrangeiros em 2025, menos de 1% dos residentes. Custou 31 milhões de euros.
+    fontes: [observador, cfp, aima]
+  - texto: Em 2025, trabalhavam 74,1% dos estrangeiros dos 15 aos 64 anos. Entre os portugueses, eram 73,9%.
+    fontes: [emprego]
+  - texto: Ninguém recebe um subsídio só por chegar ao país. Na Prestação Social Única, que substitui o RSI, quem vem de fora da União Europeia precisa, em regra, de um ano de residência com título válido. Há exceções, como os refugiados reconhecidos.
+    fontes: [psu, boato2025]
+verdade:
+  texto: Há apoios que não dependem de descontos, para portugueses e estrangeiros. Em 2025, os estrangeiros receberam 392 milhões de euros desse tipo, sobretudo prestações familiares. Quem pede asilo e não tem meios recebe alojamento e alimentação enquanto espera. Em 2025, 980 pessoas estavam nesta situação.
+  fontes: [cfp, aima]
+origem:
+  texto: Não encontrámos a origem. A ideia volta com valores diferentes. Em 2020, circularam mensagens com 875 e com 900 euros para refugiados e migrantes. Em 2025, depois dos incêndios, outra falava em 910 euros e comparava-os com os bombeiros.
+  fontes: [boato2020, boato2025]
+afirmacoes: ["chega-imigrantes-prestacoes-sociais#1", "chega-imigrantes-prestacoes-sociais#2", "imigrantes-contribuintes-seguranca-social#1", "imigrantes-contribuintes-seguranca-social#5", "imigrantes-contribuintes-seguranca-social#7"]
+limites:
+  - «Imigrantes» são aqui pessoas de nacionalidade estrangeira. Quem já tem nacionalidade portuguesa não entra nas contas. Quem vive no país sem título de residência pode não estar no total de residentes.
+  - Os 822 milhões não incluem pensões. O quadro do Conselho das Finanças Públicas só tem desemprego, parentalidade, doença e apoios que não dependem de descontos. Não encontrámos o valor das pensões pagas a estrangeiros.
+  - O total do ano conta quem recebeu algum apoio em 2025. Pode incluir quem já saiu do país. As percentagens sobre os residentes são cálculos nossos.
+  - O abono de uma criança também ajuda a família, que não entra na conta. Não há dados sobre a parte do rendimento de cada família que vem de apoios.
+  - Comparámos só contribuições e prestações da Segurança Social. Ficam de fora os impostos, a saúde e a educação.
+  - Os estrangeiros são, em média, mais jovens. O Conselho das Finanças Públicas avisa que a diferença pode diminuir quando mais pessoas tiverem direito a pensões.
+  - Não conseguimos abrir o portal da Segurança Social. O total de beneficiários do ano vem de um estudo do Observatório das Migrações com esses dados. Os valores de dezembro foram lidos na RTP, e o número de pessoas com RSI no Observador.
+fontes:
+  - { id: cfp, entidade: Conselho das Finanças Públicas, titulo: "Evolução Orçamental da Segurança Social e da CGA em 2025, Relatório n.º 04/2026", data: "maio de 2026", url: "https://www.cfp.pt/uploads/publicacoes_ficheiros/cfp-rel-04-2026.pdf", tipo: primaria }
+  - { id: aima, entidade: AIMA, titulo: "Relatório de Migrações e Asilo 2025", data: "setembro de 2026", url: "https://aima.gov.pt/docs/Relatorio_de_Migracoes_e_Asilo_2025.pdf", tipo: primaria }
+  - { id: om, entidade: Observatório das Migrações, titulo: "O contributo financeiro das pessoas de nacionalidade estrangeira para a Segurança Social, 2015–2025", data: "março de 2026", url: "https://om.aima.gov.pt/wp-content/uploads/2026/03/pessoas_de_nacionalidade_estrangeira_Seguranca_Social.pdf", tipo: primaria }
+  - { id: emprego, entidade: Eurostat, titulo: "Taxa de emprego por nacionalidade, 15 a 64 anos (lfsa_ergan)", data: "2026-12-10", url: "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ergan/default/table?lang=en", tipo: primaria }
+  - { id: psu, entidade: Diário da República, titulo: "Decreto-Lei n.º 166/2026, Prestação Social Única (artigo 9.º)", data: "2026-08-13", url: "https://files.diariodarepublica.pt/1s/2026/08/15600/0001100041.pdf", tipo: primaria }
+  - { id: observador, entidade: Observador, titulo: "Quem são os contribuintes estrangeiros, onde trabalham e o que recebem da Segurança Social?", data: "fevereiro de 2026", url: "https://observador.pt/especiais/quem-sao-os-contribuintes-estrangeiros-onde-trabalham-e-o-que-recebem-da-seguranca-social/", tipo: secundaria }
+  - { id: rtp, entidade: RTP, titulo: "Contribuições de estrangeiros para Segurança Social sobem oito vezes em dez anos", data: "fevereiro de 2026", url: "https://www.rtp.pt/noticias/economia/14-do-total-contribuicoes-de-estrangeiros-para-seguranca-social-sobem-oito-vezes-em-dez-anos_n1720398", tipo: secundaria }
+  - { id: boato2020, entidade: Observador, titulo: "Migrantes têm direito a 900 euros e hotel e quem desconta 42 anos tem direito a 500 euros?", data: "2020-05-13", url: "https://observador.pt/factchecks/fact-check-migrantes-tem-direito-a-900-euros-e-hotel-e-quem-desconta-42-anos-tem-direito-a-500-euros/", tipo: secundaria }
+  - { id: boato2025, entidade: Euronews, titulo: "Do immigrants receive more benefits than firefighters' wages in Portugal?", data: "2025-09-04", url: "https://www.euronews.com/2025/09/04/do-immigrants-receive-more-benefits-than-firefighters-wages-in-portugal", tipo: secundaria }

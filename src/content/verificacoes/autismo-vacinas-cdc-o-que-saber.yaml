@@ -1,0 +1,204 @@
+titulo: "Vacinas e autismo: a conclusão está certa, mas há um erro e dados por confirmar"
+tema: Ciência
+verificadoEm: 2027-01-01
+resumo: "A investigação não encontra ligação entre vacinas e autismo. A tradução põe o Canadá e o México na Europa. Não abrimos as fontes de todos os números, como o dos mais de 40 estudos com 5,6 milhões de pessoas."
+artigo:
+  titulo: "O que os pais devem saber sobre autismo e vacinas"
+  autor: CNN
+  orgao: CNN Portugal
+  publicadoEm: 2025-12-13
+  url: https://cnnportugal.iol.pt/criancas/vacinas/o-que-os-pais-devem-saber-sobre-autismo-e-vacinas/20251213/69354c04d34e3caad84c1c08
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: "1.3"
+acesso:
+  tipo: integral
+  nota: Lemos o texto publicado pela CNN Portugal e comparámos uma passagem com o original em inglês.
+dadosAte: 2027-01-01
+limites:
+  - "O artigo é de dezembro de 2025. A página do CDC pode ter mudado depois. O site do CDC recusou o nosso acesso: usámos as notícias da Associated Press e da NBC."
+  - "Não classificámos opiniões, conselhos aos pais nem a descrição do secretário de Saúde dos EUA."
+  - "Não verificámos os sintomas do sarampo nem a posição atual do Reino Unido, do Canadá e do México."
+pessoas:
+  - nome: Sean O'Leary
+    cargo: pediatra e professor universitário
+  - nome: Alycia Halladay
+    cargo: diretora científica de fundação sobre autismo
+afirmacoes:
+  - texto: "As vacinas não estão ligadas ao autismo."
+    classificacao: confirmada
+    central: true
+    destaque: true
+    explicacao: "Um comité da OMS analisou 31 estudos de 2010 a 2025 e não encontrou ligação causal. Um estudo com 657 461 crianças na Dinamarca e uma meta-análise com mais de 1,2 milhões chegam ao mesmo resultado."
+    fontes: [oms, dinamarca2019, meta2014]
+  - texto: "Em novembro de 2025, o site do CDC deixou de dizer que não há ligação e passou a dizer que os estudos não a excluíram."
+    classificacao: confirmada
+    explicacao: "A página mudou a 19 de novembro de 2025. Diz que «as vacinas não causam autismo» não é uma afirmação baseada em provas. O título antigo ficou, com um asterisco."
+    fontes: [nbc, ap]
+  - texto: "Países pares na Europa, incluindo o Reino Unido, o Canadá e o México, mantêm que as vacinas não causam autismo."
+    citado: Alycia Halladay
+    classificacao: incorreta
+    destaque: true
+    explicacao: "O Canadá e o México não ficam na Europa. O erro é da tradução: o original em inglês diz «países pares na Europa e o Reino Unido, o Canadá e o México»."
+    fontes: [cnn-original]
+  - texto: "Mais de 60 organizações assinaram um comunicado que diz que as vacinas não estão ligadas ao autismo."
+    classificacao: confirmada
+    explicacao: "O comunicado é de 20 de novembro de 2025. A lista atual tem cerca de 70 organizações, incluindo a Academia Americana de Pediatria, a Associação Médica Americana e a Autism Science Foundation."
+    fontes: [comunicado-medico]
+  - texto: "30 organizações de autismo e deficiência pediram ao CDC que reponha a versão anterior da página."
+    classificacao: confirmada
+    explicacao: "A lista publicada tem 32 organizações diferentes. O comunicado pede a reposição da página."
+    fontes: [comunicado-autismo]
+  - texto: "Mais de 40 estudos de sete países, com mais de 5,6 milhões de pessoas, não encontraram ligação."
+    citado: Sean O'Leary
+    classificacao: nao-verificavel
+    explicacao: "Não conseguimos abrir a lista de estudos nem a fonte desta contagem. Os estudos que abrimos apontam no mesmo sentido."
+    fontes: []
+  - texto: "Estudos na Dinamarca, Suécia, Finlândia, Israel e Japão não encontraram ligação."
+    citado: Alycia Halladay
+    classificacao: nao-verificavel
+    explicacao: "Confirmámos estudos na Dinamarca e no Japão. Na Finlândia, abrimos só o resumo de um estudo, sem o resultado completo. Não abrimos um estudo sobre vacinas infantis na Suécia nem em Israel."
+    fontes: []
+  - texto: "O estudo de Wakefield tinha cerca de uma dúzia de crianças, sem grupo de controlo, com conflitos de interesses e dados falsificados."
+    classificacao: confirmada
+    destaque: true
+    explicacao: "O estudo descreve 12 crianças, sem grupo de controlo. O Conselho Médico britânico concluiu que advogados de pais em processos contra fabricantes pagaram parte do trabalho. A revista BMJ concluiu que o estudo era fraudulento."
+    fontes: [wakefield1998, retratacao, bmj]
+  - texto: "O artigo de Wakefield foi retirado em 2010 e a licença médica de Wakefield foi revogada."
+    classificacao: confirmada
+    explicacao: "A Lancet retirou o artigo em fevereiro de 2010. Wakefield perdeu a licença no mesmo ano."
+    fontes: [retratacao, bmj]
+  - texto: "Nos EUA, 1 em cada 31 crianças de 8 anos tinha diagnóstico de autismo em 2022, contra 1 em cada 36 em 2020."
+    classificacao: confirmada
+    explicacao: "Os valores são da rede de vigilância do CDC. Em 2022 abrange 16 zonas, não o país inteiro."
+    fontes: [mmwr]
+  - texto: "Os especialistas atribuem o aumento dos diagnósticos, em grande parte, a melhor conhecimento e rastreio."
+    classificacao: confirmada
+    explicacao: "A Academia Americana de Pediatria indica mais atenção, melhor rastreio e critérios de diagnóstico mais largos."
+    fontes: [aap]
+  - texto: "Mais de 250 genes foram associados ao autismo."
+    classificacao: confirmada
+    explicacao: "Uma base de dados de referência lista mais de 1000 genes associados. Com critérios estatísticos mais apertados, os estudos identificam menos."
+    fontes: [sfari, fu2022]
+  - texto: "Em 15% a 20% dos casos, é possível encontrar um único gene que causa o autismo."
+    citado: Sean O'Leary
+    classificacao: enganadora
+    explicacao: "A fonte mede outra coisa. Os genes já identificados, em conjunto, explicam só 10% a 20% dos casos, e parte são alterações de vários genes (cerca de 10% dos casos, segundo a mesma revisão). Os casos com um único gene serão menos."
+    fontes: [revisao-genetica]
+  - texto: "Nascimento prematuro, pais mais velhos, doença ou febre na gravidez e diabetes gestacional foram associados ao autismo."
+    classificacao: confirmada
+    explicacao: "São associações, não provam causa. A Academia Americana de Pediatria cita prematuridade, idade dos pais e doença na gravidez."
+    fontes: [aap, febre, diabetes]
+  - texto: "A nova informação no site do CDC não foi verificada por nenhum cientista do CDC."
+    citado: Alycia Halladay
+    classificacao: nao-verificavel
+    explicacao: "Antigos e atuais responsáveis dizem que os cientistas não souberam da mudança. Não há dados para confirmar que nenhum a viu."
+    fontes: []
+fontes:
+  - id: oms
+    titulo: WHO expert group's new analysis reaffirms there is no link between vaccines and autism
+    entidade: Organização Mundial da Saúde
+    data: "2025-12-11"
+    url: https://www.who.int/news/item/11-12-2025-who-expert-group-s-new-analysis-reaffirms-there-is-no-link-between-vaccines-and-autism
+    tipo: primaria
+  - id: dinamarca2019
+    titulo: "Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study"
+    entidade: Annals of Internal Medicine
+    data: "2019"
+    url: https://europepmc.org/article/MED/30831578
+    tipo: primaria
+  - id: meta2014
+    titulo: Vaccines are not associated with autism (meta-análise)
+    entidade: Vaccine
+    data: "2014"
+    url: https://europepmc.org/article/MED/24814559
+    tipo: primaria
+  - id: nbc
+    titulo: CDC webpage claims vaccines may cause autism
+    entidade: NBC News
+    data: "2025-11-20"
+    url: https://www.nbcnews.com/health/health-news/cdc-autism-vaccines-webpage-studies-changes-language-rcna244936
+    tipo: secundaria
+  - id: ap
+    titulo: CDC 'vaccine safety' webpage changed to contradict scientific conclusion
+    entidade: Associated Press (PBS)
+    data: "2025-11-20"
+    url: https://www.pbs.org/newshour/health/cdc-vaccine-safety-webpage-changed-to-contradict-scientific-conclusion-that-vaccines-dont-cause-autism
+    tipo: secundaria
+  - id: cnn-original
+    titulo: What parents should know about autism and vaccines (original da CNN)
+    entidade: CNN (ABC17)
+    data: "2025-11-25"
+    url: https://abc17news.com/cnn-health/2025/11/25/what-parents-should-know-about-autism-and-vaccines/
+    tipo: primaria
+  - id: comunicado-medico
+    titulo: Statement from Leading Medical, Health and Patient Advocacy Groups on CDC Autism Website Changes
+    entidade: American Academy of Pediatrics
+    data: "2025-11-20"
+    url: https://www.aap.org/en/news-room/news-releases/aap/2025/statement-from-leading-medical-health-and-patient-advocacy-groups-on-cdc-autism-website-changes
+    tipo: primaria
+  - id: comunicado-autismo
+    titulo: Leading Autism and Disability Organizations Statement on CDC's Vaccines and Autism Page
+    entidade: Association of University Centers on Disabilities
+    url: https://www.aucd.org/news/leading-autism-and-disability-organizations-statement-on-cdcs-vaccines-and-autism-page
+    tipo: primaria
+  - id: wakefield1998
+    titulo: Ileal-lymphoid-nodular hyperplasia (estudo de 1998, retirado)
+    entidade: The Lancet
+    data: "1998"
+    url: https://europepmc.org/article/MED/9500320
+    tipo: primaria
+  - id: retratacao
+    titulo: Lancet retracts 12-year-old article linking autism to MMR vaccines
+    entidade: Canadian Medical Association Journal
+    data: "2010"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2831678/
+    tipo: secundaria
+  - id: bmj
+    titulo: "Journal: Study That Linked Vaccine and Autism Was 'Fraudulent'"
+    entidade: PBS
+    data: "2011"
+    url: https://www.pbs.org/newshour/health/journal-study-that-linked-vaccines-and-autism-was-fraudulent
+    tipo: secundaria
+  - id: mmwr
+    titulo: Prevalence and Early Identification of Autism Spectrum Disorder, 2022
+    entidade: CDC (MMWR, em Europe PMC)
+    data: "2025-04-17"
+    url: https://europepmc.org/article/PMC/PMC12011386
+    tipo: primaria
+  - id: aap
+    titulo: "Fact Checked: Vaccines: Safe and Effective, No Link to Autism"
+    entidade: American Academy of Pediatrics
+    url: https://www.aap.org/en/news-room/fact-checked/fact-checked-vaccines-safe-and-effect-no-link-to-autism
+    tipo: primaria
+  - id: sfari
+    titulo: Convergent proteins and cellular functions downstream of autism-associated genes
+    entidade: Europe PMC
+    data: "2026"
+    url: https://europepmc.org/article/PMC/PMC13918420
+    tipo: secundaria
+  - id: fu2022
+    titulo: Rare coding variation provides insight into the genetic architecture of autism
+    entidade: Nature Genetics
+    data: "2022"
+    url: https://europepmc.org/article/PMC/PMC9653013
+    tipo: primaria
+  - id: revisao-genetica
+    titulo: Genetic Causes and Modifiers of Autism Spectrum Disorder
+    entidade: Frontiers in Cellular Neuroscience
+    data: "2019"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6710438/
+    tipo: primaria
+  - id: febre
+    titulo: Maternal Fever, Placental Inflammation, and Prematurity With Autism and ADHD
+    entidade: Europe PMC
+    data: "2026"
+    url: https://europepmc.org/article/MED/41806249
+    tipo: primaria
+  - id: diabetes
+    titulo: Risk of Autism in Descendants of Women With Gestational Diabetes (meta-análise)
+    entidade: Europe PMC
+    data: "2025"
+    url: https://europepmc.org/article/MED/40836588
+    tipo: primaria

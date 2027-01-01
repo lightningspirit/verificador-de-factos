@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Autoria from '../../components/Autoria.astro';
 import Aviso from '../../components/Aviso.astro';
 import Classe from '../../components/Classe.astro';
+import Cronologia from '../../components/Cronologia.astro';
 import ComTermos from '../../components/ComTermos.astro';
 import Definicoes from '../../components/Definicoes.astro';
 import Nascimento from '../../components/Nascimento.astro';
@@ -76,6 +77,8 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
         </ul>
       </section>
     )}
+
+    {d.cronologia && <Cronologia dados={d.cronologia} ordem={ordem} />}
 
     <div class="colunas">
       <section class="seccao">

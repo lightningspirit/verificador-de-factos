@@ -1,0 +1,43 @@
+pergunta: As casas portuguesas têm humidade por serem mal construídas?
+ideia: As casas portuguesas são húmidas porque são mal construídas.
+tema: Habitação
+verificadoEm: 2027-01-01
+dadosAte: 2027-01-01
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.3"
+classificacao: enganadora
+motivo: É enganadora porque dá uma só causa para todas as casas. A construção conta, mas o aquecimento, a ventilação e a manutenção também. E a maioria das pessoas não vive numa casa com este problema.
+resposta: Só em parte. Em 2026, 34,9% das pessoas em Portugal viviam em casas com infiltrações, humidade ou podridão. Em 2023, Portugal tinha o segundo valor mais alto da União. Muitas casas são anteriores às regras térmicas de 1990. Mas metade das pessoas também não tinha aquecimento fixo.
+provas:
+  - texto: Em 2026, 34,9% das pessoas viviam numa casa com infiltrações, humidade ou podridão. O valor sobe há quatro anos. Em 2022, era de 23,5%.
+    fontes: [ine]
+  - texto: A última comparação com a União é de 2023. Portugal tinha 29,0% e a média era de 15,6%. Só Chipre tinha um valor mais alto, 32,1%.
+    fontes: [humidade]
+  - texto: A pobreza não explica tudo. Em 2023, entre quem estava acima do limiar de pobreza, eram 27,0% em Portugal e 14,1% na União.
+    fontes: [humidade]
+  - texto: As primeiras regras térmicas para os edifícios são de 1990 e já tinham limites por causa das condensações. Quase dois terços das casas foram construídas antes, sem essas regras.
+    fontes: [lei, elpre]
+  - texto: Em 2023, 26,9% das pessoas em Portugal não tinham aquecimento em casa e 23,5% só tinham aquecimento que não é fixo. Na União, eram 3,1% e 3,6%.
+    fontes: [aquecimento]
+  - texto: A condensação aparece quando o vapor de água arrefece nas partes frias da casa. O isolamento, o aquecimento e a ventilação contam. A água também pode entrar por falhas nas paredes e no telhado, ou vir de canos rotos.
+    fontes: [govuk]
+verdade:
+  texto: O problema é real e a construção conta. Uma casa mal isolada e mal aquecida ganha humidade com mais facilidade. A estratégia do Governo contra a pobreza energética diz que a humidade e o bolor estão «por vezes» ligados a problemas estruturais.
+  fontes: [govuk, elppe]
+origem:
+  texto: Não encontrámos a origem da ideia. O decreto-lei de 1990 dizia que a necessidade de regras para as condições térmicas dos edifícios vinha «de há muito».
+  fontes: [lei]
+limites:
+  - Os inquéritos do INE e do Eurostat juntam infiltrações, humidade e podridão na mesma pergunta. São respostas das famílias, e não medições. Não indicam a causa nem a idade da casa.
+  - Não encontrámos um estudo nacional que diga que parte da humidade vem da construção, do aquecimento ou da ventilação.
+  - Humidade e frio são problemas diferentes. Em 2026, 12,9% das pessoas não conseguiam pagar para manter a casa quente. Este valor desceu desde 2023, enquanto o da humidade subiu.
+  - Uma casa anterior a 1990 não é, só por isso, mal construída. Foi feita quando ainda não havia regras térmicas.
+  - A explicação das causas vem de um guia do Governo britânico, feito para Inglaterra. Não medimos o efeito do clima português.
+fontes:
+  - { id: ine, entidade: INE, titulo: "Rendimento e condições de vida 2026 (figura 22)", data: "2026-12-10", url: "https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_destaques&DESTAQUESdest_boui=772067950&DESTAQUESmodo=2", tipo: primaria }
+  - { id: humidade, entidade: Eurostat, titulo: "População em casas com infiltrações, humidade ou podridão (ilc_mdho01)", data: "2026-12-16", url: "https://ec.europa.eu/eurostat/databrowser/view/ilc_mdho01/default/table?lang=en", tipo: primaria }
+  - { id: aquecimento, entidade: Eurostat, titulo: "Pessoas por sistema de aquecimento da casa (ilc_lvhe02)", data: "2026-12-16", url: "https://ec.europa.eu/eurostat/databrowser/view/ilc_lvhe02/default/table?lang=en", tipo: primaria }
+  - { id: lei, entidade: Diário da República, titulo: "Decreto-Lei n.º 40/90, de 6 de fevereiro", data: "1990-02-06", url: "https://files.dre.pt/1s/1990/02/03100/04900504.pdf", tipo: primaria }
+  - { id: elpre, entidade: Diário da República, titulo: "Resolução do Conselho de Ministros n.º 8-A/2021, renovação dos edifícios", data: "2021-02-03", url: "https://portugal2030.pt/wp-content/uploads/sites/3/2023/03/rcm8a_2021-1.pdf", tipo: primaria }
+  - { id: elppe, entidade: Diário da República, titulo: "Resolução do Conselho de Ministros n.º 11/2024, combate à pobreza energética", data: "2024-01-08", url: "https://portugal2030.pt/wp-content/uploads/sites/3/2024/03/rcm11_2024.pdf", tipo: primaria }
+  - { id: govuk, entidade: Governo do Reino Unido, titulo: "Understanding and addressing the health risks of damp and mould in the home", data: "2026-04-01", url: "https://www.gov.uk/government/publications/damp-and-mould-understanding-and-addressing-the-health-risks-for-rented-housing-providers/understanding-and-addressing-the-health-risks-of-damp-and-mould-in-the-home--2", tipo: primaria }

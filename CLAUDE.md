@@ -37,6 +37,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - `manchete: true` (opcional) põe a verificação no destaque da homepage. Decide em cada verificação nova. Usa-o só se o assunto interessa a muitas pessoas, é atual e a página tem índice. Não o uses numa página sobre declarações de uma só pessoa. O destaque é a verificação marcada com o `verificadoEm` mais recente; com a mesma data, a do artigo mais recente. Não tires a marca das verificações antigas.
 - As categorias da homepage estão em `CATEGORIAS_CAPA`, em `src/lib/capa.ts`, em número par. Nenhuma verificação aparece duas vezes no destaque, nas «Últimas» e nas categorias.
 - `tema` é a categoria e a base do link. Usa um tema que já exista, com a mesma grafia, e cria outro só se nenhum servir. Não o mudes depois de publicar: o link `/<tema>/<id>/` deixa de funcionar.
+- «Ciência» é para o que a investigação mostra: vacinas, tratamentos, descobertas e história da ciência. «Saúde» é para o SNS, os hospitais, o acesso a cuidados e as estatísticas de saúde. Se um artigo tem as duas partes, conta a tese do artigo.
 - `/verificacoes/<id>/` redireciona sempre para o artigo. O build cria `_redirects`. Os guardados do leitor usam este link.
 - O índice é calculado e arredondado ao meio ponto mais próximo. Não o escrevas no ficheiro.
 - A pesquisa atualiza-se sozinha no build. O que se pesquisa está em `src/lib/pesquisa.ts`. O texto do leitor não pode ir para o servidor: fica depois do `#` no link.

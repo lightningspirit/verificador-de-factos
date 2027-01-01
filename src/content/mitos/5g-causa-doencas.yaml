@@ -1,0 +1,72 @@
+pergunta: O 5G causa doenças?
+ideia: A radiação das antenas e dos telemóveis 5G causa doenças.
+tema: Ciência
+verificadoEm: 2027-01-01
+dadosAte: 2027-01-01
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.3"
+classificacao: incorreta
+motivo: É incorreta porque apresenta como certo um efeito que os estudos não confirmam. Ainda há perguntas em aberto, sobretudo nas frequências mais altas, mas uma dúvida não é uma prova de doença.
+resposta: Não há provas disso. O 5G usa ondas de rádio, com limites de exposição fixados na lei. Abaixo desses limites, as revisões dos estudos não confirmam doenças causadas pelo 5G. O Sol também emite radiação, e a parte ultravioleta, essa sim, causa cancro da pele.
+provas:
+  - texto: «É radiação, logo faz mal.» Depende do tipo. A luz visível, as ondas de rádio e os raios X são todos radiação eletromagnética. Os raios gama, os raios X e uma parte dos ultravioletas têm energia para arrancar eletrões aos átomos e danificar células. As ondas de rádio das antenas são radiação não ionizante, ou seja, não têm essa energia.
+    fontes: [nasa, antenas]
+  - texto: O Sol emite em todo o espectro, das ondas de rádio aos raios gama. A atmosfera trava uma parte da radiação mais perigosa. A luz visível passa em grande parte, e é a única parte que os nossos olhos veem.
+    fontes: [nasa, visivel]
+  - texto: Os raios ultravioleta do Sol são um perigo conhecido. A Organização Mundial da Saúde (OMS) diz que são cancerígenos para as pessoas. Em 2020, a exposição excessiva causou cerca de 1,2 milhões de novos casos de cancro da pele não melanoma e 325 mil melanomas. Em pequenas quantidades, ajudam o corpo a produzir vitamina D.
+    fontes: [uv]
+  - texto: As ondas de rádio fortes podem aquecer o corpo. Os limites existem para evitar o aquecimento excessivo. Quanto mais alta é a frequência, menos as ondas entram no corpo. Nas mais altas previstas para o 5G, o aquecimento fica perto da superfície.
+    fontes: [antenas, reinounido]
+  - texto: Em Portugal, as antenas têm de cumprir limites por lei. A portaria de 2004 segue uma recomendação da União Europeia de 1999. Entre 2 e 300 GHz, onde está a faixa de 3,6 GHz do 5G, o nível de referência é de 10 watts por metro quadrado. Os limites de base ficam cerca de 50 vezes abaixo do valor em que começam os efeitos imediatos.
+    fontes: [decreto, portaria, recomendacao, anacom]
+  - texto: Quem não cumpre arrisca uma coima. A ANACOM, que regula as comunicações, pode também mandar suspender logo a antena.
+    fontes: [decreto]
+  - texto: Em 2020, a ANACOM mediu cinco locais perto de antenas 5G em teste. Os valores estavam mais de 50 vezes abaixo dos níveis de referência. No Reino Unido, as medições também ficaram muito abaixo dos limites, e o 5G deu em geral valores inferiores ou semelhantes aos do 4G.
+    fontes: [anacom, reinounido]
+  - texto: Uma revisão pedida pela OMS juntou 63 artigos sobre cancro em pessoas. Concluiu, com certeza moderada, que usar telemóvel provavelmente não aumenta o risco de cancro no cérebro. Para as antenas, concluiu o mesmo sobre a leucemia em crianças. Para os tumores no cérebro em crianças, a certeza é baixa. Não havia estudos aceites sobre antenas e estes cancros em adultos. Os estudos são de 1994 a 2022 e não tratam só do 5G.
+    fontes: [cancro]
+  - texto: «A OMS diz que pode causar cancro.» A agência do cancro da OMS classificou os campos de radiofrequência como «possivelmente cancerígenos». Baseou-se em provas limitadas, em pessoas e em animais. Alguns estudos viram uma associação entre o uso de telemóvel e dois tipos de tumor, o glioma e o neurinoma do acústico. Não são provas conclusivas.
+    fontes: [celulas700, observador]
+  - texto: Nas frequências acima de 6 GHz, previstas para o 5G, uma revisão de 2021 analisou 107 experiências e 31 estudos com pessoas expostas a radares. Não encontrou provas confirmadas de perigo em níveis baixos. Mas a maioria das experiências tinha métodos fracos, e nenhum estudo em pessoas tratava diretamente do 5G.
+    fontes: [altas]
+  - texto: Outra revisão, de 2026, tratou das frequências entre 3 e 30 GHz. Na maioria dos temas, os dados não chegam para tirar conclusões. Abaixo dos limites, encontrou provas moderadas de um efeito em ratinhos, com mais citocinas, substâncias do sistema imunitário. Os quatro estudos são do mesmo laboratório e falta confirmá-los.
+    fontes: [lacunas]
+  - texto: Em 2025, investigadores expuseram células da pele humana a ondas 5G até dez vezes o limite, durante 2 e 48 horas. As diferenças nos genes não foram maiores do que as esperadas por acaso. Em 2026, outro estudo usou o sinal 5G a 700 MHz em células do cérebro de ratos e em células nervosas humanas, até 24 horas. Não encontrou diferenças estatisticamente significativas.
+    fontes: [celulas, celulas700]
+  - texto: «Sinto-me mal perto das ondas.» Algumas pessoas têm sintomas que atribuem aos campos eletromagnéticos. Segundo o Governo britânico, as revisões sugerem que não vêm diretamente deles. Isso não tira importância aos sintomas, mas é preciso procurar outras causas.
+    fontes: [sintomas]
+  - texto: «O 5G causou a covid-19.» Não. A doença é causada por um vírus. O Irão teve um dos primeiros surtos graves e não tinha 5G.
+    fontes: [fullfact, observador]
+verdade:
+  texto: A ciência não fechou o assunto. Uma revisão financiada em parte pela OMS encontrou, com certeza alta, mais tumores no cérebro e no coração de ratos machos expostos a ondas de rádio. Outros cientistas refizeram as contas e baixaram a certeza para moderada no coração e baixa no cérebro. Passar este resultado para pessoas é complexo.
+  fontes: [animais, critica]
+origem:
+  texto: O medo é anterior ao 5G. Segundo o Full Fact, vem dos receios com gerações anteriores de telemóveis e redes sem fios, na viragem do milénio. Em janeiro de 2020, surgiram mensagens que ligavam o 5G ao novo coronavírus. Em fevereiro, o Observador desmentiu um texto desses, partilhado no Facebook. Em abril, houve antenas incendiadas no Reino Unido.
+  fontes: [fullfact, observador, observador2]
+limites:
+  - Ainda há poucos estudos só sobre o 5G. Quase todos tratam das ondas de rádio em geral ou das redes anteriores.
+  - Das revisões sobre cancro em pessoas e em animais, e da crítica à segunda, lemos só os resumos.
+  - Não conseguimos abrir os sites da ANACOM, da agência do cancro da OMS e do comité científico da Comissão Europeia. A classificação da agência vem de um artigo científico e de uma notícia. As medições da ANACOM vêm de uma notícia da Lusa de 2021. Não encontrámos medições portuguesas mais recentes.
+  - Os testes em células duraram no máximo dois dias. Não medem exposições de anos.
+fontes:
+  - { id: nasa, entidade: NASA, titulo: "Introduction to the Electromagnetic Spectrum", data: "2010", url: "https://science.nasa.gov/ems/01_intro/", tipo: primaria }
+  - { id: visivel, entidade: NASA, titulo: "Visible Light", data: "2010", url: "https://science.nasa.gov/ems/09_visiblelight/", tipo: primaria }
+  - { id: uv, entidade: OMS, titulo: "Ultraviolet radiation", data: "2022-06-21", url: "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation", tipo: primaria }
+  - { id: antenas, entidade: Governo do Reino Unido, titulo: "Mobile phone base stations: radio waves and health", data: "2024-07-30", url: "https://www.gov.uk/government/publications/mobile-phone-base-stations-radio-waves-and-health/mobile-phone-base-stations-radio-waves-and-health", tipo: primaria }
+  - { id: sintomas, entidade: Governo do Reino Unido, titulo: "Electromagnetic fields: electromagnetic hypersensitivity", data: "2026-05-18", url: "https://www.gov.uk/government/publications/electromagnetic-fields/electromagnetic-fields-electromagnetic-hypersensitivity", tipo: primaria }
+  - { id: reinounido, entidade: Governo do Reino Unido, titulo: "5G technologies: radio waves and health", data: "2025-07-09", url: "https://www.gov.uk/government/publications/5g-technologies-radio-waves-and-health/5g-technologies-radio-waves-and-health", tipo: primaria }
+  - { id: decreto, entidade: Diário da República, titulo: "Decreto-Lei n.º 11/2003, de 18 de janeiro", data: "2003-01-18", url: "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2003-176339", tipo: primaria }
+  - { id: portaria, entidade: Diário da República, titulo: "Portaria n.º 1421/2004, de 23 de novembro", data: "2004-11-23", url: "https://diariodarepublica.pt/dr/detalhe/portaria/1421-2004-534606", tipo: primaria }
+  - { id: recomendacao, entidade: União Europeia, titulo: "Recomendação 1999/519/CE, exposição da população aos campos eletromagnéticos", data: "1999-07-12", url: "https://eur-lex.europa.eu/legal-content/PT/TXT/PDF/?uri=CELEX:31999H0519", tipo: primaria }
+  - { id: anacom, entidade: Observador, titulo: "Campos eletromagnéticos do 5G «estão mais de 50 vezes» abaixo do valor referência", data: "2021-03-04", url: "https://observador.pt/2021/03/04/campos-eletromagneticos-do-5g-estao-mais-de-50-vezes-abaixo-do-valor-referencia/", tipo: secundaria }
+  - { id: cancro, entidade: Environment International, titulo: "The effect of exposure to radiofrequency fields on cancer risk in the general and working population (Part I)", data: "2024-08-30", url: "https://europepmc.org/article/MED/39241333", tipo: primaria }
+  - { id: altas, entidade: Journal of Exposure Science & Environmental Epidemiology, titulo: "5G mobile networks and health: a state-of-the-science review of the research into low-level RF fields above 6 GHz", data: "2021-03-16", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8263336/", tipo: primaria }
+  - { id: celulas, entidade: PNAS Nexus, titulo: "5G-exposed human skin cells do not respond with altered gene expression and methylation profiles", data: "2025-05-13", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12070386/", tipo: primaria }
+  - { id: celulas700, entidade: Scientific Reports, titulo: "Biological effects of 5G-modulated 700 MHz RF-EMF exposure on neuronal and glial cell models", data: "2026-03-28", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13039490/", tipo: primaria }
+  - { id: animais, entidade: Environment International, titulo: "Effects of radiofrequency electromagnetic field exposure on cancer in laboratory animal studies (versão corrigida)", data: "2026-07-14", url: "https://europepmc.org/article/MED/42442967", tipo: primaria }
+  - { id: critica, entidade: Environment International, titulo: "Commentary on the systematic review of radiofrequency field exposure and animal cancer by Mevissen et al. (2025)", data: "2026-03-09", url: "https://europepmc.org/article/MED/41802968", tipo: primaria }
+  - { id: lacunas, entidade: PLOS One, titulo: "Physiological and health-related effects of 5G-relevant radiofrequency fields", data: "2026-11-04", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13734471/", tipo: primaria }
+  - { id: fullfact, entidade: Full Fact, titulo: "Here's where those 5G and coronavirus conspiracy theories came from", data: "2020-04-09", url: "https://fullfact.org/online/5g-and-coronavirus-conspiracy-theories-came/", tipo: secundaria }
+  - { id: observador, entidade: Observador, titulo: "É a cobertura 5G que está a provocar as mortes associadas ao coronavírus?", data: "2020-02-06", url: "https://observador.pt/factchecks/fact-check-e-a-cobertura-5g-que-esta-a-provocar-as-mortes-associadas-ao-coronavirus/", tipo: secundaria }
+  - { id: observador2, entidade: Observador, titulo: "Há uma relação entre o lançamento do 2G, 3G, 4G e 5G e os vírus que surgiram na China?", data: "2020-04-27", url: "https://observador.pt/factchecks/ha-uma-relacao-entre-o-lancamento-do-2g-3g-4g-e-5g-e-os-virus-que-surgiram-na-china/", tipo: secundaria }
+correcoes: []

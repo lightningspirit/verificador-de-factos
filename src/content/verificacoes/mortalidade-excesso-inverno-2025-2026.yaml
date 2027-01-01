@@ -2,9 +2,8 @@ titulo: "O excesso de mortes no inverno foi o maior em dez anos fora da pandemia
 tema: Saúde
 verificadoEm: 2026-12-31
 resumo: >-
-  O título está certo: os 4.685 óbitos acima do esperado superam os 4.467 de 2016/2017. A diferença é de 218 e cabe na
-  margem de erro destas estimativas. O artigo falha num número: em 2014/2015 houve 5.591 óbitos em excesso, e não
-  5.491.
+  O título está certo: os 4.685 óbitos acima do esperado superam os 4.467 de 2016/2017. A diferença é de 218 e cabe na margem
+  de erro destas estimativas. Em 2014/2015 houve 5.591 óbitos em excesso: o artigo indica 5.491, um desvio pequeno.
 artigo:
   titulo: "Mortalidade em excesso no inverno foi a mais alta em 10 anos, excluindo a pandemia"
   autor: Executive Digest com Lusa
@@ -14,7 +13,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: "Lemos o texto completo no Executive Digest. Não encontrámos publicado o relatório a que a Lusa teve acesso."
@@ -46,10 +45,10 @@ afirmacoes:
       extremo. Coincidir não mostra quantas mortes se devem a cada causa.
     fontes: [insa-26]
   - texto: "Em 2014/2015 «houve 5.491 óbitos em excesso»"
-    classificacao: incorreta
+    classificacao: confirmada
     explicacao: >-
-      O relatório do INSA indica 5.591, mais 100. A conclusão do artigo não muda: é preciso recuar até esse inverno
-      para encontrar um valor mais alto fora da pandemia.
+      O relatório do INSA indica 5.591, mais 100. É um desvio de 1,8%. A conclusão do artigo não muda: é preciso recuar até
+      esse inverno para encontrar um valor mais alto fora da pandemia.
     fontes: [o15]
   - texto: "Em 2023/2024 houve 3.624 óbitos em excesso"
     classificacao: confirmada
@@ -92,3 +91,8 @@ fontes:
     data: "outubro de 2015"
     url: https://observador.pt/2015/10/06/mais-de-5-500-mortes-por-gripe-e-frio-no-inverno-20142015/
     tipo: secundaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      «5.491 óbitos em excesso» passou de incorreta a confirmada. O desvio é de 1,8% e a conclusão não muda. O índice passou
+      de 7 para 9.

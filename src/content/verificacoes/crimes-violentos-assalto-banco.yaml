@@ -78,7 +78,7 @@ afirmacoes:
     explicacao: >-
       O partido votou contra a proposta do Governo, que foi rejeitada em junho de 2026. Outros partidos também
       votaram contra. Não avaliámos se a proposta permitiria «mais despedimentos».
-    fontes: [noticias24-laboral]
+    fontes: [rtp-laboral]
   - texto: Os responsáveis são «um grupo organizado de criminosos»
     citado: André Ventura
     classificacao: nao-verificavel
@@ -128,11 +128,11 @@ fontes:
     data: 16 de dezembro de 2026
     url: https://www.rtp.pt/noticias/politica/bruno-nunes-recorre-ao-tribunal-constitucional-para-contestar-expulsao-do-chega_n1785848
     tipo: secundaria
-  - id: noticias24-laboral
-    entidade: 24 Notícias, no SAPO
-    titulo: Reforma laboral chumbada na generalidade. Chega vota contra
-    data: junho de 2026
-    url: https://sapo.pt/artigo/reforma-laboral-chumbada-na-generalidade-chega-vota-contra-6a353337e8bab651cd37465f
+  - id: rtp-laboral
+    entidade: RTP
+    titulo: Chega vota contra proposta do Governo do pacote laboral e reforma é chumbada
+    data: 19 de junho de 2026
+    url: https://www.rtp.pt/noticias/economia/pacote-laboral-votado-hoje-na-generalidade-com-perspetiva-de-aprovacao_e1748042
     tipo: secundaria
 correcoes:
   - data: 2026-12-31

@@ -20,7 +20,8 @@ acesso:
   nota: Lemos o texto da página da RTP, que tem duas frases. Não vimos o vídeo, que pode explicar a origem dos dados.
 dadosAte: 2026-12-31
 limites:
-  - Só três afirmações contam para o índice. É uma base pequena.
+  - >-
+    A página não tem índice, porque há menos de cinco afirmações verificáveis.
   - O texto da RTP não indica a fonte. Os valores são iguais aos da SIBS, que gere a rede Multibanco. Lemos o comunicado de 2026 através do Notícias ao Minuto.
   - A descrição do que a SIBS conta vem da análise do Natal de 2025. Não encontrámos essa nota na edição de 2026.
   - Parte da subida pode vir de pessoas que trocaram o dinheiro vivo pelo cartão ou pelo MB WAY. Os dados não permitem separar esse efeito.

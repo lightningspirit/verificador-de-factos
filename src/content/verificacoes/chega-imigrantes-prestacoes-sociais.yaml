@@ -20,7 +20,7 @@ acesso:
   nota: Lemos o texto completo publicado no Observador.
 dadosAte: 2026-12-31
 limites:
-  - O índice avalia as afirmações de André Ventura e do Chega que o artigo cita. O artigo atribui-as corretamente, mas não as confronta com dados.
+  - Verificámos as afirmações de André Ventura e do Chega que o artigo cita. O artigo atribui-as corretamente, mas não as confronta com dados.
   - Só três afirmações são verificáveis. Por isso, a página não tem índice.
   - Não encontrámos a origem da estimativa do Chega. O artigo não a indica.
   - Lemos a afirmação do Chega como apoios sociais, sem pensões, porque os exemplos dados são abonos e RSI. Não encontrámos dados sobre quantos estrangeiros recebem só uma pensão. Com eles, a percentagem seria maior do que 20,5%. Os residentes com 65 ou mais anos são 6,3% do total. Se todos recebessem uma pensão e nenhum outro apoio, seriam perto de 27%. É um máximo improvável, mas não inclui quem recebe pensão antes dos 65 anos.
@@ -61,7 +61,7 @@ afirmacoes:
       A descida existe e é até maior. Havia 14.563 beneficiários em 2020 e 5.173 em março de 2026, menos 64%. Mas
       o Tribunal de Contas nota que o número já descia desde 2018. O Governo Regional é do PSD, CDS-PP e PPM. Os
       dados não mostram que parte da descida se deve ao Chega.
-    fontes: [tribunal-contas, sapo-acores]
+    fontes: [tribunal-contas, dnoticias-acores]
   - texto: Muitos dos que deixaram de receber RSI nos Açores «não precisavam»
     citado: André Ventura
     classificacao: nao-verificavel
@@ -111,11 +111,11 @@ fontes:
     data: '2023'
     url: https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2023/rel014-2023-sratc.pdf
     tipo: primaria
-  - id: sapo-acores
-    entidade: SAPO
+  - id: dnoticias-acores
+    entidade: Diário de Notícias da Madeira
     titulo: Açores com descida de beneficiários do RSI em Março
-    data: abril de 2026
-    url: https://sapo.pt/artigo/acores-com-descida-de-beneficiarios-do-rsi-em-marco-69e98a844b8794bbb339eae5
+    data: 23 de abril de 2026
+    url: https://www.dnoticias.pt/2026/4/23/489327-acores-com-descida-de-beneficiarios-do-rsi-em-marco/
     tipo: secundaria
 correcoes:
   - data: 2026-12-31

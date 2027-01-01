@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no ECO.
@@ -35,7 +35,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: 35% das pessoas ciganas têm entre 18 e 34 anos, «o equivalente a 47,5 mil pessoas»
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
       Os 35% estão certos, mas 47,5 mil é o total de pessoas ciganas dos 18 aos 74 anos. Os que têm entre 18 e 34 anos
       são cerca de 16,6 mil. O total corresponde a 0,6% dos 7,6 milhões de residentes dessa idade. No mesmo inquérito, 6,4
@@ -83,3 +83,8 @@ fontes:
     data: 22 de dezembro de 2023
     url: https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=643800069&att_display=n&att_download=y
     tipo: primaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      «47,5 mil pessoas» entre os 18 e os 34 anos passou de incorreta a enganadora: o número existe, mas mede outro grupo, o
+      dos 18 aos 74 anos. O índice passou de 8 para 8,5.

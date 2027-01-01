@@ -18,6 +18,7 @@ acesso:
   nota: "Texto completo lido no SAPO em 31 de dezembro de 2026. O resumo feito por inteligência artificial no topo da página não foi avaliado."
 dadosAte: 2026-12-31
 limites:
+  - "O link do artigo no SAPO deixou de funcionar. Confirmámo-lo a 1 de janeiro de 2027. Não encontrámos outra cópia."
   - "O valor da Nigéria no comunicado da ADENE tem uma gralha («3,.8%»). Os 35,8% são o nosso cálculo: o que falta para 100%."
   - "A REN e a ADENE indicam quotas de gás um pouco diferentes para o mesmo trimestre. Não sabemos a causa da diferença."
   - "Os dados de 2026 podem ser revistos. Dezembro ainda não estava publicado."

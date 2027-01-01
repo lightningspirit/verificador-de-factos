@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no SAPO.
@@ -22,7 +22,9 @@ dadosAte: 2026-12-31
 limites:
   - É um artigo de opinião. Verificámos os números, e não as causas nem as soluções que o autor propõe.
   - O artigo é de 7 de dezembro de 2026. O INE publicou novos dados da pobreza a 10 de dezembro e novas contas regionais a 17 de dezembro. O autor não os podia conhecer.
-  - Classificámos como desatualizados os números citados que o INE já reviu, ou cuja conclusão mudou no ano seguinte. Os números que não foram revistos e mantêm a conclusão ficam confirmados.
+  - >-
+    Classificámos como desatualizados os números que o INE reviu em mais de 10%, ou cuja conclusão mudou no ano seguinte. Os
+    outros ficam confirmados, com o valor novo na explicação.
   - Os ganhos vêm dos Quadros de Pessoal de outubro de 2024. Só contam trabalhadores por conta de outrem a tempo completo e com remuneração completa.
   - Os valores do Eurostat para 2024 usados nas contas do emprego e dos setores são provisórios.
 afirmacoes:
@@ -35,10 +37,10 @@ afirmacoes:
     central: true
     destaque: true
   - texto: Em 2024, o PIB por habitante do Algarve foi de 29,3 mil euros, 108% da média nacional e 89% da média da UE
-    classificacao: desatualizada
+    classificacao: confirmada
     explicacao: >-
-      Eram os valores provisórios. Nas contas finais de 2024, o INE indica 29.230 euros, face a 27.224 no país. São 107% da média
-      nacional. Os 89% da média da União Europeia mantêm-se.
+      Eram os valores provisórios. Nas contas finais de 2024, o INE indica 29.230 euros, face a 27.224 no país. São 107% da
+      média nacional. Os 89% da média da União Europeia mantêm-se. A mudança é mínima e a conclusão é a mesma.
     fontes: [eurostat-pib, ine-pib-habitante, ine-pib-ppc]
   - texto: Em 2024, a economia algarvia cresceu 2,3%, acima dos 2,1% do país
     classificacao: desatualizada
@@ -59,7 +61,7 @@ afirmacoes:
     fontes: [ine-produtividade, eurostat-vab, eurostat-emprego, ine-ganho-medio]
     destaque: true
   - texto: As atividades imobiliárias valiam 13,9% do VAB regional em 2024 e, com o comércio, os transportes, o alojamento e a restauração, 54,3%
-    classificacao: desatualizada
+    classificacao: confirmada
     explicacao: >-
       Recalculámos as duas percentagens com os dados provisórios do Eurostat e conferem. Nas contas novas, as atividades imobiliárias
       valem 13,8%. A mudança é mínima e a ideia mantém-se.
@@ -221,3 +223,8 @@ fontes:
     titulo: Índice sintético de desenvolvimento regional, coesão, 2024
     url: https://www.ine.pt/xportal/xmain?xpid=INE&xpgid=ine_indicadores&indOcorrCod=0014456&contexto=bd&selTab=tab2
     tipo: primaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      O PIB por habitante e o peso das atividades imobiliárias passaram de desatualizadas a confirmadas. Pela regra nova, um
+      dado revisto até 10%, sem mudar a conclusão, fica confirmado com o valor novo. O índice passou de 8 para 8,5.

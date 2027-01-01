@@ -2,23 +2,23 @@
 import Classe from '../Classe.astro';
 import type { Classificacao } from '../../lib/indice';
 import type { Item } from '../../lib/verificacoes';
-const { item } = Astro.props as { item: Item };
+const { item, desatualizada } = Astro.props as { item: Item; desatualizada: Item };
 const ramos: { pergunta: string; c: Classificacao; significado: string; pontos: string; exemplo: string }[] = [
   { pergunta: 'Há fonte suficiente e comparável?', c: 'nao-verificavel', significado: 'Não há fonte suficiente, ou as fontes não são comparáveis.', pontos: 'não conta', exemplo: 'A maioria dos senhorios' },
   { pergunta: 'A fonte tem esse número ou esse facto?', c: 'incorreta', significado: 'A fonte contradiz a afirmação.', pontos: '0 pontos', exemplo: 'Nos 50 anos do 25 de Abril' },
-  { pergunta: 'Ainda é o dado mais recente?', c: 'desatualizada', significado: 'Estava certa, mas já há dados mais recentes.', pontos: '2/3 de ponto', exemplo: 'Mais de 26 mil casas' },
+  { pergunta: 'Ainda é o dado mais recente?', c: 'desatualizada', significado: 'Estava certa, mas os dados mais recentes mudam o valor em mais de 10% ou mudam a conclusão.', pontos: '2/3 de ponto', exemplo: '2026 é já o terceiro ano' },
   { pergunta: 'O enquadramento está certo?', c: 'enganadora', significado: 'O número existe, mas o enquadramento induz em erro.', pontos: '1/3 de ponto', exemplo: 'Os fundos representam' },
   { pergunta: '', c: 'confirmada', significado: 'A fonte confirma o valor e o contexto.', pontos: '1 ponto', exemplo: 'Em 2015 só foram' },
 ];
-const exemplo = (inicio: string) => {
-  const a = item.data.afirmacoes.find((x) => x.texto.startsWith(inicio));
+const exemplo = (inicio: string, c: Classificacao) => {
+  const a = (c === 'desatualizada' ? desatualizada : item).data.afirmacoes.find((x) => x.texto.startsWith(inicio));
   if (!a) throw new Error(`Método: falta a afirmação de exemplo «${inicio}…»`);
   return a;
 };
 ---
 <ol class="perguntas">
   {ramos.map((b) => {
-    const a = exemplo(b.exemplo);
+    const a = exemplo(b.exemplo, b.c);
     if (a.classificacao !== b.c) throw new Error(`Método: o exemplo «${b.exemplo}…» já não é «${b.c}»`);
     return (
       <li class={b.c}>

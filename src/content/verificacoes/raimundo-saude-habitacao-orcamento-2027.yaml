@@ -2,7 +2,9 @@ titulo: "Orçamento de 2027: o investimento na saúde cai, mas não 7%, e o priv
 tema: Saúde
 verificadoEm: 2026-12-31
 resumo: >-
-  O secretário-geral do PCP criticou o Orçamento para 2027. A verba para casas públicas e apoio à habitação desce muito, em grande parte com o fim do PRR. Os outros números precisam de contexto. O investimento na saúde cai 34% com o PRR e sobe 22% sem ele. Metade do SNS vai para compras de bens e serviços, que incluem medicamentos. Os serviços de saúde comprados fora são um quarto.
+  O secretário-geral do PCP criticou o Orçamento para 2027. A verba total para a habitação desce 63%, em grande parte com o
+  fim do PRR, mas a parte do parque público sobe. O investimento na saúde cai 34% com o PRR e sobe 22% sem ele. Metade do SNS
+  vai para compras de bens e serviços, que incluem medicamentos. Os serviços de saúde comprados fora são um quarto.
 artigo:
   titulo: "PCP acusa Governo de cortar na saúde e habitação e aprofundar desmantelamento do SNS"
   autor: Agência Lusa
@@ -12,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o artigo completo. Não ouvimos as declarações.
@@ -55,13 +57,19 @@ afirmacoes:
     autor: Paulo Raimundo
     classificacao: enganadora
     explicacao: >-
-      O valor é próximo do real: 2.099 milhões de euros em 2025. Mas não é dinheiro entregue. É imposto que o Estado não cobra. O Tribunal de Contas avisa que não é uma perda efetiva de receita, porque muitos podiam não viver cá sem o regime. O regime também abrange portugueses que regressaram. Fechou a novas inscrições, com um período transitório, e mantém-se para quem já lá estava. O Orçamento prevê uma descida das taxas preferenciais de IRS em 2027.
+      O valor é próximo do real: 2.099 milhões de euros em 2025. Mas não é dinheiro entregue. É imposto que o Estado não
+      cobra. Por isso é enganadora: a frase «dá em benefícios», que verificámos noutra página, está confirmada. O Tribunal de
+      Contas avisa que não é uma perda efetiva de receita, porque muitos podiam não viver cá sem o regime. O regime também
+      abrange portugueses que regressaram. Fechou a novas inscrições, com um período transitório, e mantém-se para quem já lá
+      estava. O Orçamento prevê uma descida das taxas preferenciais de IRS em 2027.
     fontes: [cge, tc-rnh, je-rnh, oe2027]
   - texto: "A verba destinada à habitação pública foi reduzida"
     autor: Paulo Raimundo
-    classificacao: confirmada
+    classificacao: enganadora
     explicacao: >-
-      Os investimentos estruturantes em habitação passam de 2.905 milhões de euros em 2026 para 1.061 milhões em 2027: menos 63%. A maior queda é no programa de apoio ao acesso à habitação, financiado em grande parte pelo PRR, que acabou. A parte do parque público a custos acessíveis sobe, de 528 para 627 milhões.
+      Os investimentos estruturantes em habitação passam de 2.905 milhões de euros em 2026 para 1.061 milhões em 2027: menos
+      63%. Mas a maior queda é no programa de apoio ao acesso à habitação, financiado em grande parte pelo PRR, que acabou. A
+      parte do parque público a custos acessíveis sobe, de 528 para 627 milhões.
     fontes: [oe2027]
 fontes:
   - id: oe2027
@@ -99,3 +107,7 @@ correcoes:
     descricao: >-
       Separámos a frase sobre a saúde em duas afirmações: o corte, que é enganador, e o valor de 7%, que é
       incorreto. É a regra nova dos números. O índice passou de 4,5 para 3,5.
+  - data: 2027-01-01
+    descricao: >-
+      A frase sobre a verba da habitação pública passou de confirmada a enganadora: a descida vem do fim do PRR, e a parte do
+      parque público sobe. É o mesmo critério que usámos para a saúde. O índice passou de 3,5 para 2,5.

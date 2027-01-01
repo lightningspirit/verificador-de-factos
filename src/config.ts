@@ -9,4 +9,4 @@ export const SITE = {
   // Link para comunicar erros, na página Método. Se ficar vazio, a página mostra que o contacto ainda não existe.
   contacto: 'https://github.com/lightningspirit/verificador-de-factos/issues/new?template=erro.yml',
 };
-export const VERSAO_METODO = '1.3';
+export const VERSAO_METODO = '1.4';

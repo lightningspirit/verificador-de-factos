@@ -2,9 +2,9 @@ titulo: A eletricidade custou 210 euros por MWh a 9 de dezembro, mas a indexaç�
 tema: Energia
 verificadoEm: 2026-12-31
 resumo: >-
-  Quase todos os preços do artigo estão certos. Há três falhas. A 9 de dezembro, o preço por hora variou entre 174 e
-  249 euros por MWh, não entre 188 e 255. A média de 94,9 euros em 2026 parou nesse dia: no ano completo é de 97,9.
-  E os contratos indexados só dominam nos grandes consumidores, não na maioria das empresas.
+  Os preços do artigo estão certos ou muito próximos. A 9 de dezembro, o preço por hora variou entre 174 e 249 euros por MWh,
+  e o artigo indica 188 e 255. A média de 2026 foi de 97,9 euros no ano completo, e não de 94,9. A falha maior é outra: os
+  contratos indexados só dominam nos grandes consumidores, não na maioria das empresas.
 artigo:
   titulo: 'Gestão energética em 2027: os picos fazem manchetes, as decisões fazem a diferença'
   autor: Susana Pires
@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Texto completo lido na página do Jornal Económico em 31 de dezembro de 2026.
@@ -26,10 +26,10 @@ limites:
   - Não confirmámos o vento, o sol e a produção hídrica de 9 de dezembro.
 afirmacoes:
   - texto: A 9 de dezembro, o preço variou entre 188 e 255 €/MWh ao longo do dia
-    classificacao: incorreta
+    classificacao: confirmada
     explicacao: >-
-      Nos dados do OMIE, a hora mais barata custou 174,00 euros e a mais cara 249,23. Em períodos de 15 minutos, os
-      extremos são 172,71 e 250 euros. Nenhum período chegou a 255.
+      Os valores exatos do OMIE são um pouco mais baixos: 174,00 euros na hora mais barata e 249,23 na mais cara. Os desvios
+      são de 8% e de 2,4%. Em períodos de 15 minutos, os extremos são 172,71 e 250 euros. Nenhum período chegou a 255.
     fontes: [omie]
     destaque: true
   - texto: A maioria dos contratos empresariais está hoje indexada ao mercado
@@ -41,10 +41,10 @@ afirmacoes:
     fontes: [erse-precos]
     destaque: true
   - texto: Desde o início de 2026, o preço médio em Portugal ronda os 94,9 €/MWh, contra 66,2 €/MWh em 2025
-    classificacao: desatualizada
+    classificacao: confirmada
     explicacao: >-
-      Os 94,9 euros são a média exata até 9 de dezembro, três semanas antes da publicação. Com todos os dias do ano, a
-      média é de 97,9 euros, mais 48% do que em 2025. O valor de 2025 está certo.
+      Os 94,9 euros são a média exata até 9 de dezembro, três semanas antes da publicação. Com todos os dias do ano, a média
+      é de 97,9 euros, mais 48% do que em 2025. A diferença é de 3% e não muda a conclusão. O valor de 2025 está certo.
     fontes: [omie, wattic-2026, wattic-2025]
   - texto: A 9 de dezembro, o preço grossista fechou nos 210 €/MWh em Portugal e em Espanha
     classificacao: confirmada
@@ -191,3 +191,8 @@ fontes:
     data: '2025'
     url: https://wattic.fi/en/eu/year/2025
     tipo: secundaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      O intervalo de preços de 9 de dezembro passou de incorreta a confirmada, e a média de 2026 passou de desatualizada a
+      confirmada. Os desvios são até 10% e as conclusões não mudam. O índice passou de 7,5 para 8,5.

@@ -14,13 +14,13 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo do acompanhamento em direto da RTP. Não vimos o vídeo do debate.
 dadosAte: 2026-12-31
 limites:
-  - O índice avalia quatro afirmações trocadas entre André Ventura e Luís Montenegro no debate de 10 de dezembro de 2026. Não avalia o resto do debate nem o trabalho da RTP.
+  - Verificámos quatro afirmações trocadas entre André Ventura e Luís Montenegro no debate de 10 de dezembro de 2026. Não avaliámos o resto do debate nem o trabalho da RTP.
   - O Governo de Luís Montenegro tomou posse a 2 de abril de 2024. Usámos como ponto de partida o cabaz da primeira semana de março de 2024, o valor mais próximo que conseguimos abrir.
   - O cabaz da DECO PROteste tem 63 produtos e só existe desde janeiro de 2022. Não permite comparar com governos anteriores. Usa preços médios das lojas online.
   - Uma subida durante um governo não prova que o governo a causou. A guerra na Ucrânia e o preço da energia também contam.
@@ -47,10 +47,9 @@ afirmacoes:
     autor: Luís Montenegro
     classificacao: enganadora
     explicacao: >-
-      A conta está certa: o cabaz custava 253,19 euros a 25 de fevereiro e 255,84 euros a 9 de dezembro, mais 1%.
-      A RTP cita 255,34 euros para esta última data, o que não muda a conta. Mas a data escolhida muda a
-      conclusão: em fevereiro, o preço já tinha subido muito. Desde o início de 2026, a subida é de 14,01 euros,
-      ou 5,8%.
+      A conta está certa: o cabaz custava 253,19 euros a 25 de fevereiro e 255,84 euros a 9 de dezembro, mais 1%. A RTP cita
+      255,34 euros para esta última data, o que não muda a conta. É enganadora porque a data escolhida muda a conclusão: em
+      fevereiro, o preço já tinha subido muito. Desde o início de 2026, a subida é de 14,01 euros, ou 5,8%.
     fontes: [cabaz-fevereiro-2026, cabaz-dezembro-2026]
     destaque: true
   - texto: «É com este Governo que o preço das casas atingiu o valor mais alto da sua história»
@@ -128,3 +127,7 @@ correcoes:
     descricao: >-
       «Mais um por cento do que em fevereiro» passou de confirmada a enganadora: a data escolhida muda a
       conclusão. A página deixou de ter índice (era 7): há menos de cinco afirmações verificáveis, de duas pessoas.
+  - data: 2027-01-01
+    descricao: >-
+      Explicámos porque a comparação com fevereiro é enganadora, apesar de a conta estar certa. As classificações não
+      mudaram.

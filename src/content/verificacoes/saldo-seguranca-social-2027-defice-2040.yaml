@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
@@ -42,7 +42,7 @@ afirmacoes:
     central: true
     destaque: true
   - texto: As contribuições de 34.896 milhões em 2027 são mais 8,7% face à previsão de execução deste ano
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
       Os 8,7% comparam com o orçamento inicial de 2026, de 32.091 milhões. Face à previsão de execução, de 32.361
       milhões, a subida é de 7,8%. Na mesma frase, os 4,6% da despesa corrente também usam o orçamento inicial. Face à
@@ -111,3 +111,8 @@ fontes:
     data: dezembro de 2024
     url: https://www.tcontas.pt/pt-pt/ProdutosTC/Relatorios/RelatoriosAuditoria/Documents/2024/rel017-2024-2s.pdf
     tipo: primaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      «Mais 8,7%» passou de incorreta a enganadora: a percentagem existe, mas compara com o orçamento inicial, e não com a
+      previsão de execução. O índice não mudou.

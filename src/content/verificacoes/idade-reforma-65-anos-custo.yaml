@@ -14,14 +14,15 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Texto completo lido na página do ECO em 31 de dezembro de 2026.
 dadosAte: 2026-12-31
 limites:
-  - O índice avalia as afirmações da ministra que o artigo cita. O artigo atribui-as corretamente.
-  - A afirmação principal não é verificável e não conta para o índice. Só três afirmações contam. É uma base pequena.
+  - Verificámos as afirmações da ministra que o artigo cita. O artigo atribui-as corretamente.
+  - >-
+    A afirmação principal não é verificável. A página não tem índice, porque há menos de cinco afirmações verificáveis.
   - Não encontrar o cálculo não prova que o valor esteja errado. Pode existir e não estar publicado.
   - Não verificámos a queda da taxa de substituição em 2065, também citada no artigo.
   - Não avaliámos se a idade da reforma deve descer. É uma opção política.
@@ -41,10 +42,10 @@ afirmacoes:
     destaque: true
   - texto: Os 2,6 mil milhões são «0,9% do PIB»
     autor: Maria do Rosário Palma Ramalho
-    classificacao: desatualizada
+    classificacao: enganadora
     explicacao: >-
-      Com o PIB que o Governo prevê para 2026, 325,5 mil milhões, são 0,8%. Com o de 2027, são 0,76%. A conta só dá 0,9%
-      com o PIB de 2024, de 291,2 mil milhões.
+      Com o PIB que o Governo prevê para 2026, 325,5 mil milhões, são 0,8%. Com o de 2027, são 0,76%. O desvio é superior a
+      10%. A conta só dá 0,9% com o PIB de 2024, de 291,2 mil milhões, mas a ministra não indicou o ano que usou.
     fontes: [oe2027]
   - texto: A medida antecipa em cinco anos o défice da Segurança Social e esgota o fundo de reserva em 2055
     autor: Maria do Rosário Palma Ramalho
@@ -105,3 +106,7 @@ correcoes:
     descricao: >-
       A página deixou de ter índice (era 8). O método 1.3 exige pelo menos cinco afirmações verificáveis. As
       classificações não mudaram.
+  - data: 2027-01-01
+    descricao: >-
+      «0,9% do PIB» passou de desatualizada a enganadora: o desvio é superior a 10%, e não sabemos se o valor usa o PIB de
+      outro ano. A página continua sem índice.

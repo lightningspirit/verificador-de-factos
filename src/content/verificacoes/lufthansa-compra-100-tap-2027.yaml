@@ -2,9 +2,9 @@ titulo: Lufthansa quer 100% da TAP, mas não falta «apenas» um acordo polític
 tema: Transportes
 verificadoEm: 2026-12-31
 resumo: >-
-  Os valores e as datas do negócio estão certos. Mas a proposta para os restantes 50,1% não é vinculativa, e a venda precisa ainda de um
-  processo legislativo e do aval de Bruxelas. O prazo de 6 a 12 meses é a estimativa mais rápida: o calendário do Governo aponta para o
-  início de 2028. Recuperar 3.200 milhões até 2040 não depende só de dividendos.
+  Os valores e as datas do negócio estão certos. Mas a proposta para os restantes 50,1% não é vinculativa, e a venda precisa
+  ainda de um processo legislativo e do aval de Bruxelas. O prazo de 6 a 12 meses é a estimativa mais rápida: o calendário do
+  Governo aponta para o início de 2028.
 artigo:
   titulo: Lufthansa prepara compra de 100% da TAP em 2027
   autor: Maria Teixeira Alves
@@ -14,12 +14,15 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no Jornal Económico.
 dadosAte: 2026-12-31
 limites:
+  - >-
+    Não classificámos a recuperação de 3.200 milhões de euros até 2040, que é uma previsão. A venda total vale 2.552 milhões, incluindo
+    488 milhões em ações da Lufthansa. O resto depende de dividendos e da subida das ações.
   - A assinatura de um acordo em 2027 é um plano, e não um facto. Não avaliámos se vai acontecer.
   - Não classificámos as opiniões sobre o negócio, como «oportunidade única» ou proposta «muito boa».
   - Não classificámos a frase sobre a «quarta maior companhia aérea do mundo», porque não conseguimos abrir uma comparação internacional de receitas.
@@ -28,9 +31,6 @@ pessoas:
   - nome: Miguel Pinto Luz
     cargo: ministro das Infraestruturas e Habitação
     data: 2026-12-16
-  - nome: Luís Montenegro
-    cargo: primeiro-ministro
-    data: 2026-12-10
 afirmacoes:
   - texto: A venda de 100% está a ser preparada, «faltando apenas um acordo político»
     classificacao: enganadora
@@ -47,15 +47,6 @@ afirmacoes:
       início de 2028, porque o caso da companhia italiana ITA demorou 18 meses. É também esse o calendário divulgado pelo Governo. O artigo
       não refere estes prazos mais longos.
     fontes: [eco-9dez, eco-10dez]
-  - texto: Com a venda total, Portugal pode recuperar até 2040 «a totalidade dos 3.200 milhões de euros»
-    citado: Luís Montenegro
-    classificacao: enganadora
-    explicacao: >-
-      A venda total vale 2.552 milhões, incluindo 488 milhões em ações da Lufthansa. O artigo remete a diferença para os dividendos. Mas a
-      conta do Governo soma dividendos e valorização das ações: 1.400 milhões no total. Aos valores atuais, 13 anos de dividendos dão
-      cerca de 271 milhões. Faltariam perto de 380 milhões.
-    fontes: [eco-proposta, lufthansa-acao]
-    destaque: true
   - texto: O Estado, a Lufthansa e os assessores já estão a preparar a venda dos 100%
     classificacao: nao-verificavel
     explicacao: >-
@@ -121,12 +112,6 @@ fontes:
     data: 22 de setembro de 2025
     url: https://files.diariodarepublica.pt/1s/2025/09/18202/0000200028.pdf
     tipo: primaria
-  - id: lufthansa-acao
-    entidade: Lufthansa Group
-    titulo: Relatório anual de 2025, a ação da Lufthansa
-    data: março de 2026
-    url: https://report.lufthansagroup.com/2025/annual-report/en/company/lufthansa-share/
-    tipo: primaria
   - id: eco-proposta
     entidade: ECO
     titulo: Lufthansa quer chegar a 100% da TAP por mais 1.351 milhões. Governo vê recuperação da injeção do Estado
@@ -175,3 +160,8 @@ fontes:
     data: 16 de dezembro de 2026
     url: https://eco.sapo.pt/2026/12/16/pinto-luz-pede-que-partidos-clarifiquem-posicao-sobre-venda-de-100-da-tap-ha-um-caminho-que-tem-de-ser-decidido/
     tipo: secundaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      Retirámos a afirmação sobre a recuperação de 3.200 milhões até 2040, que era enganadora. É uma previsão, e o método não
+      classifica previsões. A conta passou para os limites. O índice passou de 7,5 para 8.

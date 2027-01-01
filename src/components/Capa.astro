@@ -1,11 +1,12 @@
 ---
 import Classe from './Classe.astro';
 import Contagem from './Contagem.astro';
+import Destaque from './Destaque.astro';
 import Indice from './Indice.astro';
 import Origem from './Origem.astro';
 import Rigor from './Rigor.astro';
 import { montarCapa } from '../lib/capa';
-import { dataLonga, type Item } from '../lib/verificacoes';
+import type { Item } from '../lib/verificacoes';
 interface Props { lista: Item[] }
 const { destaque: d, pontos, ultimas, seccoes } = montarCapa(Astro.props.lista);
 ---
@@ -37,19 +38,16 @@ const { destaque: d, pontos, ultimas, seccoes } = montarCapa(Astro.props.lista);
   </section>
 </div>
 <div class="seccoes">
-  {seccoes.map(({ nome, href, total, itens: [primeiro, ...outros] }, i) => (
-    <section class:list={['tematica', { larga: i < 2 }]}>
-      <h2><a href={href}>{nome}</a></h2>
-      <article>
-        <h3><a href={primeiro.href}>{primeiro.data.titulo}</a></h3>
-        {i < 2 && <p class="lead">{primeiro.data.resumo}</p>}
-        <p class="nota">{primeiro.data.artigo.orgao}, {dataLonga(primeiro.data.artigo.publicadoEm)}</p>
-        <Rigor v={primeiro} />
-      </article>
+  {seccoes.map(({ nome, href, total, itens: [primeiro, ...outros] }) => (
+    <section class="tematica">
+      <div class="cabeca-tema">
+        <h2><a href={href}>{nome}</a></h2>
+        <a class="toque nota" href={href} aria-label={`As ${total} verificações de ${nome}`}>Todas ({total})</a>
+      </div>
+      <Destaque v={primeiro} titulo="h3" semTema />
       <ul class="titulos">
         {outros.map((v) => <li><h3><a href={v.href}>{v.data.titulo}</a></h3><Rigor v={v} /></li>)}
       </ul>
-      <a class="toque mais" href={href}>As {total} verificações de {nome}</a>
     </section>
   ))}
 </div>

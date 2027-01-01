@@ -1,0 +1,8 @@
+termo: Valor provisório
+grupo: Ler os números
+formas: ["provisório", "provisória", "provisórios", "provisórias"]
+curta: "Um número já publicado, mas que a fonte ainda pode corrigir."
+texto: Uma diferença pequena entre dois valores provisórios pode desaparecer na revisão. Por isso, indicamos sempre quando um valor é provisório.
+fonte:
+  entidade: "OCDE, glossário de termos estatísticos"
+  url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2008/09/oecd-glossary-of-statistical-terms_g1gh9ad7/9789264055087-en.pdf

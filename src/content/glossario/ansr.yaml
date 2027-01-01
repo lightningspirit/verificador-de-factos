@@ -1,0 +1,8 @@
+termo: ANSR
+nome: Autoridade Nacional de Segurança Rodoviária
+grupo: Instituições e fontes
+formas: ["ANSR"]
+curta: "O organismo público que coordena a segurança rodoviária. Publica os relatórios dos acidentes na estrada."
+fonte:
+  entidade: "ANSR, Observatório de Segurança Rodoviária"
+  url: https://observatorioansr.pt/

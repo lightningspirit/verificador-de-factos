@@ -1,0 +1,9 @@
+termo: Chandra
+nome: Observatório de Raios X Chandra
+grupo: Ciência
+formas: ["Chandra"]
+curta: "Um telescópio espacial da NASA que observa raios X. Foi lançado em 1999."
+texto: Os raios X vêm de zonas muito quentes do universo, como estrelas que explodiram e a matéria à volta de buracos negros.
+fonte:
+  entidade: "NASA"
+  url: https://science.nasa.gov/mission/chandra/

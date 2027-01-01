@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import { GRUPOS } from '../../lib/glossario';
+import { glossario } from '../../lib/glossario-site';
+const termos = await glossario();
+const descricao = 'Siglas, instituições e conceitos que aparecem nas verificações, explicados em poucas palavras.';
+---
+<Base titulo="Glossário" descricao={descricao}>
+  <div class="pagina">
+    <div class="entrada">
+      <h1>Glossário</h1>
+      <p class="lead">{descricao}</p>
+    </div>
+    {GRUPOS.map((g) => {
+      const lista = termos.filter((t) => t.data.grupo === g);
+      return lista.length > 0 && (
+        <details class="grupo-termos">
+          <summary><h2>{g}</h2><span class="nota">{lista.length} {lista.length === 1 ? 'termo' : 'termos'}</span></summary>
+          <ul>
+            {lista.map((t) => (
+              <li>
+                <h3><a href={t.href}>{t.data.termo}</a>{t.data.nome && <span class="nota">{t.data.nome}</span>}</h3>
+                <p>{t.data.curta}</p>
+                <p class="nota">{t.verificacoes.length === 1 ? '1 verificação' : `${t.verificacoes.length} verificações`}</p>
+              </li>
+            ))}
+          </ul>
+        </details>
+      );
+    })}
+  </div>
+</Base>

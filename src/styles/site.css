@@ -127,6 +127,7 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .painel {
   position: absolute; z-index: 5; top: calc(100% + 6px); left: 0; right: 0; max-height: min(560px, 62vh); overflow: auto;
   padding: 16px 20px 0; background: var(--fundo); border: 1px solid var(--tinta);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.14);
 }
 .barra .painel { left: auto; width: min(620px, 90vw); }
 .capa .painel p { margin: 0; }
@@ -576,3 +577,50 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 @media (max-width: 480px) { .questao li { grid-template-columns: minmax(0, 1fr); } }
 /* Cinco entradas no menu cabem numa linha nos telemóveis mais comuns. */
 @media (max-width: 430px) { .menu { justify-content: space-between; column-gap: 10px; font-size: 13px; } }
+
+/* Glossário */
+.termo { text-decoration: underline dotted var(--suave); text-decoration-thickness: 1px; }
+.termo:hover { text-decoration-color: var(--acento); }
+.definicao {
+  width: min(340px, calc(100vw - 32px)); margin: 8px 0; inset: auto; position-area: bottom span-right; position-try-fallbacks: flip-block, flip-inline;
+  padding: 16px 18px 6px; background: var(--fundo); color: var(--tinta); border: 1px solid var(--tinta); font-size: 15px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.14);
+}
+.definicao:popover-open { display: grid; gap: 8px; }
+.definicao button { position: absolute; top: 4px; right: 4px; display: grid; place-items: center; width: 44px; padding: 0; border: 0; }
+.definicao > p:first-of-type { padding-right: 36px; }
+.definicao strong { display: block; font: 700 20px/1.25 var(--serif); }
+.definicao .toque { color: var(--acento); font-weight: 600; }
+/* No telemóvel, ou sem posição ao lado da palavra, a definição fica no fundo do ecrã. */
+@media (max-width: 640px) { .definicao { position-area: none; inset: auto 0 0; width: 100%; max-width: none; margin: 0; padding: 18px 20px 10px; border-width: 1px 0 0; box-shadow: 0 -4px 16px rgb(0 0 0 / 0.14); } }
+@supports not (position-area: bottom) { .definicao { inset: auto 0 0; margin: 0 auto 16px; } }
+.nome-termo { font: 22px/1.3 var(--serif); color: var(--suave); margin-top: -10px; }
+.grupo-termos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 12px 64px; border-top: 1px solid var(--tinta); padding-top: 20px; }
+.grupo-termos h2 { font: 700 22px/1.2 var(--serif); }
+.grupo-termos ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+.grupo-termos li { display: grid; gap: 6px; align-content: start; border-top: 1px solid var(--linha); padding: 14px 0 20px; font-size: 15px; }
+.grupo-termos li:nth-child(-n + 2) { border-top: 0; padding-top: 0; }
+.grupo-termos h3 { font: 600 20px/1.3 var(--serif); }
+.grupo-termos h3 a { text-decoration: none; }
+.grupo-termos h3 a:hover { text-decoration: underline; }
+.grupo-termos h3 .nota { display: block; font: 400 13px/1.4 'Libre Franklin Variable', Arial, sans-serif; }
+.grupo-termos li > .nota { font-size: 13px; }
+.grupo-termos summary { list-style: none; }
+.grupo-termos summary::-webkit-details-marker { display: none; }
+/* No computador, os grupos estão sempre abertos. No telemóvel, cada um abre com um toque. */
+@media (min-width: 801px) {
+  .grupo-termos::details-content { content-visibility: visible; }
+  .grupo-termos summary { pointer-events: none; }
+}
+@media (max-width: 800px) {
+  .pagina:has(.grupo-termos) { gap: 0; }
+  .pagina:has(.grupo-termos) .entrada { padding-bottom: 32px; }
+  .grupo-termos { display: block; padding: 0; }
+  .grupo-termos summary { display: flex; align-items: center; gap: 12px; min-height: 60px; cursor: pointer; }
+  .grupo-termos summary .nota { margin-left: auto; font-size: 13px; }
+  .grupo-termos summary::after { content: ''; flex: none; width: 9px; height: 9px; margin: -5px 4px 0 0; border: solid var(--tinta); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); }
+  .grupo-termos[open] summary::after { margin-top: 5px; transform: rotate(225deg); }
+  .grupo-termos li:first-child { padding-top: 6px; }
+  .grupo-termos ul { grid-template-columns: minmax(0, 1fr); }
+  .grupo-termos li:nth-child(2) { border-top: 1px solid var(--linha); padding-top: 14px; }
+}

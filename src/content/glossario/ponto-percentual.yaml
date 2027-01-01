@@ -1,0 +1,7 @@
+termo: Ponto percentual
+grupo: Ler os números
+formas: ["ponto percentual", "pontos percentuais"]
+curta: "A diferença entre duas percentagens. De 10% para 12% são mais 2 pontos percentuais, mas uma subida de 20%."
+fonte:
+  entidade: "Eurostat, manual sobre a precisão dos inquéritos"
+  url: https://ec.europa.eu/eurostat/documents/3859598/5927001/KS-RA-13-029-EN.PDF

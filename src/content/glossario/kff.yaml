@@ -1,0 +1,7 @@
+termo: KFF
+grupo: Instituições e fontes
+formas: ["KFF"]
+curta: "Uma organização dos Estados Unidos que faz investigação, sondagens e notícias sobre políticas de saúde."
+fonte:
+  entidade: "KFF"
+  url: https://www.kff.org/about-us/

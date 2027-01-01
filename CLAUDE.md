@@ -62,8 +62,21 @@ Uma categoria diz de que área é o artigo. Uma temática responde a perguntas s
 - Se corrigires uma verificação e mudares a ordem, o número ou a classificação das afirmações, procura o `<id>` em `src/content/tematicas/` e revê os números e as respostas.
 - Criar ou mudar uma temática espera pelo responsável. Não a juntes ao pull request de uma verificação nova: esse deixa de poder ter merge automático.
 
+## Glossário
+
+O glossário explica siglas, instituições e conceitos que aparecem nas verificações. As ligações são automáticas: não as escrevas no texto.
+
+- Um ficheiro por termo: `src/content/glossario/<id>.yaml`. O link é `/glossario/<id>/`. O formato está em `src/lib/glossario.ts`. Usa um ficheiro existente como modelo.
+- Cria um termo só se aparece numa verificação publicada e se um leitor pode não o conhecer. O build falha se nenhuma verificação o usa.
+- `formas` tem cada maneira de o escrever, com maiúsculas e minúsculas. O build liga só a primeira em cada página, no resumo, nas explicações e nos limites.
+- Se a mesma palavra quer dizer outra coisa numa verificação, junta o `<id>` dessa verificação a `exceto`. Antes de criares um termo, vê todas as frases onde ele aparece.
+- `curta` é a definição que abre ao tocar no termo. Tem de bastar sozinha. `texto` é opcional e ajuda a ler as verificações.
+- `fonte` é obrigatória, primária sempre que possível, e tens de a abrir.
+- A definição é neutra e não muda com o tempo: não ponhas valores do ano, nem quem governa.
+- Criar ou mudar um termo espera pelo responsável. Não o juntes ao pull request de uma verificação nova: esse deixa de poder ter merge automático.
+
 ## Design
 
-Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, `--acento` para temas, links, foco e a barra por preencher do logótipo, e `--aviso` para o aviso de artigo com mais de um ano, sempre com ícone e texto. `--marcador` é só para o traço de marcador em «Em resumo», com o texto escuro (`--marcador-texto`) nos dois modos. O índice não tem cor. A linha média (`--fio`, com a cor `--linha-media`) é só para separar os artigos dentro de uma categoria da homepage. Fica entre a linha clara, que é para dentro de cada artigo, e a linha preta das categorias. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 no texto e 3:1 nos quadrados, nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha. O `'wasm-unsafe-eval'` é só para o Pagefind.
+Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, `--acento` para temas, links, foco e a barra por preencher do logótipo, e `--aviso` para o aviso de artigo com mais de um ano, sempre com ícone e texto. `--marcador` é só para o traço de marcador em «Em resumo», com o texto escuro (`--marcador-texto`) nos dois modos. O índice não tem cor. A sombra, ténue, é só para o que abre por cima da página: a definição do glossário e o painel da pesquisa. A linha média (`--fio`, com a cor `--linha-media`) é só para separar os artigos dentro de uma categoria da homepage. Fica entre a linha clara, que é para dentro de cada artigo, e a linha preta das categorias. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 no texto e 3:1 nos quadrados, nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha. O `'wasm-unsafe-eval'` é só para o Pagefind.
 
 O logótipo (`src/components/Marca.astro`) são três barras do índice, a última só em contorno: medimos o rigor, não garantimos que está tudo certo. `public/favicon.svg` é o mesmo símbolo, com margem e alinhado aos píxeis a 16 px. Muda os dois em conjunto.

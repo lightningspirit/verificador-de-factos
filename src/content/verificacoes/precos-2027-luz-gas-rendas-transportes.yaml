@@ -1,0 +1,242 @@
+titulo: "Os preços anunciados para 2027 estão certos: luz, gás, rendas, transportes e portagens"
+tema: Custo de vida
+verificadoEm: 2027-01-01
+manchete: true
+resumo: >-
+  Não encontrámos erros nos valores que o artigo dá para 2027. A luz regulada sobe 1,9% em janeiro, as rendas até 2,56% e a
+  referência das portagens é de 3,84%, mas nem todos os percursos sobem tanto. As previsões sobre avião, pão e pastelaria não
+  foram classificadas.
+artigo:
+  titulo: "Do pão aos transportes, rendas, gás e luz: o que vai ficar (ainda) mais caro em 2027"
+  autor: Lusa
+  orgao: SIC Notícias
+  publicadoEm: 2027-01-01
+  url: https://sapo.pt/artigo/do-pao-aos-transportes-as-rendas-gas-e-luz-eis-o-que-vai-ficar-ainda-mais-caro-em-2027-6b3765b2425707e5ab6b6169
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do SAPO em 1 de janeiro de 2027.
+dadosAte: 2027-01-01
+limites:
+  - Não classificámos as previsões sobre viagens de avião, TAP, pão e pastelaria.
+  - Não abrimos os sites da Transtejo Soflusa, do Andante e do Navegante. Usámos notícias com os preços anunciados.
+  - Os preços das portagens são para a Classe 1. Não contámos as 93 taxas da Brisa.
+  - Não verificámos os preços exatos de cada tarifário de telecomunicações.
+afirmacoes:
+  - texto: "No mercado regulado, a eletricidade sobe 1,9% em janeiro e 4,2% na média anual"
+    classificacao: confirmada
+    explicacao: "São os valores da ERSE. Os 4,2% comparam o preço médio de 2027 com o de 2026, que já inclui a subida de outubro. A mudança abrange cerca de 775 mil clientes."
+    fontes: [erse-eletricidade]
+    central: true
+    destaque: true
+  - texto: "A subida de janeiro na eletricidade representa entre 73 cêntimos e 1,50 euros por mês"
+    classificacao: confirmada
+    explicacao: "A ERSE dá mais 73 cêntimos a um casal sem filhos e mais 1,50 euros a um casal com dois filhos. São valores com taxas e impostos, face a dezembro de 2026."
+    fontes: [erse-eletricidade]
+  - texto: "O gás natural regulado sobe cerca de 2% em janeiro, mais 33 a 70 cêntimos por mês, depois dos 6,4% de outubro"
+    classificacao: confirmada
+    explicacao: "A ERSE calcula mais 1,9% e 2,1% nos dois escalões mais comuns: 33 e 70 cêntimos. A tarifa de outubro subiu em média 6,4%."
+    fontes: [erse-gas, erse-gas-outubro]
+    central: true
+  - texto: "A EDP Comercial sobe a eletricidade 4% e o gás, em média, 1,90 euros por mês"
+    classificacao: confirmada
+    explicacao: "A empresa confirmou os dois valores à Lusa. A subida entra em vigor a 1 de janeiro."
+    fontes: [sapo-edp]
+  - texto: "A Galp estima mais 4,40 euros na eletricidade e 2,90 no gás, e mantém os preços do plano Combina até março"
+    classificacao: confirmada
+    explicacao: "São os valores médios mensais anunciados pela empresa para os principais escalões. No plano Combina, os preços mantêm-se até 31 de março."
+    fontes: [sapo-galp]
+  - texto: "A Meo, a NOS e a Vodafone aumentam os preços em 2027, e a Digi mantém os tarifários"
+    classificacao: confirmada
+    explicacao: "A Meo sobe alguns serviços móveis a 1 de janeiro e os fixos a 1 de fevereiro. A NOS sobe a 1 de fevereiro e a Vodafone a 9 de janeiro. Na Vodafone, há contratos recentes sem atualização."
+    fontes: [rtp-telecom]
+    destaque: true
+  - texto: "As marcas de baixo custo Amigo, Uzo e Woo mantêm os preços em 2027"
+    classificacao: confirmada
+    explicacao: "As três empresas disseram à Lusa que não há aumentos. São marcas da Vodafone, da Meo e da NOS."
+    fontes: [nam-precos, 24-precos]
+  - texto: "As rendas podem subir até 2,56% em 2027, com o coeficiente de 1,0256 publicado no Diário da República"
+    classificacao: confirmada
+    explicacao: "O Aviso n.º 24199/2026/2 fixa o coeficiente em 1,0256, para o arrendamento urbano e rural. Numa renda de 1.000 euros, o máximo são mais 25,60 euros por mês. Vale se o contrato não fixar outro critério."
+    fontes: [aviso-rendas, 24-precos]
+    central: true
+    destaque: true
+  - texto: "O coeficiente das rendas usa a inflação média de 12 meses até agosto, sem habitação, divulgada pelo INE a 10 de setembro"
+    classificacao: confirmada
+    explicacao: "A média foi de 2,56% e o INE confirmou-a a 10 de setembro de 2026."
+    fontes: [eco-rendas]
+  - texto: "Os passes Navegante e Andante mantêm os preços"
+    classificacao: confirmada
+    explicacao: "O Navegante custa 30 ou 40 euros, e o Andante Metropolitano continua nos 40. Os bilhetes ocasionais ficam mais caros."
+    fontes: [eco-navegante, obs-andante]
+  - texto: "Os bilhetes da CP sobem em média 2,64%"
+    classificacao: confirmada
+    explicacao: "É o valor anunciado para 2027."
+    fontes: [24-precos]
+  - texto: "No Intercidades, Lisboa-Porto em 2.ª classe passa a custar 28,75 euros"
+    classificacao: confirmada
+    explicacao: "É o preço na tabela da CP para 2027. Em 2026, custava 28,05 euros. A subida é de 70 cêntimos, ou 2,5%."
+    fontes: [cp-ic-2027, cp-ic-2026]
+  - texto: "No Alfa Pendular, Lisboa-Porto em classe turística passa a custar 36,70 euros"
+    classificacao: confirmada
+    explicacao: "É o preço na tabela da CP para 2027."
+    fontes: [cp-alfa-2027]
+  - texto: "Os bilhetes ocasionais na Área Metropolitana de Lisboa sobem em média 2,66%"
+    classificacao: confirmada
+    explicacao: "É uma média simples anunciada pela Área Metropolitana. Cada título sobe de forma diferente."
+    fontes: [eco-navegante]
+  - texto: "Na Transtejo Soflusa, o bilhete simples sobe para 2,50 euros em Cacilhas, 3 no Barreiro e Seixal e 3,30 no Montijo"
+    classificacao: confirmada
+    explicacao: "Os valores estão certos. Em Cacilhas, são mais 50 cêntimos. O bilhete de 24 horas Carris/Metro/Transtejo em Cacilhas passa de 10,35 para 10,80 euros. Os passes próprios descem."
+    fontes: [eco-ttsl]
+  - texto: "No Porto, o Z2 passa de 1,40 para 1,45 euros, e os bilhetes Z3 a Z6 também sobem"
+    classificacao: confirmada
+    explicacao: "Z3 passa para 1,90 euros, Z4 para 2,40, Z5 para 2,85 e Z6 para 3,35."
+    fontes: [obs-andante]
+  - texto: "Os títulos Andante 24 passam a custar entre 5,55 euros (Z2) e 12,70 euros (Z6)"
+    classificacao: confirmada
+    explicacao: "Os valores de 2027 são 5,55, 7,15, 8,90, 10,65 e 12,70 euros, do Z2 ao Z6."
+    fontes: [obs-andante]
+  - texto: "As portagens das autoestradas aumentam 3,84% em 2027, com a inflação de outubro mais 0,1%"
+    classificacao: confirmada
+    explicacao: "É a taxa de referência: inflação homóloga de outubro no Continente, sem habitação, mais 0,1 pontos. Não é igual em todos os percursos. A Brisa, por exemplo, anuncia uma média de 3,62%."
+    fontes: [24-portagens]
+    destaque: true
+  - texto: "Na A1, Lisboa-Porto sobe 95 cêntimos, para 26 euros"
+    classificacao: confirmada
+    explicacao: "Na tabela da Brisa, o preço passa de 25,05 para 26 euros na Classe 1."
+    fontes: [brisa-2026, brisa-2027]
+  - texto: "Na A2, Lisboa-Algarve sobe 85 cêntimos, para 24,65 euros"
+    classificacao: confirmada
+    explicacao: "Na tabela da Brisa, o preço passa de 23,80 para 24,65 euros na Classe 1."
+    fontes: [brisa-2026, brisa-2027]
+  - texto: "De Marateca a Caia, pela A2 e A6, a portagem sobe 55 cêntimos, para 15,95 euros"
+    classificacao: confirmada
+    explicacao: "É o valor anunciado pela Brisa: o preço passa de 15,40 para 15,95 euros."
+    fontes: [24-portagens, brisa-2027]
+  - texto: "Na Brisa, 59 das 93 taxas da Classe 1 sobem em 2027, e 37% mantêm o preço"
+    classificacao: confirmada
+    explicacao: "A concessionária anunciou este número. As 34 taxas restantes são 36,6%."
+    fontes: [24-portagens]
+  - texto: "Os percursos Lisboa-Oeiras e Ermesinde-Valongo mantêm o preço"
+    classificacao: confirmada
+    explicacao: "Os dois continuam a custar 40 cêntimos na Classe 1."
+    fontes: [24-portagens, brisa-2027]
+fontes:
+  - id: erse-eletricidade
+    entidade: "ERSE"
+    titulo: "Tarifas e preços para a energia elétrica em 2027 (comunicado)"
+    data: "15 de dezembro de 2026"
+    url: https://www.erse.pt/media/wmymmsmy/comunicado_tse_2027_vfinal.pdf
+    tipo: primaria
+  - id: erse-gas
+    entidade: "ERSE"
+    titulo: "Atualização da tarifa de energia do gás natural a vigorar a partir de 1 de janeiro de 2027"
+    data: "dezembro de 2026"
+    url: https://www.erse.pt/media/rm5pr22n/justificativo-atualiza%C3%A7%C3%A3o-tenergia-gas-2027t1.pdf
+    tipo: primaria
+  - id: erse-gas-outubro
+    entidade: "ERSE"
+    titulo: "Tarifas e preços de gás natural 2026-2027 (comunicado)"
+    data: "junho de 2026"
+    url: https://www.erse.pt/media/aipj3ub0/comunicado-decis%C3%A3o-tarifas-g%C3%A1s-2026-2027.pdf
+    tipo: primaria
+  - id: sapo-edp
+    entidade: "SAPO"
+    titulo: "EDP aumenta preços da eletricidade em 4% a partir de janeiro"
+    data: "18 de novembro de 2026"
+    url: https://sapo.pt/artigo/edp-aumenta-precos-da-eletricidade-em-4-a-partir-de-janeiro-6afdf6758caa48e7be6d1b70
+    tipo: secundaria
+  - id: sapo-galp
+    entidade: "SAPO"
+    titulo: "Galp aumenta preços da luz e do gás em janeiro"
+    data: "2 de dezembro de 2026"
+    url: https://sapo.pt/artigo/galp-aumenta-precos-da-luz-e-do-gas-em-janeiro-familias-podem-pagar-mais-7-30-euros-por-mes-6b0fd399c5870b6e08cdd3ce
+    tipo: secundaria
+  - id: rtp-telecom
+    entidade: "RTP e Lusa"
+    titulo: "Meo, NOS e Vodafone sobem preços e Digi mantém tarifas"
+    data: "15 de dezembro de 2026"
+    url: https://www.rtp.pt/noticias/economia/meo-nos-e-vodafone-sobem-precos-e-digi-mantem-tarifas_n1785575
+    tipo: secundaria
+  - id: nam-precos
+    entidade: "Notícias ao Minuto e Lusa"
+    titulo: "Pontos essenciais: do pão às viagens, o que fica mais caro em 2027"
+    data: "dezembro de 2026"
+    url: https://www.noticiasaominuto.com/economia/3105315/pontos-essenciais-do-pao-as-viagens-o-que-fica-mais-caro-em-2027
+    tipo: secundaria
+  - id: 24-precos
+    entidade: "24 Notícias"
+    titulo: "Eletricidade, gás e portagens mais caros a partir de hoje"
+    data: "1 de janeiro de 2027"
+    url: https://24noticias.sapo.pt/economia/artigos/consumidores-portugueses-pagam-mais-pela-eletricidade-gas-e-portagens-a-partir-de-hoje
+    tipo: secundaria
+  - id: aviso-rendas
+    entidade: "Diário da República"
+    titulo: "Aviso n.º 24199/2026/2, coeficiente de atualização das rendas para 2027"
+    data: "1 de outubro de 2026"
+    url: https://diariodarepublica.pt/dr/detalhe/aviso/24199-2026-1175645456
+    tipo: primaria
+  - id: eco-rendas
+    entidade: "ECO"
+    titulo: "Rendas podem subir até 2,56% em 2027. INE confirma dados da inflação"
+    data: "10 de setembro de 2026"
+    url: https://eco.sapo.pt/2026/09/10/rendas-podem-subir-ate-256-em-2027-ine-confirma-dados-da-inflacao-que-servem-de-referencia/
+    tipo: secundaria
+  - id: eco-navegante
+    entidade: "ECO"
+    titulo: "Passes Navegante sem aumentos em 2027 na Área Metropolitana de Lisboa"
+    data: "17 de dezembro de 2026"
+    url: https://eco.sapo.pt/2026/12/17/passes-navegante-sem-aumentos-em-2027-na-area-metropolitana-de-lisboa/
+    tipo: secundaria
+  - id: obs-andante
+    entidade: "Observador"
+    titulo: "Passes mantêm preço na Área Metropolitana do Porto mas os títulos ocasionais sobem"
+    data: "23 de dezembro de 2026"
+    url: https://observador.pt/2026/12/23/passes-mantem-preco-na-area-metropolitana-do-porto-mas-os-titulos-ocasionais-sobem/
+    tipo: secundaria
+  - id: eco-ttsl
+    entidade: "ECO"
+    titulo: "Transtejo Soflusa baixa preço dos passes próprios e encarece bilhetes ocasionais em 2027"
+    data: "23 de dezembro de 2026"
+    url: https://eco.sapo.pt/2026/12/23/transtejo-soflusa-baixa-preco-dos-passes-proprios-e-encarece-bilhetes-ocasionais-em-2027/
+    tipo: secundaria
+  - id: cp-ic-2026
+    entidade: "CP"
+    titulo: "Preços do Intercidades Lisboa-Porto-Braga em 2026"
+    data: "janeiro de 2026"
+    url: https://www.cp.pt/info/documents/d/cp/precos-intercidades-lisboa-porto-braga-guimaraes-valenca
+    tipo: primaria
+  - id: cp-ic-2027
+    entidade: "CP"
+    titulo: "Preços do Intercidades Lisboa-Porto-Braga em 2027"
+    data: "janeiro de 2027"
+    url: https://www.cp.pt/info/documents/d/cp/precos-intercidades-lisboa-porto-braga-guimaraes-valenca-2
+    tipo: primaria
+  - id: cp-alfa-2027
+    entidade: "CP"
+    titulo: "Preços do Alfa Pendular Lisboa-Porto-Braga em 2027"
+    data: "janeiro de 2027"
+    url: https://www.cp.pt/info/documents/d/cp/precos-alfa-pendular-lisboa-porto-braga-2
+    tipo: primaria
+  - id: 24-portagens
+    entidade: "24 Notícias"
+    titulo: "Portagens sobem em 2027: viajar de Lisboa ao Porto vai custar 26 euros"
+    data: "31 de dezembro de 2026"
+    url: https://24noticias.sapo.pt/atualidade/artigos/portagens-sobem-em-2027-viajar-de-lisboa-ao-porto-vai-custar-26-euros
+    tipo: secundaria
+  - id: brisa-2026
+    entidade: "Brisa Concessão Rodoviária"
+    titulo: "Taxas de portagem em vigor desde 26 de agosto de 2026"
+    data: "26 de agosto de 2026"
+    url: https://www.brisaconcessao.pt/Portals/0/Documentos/TabelaEcadaTaxas_23iva_25082026_v7.pdf
+    tipo: primaria
+  - id: brisa-2027
+    entidade: "Brisa Concessão Rodoviária"
+    titulo: "Taxas de portagem em vigor desde 1 de janeiro de 2027"
+    data: "31 de dezembro de 2026"
+    url: https://www.brisaconcessao.pt/Portals/0/Documentos/TabelaEcadaTaxas_23iva_01012027_v1.pdf
+    tipo: primaria

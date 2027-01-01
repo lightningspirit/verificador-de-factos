@@ -5,10 +5,10 @@ import type { Item } from '../../lib/verificacoes';
 const { item, outros } = Astro.props as { item: Item; outros: Partial<Record<Classificacao, Item>> };
 const ramos: { pergunta: string; c: Classificacao; significado: string; pontos: string; exemplo: string }[] = [
   { pergunta: 'Há fonte suficiente e comparável?', c: 'nao-verificavel', significado: 'Não há fonte suficiente, ou as fontes não são comparáveis.', pontos: 'não conta', exemplo: 'A maioria dos senhorios' },
-  { pergunta: 'A fonte tem esse número ou esse facto?', c: 'incorreta', significado: 'A fonte contradiz a afirmação.', pontos: '0 pontos', exemplo: 'A Nigéria forneceu' },
-  { pergunta: 'Ainda é o dado mais recente?', c: 'desatualizada', significado: 'Estava certa, mas os dados mais recentes mudam o valor em mais de 10% ou mudam a conclusão.', pontos: '2/3 de ponto', exemplo: '2026 é já o terceiro ano' },
-  { pergunta: 'O enquadramento está certo?', c: 'enganadora', significado: 'O número existe, mas o enquadramento induz em erro.', pontos: '1/3 de ponto', exemplo: 'Os fundos representam' },
-  { pergunta: '', c: 'confirmada', significado: 'A fonte confirma o valor e o contexto.', pontos: '1 ponto', exemplo: 'Em 2015 só foram' },
+  { pergunta: 'A fonte tem esse número ou esse facto?', c: 'incorreta', significado: 'A fonte contradiz a afirmação.', pontos: '0 pontos', exemplo: 'Cuba não tem recursos naturais' },
+  { pergunta: 'Ainda é o dado mais recente?', c: 'desatualizada', significado: 'Estava certa, mas os dados mais recentes mudam o valor em mais de 10% ou mudam a conclusão.', pontos: '2/3 de ponto', exemplo: 'Os membros do Movimento de San Isidro' },
+  { pergunta: 'O enquadramento está certo?', c: 'enganadora', significado: 'O número existe, mas o enquadramento induz em erro.', pontos: '1/3 de ponto', exemplo: 'Este ano, um milhão de cubanos' },
+  { pergunta: '', c: 'confirmada', significado: 'A fonte confirma o valor e o contexto.', pontos: '1 ponto', exemplo: 'O turismo teve uma enorme queda' },
 ];
 const exemplo = (inicio: string, c: Classificacao) => {
   const a = (outros[c] ?? item).data.afirmacoes.find((x) => x.texto.startsWith(inicio));

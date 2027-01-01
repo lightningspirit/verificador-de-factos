@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest';
-import { aoNascer, esquemaNascimento, type Pais } from '../src/lib/nascimento';
+import { aoNascer, type Pais } from '../src/lib/nascimento';
+import { esquemaNascimento } from '../src/lib/esquema-nascimento';
 
 const regra = (muda: Partial<Pais> = {}): Pais => ({ sempre: false, residencia: [], progenitorNascido: false, declaracao: false, ...muda });
 const s = (anos = 0, permanente = false, progenitorNascido = false) => ({ anos, permanente, progenitorNascido });

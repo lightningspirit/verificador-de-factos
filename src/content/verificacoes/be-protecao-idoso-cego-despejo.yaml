@@ -1,0 +1,170 @@
+titulo: O pedido para travar o despejo é real, mas a conta do benefício fiscal está errada
+tema: Habitação
+verificadoEm: 2027-01-01
+resumo: >-
+  O erro não é sobre este caso. A associação de inquilinos diz que outro senhorio ganha 8 mil
+  euros com uma isenção total de impostos. A isenção tem condições e só abrange o imposto sobre as rendas.
+  Com a taxa atual, a poupança seria de cerca de 3240 euros. O título está certo. A lei também não deixa
+  terminar sem motivo um contrato de 1937. Não vimos a carta do senhorio nem o contrato.
+artigo:
+  titulo: BE pede proteção a idoso cego em risco de despejo
+  autor: Agência Lusa
+  orgao: Observador
+  publicadoEm: 2027-01-01
+  url: https://observador.pt/2027/01/01/be-em-lisboa-exige-a-moedas-protecao-para-idoso-cego-em-risco-de-perder-casa/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do Observador em 1 de janeiro de 2027. O SAPO publicou o mesmo texto.
+dadosAte: 2027-01-01
+limites:
+  - Não vimos a carta do senhorio, o contrato de arrendamento nem o registo de venda do prédio.
+  - Não lemos o requerimento nem a pergunta ao Governo. Lemos as notícias da Lusa, publicadas por vários jornais.
+  - Da reportagem da RTP, lemos o texto da página. Não transcrevemos o vídeo.
+  - A conta do benefício fiscal usa as rendas da proposta noticiada. Não vimos um contrato assinado.
+  - Não avaliámos opiniões, como o efeito da nova lei do arrendamento na vida dos inquilinos.
+  - Os dois inquilinos são pessoas privadas. Omitimos os nomes no nosso texto.
+  - Esta página não é aconselhamento jurídico.
+pessoas:
+  - nome: Pedro Ventura
+    cargo: Presidente da Associação dos Inquilinos Lisbonenses
+    data: 2026-12-30
+  - nome: Fabian Figueiredo
+    cargo: Deputado
+    data: 2026-12-31
+afirmacoes:
+  - texto: O acordo dá ao senhorio da Estrela «benefícios fiscais» de «cerca de 8 mil euros», por «isenção total de pagamento de impostos»
+    citado: Pedro Ventura
+    classificacao: incorreta
+    explicacao: >-
+      O valor é cerca de 2,5 vezes o que resulta da lei. A isenção existe, mas só para o IRS ou IRC das rendas. Exige um contrato de pelo menos três anos, uma renda
+      até ao limite legal e o registo no IHRU. A proposta noticiada, de 800, 900 e 1000 euros por mês, soma
+      32 400 euros em três anos. Sem a isenção, a taxa de IRS para estas rendas é hoje de 10%, ou 3240 euros.
+      Os 8 mil euros só se aproximam da conta com a taxa geral de 25%: 8100 euros.
+    fontes: [dl-97-2026, portaria-454, observador-proposta]
+    destaque: true
+  - texto: O BE pede proteção a um idoso cego em risco de despejo
+    classificacao: confirmada
+    explicacao: >-
+      Vários jornais noticiaram o requerimento entregue à Câmara de Lisboa em 1 de janeiro. A RTP confirma que
+      um homem cego de 89 anos recebeu ordem para sair de casa.
+    fontes: [dn, rtp-senhorio]
+    central: true
+  - texto: A lei «não deixa denunciar sem fundamento um contrato de 1937»
+    citado: Fabian Figueiredo
+    classificacao: confirmada
+    explicacao: >-
+      O senhorio pode terminar um contrato sem prazo com um aviso de cinco anos, sem dar motivo. Esta regra não se
+      aplica aos contratos de habitação anteriores a 1990 (artigo 28.º do NRAU). Continua a ser possível a denúncia
+      com motivo, como obras profundas ou demolição. Não sabemos que motivo o senhorio invocou.
+    fontes: [nrau-28, cc-1101]
+    destaque: true
+  - texto: O prazo dado ao inquilino para sair terminou em 20 de dezembro
+    classificacao: confirmada
+    explicacao: A RTP indica a mesma data. Não vimos a carta.
+    fontes: [rtp-senhorio]
+  - texto: O inquilino nasceu na casa e o prédio foi vendido em 2024 a uma empresa imobiliária
+    classificacao: nao-verificavel
+    explicacao: >-
+      O artigo atribui estes dados à RTP. O texto da página da RTP não os tem, e não vimos o registo do prédio.
+  - texto: O presidente da Câmara de Lisboa disse desconhecer o caso
+    classificacao: confirmada
+    explicacao: A RTP noticiou-o em 31 de dezembro.
+    fontes: [rtp-moedas]
+  - texto: Três dias antes, tinha anunciado uma solução para a inquilina de 90 anos da Estrela
+    classificacao: confirmada
+    explicacao: O anúncio é de 28 de dezembro e a notícia da RTP é de 31 de dezembro.
+    fontes: [eco, rtp-moedas]
+  - texto: Em maio de 2024, a Câmara aprovou apoio jurídico a inquilinos com mais de 65 anos e a possibilidade de assumir o seu contrato
+    classificacao: confirmada
+    explicacao: >-
+      A proposta, do PS, foi aprovada em 14 de maio de 2024, com o voto contra da coligação que governava a Câmara.
+      A vereadora da Habitação disse então que a lei não permite substituir o inquilino sem o acordo do senhorio.
+      A proposta também pedia uma mudança da lei. Não encontrámos dados sobre a sua execução.
+    fontes: [observador-aprova, observador-propoe]
+    destaque: true
+  - texto: Uma mulher de 90 anos, que vive há 64 anos numa casa arrendada na Estrela, foi condenada a entregá-la ao senhorio
+    classificacao: confirmada
+    explicacao: >-
+      A decisão é de janeiro de 2026. O tribunal considerou que o contrato terminou com a morte do marido, em
+      novembro de 2023. Confirmámos em notícias, não na sentença.
+    fontes: [observador-proposta, eco]
+  - texto: O senhorio da Estrela «terá várias dezenas de prédios em Lisboa»
+    classificacao: nao-verificavel
+    explicacao: Não encontrámos um registo público que o confirme.
+  - texto: A Câmara anunciou um acordo com o senhorio para um novo contrato de três anos, com apoio do subsídio municipal
+    classificacao: confirmada
+    explicacao: >-
+      A Câmara anunciou-o em 28 de dezembro. O comunicado dizia também que a família ainda estava a avaliar a proposta.
+    fontes: [eco]
+  - texto: Desde setembro, a associação de inquilinos soube de 12 casos semelhantes ao da Estrela
+    classificacao: nao-verificavel
+    explicacao: O número é da própria associação. Não encontrámos uma lista dos casos nem outra fonte.
+fontes:
+  - id: dl-97-2026
+    entidade: Autoridade Tributária e Aduaneira
+    titulo: Decreto-Lei n.º 97/2026, artigos 2.º, 9.º e 18.º e anexo III, artigos 4.º a 6.º
+    data: 20 de maio de 2026
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/decreto-lei-97-2026.pdf
+    tipo: primaria
+  - id: portaria-454
+    entidade: Diário da República
+    titulo: Portaria n.º 454/2026/1, limites máximos de renda por concelho
+    data: 13 de outubro de 2026
+    url: https://files.diariodarepublica.pt/1s/2026/10/19800/0000200012.pdf
+    tipo: primaria
+  - id: nrau-28
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: NRAU (Lei n.º 6/2006), artigos 27.º e 28.º
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=691A0026&nid=691&tabela=leis&pagina=1&ficha=1
+    tipo: primaria
+  - id: cc-1101
+    entidade: Procuradoria-Geral Distrital de Lisboa
+    titulo: Código Civil, artigo 1101.º
+    url: https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?artigo_id=775A1101&nid=775&tabela=leis&pagina=1&ficha=1
+    tipo: primaria
+  - id: rtp-senhorio
+    entidade: RTP
+    titulo: Senhorio de idoso denunciou contrato com quase 90 anos
+    data: 30 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/economia/senhorio-de-idoso-denunciou-contrato-com-quase-90-anos_v1788647
+    tipo: secundaria
+  - id: rtp-moedas
+    entidade: RTP
+    titulo: Moedas diz que desconhece caso de idoso em risco de despejo
+    data: 31 de dezembro de 2026
+    url: https://www.rtp.pt/noticias/pais/moedas-diz-que-desconhece-caso-de-idoso-em-risco-de-despejo_v1788820
+    tipo: secundaria
+  - id: dn
+    entidade: Diário de Notícias / Lusa
+    titulo: Notícia sobre o requerimento à Câmara de Lisboa
+    data: 1 de janeiro de 2027
+    url: https://www.dn.pt/sociedade/lisboa-be-exige-a-moedas-proteo-para-idoso-cego-em-risco-de-perder-casa
+    tipo: secundaria
+  - id: eco
+    entidade: ECO
+    titulo: Notícia sobre o novo contrato de três anos
+    data: 28 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/28/idosa-de-lisboa-em-risco-de-despejo-continuara-a-viver-na-mesma-casa-autarquia-apoia-novo-contrato-de-tres-anos/
+    tipo: secundaria
+  - id: observador-proposta
+    entidade: Observador
+    titulo: Notícia com as rendas propostas pelo senhorio
+    data: 28 de dezembro de 2026
+    url: https://observador.pt/2026/12/28/livre-pergunta-ao-governo-que-solucoes-e-apoios-tem-para-idosa-que-arrisca-despejo-em-lisboa/
+    tipo: secundaria
+  - id: observador-aprova
+    entidade: Observador / Lusa
+    titulo: Câmara de Lisboa aprova proposta para impedir despejos de pessoas acima dos 65 anos
+    data: 14 de maio de 2024
+    url: https://observador.pt/2024/05/14/camara-de-lisboa-aprova-proposta-para-impedir-despejos-de-pessoas-acima-dos-65-anos/
+    tipo: secundaria
+  - id: observador-propoe
+    entidade: Observador / Lusa
+    titulo: Notícia sobre a proposta do programa «+65 Sem Despejos»
+    data: 13 de maio de 2024
+    url: https://observador.pt/2024/05/13/ps-vai-propor-criacao-de-programa-municipal-65-sem-despejos-na-camara-de-lisboa/
+    tipo: secundaria

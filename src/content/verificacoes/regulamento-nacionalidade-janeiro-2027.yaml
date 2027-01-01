@@ -106,10 +106,10 @@ afirmacoes:
 - texto: Os prazos e a restrição a quem nasce em Portugal já estavam na primeira versão e não foram questionados no Tribunal Constitucional
   classificacao: confirmada
   explicacao: >-
-    O pedido ao Tribunal abrangia sete normas. Nem os 7 e 10 anos, nem a regra para quem nasce em Portugal estavam entre elas. Mas o pedido
+    O Diário de Notícias confirma que estas normas já constavam da primeira versão. O pedido ao Tribunal abrangia sete normas. Nem os 7 e 10 anos, nem a regra para quem nasce em Portugal estavam entre elas. Mas o pedido
     incluía a forma de contar o tempo: a lei deixou de somar a espera pela autorização de residência. O Tribunal não considerou essa mudança
     inconstitucional.
-  fontes: [tc-1133]
+  fontes: [tc-1133, dn-regulamento]
 - texto: O Presidente promulgou a lei no início de maio, mas desejava que tivesse assentado «num maior consenso»
   citado: António José Seguro
   classificacao: confirmada
@@ -159,3 +159,8 @@ fontes:
   data: 13 de dezembro de 2026
   url: https://www.dn.pt/sociedade/presidente-da-repblica-promulga-diploma-que-regulamenta-lei-da-nacionalidade
   tipo: secundaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      Juntámos o Diário de Notícias como fonte da afirmação sobre a primeira versão da lei e o Tribunal Constitucional. As classificações e o
+      índice não mudaram.

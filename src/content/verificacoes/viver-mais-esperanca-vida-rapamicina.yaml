@@ -3,8 +3,9 @@ tema: Ciência
 verificadoEm: 2027-01-01
 resumo: >-
   Há um erro importante: a rapamicina não reprograma células velhas. Essa é outra técnica. O número de centenários
-  é antigo: nos países ricos era já uma pessoa em cada 3.300 em 2023, e não uma em cada seis mil. Confirma-se que a
-  esperança de vida mundial mais do que duplicou desde 1900. O valor de 73,4 anos é de 2019, antes da pandemia.
+  tem mais de dez anos: em 2023 era já uma pessoa em cada 3.300 nos países ricos, e não uma em cada seis mil. O
+  limite de 120 a 125 anos de vida não é consensual. Confirma-se que a esperança de vida mundial mais do que
+  duplicou desde 1900.
 artigo:
   titulo: Estamos preparados para viver mais?
   autor: Inês Pina
@@ -35,9 +36,9 @@ afirmacoes:
     fontes: [mtor, reprogramacao]
     destaque: true
   - texto: Nos países industrializados, cerca de uma em cada seis mil pessoas chega aos 100 anos
-    classificacao: desatualizada
+    classificacao: enganadora
     explicacao: >-
-      Era o valor de 2009: uma em cada 5.945 pessoas nos países de rendimento elevado, segundo os dados da ONU.
+      O número existe, mas é de 2009: uma em cada 5.945 pessoas nos países de rendimento elevado, segundo os dados da ONU.
       Em 2023, ano do artigo, era uma em cada 3.300, quase o dobro do que diz o artigo. Na União Europeia era uma em
       cada 3.950. As contas são nossas: população total a dividir pelas pessoas com 100 ou mais anos.
     fontes: [centenarios, populacao, eurostat]
@@ -72,10 +73,10 @@ afirmacoes:
       cardiovasculares e 16% no cancro. Na diabetes, subiu 3%.
     fontes: [oms-dnt]
   - texto: Crê-se que o tempo de vida natural máximo dos seres humanos é de 120 a 125 anos
-    classificacao: confirmada
+    classificacao: enganadora
     explicacao: >-
-      Há investigadores que defendem um limite de 125 anos, e o recorde confirmado é de 122. Mas não há consenso:
-      outros propuseram 115 anos e outros não veem um limite fixo. Um estudo de 2021 calcula em 89% a
+      É uma hipótese em debate, e o artigo não o diz. Há investigadores que defendem um limite de 125 anos, outros
+      propuseram 115 e outros não veem um limite fixo. O recorde é de 122 anos. Um estudo de 2021 calcula em 89% a
       probabilidade de alguém chegar aos 126 anos até 2100.
     fontes: [limite-vida]
   - texto: Nos países industrializados, uma em cada cinco milhões de pessoas vive para lá dos 110 anos
@@ -128,14 +129,14 @@ fontes:
     url: https://ourworldindata.org/grapher/life-expectancy-at-birth-who-gho?country=~OWID_WRL
     tipo: secundaria
   - id: bitto
-    entidade: eLife, via PubMed Central
+    entidade: eLife
     titulo: Transient rapamycin treatment can increase lifespan and healthspan in middle-aged mice
     data: '2016'
-    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4996648/
+    url: https://elifesciences.org/articles/16351
     tipo: primaria
   - id: obesidade
     entidade: Innovation in Aging, via PubMed Central
-    titulo: Geroscience approaches to obesity
+    titulo: Geroscience approaches to obesity (resumo de conferência)
     data: '2021'
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8969642/
     tipo: secundaria

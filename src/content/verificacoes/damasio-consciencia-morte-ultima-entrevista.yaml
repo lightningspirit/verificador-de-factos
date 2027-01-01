@@ -1,0 +1,221 @@
+titulo: 'Última entrevista de Damásio: a frase do título sobre a consciência depois da morte é de Luís Portela'
+tema: Ciência
+verificadoEm: 2027-01-01
+manchete: true
+resumo: >-
+  A frase do título não é de António Damásio. É de Luís Portela, o outro orador, e Damásio responde que não há evidência
+  definitiva. Não está demonstrado que a consciência exista sem cérebro, nem que haja transmissão de pensamento. Os 78%
+  de um ensaio de Pádua medem outra coisa. A morte de Damásio, o livro e a subida da esperança de vida confirmam-se.
+artigo:
+  titulo: '"Já há alguma evidência científica de que a consciência pode sobreviver à morte física": a última entrevista de António Damásio à CNN'
+  autor: Anselmo Crespo
+  orgao: CNN Portugal
+  publicadoEm: 2027-01-01
+  url: https://cnnportugal.iol.pt/cerebro-e-corpo/longevidade/ja-ha-alguma-evidencia-cientifica-de-que-a-consciencia-pode-sobreviver-a-morte-fisica-a-ultima-entrevista-de-antonio-damasio-a-cnn/20270101/6b3783670cf2bb75e800f4d0
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página da CNN Portugal em 1 de janeiro de 2027.
+dadosAte: 2027-01-01
+limites:
+  - O texto é uma transcrição de uma conversa de setembro de 2026. Não ouvimos a gravação. Alguns nomes e palavras parecem mal transcritos.
+  - Dos estudos AWARE e do modelo neurocientífico de 2025 lemos os resumos, não o texto integral.
+  - Não procurámos os trabalhos sobre telepatia que a conversa atribui a Cambridge. Não classificámos as opiniões sobre a sociedade, a inteligência artificial e a origem da consciência, nem a lembrança sobre a canção de Gilberto Gil.
+pessoas:
+  - nome: Luís Portela
+  - nome: António Damásio
+    cargo: neurocientista
+afirmacoes:
+  - texto: 'Título: «Já há alguma evidência científica de que a consciência pode sobreviver à morte física», na última entrevista de António Damásio'
+    classificacao: enganadora
+    explicacao: >-
+      Quem diz a ideia é Luís Portela, não António Damásio. O título junta duas frases dele e não diz de quem são. Portela
+      diz também que a sobrevivência não está cientificamente demonstrada. Damásio responde que não há evidência definitiva
+      e que algumas dessas experiências têm explicação biológica.
+    fontes: [artigo, aware2]
+    central: true
+    destaque: true
+  - texto: António Damásio morreu aos 82 anos
+    classificacao: confirmada
+    explicacao: Nasceu em Lisboa a 25 de fevereiro de 1944 e morreu a 31 de dezembro de 2026.
+    fontes: [obito]
+  - texto: Há indícios e alguma evidência científica de que a consciência pode existir separada do cérebro
+    citado: Luís Portela
+    classificacao: enganadora
+    explicacao: >-
+      Há relatos de experiências de quase-morte, mas não demonstram consciência sem cérebro. O estudo AWARE-II registou
+      atividade cerebral compatível com consciência durante a reanimação. Uma revisão de 2025 propõe uma explicação
+      neurocientífica para estas experiências. Os próprios autores do AWARE-II dizem que a investigação não provou nem
+      refutou o significado dos relatos.
+    fontes: [aware2, elsevier, martial]
+  - texto: O que os doentes dizem ter visto fora do corpo, em experiências de quase-morte, está confirmado
+    citado: Luís Portela
+    classificacao: enganadora
+    explicacao: >-
+      Há casos isolados em que o relato bateu certo: no estudo AWARE, de 2014, um caso foi verificável. Mas os testes
+      controlados não confirmam a regra. No AWARE-II, de 2023, nenhum dos 28 sobreviventes entrevistados identificou a
+      imagem escondida. Um identificou o som.
+    fontes: [aware1, aware2]
+    destaque: true
+  - texto: As experiências de quase-morte têm um quadro semelhante, independentemente do país, da cultura e da religião
+    citado: Luís Portela
+    classificacao: confirmada
+    explicacao: >-
+      Uma análise de 54 estudos encontrou um núcleo comum, como a sensação de sair do corpo ou o túnel. A interpretação e
+      alguns pormenores variam com a religião e a cultura.
+    fontes: [hashemi]
+  - texto: Estudos admitem que 4% a 5% da população terá uma experiência de quase-morte ao longo da vida
+    citado: Luís Portela
+    classificacao: confirmada
+    explicacao: >-
+      Inquéritos anteriores apontavam entre 4% (Alemanha) e 8% (Austrália). Um inquérito de 2019 a 1.034 pessoas de 35
+      países encontrou 10%. Os valores dependem do método.
+    fontes: [kondziella]
+  - texto: Não há evidência definitiva de que a consciência sobreviva à morte
+    citado: António Damásio
+    classificacao: confirmada
+    explicacao: Os autores do maior estudo recente sobre reanimação dizem que a investigação não provou nem refutou o significado destes relatos.
+    fontes: [elsevier]
+  - texto: Algumas experiências de quase-morte podem explicar-se pela biologia, porque o cérebro continua a funcionar de modo diferente
+    citado: António Damásio
+    classificacao: confirmada
+    explicacao: >-
+      É uma possibilidade com apoio na investigação. Há atividade cerebral medida durante a reanimação e em doentes a
+      morrer, e há modelos neurocientíficos para estas experiências. Não está provado que expliquem todos os casos.
+    fontes: [aware2, borjigin, martial]
+  - texto: Estudos de universidades demonstraram que há transmissão de pensamento entre pessoas
+    citado: Luís Portela
+    classificacao: incorreta
+    explicacao: >-
+      Não está demonstrado. Na revisão por pares, o ensaio de Pádua teve um parecer a favor e um contra. Uma nova análise de dados do mesmo
+      grupo acertou cerca de 51% nos parceiros sem estímulo, quase o acaso. Uma revisão de 2020 sobre fenómenos psi
+      considera a evidência inconclusiva. O trabalho da Universidade de Washington liga cérebros por elétrodos, internet
+      e estimulação magnética: não é telepatia.
+    fontes: [tressoldi, reanalise, rabeyron, washington]
+    destaque: true
+  - texto: No ensaio de Pádua, em 78% dos casos a pessoa sem estímulos teve alterações no eletroencefalograma semelhantes às da outra
+    citado: Luís Portela
+    classificacao: enganadora
+    explicacao: >-
+      O valor é 78,4% de 88 momentos de estímulo ou silêncio, detetados por um algoritmo, e não 78% dos casos. Houve 20
+      sessões com sete pessoas. Os próprios autores, ao testar possíveis artefactos, só encontraram bons resultados em
+      quatro pares.
+    fontes: [tressoldi]
+  - texto: A esperança média de vida à nascença duplicou no último século
+    citado: Luís Portela
+    classificacao: confirmada
+    explicacao: >-
+      No mundo passou de 32 anos em 1900 para 73 em 2023, e em 1950 era 46. Em Portugal, a série que usámos começa em
+      1940: subiu de 51 para 82 anos.
+    fontes: [owid]
+  - texto: O último livro de Damásio acabou de sair nos Estados Unidos
+    citado: António Damásio
+    classificacao: confirmada
+    explicacao: '«Natural Intelligence & the Logic of Consciousness» saiu a 15 de setembro de 2026, o mês da entrevista.'
+    fontes: [livro]
+  - texto: Na semana anterior à conversa, vários líderes da inteligência artificial pediram uma moratória e regulação
+    citado: António Damásio
+    classificacao: confirmada
+    explicacao: >-
+      A 12 de setembro de 2026, o presidente executivo da Anthropic pediu que se abrande o desenvolvimento, e outros
+      líderes apoiaram. Pediram um abrandamento e regras, não uma paragem.
+    fontes: [npr]
+fontes:
+  - id: artigo
+    titulo: A última entrevista de António Damásio à CNN (transcrição)
+    entidade: CNN Portugal
+    data: '2027-01-01'
+    url: https://cnnportugal.iol.pt/cerebro-e-corpo/longevidade/ja-ha-alguma-evidencia-cientifica-de-que-a-consciencia-pode-sobreviver-a-morte-fisica-a-ultima-entrevista-de-antonio-damasio-a-cnn/20270101/6b3783670cf2bb75e800f4d0
+    tipo: primaria
+  - id: obito
+    titulo: Morreu António Damásio
+    entidade: CNN Portugal
+    data: '2026-12-31'
+    url: https://cnnportugal.iol.pt/antonio-damasio/morte-de-antonio-damasio/morreu-antonio-damasio-um-dos-mais-reconhecidos-neurocientistas-portugueses/20261231/6b36c3d50cf2176bbb41354d
+    tipo: secundaria
+  - id: aware1
+    titulo: AWARE, AWAreness during REsuscitation, a prospective study (resumo)
+    entidade: Resuscitation, via Europe PMC
+    data: '2014'
+    url: https://europepmc.org/article/MED/25301715
+    tipo: primaria
+  - id: aware2
+    titulo: AWAreness during REsuscitation II (resumo)
+    entidade: Resuscitation, via Europe PMC
+    data: '2023'
+    url: https://europepmc.org/article/MED/37423492
+    tipo: primaria
+  - id: elsevier
+    titulo: New evidence indicates patients recall death experiences after cardiac arrest
+    entidade: Elsevier
+    data: '2023'
+    url: https://www.elsevier.com/about/press-releases/new-evidence-indicates-patients-recall-death-experiences-after-cardiac
+    tipo: secundaria
+  - id: martial
+    titulo: A neuroscientific model of near-death experiences (resumo)
+    entidade: Nature Reviews Neurology, via Europe PMC
+    data: '2025'
+    url: https://europepmc.org/article/MED/40159547
+    tipo: secundaria
+  - id: borjigin
+    titulo: Surge of neurophysiological coupling and connectivity of gamma oscillations in the dying human brain
+    entidade: PNAS
+    data: '2023'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10175832/
+    tipo: primaria
+  - id: hashemi
+    titulo: 'Explanation of near-death experiences: a systematic analysis of case reports and qualitative research'
+    entidade: Frontiers in Psychology
+    data: '2023'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10158795/
+    tipo: secundaria
+  - id: kondziella
+    titulo: Prevalence of near-death experiences in people with and without REM sleep intrusion
+    entidade: PeerJ
+    data: '2019'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6716500/
+    tipo: primaria
+  - id: tressoldi
+    titulo: 'Brain-to-Brain (mind-to-mind) interaction at distance: a confirmatory study'
+    entidade: F1000Research
+    data: '2014'
+    url: https://f1000research.com/articles/3-182
+    tipo: primaria
+  - id: reanalise
+    titulo: 'EEG correlation at a distance: a re-analysis of two studies using a machine learning approach'
+    entidade: F1000Research
+    data: '2019'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6713066/
+    tipo: primaria
+  - id: rabeyron
+    titulo: Why Most Research Findings About Psi Are False
+    entidade: Frontiers in Psychology
+    data: '2020'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7530246/
+    tipo: secundaria
+  - id: washington
+    titulo: A Direct Brain-to-Brain Interface in Humans
+    entidade: PLOS ONE (Universidade de Washington)
+    data: '2014'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4221017/
+    tipo: primaria
+  - id: owid
+    titulo: 'Life expectancy (Portugal e mundo)'
+    entidade: Our World in Data
+    url: https://ourworldindata.org/grapher/life-expectancy
+    tipo: secundaria
+  - id: livro
+    titulo: Natural Intelligence & the Logic of Consciousness
+    entidade: Penguin Random House
+    data: '2026-09-15'
+    url: https://www.penguinrandomhouse.com/books/825161/natural-intelligence-and-the-logic-of-consciousness-by-antonio-damasio/
+    tipo: primaria
+  - id: npr
+    titulo: AI CEOs call for industry slowdown
+    entidade: NPR
+    data: '2026-09-13'
+    url: https://www.npr.org/2026/09/13/nx-s1-5967558/ai-ceos-call-for-industry-slowdown
+    tipo: secundaria

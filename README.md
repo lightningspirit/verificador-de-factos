@@ -57,6 +57,7 @@ npm run dev      # abre o site em modo de desenvolvimento
 npm test         # corre os testes
 npm run build    # valida as verificações e gera o site em dist/
 npm run preview  # mostra o site gerado
+npm run test:e2e # testa o site gerado em três browsers (antes: npx playwright install)
 ```
 
 A pesquisa só funciona com `npm run build` seguido de `npm run preview`.

@@ -1,1 +1,1 @@
-{ "extends": "astro/tsconfigs/strict", "include": [".astro/types.d.ts", "src", "tests", "*.mjs"], "exclude": ["dist"] }
+{ "extends": "astro/tsconfigs/strict", "include": [".astro/types.d.ts", "src", "tests", "e2e", "*.ts", "*.mjs"], "exclude": ["dist"] }

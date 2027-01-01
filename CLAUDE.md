@@ -6,6 +6,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 
 - `npm test`: testes do índice, do formato e dos guardados.
 - `npm run build`: verifica os tipos, valida todas as verificações e gera `dist/`.
+- `npm run test:e2e -- --project chromium`: abre o site de `dist/` num browser e usa as páginas interativas. Corre antes `npm run build`. O CI corre também em Firefox e WebKit. Se mudares um script em `src/scripts/`, junta ou atualiza o teste em `e2e/`.
 - `npm run dev`: servidor local.
 
 ## Publicar uma verificação

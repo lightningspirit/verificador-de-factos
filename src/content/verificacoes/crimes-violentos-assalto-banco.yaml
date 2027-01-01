@@ -139,3 +139,7 @@ correcoes:
     descricao: >-
       Retirámos duas afirmações que não são factos: uma previsão sobre crimes violentos e uma opinião sobre o
       crescimento de um partido. O título e o resumo mudaram. O índice passou de 7 para 7,5.
+  - data: 2027-01-01
+    descricao: >-
+      Trocámos a fonte sobre a votação das leis laborais, porque o link deixou de funcionar. As classificações e o índice não
+      mudaram.

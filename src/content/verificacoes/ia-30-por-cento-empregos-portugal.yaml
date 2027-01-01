@@ -20,7 +20,6 @@ acesso:
   nota: Texto completo lido na página do SAPO em 31 de dezembro de 2026.
 dadosAte: 2026-12-31
 limites:
-  - Lemos as notícias da Forbes e do Dinheiro Vivo no SAPO. Essas cópias deixaram de estar disponíveis. Os links são agora os das publicações originais, que não conseguimos abrir.
   - O artigo não tem links nem datas dos estudos. Usámos o estudo da Randstad Research de março de 2024 e o da Fundação Francisco Manuel dos Santos de abril de 2025. Não encontrámos outro estudo da Randstad com 29% dos empregos em risco.
   - Não conseguimos abrir o relatório anual da Oracle. Usámos uma notícia que o cita.
   - Não encontrámos o texto do The Wall Street Journal que o artigo refere.
@@ -72,16 +71,15 @@ afirmacoes:
     classificacao: enganadora
     explicacao: >-
       Os cortes são reais: cerca de 16 mil na Amazon, em janeiro, e 8 mil anunciados na Meta. Mas a Amazon falou em
-      reduzir burocracia e níveis de chefia. O presidente da Meta ligou os cortes ao custo do investimento em IA. Gastar
+      reduzir burocracia e níveis de chefia. A Meta disse que os cortes servem para gerir a empresa com mais eficiência e compensar outros investimentos, como os da IA. Gastar
       mais em IA não é o mesmo que substituir pessoas por IA.
-    fontes: [eco-amazon, forbes-meta]
+    fontes: [eco-amazon, observador-meta]
   - texto: Mais de 38 mil postos foram eliminados globalmente devido à IA generativa, segundo o The Wall Street Journal
     classificacao: nao-verificavel
     explicacao: >-
-      Não encontrámos a notícia original. Em março, o Dinheiro Vivo indicou 38.645 despedimentos em empresas
-      tecnológicas, até meados desse mês, sem separar os que resultam da IA. Nos Estados Unidos, a IA foi citada em
+      Não encontrámos a notícia original. Nos Estados Unidos, a IA foi citada em
       121.401 cortes anunciados até outubro, cerca de 20% do total.
-    fontes: [dv-38mil, challenger]
+    fontes: [challenger]
 fontes:
   - id: ffms
     entidade: Fundação Francisco Manuel dos Santos
@@ -143,21 +141,15 @@ fontes:
     data: 28 de janeiro de 2026
     url: https://eco.sapo.pt/2026/01/28/amazon-vai-despedir-mais-16-mil-funcionarios-corporate-face-ao-avanco-da-ia/
     tipo: secundaria
-  - id: forbes-meta
-    entidade: Forbes Portugal
-    titulo: Mark Zuckerberg afirma que os custos com IA contribuíram para o despedimento de 8 mil funcionários
-    data: 3 de maio de 2026
-    url: https://www.forbespt.com/mark-zuckerberg-afirma-que-os-custos-com-ia-contribuiram-para-o-despedimento-de-8-mil-funcionarios/
-    tipo: secundaria
-  - id: dv-38mil
-    entidade: Dinheiro Vivo
-    titulo: 'Despedimentos em massa: IA substitui 38 mil trabalhadores desde o início do ano'
-    data: 19 de março de 2026
-    url: https://dinheirovivo.dn.pt/empresas/despedimentos-em-massa-ia-substitui-38-mil-trabalhadores-desde-o-incio-do-ano
+  - id: observador-meta
+    entidade: Observador
+    titulo: Meta coloca cerca de 8 mil trabalhadores em lay-off no âmbito de aposta em Inteligência Artificial
+    data: 24 de abril de 2026
+    url: https://observador.pt/2026/04/24/meta-coloca-cerca-de-8-mil-trabalhadores-em-lay-off-no-ambito-de-aposta-em-inteligencia-artificial/
     tipo: secundaria
 correcoes:
   - data: 2027-01-01
     descricao: >-
       A afirmação sobre a Fundação Francisco Manuel dos Santos e a Randstad passou de incorreta a enganadora: os números
-      existem nos dois estudos, mas no da Randstad medem outra coisa. Trocámos dois links que deixaram de funcionar. O índice
+      existem nos dois estudos, mas no da Randstad medem outra coisa. Trocámos uma fonte e retirámos outra, porque os links deixaram de funcionar. O índice
       passou de 2 para 2,5.

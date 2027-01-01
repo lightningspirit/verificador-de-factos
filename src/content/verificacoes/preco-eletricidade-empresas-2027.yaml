@@ -28,8 +28,7 @@ afirmacoes:
   - texto: A 9 de dezembro, o preço variou entre 188 e 255 €/MWh ao longo do dia
     classificacao: confirmada
     explicacao: >-
-      Os valores exatos do OMIE são um pouco mais baixos: 174,00 euros na hora mais barata e 249,23 na mais cara. Os desvios
-      são de 8% e de 2,4%. Em períodos de 15 minutos, os extremos são 172,71 e 250 euros. Nenhum período chegou a 255.
+      Os valores exatos do OMIE são um pouco mais baixos: 174,00 euros na hora mais barata e 249,23 na mais cara. Os desvios são de 8% e de 2,3%. Em períodos de 15 minutos, os extremos são 172,71 e 250 euros. Nenhum período chegou a 255.
     fontes: [omie]
     destaque: true
   - texto: A maioria dos contratos empresariais está hoje indexada ao mercado

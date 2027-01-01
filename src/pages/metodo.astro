@@ -13,9 +13,10 @@ const artigo = (id: string) => {
 };
 const exemplo = artigo('portugal-muitas-casas-poucas-casas');
 const desatualizada = artigo('fogos-menos-1-por-cento-81-area-ardida');
+const incorreta = artigo('habitacao-prr-corte-528-milhoes');
 const exemplos = [
   { rotulo: 'Preço das casas', item: artigo('precos-casas-lisboa-porto-2026') },
-  { rotulo: 'Cortes no PRR', item: artigo('habitacao-prr-corte-528-milhoes') },
+  { rotulo: 'Cortes no PRR', item: incorreta },
   { rotulo: 'Ciberataques', item: artigo('ciberataques-ia-2027') },
 ];
 ---
@@ -33,8 +34,8 @@ const exemplos = [
         <p class="titulo-metodo">Quatro perguntas dão a classificação</p>
         <p class="lead">Incorreta: o número está errado. Enganadora: o número existe, mas não prova o que o artigo diz.</p>
       </div>
-      <Perguntas item={exemplo} desatualizada={desatualizada} />
-      <p class="nota">Exemplos do mesmo artigo: <a href={exemplo.href}>{exemplo.data.titulo}</a>. O exemplo «Desatualizada» é de outro: <a href={desatualizada.href}>{desatualizada.data.titulo}</a>.</p>
+      <Perguntas item={exemplo} outros={{ desatualizada, incorreta }} />
+      <p class="nota">Exemplos do mesmo artigo: <a href={exemplo.href}>{exemplo.data.titulo}</a>. Duas exceções: «Incorreta», de <a href={incorreta.href}>{incorreta.data.titulo}</a>, e «Desatualizada», de <a href={desatualizada.href}>{desatualizada.data.titulo}</a>.</p>
     </section>
 
     <section class="seccao" id="indice">
@@ -62,12 +63,12 @@ const exemplos = [
           <li>As comparações têm de usar o mesmo período e a mesma série de dados.</li>
           <li>A página diz se um valor é provisório ou revisto.</li>
           <li>Se o artigo não foi lido na íntegra, a página diz isso.</li>
-          <li>Contexto em falta: se o contexto inverte ou reduz muito a conclusão, a afirmação é enganadora. Se não muda a conclusão, fica confirmada, e a explicação indica o contexto. A explicação diz porque escolhemos uma ou outra.</li>
+          <li>Contexto em falta: se o contexto inverte ou reduz muito a conclusão, a afirmação é enganadora. Se não muda a conclusão, fica confirmada, e a explicação indica o contexto. Se a escolha não é evidente, a explicação diz porquê.</li>
           <li>Números: um desvio até 10%, ou um arredondamento normal, fica como confirmada, com o valor exato na explicação. Uma troca de algarismos segue a mesma regra. Acima de 20%, ou se a conclusão mudar, é incorreta. Entre os dois, é enganadora. Se o número existe numa fonte, mas mede outra coisa, é enganadora.</li>
           <li>Dados revistos: se o valor novo muda até 10% e a conclusão é a mesma, a afirmação fica confirmada, com o valor novo na explicação. Nos outros casos, é desatualizada.</li>
-          <li>Valores fixados por lei, como o salário mínimo ou uma taxa de imposto, têm de estar exatos. A margem de 10% não se aplica.</li>
+          <li>Valores fixados por lei, como o salário mínimo ou uma taxa de imposto, têm de estar exatos. A margem de 10% não se aplica: um valor errado é incorreto.</li>
           <li>Afirmação central: numa notícia, é o título do jornal. Numa página sobre declarações de uma pessoa, é a frase que dá o título à nossa página.</li>
-          <li>Opiniões e previsões não são classificadas. Se a página faz contas sobre uma previsão, mostra-as nos limites.</li>
+          <li>Opiniões e previsões não são classificadas. Se a página faz contas sobre uma previsão, mostra-as nos limites. Quando o artigo cita uma previsão publicada, como a do Orçamento, verificamos se está bem citada, e não se vai acontecer.</li>
           <li>Nas páginas sobre declarações, cada afirmação indica quem a fez.</li>
         </ul>
       </section>

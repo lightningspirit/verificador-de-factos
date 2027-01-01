@@ -30,7 +30,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - Números: desvio até 10%, ou arredondamento normal, é confirmada, com o valor exato na explicação. Uma troca de algarismos segue a mesma regra. Acima de 20%, ou com outra conclusão, é incorreta. Entre os dois, é enganadora. Se o número existe numa fonte identificada, mas mede outro grupo, período ou medida, é enganadora.
 - Dados revistos: se o valor novo difere até 10% e a conclusão é a mesma, é confirmada, com o valor novo na explicação. É desatualizada se difere mais ou se a conclusão muda.
 - Valores fixados por lei, como o salário mínimo ou uma taxa, têm de estar exatos: a margem de 10% não se aplica. Um valor errado é incorreta.
-- Não classifiques opiniões nem previsões. Indica-as em `limites`, com as contas que fizeste. Uma frase como «vamos recuperar o investimento até 2040» é uma previsão.
+- Não classifiques opiniões nem previsões. Indica-as em `limites`, com as contas que fizeste. Uma frase como «vamos recuperar o investimento até 2040» é uma previsão. Uma previsão publicada e identificada, como a do Orçamento, é um facto: verifica se está bem citada.
 - Numa página sem índice, não escrevas nos `limites` o que «conta para o índice».
 - Um link do SAPO (`sapo.pt/artigo/…`) pode deixar de funcionar. Nas fontes, prefere a publicação original.
 - `autor` (opcional) é quem fez a afirmação. Usa-o nas páginas sobre declarações, em todas as afirmações que sabes de quem são. Deixa-o vazio nos factos da notícia e nas verificações de artigos.

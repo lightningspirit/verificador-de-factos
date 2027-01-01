@@ -146,3 +146,7 @@ fontes:
     data: 15 de dezembro de 2026
     url: https://www.arlindovsky.net/2026/12/novo-regime-de-autonomia-e-governacao-escolar-as-principais-alteracoes-apresentadas-pelo-meci
     tipo: secundaria
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      Atualizámos o link do comunicado da Fenprof, que mudou de endereço. As classificações e o índice não mudaram.

@@ -32,7 +32,6 @@ pessoas:
     cargo: antigo ministro das Infraestruturas
   - nome: Luís Montenegro
     cargo: primeiro-ministro
-    data: 2026-09-30
 afirmacoes:
   - texto: «Quando a AD toma posse, a maioria dessas casas estava em obra»
     autor: Pedro Nuno Santos
@@ -63,11 +62,12 @@ afirmacoes:
     autor: Luís Montenegro
     classificacao: enganadora
     explicacao: >-
-      O primeiro-ministro usou a palavra a 30 de setembro de 2026: segundo o site do Governo, falou de «um plano que já
-      permitiu entregar 32 mil habitações este ano». Em agosto estavam concluídas 31.792 casas. Concluída não é o mesmo que
-      entregue a uma família: no fim de 2025, só 2.401 de 18.778 casas concluídas tinham sido entregues. Além disso, só cerca
-      de 12.000 são novas soluções de habitação. As outras são sobretudo reabilitações.
-    fontes: [governo-setembro, eco-outubro, eco-maio, cna-2026]
+      Uma notícia no site do Governo, de 30 de setembro de 2026, diz que o plano «já permitiu entregar 32 mil habitações este
+      ano». É o texto do site, e não uma citação do primeiro-ministro. Na véspera, Luís Montenegro tinha dito «já terminámos
+      cerca de 32/33 mil». Em agosto estavam concluídas 31.792 casas. Concluída não é o mesmo que entregue a uma família: no
+      fim de 2025, só 2.401 de 18.778 casas concluídas tinham sido entregues. Além disso, só cerca de 12.000 são novas
+      soluções de habitação. As outras são sobretudo reabilitações.
+    fontes: [governo-setembro, eco-setembro, eco-outubro, eco-maio, cna-2026]
 fontes:
   - id: cna-2024
     entidade: Comissão Nacional de Acompanhamento do PRR
@@ -93,6 +93,12 @@ fontes:
     data: 30 de setembro de 2026
     url: https://portugal.gov.pt/pt/gc25/comunicacao/noticias/primeiro-ministro-reafirma-a-prioridade-de-aumentar-a-oferta-de-habitacao-em-portugal
     tipo: primaria
+  - id: eco-setembro
+    entidade: ECO
+    titulo: Montenegro promete levar política de habitação até ao fim sem se deixar intimidar
+    data: 29 de setembro de 2026
+    url: https://eco.sapo.pt/2026/09/29/montenegro-promete-levar-politica-de-habitacao-ate-ao-fim-sem-se-deixar-intimidar/
+    tipo: secundaria
   - id: eco-outubro
     entidade: ECO
     titulo: Há 31.792 casas concluídas no PRR. Só 12 mil são novas
@@ -118,4 +124,4 @@ correcoes:
       classificações não mudaram.
   - data: 2027-01-01
     descricao: >-
-      Juntámos a fonte direta da frase de Luís Montenegro sobre as 32 mil casas. As classificações não mudaram.
+      Juntámos duas fontes sobre as 32 mil casas: uma notícia do site do Governo e uma declaração de Luís Montenegro. As classificações não mudaram.

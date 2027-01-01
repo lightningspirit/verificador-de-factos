@@ -76,7 +76,7 @@ afirmacoes:
   - texto: A primeira revisão subiu o PRR de 16,4 mil milhões para 22,2 mil milhões
     classificacao: confirmada
     explicacao: >-
-      O valor inicial exato era 16,6 mil milhões (16.644 milhões), um desvio de 1,2%. Os 22,2 mil milhões estão certos.
+      O valor inicial exato era 16,6 mil milhões (16.644 milhões), um desvio de 1,5%. Os 22,2 mil milhões estão certos.
     fontes: [eco-tabela, eco-sete]
   - texto: A Mobilidade Sustentável foi a área mais sacrificada, com um corte de 782 milhões
     classificacao: confirmada
@@ -182,5 +182,5 @@ correcoes:
     descricao: O índice passou de 5 para 5,5. O método 1.2 arredonda ao meio ponto mais próximo, em vez do número inteiro. As classificações não mudaram.
   - data: 2027-01-01
     descricao: >-
-      «16,4 mil milhões» passou de incorreta a confirmada. O desvio é de 1,2%. Explicámos porque fica confirmada a afirmação
+      «16,4 mil milhões» passou de incorreta a confirmada. O desvio é de 1,5%. Explicámos porque fica confirmada a afirmação
       sobre o corte de 528 milhões. O índice passou de 5,5 para 6.

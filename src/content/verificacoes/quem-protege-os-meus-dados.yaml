@@ -181,4 +181,8 @@ fontes:
     data: 18 de dezembro de 2026
     url: https://observador.pt/2026/12/18/portugal-sofreu-5-797-ciberataques-em-2026-mais-50-do-que-em-2025-ia-facilita-ataques-e-encurta-margem-de-resposta
     tipo: secundaria
-correcoes: []
+correcoes:
+  - data: 2027-01-01
+    descricao: >-
+      Retirámos uma fonte sobre os Jogos Santa Casa, porque o link deixou de funcionar. A outra fonte tem os mesmos dados. As
+      classificações e o índice não mudaram.

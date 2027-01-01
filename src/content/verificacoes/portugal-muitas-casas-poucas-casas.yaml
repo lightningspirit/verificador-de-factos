@@ -60,10 +60,10 @@ afirmacoes:
       São 123.053 casas em 2021, cerca de 2% de todos os alojamentos. Se contarmos só as residências habituais, são 3%.
     fontes: [eco-publica, housing-europe]
   - texto: Nos 50 anos do 25 de Abril havia apenas 1.400 casas construídas
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
-      O número é de setembro de 2023, não de abril de 2024. Em novembro de 2023 já havia 2.100 casas
-      entregues, mais 50%.
+      O número existe, mas é de setembro de 2023, não de abril de 2024. Em novembro de 2023 já havia 2.100 casas entregues,
+      mais 50%.
     fontes: [poligrafo-1400, negocios-2100]
     destaque: true
   - texto: O pacote Mais Habitação foi apresentado em fevereiro de 2023
@@ -263,4 +263,4 @@ correcoes:
   - data: 2027-01-01
     descricao: >-
       «Mais de 26 mil casas» passou de desatualizada a confirmada. Pela regra nova, um dado revisto até 10%, sem mudar a
-      conclusão, fica confirmado com o valor novo. O índice não mudou.
+      conclusão, fica confirmado com o valor novo. «1.400 casas» passou de incorreta a enganadora: o número existe, mas é de outra data. O índice passou de 7,5 para 8.

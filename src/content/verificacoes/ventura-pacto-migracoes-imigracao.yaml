@@ -127,3 +127,7 @@ correcoes:
     descricao: >-
       A página deixou de ter índice (era 4,5). O método 1.3 não calcula o índice quando as afirmações são de mais
       de uma pessoa. As classificações não mudaram.
+  - data: 2027-01-01
+    descricao: >-
+      Trocámos a fonte sobre a votação da Prestação Social Única, porque o link deixou de funcionar. As classificações não
+      mudaram.

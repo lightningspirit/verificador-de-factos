@@ -147,14 +147,14 @@ afirmacoes:
       Em 28 de dezembro, Guterres disse que o ataque violou o direito internacional.
     fontes: [onu-ataque]
   - texto: 'Guterres dá os parabéns ao líder do Irão pela revolução'
-    classificacao: enganadora
+    classificacao: confirmada
     explicacao: >-
-      Em fevereiro de 2026, felicitou o presidente iraniano pelo dia nacional, que assinala a revolução. O artigo não diz que a ONU envia a mesma carta a todos os Estados no respetivo dia nacional.
+      Em fevereiro de 2026, felicitou o presidente iraniano pelo dia nacional, que assinala a revolução. A ONU diz que envia a mesma carta a todos os Estados no respetivo dia nacional.
     fontes: [fox-irao]
   - texto: 'Guterres aperta calorosamente a mão a Putin'
-    classificacao: enganadora
+    classificacao: confirmada
     explicacao: >-
-      Os dois apertaram a mão na cimeira dos BRICS, em outubro de 2024. O artigo não diz que, nessa reunião, Guterres disse a Putin que a invasão da Ucrânia viola a Carta da ONU.
+      Os dois apertaram a mão na cimeira dos BRICS, em outubro de 2024. Nessa reunião, Guterres disse a Putin que a invasão da Ucrânia viola a Carta da ONU.
     fontes: [onu-putin, nav]
   - texto: 'Guterres relativiza o terrorismo do Hamas ao dizer que o 7 de Outubro «não aconteceu no vácuo»'
     classificacao: enganadora

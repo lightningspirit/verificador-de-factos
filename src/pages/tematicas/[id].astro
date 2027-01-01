@@ -2,14 +2,19 @@
 import Base from '../../layouts/Base.astro';
 import Autoria from '../../components/Autoria.astro';
 import Classe from '../../components/Classe.astro';
+import Evolucao from '../../components/Evolucao.astro';
 import Origem from '../../components/Origem.astro';
+import Referencias from '../../components/Referencias.astro';
 import Rigor from '../../components/Rigor.astro';
 import { dataISO, dataLonga } from '../../lib/verificacoes';
+import { escrever } from '../../lib/evolucao';
 import { todasTematicas } from '../../lib/tematicas-site';
 export async function getStaticPaths() {
   return (await todasTematicas()).map((t) => ({ params: { id: t.id }, props: { t } }));
 }
 const { t } = Astro.props;
+const n = t.data.numeros;
+const ordem = new Map(n?.fontes.map((f, i) => [f.id, i + 1]));
 ---
 <Base seccao="/tematicas/" titulo={t.data.titulo} descricao={t.data.apresentacao}>
   <div class="pagina">
@@ -22,7 +27,11 @@ const { t } = Astro.props;
       </div>
       <nav class="indice-perguntas" aria-label="Perguntas">
         <h2>Nesta página</h2>
-        <ol>{t.perguntas.map((p, i) => <li><a href={`#pergunta-${i + 1}`}>{p.pergunta}</a></li>)}</ol>
+        <ol>{t.perguntas.map((p, i) => <li><a href={`#pergunta-${i + 1}`}>{p.pergunta}</a></li>)}
+          {n?.explicacoes && <li><a href="#explicacoes">{n.explicacoes.titulo}</a></li>}
+          {n && <li><a href="#numeros">Os números, ano a ano</a></li>}
+          {n?.fatores && <li><a href="#fatores">{n.fatores.titulo}</a></li>}
+        </ol>
       </nav>
     </div>
 
@@ -46,6 +55,64 @@ const { t } = Astro.props;
       </section>
     ))}
 
+    {n?.explicacoes && (
+      <section class="seccao explicacoes" id="explicacoes">
+        <div class="resposta">
+          <h2>{n.explicacoes.titulo}</h2>
+          <p>{n.explicacoes.intro}</p>
+          <p class="nota">Dados recolhidos por nós nas fontes indicadas. Não têm classificação.</p>
+        </div>
+        <figure class="partes">
+          <figcaption><h3>{n.explicacoes.partes.titulo}</h3></figcaption>
+          <dl>
+            {n.explicacoes.partes.barras.map((b) => (
+              <div>
+                <dt>{b.nome}</dt><dd>{escrever('percentagem', b.valor, 1)}</dd>
+                <svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><rect class="todo" width="100" height="10" /><rect class="parte" width={b.valor} height="10" /></svg>
+                <dt class="resto">{b.resto}</dt><dd class="resto">{escrever('percentagem', 100 - b.valor, 1)}</dd>
+              </div>
+            ))}
+          </dl>
+          <p class="nota">{n.explicacoes.partes.nota}</p>
+          <Referencias ids={n.explicacoes.partes.fontes} ordem={ordem} />
+        </figure>
+        <div class="grupos tres">
+          {n.explicacoes.grupos.map((g) => (
+            <section>
+              <h3>{g.titulo}</h3>
+              <p class="ideia"><strong>O que se diz.</strong> {g.ideia}</p>
+              <h4>O que mostram os dados</h4>
+              <ul>{g.pontos.map((p) => <li><p>{p.texto}</p><Referencias ids={p.fontes} ordem={ordem} /></li>)}</ul>
+              <h4>O que falta saber</h4>
+              <p>{g.falta}</p>
+            </section>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {n && (
+      <section class="seccao numeros" id="numeros">
+        <div class="resposta">
+          <h2>Os números, ano a ano</h2>
+          <p>{n.intro}</p>
+          <p class="nota">Dados recolhidos por nós nas fontes indicadas, e não em artigos verificados. Não têm classificação. Verificados a {dataLonga(n.verificadoEm)}, com o modelo {n.modelo.nome} ({n.modelo.id}).</p>
+        </div>
+        {n.graficos.map((g) => <Evolucao g={g} ordem={ordem} />)}
+      </section>
+    )}
+
+    {n?.fatores && (
+      <section class="seccao fatores" id="fatores">
+        <div class="resposta"><h2>{n.fatores.titulo}</h2><p>{n.fatores.intro}</p></div>
+        <div class="grupos">
+          {n.fatores.grupos.map((g) => (
+            <section><h3>{g.titulo}</h3><ul>{g.pontos.map((p) => <li><p>{p.texto}</p><Referencias ids={p.fontes} ordem={ordem} /></li>)}</ul></section>
+          ))}
+        </div>
+      </section>
+    )}
+
     {t.data.porSaber.length > 0 && (
       <section class="seccao"><h2>O que falta saber</h2><div class="texto"><ul>{t.data.porSaber.map((s) => <li>{s}</li>)}</ul></div></section>
     )}
@@ -57,6 +124,17 @@ const { t } = Astro.props;
       </ul>
     </section>
 
-    <p class="nota regra-tematica">As afirmações aparecem da mais recente para a mais antiga. Uma temática não tem índice nem contagem por pessoa: junta só o que já verificámos e não mede quem acerta mais.</p>
+    {n && (
+      <section class="seccao">
+        <h2>Fontes dos números</h2>
+        <ol class="fontes">
+          {n.fontes.map((f, i) => (
+            <li id={`fonte-${i + 1}`}><a href={f.url} rel="noopener">{f.entidade}. {f.titulo}</a>{f.data && `, ${f.data}`}. <span class="nota">Fonte {f.tipo === 'primaria' ? 'primária' : 'secundária'}.</span></li>
+          ))}
+        </ol>
+      </section>
+    )}
+
+    <p class="nota regra-tematica">As afirmações aparecem da mais recente para a mais antiga. Uma temática não tem índice nem contagem por pessoa: {n ? 'as respostas juntam só o que já verificámos, e os números têm fontes próprias' : 'junta só o que já verificámos'}. Não mede quem acerta mais.</p>
   </div>
 </Base>

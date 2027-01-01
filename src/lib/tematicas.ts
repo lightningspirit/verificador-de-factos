@@ -1,5 +1,6 @@
 import { z } from 'astro/zod';
 import { quemDisse } from './autoria';
+import { esquemaNumeros } from './esquema-numeros';
 import type { Item } from './verificacoes';
 
 const texto = z.string().trim().min(1);
@@ -23,6 +24,8 @@ export const esquemaTematica = z.strictObject({
     )
     .min(2),
   porSaber: z.array(texto).default([]),
+  /** Gráficos e factos com fonte própria, que não vêm de artigos verificados. Ficam numa secção à parte. */
+  numeros: esquemaNumeros.optional(),
 });
 
 /** `lista` são todas as verificações, da mais recente para a mais antiga. */
@@ -56,6 +59,6 @@ export function montarTematica(id: string, data: z.infer<typeof esquemaTematica>
     verificacoes,
     orgaos,
     total: new Set(data.perguntas.flatMap((p) => p.afirmacoes)).size,
-    atualizada: new Date(Math.max(...verificacoes.map((v) => +v.data.verificadoEm))),
+    atualizada: new Date(Math.max(...verificacoes.map((v) => +v.data.verificadoEm), ...(data.numeros ? [+data.numeros.verificadoEm] : []))),
   };
 }

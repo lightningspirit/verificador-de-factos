@@ -139,3 +139,25 @@ test('mito do 5G: a comparação e a escala mudam', async ({ page }) => {
   await expect(page.locator('[data-escala="real"][hidden]')).toHaveCount(0);
   await expect(page.locator('[data-escala="passos"]:not([hidden])')).toHaveCount(0);
 });
+
+test('temática com números: o ano, a base e o país mudam os valores', async ({ page }) => {
+  await page.goto(paginaCom('data-evolucao'));
+  const grafico = page.locator('[data-evolucao]').filter({ has: page.locator('[data-base]') }).filter({ has: page.locator('[data-comparar]') }).first();
+  const valor = grafico.locator('[data-valor="0"]');
+  const fim = await valor.textContent();
+  const cursor = grafico.locator('[data-cursor]');
+  await cursor.press('Home');
+  await expect(valor).toHaveText('0%');
+  await expect(grafico.locator('[data-ano]')).toHaveText((await cursor.getAttribute('min'))!);
+  await cursor.press('End');
+  await expect(valor).toHaveText(fim!);
+  const linha = await grafico.locator('[data-serie="0"]').getAttribute('d');
+  await grafico.locator('[data-base]').selectOption({ index: 0 });
+  await expect(valor).not.toHaveText(fim!);
+  await expect(grafico.locator('[data-serie="0"]')).not.toHaveAttribute('d', linha!);
+  const outro = grafico.locator('[data-comparar]:not(:checked)').last();
+  const n = await outro.getAttribute('value');
+  await outro.check();
+  await expect(grafico.locator(`[data-serie="${n}"]`)).toHaveClass('segunda');
+  await expect(grafico.locator('path.segunda')).toHaveCount(1);
+});

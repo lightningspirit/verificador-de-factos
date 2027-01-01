@@ -16,3 +16,169 @@ perguntas:
 porSaber:
   - Quantas casas vazias pertencem a fundos ou a empresas. Não há dados públicos por tipo de proprietário.
   - Quantas das casas concluídas com o PRR já foram entregues a famílias.
+numeros:
+  intro: Quatro gráficos com dados oficiais, para situar as perguntas desta página. Pode mudar o ano e, em dois deles, o país que se compara com Portugal.
+  verificadoEm: 2027-01-01
+  dadosAte: 2026-06-30
+  modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+  graficos:
+    - id: precos-e-rendimentos
+      titulo: Preços das casas, rendimentos e inflação em Portugal
+      leitura: De 2015 a 2025, os preços das casas subiram 164%. O rendimento por pessoa subiu 63% e a inflação foi de 25%. De 2008 a 2013 aconteceu o contrário com as casas, que ficaram mais baratas.
+      tipo: indice
+      unidade: Índice, 2015 = 100
+      inicio: 2008
+      base: 2015
+      series:
+        - { id: precos, nome: Preço das casas, valores: [107.53, 106.54, 107.36, 102.09, 94.87, 93.09, 97.04, 100, 107.12, 117.02, 129.03, 141.88, 154.33, 168.84, 190.17, 205.76, 224.44, 263.85] }
+        - { id: rendimento, nome: Rendimento por pessoa, valores: [98.68, 99.11, 100.52, 98.41, 96.16, 95.67, 96.1, 100, 103.54, 106.47, 111.46, 116.23, 114.9, 121.11, 131.1, 141.59, 155.36, 162.51] }
+        - { id: inflacao, nome: Inflação, valores: [92.78, 91.95, 93.22, 96.54, 99.22, 99.65, 99.5, 100, 100.64, 102.2, 103.4, 103.71, 103.58, 104.55, 113.03, 118.98, 122.15, 124.83] }
+      nota: São valores sem descontar a inflação. O rendimento é o rendimento disponível bruto das famílias a dividir pela população das contas nacionais. Inclui as instituições sem fins lucrativos ao serviço das famílias. É uma média, e não diz quanto ganha quem procura casa. O rendimento de 2025 é provisório.
+      fontes: [eurostat-precos, eurostat-rendimento, eurostat-populacao, eurostat-inflacao]
+    - id: precos-por-pais
+      titulo: Preços das casas em vários países, sem a inflação
+      leitura: Desde 2015, Portugal tem a maior subida destes países. Desde 1995, a Austrália, o Reino Unido, os Estados Unidos, a França e a Espanha subiram mais. O resultado depende do ano em que se começa a contar.
+      tipo: indice
+      unidade: Índice real, 2015 = 100
+      inicio: 1995
+      base: 2015
+      comparar: zona-euro
+      series:
+        - { id: portugal, nome: Portugal, valores: [121.74, 119.98, 121.52, 123.75, 131.75, 138.06, 139.41, 135.49, 132.64, 130.47, 130.46, 129.15, 126.73, 115.76, 115.64, 114.93, 105.47, 95.33, 93.28, 97.52, 100, 106.46, 114.73, 125.27, 137.29, 149.34, 161.32, 168.55, 174.8, 186.15, 213.83] }
+        - { id: zona-euro, nome: Zona Euro, valores: [80.88, 80.99, 81.33, 82.45, 85.46, 88.61, 90.96, 94.65, 98.32, 102.64, 107.71, 112.38, 115.47, 113.94, 109.53, 108.27, 106.12, 101.63, 98.3, 98.47, 100, 103.81, 106.78, 110.1, 113.42, 119.18, 125.59, 124.51, 116.84, 116.6, 120.19] }
+        - { id: alemanha, nome: Alemanha, valores: [119.21, 115.98, 111.79, 109.85, 109.16, 108.23, 106.09, 103.86, 101.35, 98.44, 96.06, 94.55, 92.21, 92.85, 91.92, 91.43, 91.76, 92.64, 94.05, 95.99, 100, 106.94, 111.87, 117.22, 122.25, 131.04, 141.86, 140.88, 121.73, 117.17, 118.36] }
+        - { id: espanha, nome: Espanha, valores: [75.46, 74.23, 73.95, 75.99, 81.98, 86.06, 91.26, 102.47, 116.95, 133.31, 146.91, 156.69, 167.44, 158.61, 148.54, 143.34, 128.31, 106.77, 95.62, 96.06, 100, 104.84, 109.19, 114.61, 119.72, 122.79, 123.49, 122.38, 122.94, 129.78, 142.45] }
+        - { id: franca, nome: França, valores: [55.27, 54.67, 54.02, 54.64, 57.56, 61.99, 65.48, 69.71, 76.11, 85.22, 96.42, 105.84, 110.93, 108.96, 102.21, 105.33, 109.03, 106.36, 103.46, 101.39, 100, 100.84, 102.97, 104.06, 106.34, 111.36, 116.57, 117.67, 111.72, 105.49, 105.21] }
+        - { id: italia, nome: Itália, valores: [97.55, 97.35, 98.65, 96.72, 96.13, 97.42, 100.22, 109.47, 113.19, 117.52, 124.05, 128.61, 132.57, 131.63, 129.95, 126.98, 125.19, 118.41, 109.34, 103.99, 100, 100.36, 98.05, 96.41, 95.74, 97.7, 98.29, 94.41, 90.47, 92.45, 94.71] }
+        - { id: reino-unido, nome: Reino Unido, valores: [42.82, 43.33, 46.28, 50.81, 55.58, 63.35, 67.69, 77.63, 88.61, 97.79, 101.1, 106.51, 114.49, 105.57, 94.09, 96.3, 90.85, 88.71, 88.69, 94.43, 100, 106.33, 108.26, 108.99, 108.15, 110.26, 116.25, 116.52, 108.88, 106.8, 105.92] }
+        - { id: estados-unidos, nome: Estados Unidos, valores: [71.58, 71.53, 72.37, 75.91, 79.77, 84.46, 89.35, 95.38, 102.32, 113.76, 127.49, 130.68, 119.77, 98.76, 89.5, 86.86, 81.88, 83.98, 90.9, 95.09, 100, 104.04, 107.83, 111.1, 113.45, 119.63, 131.51, 137.16, 136.85, 138.57, 137.47] }
+        - { id: australia, nome: Austrália, valores: [42.6, 41.83, 43.39, 46.19, 48.81, 50.63, 53.92, 62.15, 71.4, 74.14, 73.54, 75.92, 81.97, 81.71, 83.47, 90.65, 85.81, 84.07, 87.49, 93.1, 100, 104.16, 110.72, 107.08, 101.1, 105.66, 120.56, 122.56, 115.72, 121.01, 124.07] }
+      nota: O gráfico mostra quanto subiram os preços em cada país, e não onde as casas são mais caras. São médias anuais. Os países usam métodos diferentes, e as séries antigas são menos comparáveis. Escolhemos a Zona Euro, as suas quatro maiores economias e três países de fora da União Europeia.
+      fontes: [bis-precos]
+    - id: divida-das-familias
+      titulo: Dívida das famílias, em percentagem da economia
+      leitura: Em Portugal, a dívida das famílias subiu até 92,2% do PIB em 2009 e desceu para 54,4% em 2025. Nesse ano, era de 50,2% na Zona Euro e de 113,8% na Austrália, o valor mais alto destes países.
+      tipo: percentagem
+      unidade: Percentagem do PIB, no fim do ano
+      inicio: 1999
+      comparar: zona-euro
+      series:
+        - { id: portugal, nome: Portugal, valores: [52.7, 58.8, 63.4, 67.4, 71.4, 75.7, 79.8, 83.8, 86.8, 88.9, 92.2, 91.1, 90.6, 90.2, 85.5, 80.9, 76, 71.6, 68.4, 65.4, 62.9, 68.3, 66, 60.3, 54.1, 52.3, 54.4] }
+        - { id: zona-euro, nome: Zona Euro, valores: [48.1, 48.9, 49.1, 50.4, 51.9, 54, 56.4, 57.9, 58.8, 59.8, 63.6, 63.3, 62.3, 62, 60.9, 59.7, 58.4, 57.8, 57.2, 56.7, 56.5, 60.8, 58.3, 55.6, 52.1, 50.6, 50.2] }
+        - { id: alemanha, nome: Alemanha, valores: [70.1, 70.5, 69.3, 69.1, 69.3, 68.2, 67, 64.1, 60.4, 58.8, 60.9, 58.4, 56.1, 55.4, 54.4, 53, 52.5, 52.2, 51.6, 51.3, 52.1, 55.6, 54.9, 52.9, 50.2, 49, 48.2] }
+        - { id: espanha, nome: Espanha, valores: [42.3, 45.6, 47.3, 51.2, 56.7, 63.5, 70.9, 78.2, 81.9, 82.8, 85, 84.3, 82.4, 81.4, 77.6, 73.1, 67.6, 64.1, 60.9, 58.6, 56.5, 62.1, 57.2, 51.4, 46.2, 43.6, 42.9] }
+        - { id: franca, nome: França, valores: [34.8, 34.8, 35.3, 36.1, 37.5, 39.3, 42.2, 44.6, 47.1, 49.4, 53.2, 54.3, 55.4, 55.8, 56, 56.4, 56.9, 58.2, 59.4, 60.8, 62.3, 68.2, 66.5, 65.9, 62.3, 60.2, 59.5] }
+        - { id: italia, nome: Itália, valores: [21.1, 22.6, 23.9, 25.6, 27.3, 29.8, 32.8, 35.5, 37.9, 38.8, 42.2, 43.4, 43.3, 43.5, 43.1, 42.4, 41.7, 41.1, 40.8, 41.1, 41.4, 45.2, 42.6, 40.3, 37.1, 36.2, 36.2] }
+        - { id: reino-unido, nome: Reino Unido, valores: [63.2, 65.3, 69.2, 75.1, 79.9, 85.4, 87.5, 91.6, 94.6, 95, 97.6, 94.5, 91.6, 90.1, 88.5, 86.5, 86.4, 86.4, 85.2, 84.3, 83.1, 90, 84.3, 79.1, 75.8, 74.2, 73] }
+        - { id: estados-unidos, nome: Estados Unidos, valores: [69.4, 70.7, 74.6, 79.3, 85.1, 89.1, 92.4, 96.6, 98.4, 95.9, 96.7, 91.5, 87.6, 82.5, 80.6, 77.8, 76.2, 76.3, 75.7, 74.2, 73.8, 76.5, 75.3, 73.7, 70.9, 68.9, 67.8] }
+        - { id: australia, nome: Austrália, valores: [67.8, 70, 73.7, 81.3, 90.5, 96.6, 101.2, 105.9, 109, 107, 111.8, 110.8, 108.7, 109.5, 111.7, 115.4, 120.5, 123.3, 122.6, 121.8, 118.5, 122, 117.4, 110.5, 109.4, 112, 113.8] }
+      nota: Conta todo o crédito às famílias e às instituições sem fins lucrativos que as servem, e não só o crédito à habitação. A percentagem desce quando se paga dívida, mas também quando a economia cresce mais do que a dívida.
+      fontes: [bis-credito]
+    - id: casas-concluidas
+      titulo: Casas novas concluídas em Portugal
+      leitura: Em 2002 concluíram-se 125.708 casas. Em 2015 foram 7.148, o valor mais baixo desde 1995. Desde então, o número sobe todos os anos, até 27.301 em 2025.
+      tipo: numero
+      unidade: Casas concluídas em cada ano
+      inicio: 1995
+      series:
+        - { id: casas, nome: Casas concluídas, valores: [68825, 69718, 74221, 90946, 108198, 112612, 115154, 125708, 92508, 74261, 76123, 68764, 67463, 59256, 47915, 35442, 26382, 19684, 12751, 8313, 7148, 7909, 8213, 10751, 12954, 16923, 19926, 21047, 22280, 24666, 27301] }
+      nota: São fogos em construções novas para habitação familiar. Não inclui casas que voltaram ao mercado depois de obras.
+      fontes: [ine-fogos]
+  explicacoes:
+    titulo: Três explicações em debate
+    intro: No debate público ouvem-se três explicações para a subida dos preços. Podem ser verdade ao mesmo tempo, com pesos diferentes. Não encontrámos um estudo que meça as três para todo o país, e por isso não escolhemos uma.
+    partes:
+      titulo: Quem comprou casas em Portugal, de abril a junho de 2026
+      barras:
+        - { nome: Compradores com domicílio fiscal no estrangeiro, resto: Com domicílio fiscal em Portugal, valor: 4.7 }
+        - { nome: Empresas e outras entidades, resto: Famílias, valor: 13 }
+      nota: Percentagem das 40.142 casas vendidas. As duas barras dividem o mesmo total de formas diferentes, e por isso não se somam. O domicílio fiscal não é a nacionalidade. Um estrangeiro que vive em Portugal conta na parte portuguesa.
+      fontes: [ed-ine-precos]
+    grupos:
+      - titulo: Imigrantes que vêm trabalhar
+        ideia: Chegaram muitas pessoas em poucos anos, e as casas não chegam para todos.
+        pontos:
+          - texto: Os residentes com nacionalidade estrangeira eram 3,6% da população em janeiro de 2014 e 13,5% em janeiro de 2025. A forma de contar mudou em 2022. Muitos imigrantes têm empregos pouco qualificados e, segundo a OCDE, é provável que procurem casas baratas, muitas vezes para arrendar.
+            fontes: [eurostat-nacionalidade, ocde-portugal]
+          - texto: Um estudo do economista Abel Mateus atribui à imigração 41% da subida real dos preços na cidade de Lisboa desde 2011, e ao turismo 14%. Diz também que faltam casas novas, e que a restrição do crédito explica pelo menos metade da quebra da construção.
+            fontes: [cnn-mateus]
+        falta: Quanto pesa a imigração nos preços de todo o país, e quanto desse peso é de quem vem trabalhar com salários baixos.
+      - titulo: Estrangeiros com mais dinheiro
+        ideia: Compradores de países mais ricos pagam preços que quem ganha em Portugal não consegue pagar.
+        pontos:
+          - texto: No 1.º trimestre de 2026, quem tem domicílio fiscal no estrangeiro pagou um valor mediano de 3.000 euros por metro quadrado. Quem o tem em Portugal pagou 2.313. Na Grande Lisboa, foram 5.118 e 3.805 euros.
+            fontes: [ine-local]
+          - texto: De 2019 a 2024, os compradores com residência fiscal no estrangeiro representaram cerca de 10% do valor das vendas de casas, sobretudo das mais caras. A OCDE cita um estudo que liga os vistos gold a uma subida maior dos preços perto dos 500 mil euros.
+            fontes: [ocde-portugal]
+          - texto: A compra de casas deu 10.668 vistos gold até janeiro de 2023. Desde 7 de outubro de 2023, comprar casa já não dá direito a pedir este visto. Os investimentos que ainda o permitem não podem ir para imobiliário.
+            fontes: [rtp-vistos, lei-56]
+        falta: Que efeito tem esta procura nas casas abaixo de 500 mil euros. Segundo a OCDE, ainda não foi calculado.
+      - titulo: Fundos e investimento imobiliário
+        ideia: Fundos, empresas e particulares compram casas para ganhar dinheiro, e não para lá viver.
+        pontos:
+          - texto: No 1.º trimestre de 2026, no país, as empresas e outras entidades pagaram menos do que as famílias. O valor mediano foi de 2.142 euros por metro quadrado, contra 2.364. Este grupo junta fundos, outras empresas, o Estado e associações.
+            fontes: [ine-local]
+          - texto: O Banco de Portugal diz que há evidência de que a procura de casas para alojamento de curta duração contribui para a subida dos preços. Em Lisboa, os anúncios no Airbnb equivaliam a cerca de 7,6% das casas no fim de 2024.
+            fontes: [rtp-bdp, ocde-portugal]
+          - texto: De 2017 a 2024, os preços subiram cerca de 88% e as rendas 81%. Para o Banco de Portugal, esta evolução paralela sugere que a subida não vem sobretudo de quem compra à espera de vender mais caro.
+            fontes: [eco-bdp]
+        falta: Quantas casas são compradas por fundos, e quantas famílias compram para investir. Os dados do INE não separam estes casos.
+  fatores:
+    titulo: Procura, oferta, crédito e impostos
+    intro: Os preços dependem de vários fatores ao mesmo tempo. Juntamos factos sobre quatro deles. Estes dados não dizem quanto pesa cada um, e por isso não escolhemos uma causa.
+    grupos:
+      - titulo: Procura
+        pontos:
+          - texto: O número de agregados familiares subiu 13% de 2010 a 2023, mais do que a população, porque há mais agregados pequenos.
+            fontes: [ocde-portugal]
+          - texto: Durante uma década construíram-se menos 300 mil casas do que o aumento de famílias, segundo o Banco de Portugal. Em 2025, com menos imigração e mais construção, essa diferença deixou de crescer.
+            fontes: [eco-bdp, rtp-bdp]
+      - titulo: Oferta
+        pontos:
+          - texto: Em 2023, uma licença de construção demorava 545 dias em Lisboa e 453 no Porto. Em 2024 entraram em vigor regras para acelerar as licenças.
+            fontes: [ocde-portugal]
+          - texto: Em 2021, 12% das casas estavam vazias e 19% eram de férias. Juntas, são a percentagem mais alta entre os países da OCDE. Muitas precisam de obras, e podem não estar onde há mais procura.
+            fontes: [ocde-portugal]
+      - titulo: Crédito e apoios à compra
+        pontos:
+          - texto: De 2019 a 2025, os preços subiram 86% e o total dos empréstimos para habitação subiu 22,2%. Para o Banco de Portugal, o crédito estará a acompanhar a subida dos preços, sem a amplificar.
+            fontes: [eco-bdp]
+          - texto: Até aos 35 anos, a compra da primeira casa pode ter isenção de IMT. Com a garantia do Estado, o crédito pode chegar a 100% do valor da casa, em vez de 90%. A garantia foi prolongada para 2027.
+            fontes: [ocde-portugal, lusa-apoios, eco-credito]
+          - texto: Há desacordo sobre o efeito destes apoios. Um estudo do ISCTE associa a isenção a mais 3,17% nos preços anunciados ao fim de um ano. O FMI defende que os apoios acabem, porque aumentaram a procura. O ministro das Finanças disse que não vê causalidade e que o principal fator é a pouca oferta.
+            fontes: [ed-iscte, eco-fmi, lusa-apoios]
+      - titulo: Impostos
+        pontos:
+          - texto: As rendas de habitação pagam 25% de IRS, ou menos em contratos longos. Até ao fim de 2029, pagam 10%, ou menos se tiverem direito a uma taxa mais baixa, quando a renda não passa de 2,5 salários mínimos de 2026, ou seja, 2.300 euros por mês.
+            fontes: [cirs-72, dl-97]
+          - texto: Um particular não pode descontar às rendas os juros do empréstimo. Se as outras despesas passarem das rendas, o prejuízo só abate a rendas dos seis anos seguintes, e nunca ao salário.
+            fontes: [cirs-41, cirs-55]
+          - texto: Quando um residente vende uma casa com lucro, em regra só metade desse lucro conta para o IRS. Não paga se vender a casa onde vive e usar todo o dinheiro da venda, sem a parte do empréstimo, para comprar outra para viver. Há também uma isenção para quem compra casas para arrendar com renda limitada. As duas têm prazos e condições.
+            fontes: [cirs-43, cirs-10]
+  fontes:
+    - { id: eurostat-precos, entidade: Eurostat, titulo: "Índice de preços da habitação, dados anuais (prc_hpi_a)", data: outubro de 2026, url: "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table?lang=en", tipo: primaria }
+    - { id: eurostat-rendimento, entidade: Eurostat, titulo: "Contas das famílias, rendimento disponível bruto (nasa_10_nf_tr, B6G)", data: novembro de 2026, url: "https://ec.europa.eu/eurostat/databrowser/view/nasa_10_nf_tr/default/table?lang=en", tipo: primaria }
+    - { id: eurostat-populacao, entidade: Eurostat, titulo: "População das contas nacionais (nama_10_pe)", data: dezembro de 2026, url: "https://ec.europa.eu/eurostat/databrowser/view/nama_10_pe/default/table?lang=en", tipo: primaria }
+    - { id: eurostat-inflacao, entidade: Eurostat, titulo: "Índice harmonizado de preços no consumidor, médias anuais (prc_hicp_aind)", data: fevereiro de 2026, url: "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=en", tipo: primaria }
+    - { id: bis-precos, entidade: Banco de Pagamentos Internacionais (BIS), titulo: "Preços da habitação, séries reais, ficheiro completo", data: dezembro de 2026, url: "https://data.bis.org/static/bulk/WS_SPP_csv_flat.zip", tipo: primaria }
+    - { id: bis-credito, entidade: Banco de Pagamentos Internacionais (BIS), titulo: "Crédito às famílias em percentagem do PIB, ficheiro completo", data: dezembro de 2026, url: "https://data.bis.org/static/bulk/WS_TC_csv_flat.zip", tipo: primaria }
+    - { id: ine-fogos, entidade: INE, titulo: "Fogos concluídos em construções novas para habitação familiar (indicador 0000076)", data: julho de 2026, url: "https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&varcd=0000076&Dim1=T&Dim2=PT&Dim3=T&lang=PT", tipo: primaria }
+    - { id: ocde-portugal, entidade: OCDE, titulo: "OECD Economic Surveys: Portugal 2026, capítulo 4", data: janeiro de 2026, url: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-economic-surveys-portugal-2026_0ea012e6/025b3445-en.pdf", tipo: primaria }
+    - { id: eco-credito, entidade: ECO, titulo: "Crédito à habitação desacelera pela primeira vez em três anos, com dados do Banco de Portugal", data: 30 de dezembro de 2026, url: "https://eco.sapo.pt/2026/12/30/credito-a-habitacao-desacelera-pela-primeira-vez-em-tres-anos/", tipo: secundaria }
+    - { id: lusa-apoios, entidade: Notícias ao Minuto e Lusa, titulo: "Isenção de IMT beneficiou 70 mil jovens e garantia pública 23 mil", data: 7 de janeiro de 2026, url: "https://www.noticiasaominuto.com/economia/2915017/isencao-de-imt-beneficiou-70-mil-jovens-e-garantia-publica-23-mil", tipo: secundaria }
+    - { id: ed-iscte, entidade: Executive Digest, titulo: "Isenção ou ilusão? Benefício do IMT para jovens é anulado pela subida dos preços da habitação, revela estudo", data: 22 de dezembro de 2025, url: "https://executivedigest.sapo.pt/isencao-ou-ilusao-beneficio-do-imt-para-jovens-e-anulado-pela-subida-dos-precos-da-habitacao-revela-estudo/", tipo: secundaria }
+    - { id: eco-fmi, entidade: ECO, titulo: "FMI defende fim da garantia pública para os jovens comprarem casa", data: 24 de junho de 2026, url: "https://eco.sapo.pt/2026/06/24/fmi-defende-fim-da-garantia-publica-para-os-jovens-comprarem-casa/", tipo: secundaria }
+    - { id: cirs-72, entidade: Autoridade Tributária, titulo: "Código do IRS, artigo 72.º, taxas especiais", url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs72.aspx", tipo: primaria }
+    - { id: dl-97, entidade: Autoridade Tributária, titulo: "Decreto-Lei n.º 97/2026, artigo 2.º, e Estatuto dos Benefícios Fiscais, artigo 45.º-C", data: 20 de maio de 2026, url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/decreto-lei-97-2026.pdf", tipo: primaria }
+    - { id: cirs-41, entidade: Autoridade Tributária, titulo: "Código do IRS, artigo 41.º, deduções às rendas", url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs41.aspx", tipo: primaria }
+    - { id: cirs-55, entidade: Autoridade Tributária, titulo: "Código do IRS, artigo 55.º, dedução de perdas", url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs55.aspx", tipo: primaria }
+    - { id: cirs-43, entidade: Autoridade Tributária, titulo: "Código do IRS, artigo 43.º, mais-valias", url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs43.aspx", tipo: primaria }
+    - { id: cirs-10, entidade: Autoridade Tributária, titulo: "Código do IRS, artigo 10.º, n.º 5", url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs10.aspx", tipo: primaria }
+    - { id: ed-ine-precos, entidade: Executive Digest e Lusa, titulo: "Preços da habitação desaceleram entre abril e junho pelo 2.º trimestre consecutivo, com dados do INE", data: setembro de 2026, url: "https://executivedigest.sapo.pt/urgente-precos-da-habitacao-desaceleram-entre-abril-e-junho-pelo-2-o-trimestre-consecutivo-ine/", tipo: secundaria }
+    - { id: ine-local, entidade: INE, titulo: "Estatísticas de preços da habitação ao nível local, 1.º trimestre de 2026", url: "https://www.ine.pt/ngt_server/attachfileu.jsp?look_parentBoui=804178838&att_display=n&att_download=y", tipo: primaria }
+    - { id: cnn-mateus, entidade: CNN Portugal, titulo: "Notícia sobre o estudo «Turismo, imigração e habitação em Lisboa e no Porto»", data: 20 de dezembro de 2026, url: "https://cnnportugal.iol.pt/licenciamento-camarario/alvara-camarario/lisboa-parou-de-construir-ha-18-anos-por-isso-nao-estava-preparada-para-o-surto-de-imigracao-e-continua-a-nao-estar/20261220/6b2825c20cf2c0fc744ba633", tipo: secundaria }
+    - { id: rtp-vistos, entidade: RTP, titulo: "Portugal atribuiu 11.628 vistos gold em 10 anos, a maioria para aquisição de casa", data: "2023", url: "https://www.rtp.pt/noticias/economia/portugal-atribuiu-11628-vistos-gold-em-10-anos-a-maioria-para-aquisicao-de-casa_n1467702", tipo: secundaria }
+    - { id: lei-56, entidade: Autoridade Tributária, titulo: "Lei n.º 56/2023, artigos 42.º e seguintes", data: 6 de outubro de 2023, url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/Lei_56_2023.pdf", tipo: primaria }
+    - { id: eco-bdp, entidade: ECO, titulo: "Portugal inverte défice de novas casas pela primeira vez em 11 anos, com o Boletim Económico do Banco de Portugal", data: 16 de junho de 2026, url: "https://eco.sapo.pt/2026/06/16/portugal-inverte-defice-de-novas-casas-pela-primeira-vez-em-11-anos/", tipo: secundaria }
+    - { id: rtp-bdp, entidade: RTP e Lusa, titulo: "Habitação social reduz pressão da procura e ajuda a moderar as rendas, diz estudo do Banco de Portugal", data: 16 de junho de 2026, url: "https://www.rtp.pt/noticias/economia/habitacao-social-reduz-pressao-da-procura-e-ajuda-a-moderar-as-rendas-diz-estudo_n1747197", tipo: secundaria }
+    - { id: eurostat-nacionalidade, entidade: Eurostat, titulo: "População a 1 de janeiro por nacionalidade (migr_pop1ctz)", data: dezembro de 2026, url: "https://ec.europa.eu/eurostat/databrowser/view/migr_pop1ctz/default/table?lang=en", tipo: primaria }

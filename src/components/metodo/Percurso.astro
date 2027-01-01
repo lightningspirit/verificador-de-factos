@@ -1,7 +1,7 @@
 ---
 import Classe from '../Classe.astro';
 import Indice from '../Indice.astro';
-import { CLASSIFICACOES, INDICE_MAXIMO, ROTULOS, fracao, numero, pontosDe } from '../../lib/indice';
+import { CLASSIFICACOES, INDICE_MAXIMO, ROTULOS, afirmacaoInicial, fracao, numero, pontosDe } from '../../lib/indice';
 import type { Item } from '../../lib/verificacoes';
 const { item } = Astro.props as { item: Item };
 const { data: d, resultado: r } = item;
@@ -17,7 +17,7 @@ const faixas = CLASSIFICACOES.map((c, f) => ({
   itens: d.afirmacoes.flatMap((a, i) => (a.classificacao === c ? [{ a, i }] : [])),
 }));
 const chegada = new Map(faixas.flatMap(({ meio, itens }) => itens.map(({ i }, k) => [i, meio + (k - (itens.length - 1) / 2) * 3] as const)));
-const inicial = d.afirmacoes.findIndex((a) => a.classificacao === 'incorreta');
+const inicial = afirmacaoInicial(d.afirmacoes);
 const fonte = (id: string) => d.fontes.find((f) => f.id === id)!;
 ---
 <div class="percurso" data-percurso>

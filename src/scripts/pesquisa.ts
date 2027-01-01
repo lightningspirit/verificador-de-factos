@@ -1,4 +1,4 @@
-import { CLASSIFICACOES, INDICE_MAXIMO, ROTULOS, type Classificacao } from '../lib/indice';
+import { CLASSIFICACOES, ERROS_PRIMEIRO, INDICE_MAXIMO, ROTULOS } from '../lib/indice';
 import { corresponde } from '../lib/pesquisa';
 
 interface Dados { url: string; content: string; excerpt: string; meta: { title: string }; filters: Record<string, string[]> }
@@ -12,8 +12,6 @@ type Filtros = Record<string, string>;
 const MINIMO = 2;
 const POR_VEZ = 20;
 const GRUPOS = [['mito', 'Mitos'], ['verificacao', 'Verificações'], ['afirmacao', 'Afirmações']] as const;
-// Erros primeiro, como no resto do site.
-const ORDEM: Classificacao[] = ['incorreta', 'enganadora', 'desatualizada', 'confirmada', 'nao-verificavel'];
 const POR_ROTULO = new Map(CLASSIFICACOES.map((c) => [ROTULOS[c][0], c]));
 
 // O índice de pesquisa só se descarrega quando o leitor usa a barra.
@@ -198,7 +196,7 @@ function pagina(form: HTMLFormElement, input: HTMLInputElement) {
   const caixa = achados.parentElement!;
   const escolhas: Filtros = {};
   const grupos = [
-    { chave: 'classificacao', nome: 'Classificação', opcoes: ORDEM.map((c) => ROTULOS[c][0]) },
+    { chave: 'classificacao', nome: 'Classificação', opcoes: ERROS_PRIMEIRO.map((c) => ROTULOS[c][0]) },
     { chave: 'tema', nome: 'Categoria', opcoes: null },
   ];
 

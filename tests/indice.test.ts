@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calcularIndice, fracao, itensContagem, linhasCalculo, numero, pontosDe, segmentos, type Classificacao } from '../src/lib/indice';
+import { afirmacaoInicial, calcularIndice, fracao, itensContagem, linhasCalculo, numero, pontosDe, segmentos, type Classificacao } from '../src/lib/indice';
 
 const lista = (o: Partial<Record<Classificacao, number>>) =>
   Object.entries(o).flatMap(([classificacao, n]) => Array.from({ length: n! }, () => ({ classificacao: classificacao as Classificacao })));
@@ -94,5 +94,18 @@ describe('pontosDe', () => {
     const soma = l.reduce((n, a) => n + pontosDe(a.classificacao), 0);
     expect(soma).toBeCloseTo(calcularIndice(l).pontos, 9);
     expect(fracao(soma)).toBe('12 + 1/3');
+  });
+});
+
+describe('afirmação aberta no diagrama do método', () => {
+  const lista = (...c: Classificacao[]) => c.map((classificacao) => ({ classificacao }));
+  it('abre o erro mais grave', () => {
+    expect(afirmacaoInicial(lista('confirmada', 'enganadora', 'incorreta', 'incorreta'))).toBe(2);
+  });
+  // Em janeiro de 2027, o artigo de exemplo deixou de ter incorretas e a página do método ficou sem interatividade.
+  it('sem incorretas, passa à classificação seguinte', () => {
+    expect(afirmacaoInicial(lista('nao-verificavel', 'confirmada', 'enganadora'))).toBe(2);
+    expect(afirmacaoInicial(lista('nao-verificavel', 'confirmada'))).toBe(1);
+    expect(afirmacaoInicial(lista('nao-verificavel'))).toBe(0);
   });
 });

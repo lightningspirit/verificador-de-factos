@@ -9,6 +9,15 @@ export const ROTULOS: Record<Classificacao, [singular: string, plural: string]> 
   'nao-verificavel': ['Não verificável', 'não verificáveis'],
 };
 
+/** Erros primeiro, do mais grave para o menos grave. */
+export const ERROS_PRIMEIRO: readonly Classificacao[] = ['incorreta', 'enganadora', 'desatualizada', 'confirmada', 'nao-verificavel'];
+
+/** Posição da afirmação que o diagrama do método abre: a primeira com a classificação mais grave que houver. */
+export function afirmacaoInicial(afirmacoes: readonly { classificacao: Classificacao }[]) {
+  const pior = ERROS_PRIMEIRO.find((c) => afirmacoes.some((a) => a.classificacao === c));
+  return afirmacoes.findIndex((a) => a.classificacao === pior);
+}
+
 // Em terços, para que a soma seja exata.
 const TERCOS: Record<Exclude<Classificacao, 'nao-verificavel'>, number> = {
   confirmada: 3,

@@ -125,3 +125,17 @@ test('mito da Lua: os filtros mudam os marcos à vista', async ({ page }) => {
   await page.getByRole('button', { name: 'Abrir todos' }).click();
   await expect(marcos.locator('details:not([open])')).toHaveCount(0);
 });
+
+test('mito do 5G: a comparação e a escala mudam', async ({ page }) => {
+  await page.goto(paginaCom('data-intensidade'));
+  const base = page.locator('[data-base]');
+  const nova = (await base.locator('option:not(:checked)').first().getAttribute('value'))!;
+  const vezes = page.locator(`[data-emissor="${nova}"] [data-vezes]`);
+  await expect(vezes).not.toHaveText('comparação');
+  await base.selectOption(nova);
+  await expect(vezes).toHaveText('comparação');
+  await expect(page.locator('[data-vezes]', { hasText: 'comparação' })).toHaveCount(1);
+  await page.getByRole('radio', { name: 'Tamanho real' }).check();
+  await expect(page.locator('[data-escala="real"][hidden]')).toHaveCount(0);
+  await expect(page.locator('[data-escala="passos"]:not([hidden])')).toHaveCount(0);
+});

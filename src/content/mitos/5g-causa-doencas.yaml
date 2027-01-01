@@ -43,6 +43,91 @@ verdade:
 origem:
   texto: O medo é anterior ao 5G. Segundo o Full Fact, vem dos receios com gerações anteriores de telemóveis e redes sem fios, na viragem do milénio. Em janeiro de 2020, surgiram mensagens que ligavam o 5G ao novo coronavírus. Em fevereiro, o Observador desmentiu um texto desses, partilhado no Facebook. Em abril, houve antenas incendiadas no Reino Unido.
   fontes: [fullfact, observador, observador2]
+intensidade:
+  intro: O Sol, uma lâmpada, o micro-ondas e uma antena 5G emitem todos radiação. Aqui comparamos a energia que chega por segundo a um metro quadrado. Toque numa linha para ver como se chegou ao valor.
+  base: antena-5g
+  limite:
+    valor: 10
+    texto: Entre 2 e 300 GHz, o nível de referência para a população é de 10 watts por metro quadrado. Vale para as ondas de rádio das antenas 5G de 3,6 GHz, do Wi-Fi e do micro-ondas. Não se aplica à luz nem ao calor. Nas frequências mais baixas, o limite é menor. São 3,5 watts por metro quadrado no 5G de 700 MHz e 2 no rádio FM.
+    fontes: [recomendacao, portaria]
+  emissores:
+    - id: sol
+      nome: Sol
+      tipo: luz
+      onde: no solo, a pique, com céu limpo
+      valor: 1000
+      texto: É o valor de referência para o Sol a pique, ao nível do mar, num dia sem nuvens. De manhã, no inverno ou com nuvens, é menor. Antes de entrar na atmosfera, são cerca de 1360 watts por metro quadrado. Quase metade da energia do Sol é luz visível.
+      obtido: referencia
+      fontes: [solo, balanco, sorce]
+    - id: aquecedor
+      nome: Aquecedor elétrico
+      tipo: luz
+      onde: 1500 watts, a 1 metro
+      valor: 480
+      obtido: calculado
+      texto: É a conta para um aquecedor com refletor, que envia todo o calor para a frente. A radiação é sobretudo infravermelha, que sentimos como calor.
+      fontes: [comparacao]
+    - id: lampada
+      nome: Lâmpada de 100 watts
+      tipo: luz
+      onde: a 1 metro
+      valor: 8
+      obtido: calculado
+      texto: É a conta para uma lâmpada que espalha 100 watts por igual em todas as direções, em luz visível e calor. Uma lâmpada LED gasta menos energia e dá um valor menor.
+      fontes: [comparacao]
+    - id: micro-ondas
+      nome: Micro-ondas
+      tipo: radio
+      onde: fuga, a 5 centímetros da porta
+      valor: 2.8
+      obtido: medido
+      texto: É o valor mais alto em 11 aparelhos ligados, com água dentro. O estudo mediu o campo elétrico, 32,6 volts por metro, e nós convertemos. Com o aparelho vazio, o valor mais alto foi cerca de 8 watts por metro quadrado. Tão perto do aparelho, a conversão é aproximada. A fuga desce depressa com a distância.
+      outros: [{ onde: O valor mais alto a 50 centímetros, valor: 0.12 }]
+      fontes: [microondas]
+    - id: antena-5g
+      nome: Antena 5G
+      tipo: radio
+      onde: na rua, entre 21 e 360 metros
+      valor: 0.457
+      obtido: estimado
+      texto: É a estimativa mais alta em 56 antenas do Reino Unido. Os investigadores mediram o sinal e calcularam o máximo que cada antena podia dar. Dizem que uma exposição tão alta é improvável.
+      outros: [{ onde: Valor mais alto medido num teste de velocidade, valor: 0.122 }, { onde: Média dos máximos estimados, valor: 0.064 }, { onde: Média medida durante um teste de velocidade, valor: 0.015 }]
+      fontes: [antenas5g]
+    - id: televisao
+      nome: Emissores de televisão e rádio
+      tipo: radio
+      onde: máximo típico para a população
+      valor: 0.1
+      obtido: indicado
+      limite: 2
+      texto: É o máximo típico indicado pela OMS, que não diz a distância. A linha do limite está em 2, o valor para o rádio FM. Na televisão, o limite é um pouco mais alto. A OMS diz que a exposição de cada pessoa deve ser muito menor.
+      fontes: [oms]
+    - id: router
+      nome: Router Wi-Fi
+      tipo: radio
+      onde: a 50 centímetros
+      valor: 0.087
+      obtido: medido
+      texto: É o valor mais alto medido em aparelhos usados em escolas do Reino Unido, enquanto transmitiam. Um router não transmite sempre, e por isso a média é menor.
+      outros: [{ onde: A 1 metro, valor: 0.018 }, { onde: "A 1 metro, noutro estudo", valor: 0.054 }]
+      fontes: [wifi]
+    - id: portatil
+      nome: Computador portátil em Wi-Fi
+      tipo: radio
+      onde: a 50 centímetros
+      valor: 0.022
+      obtido: medido
+      texto: É o valor mais alto medido em portáteis usados em escolas do Reino Unido, enquanto transmitiam. Nas aulas, transmitiam menos de 1% do tempo.
+      outros: [{ onde: A 1 metro, valor: 0.004 }]
+      fontes: [wifi]
+  notas:
+    - titulo: E o telemóvel encostado à cabeça?
+      texto: Não cabe neste gráfico. Com o telemóvel junto à cabeça, os níveis em watts por metro quadrado não servem. Conta a energia que o corpo absorve, em watts por quilograma. O limite para a cabeça e o tronco é de 2 watts por quilograma.
+      fontes: [recomendacao, portaria]
+    - titulo: Mais intenso nem sempre é mais perigoso
+      texto: A intensidade não chega para saber se há perigo. Conta também o tipo de radiação. Os raios ultravioleta são menos de 10% da energia do Sol no topo da atmosfera, mas são eles a principal causa do cancro da pele.
+      fontes: [ultravioleta, uv]
+  criterio: Nas ondas de rádio, mostramos um valor alto de cada fonte, e não o valor habitual. É o mais alto do estudo citado, nas condições indicadas, ou o máximo típico da OMS. Os valores vêm de estudos diferentes, com métodos e distâncias diferentes. Servem para comparar ordens de grandeza, e não para medir a exposição de uma pessoa.
 limites:
   - Ainda há poucos estudos só sobre o 5G. Quase todos tratam das ondas de rádio em geral ou das redes anteriores.
   - Das revisões sobre cancro em pessoas e em animais, e da crítica à segunda, lemos só os resumos.
@@ -69,4 +154,14 @@ fontes:
   - { id: fullfact, entidade: Full Fact, titulo: "Here's where those 5G and coronavirus conspiracy theories came from", data: "2020-04-09", url: "https://fullfact.org/online/5g-and-coronavirus-conspiracy-theories-came/", tipo: secundaria }
   - { id: observador, entidade: Observador, titulo: "É a cobertura 5G que está a provocar as mortes associadas ao coronavírus?", data: "2020-02-06", url: "https://observador.pt/factchecks/fact-check-e-a-cobertura-5g-que-esta-a-provocar-as-mortes-associadas-ao-coronavirus/", tipo: secundaria }
   - { id: observador2, entidade: Observador, titulo: "Há uma relação entre o lançamento do 2G, 3G, 4G e 5G e os vírus que surgiram na China?", data: "2020-04-27", url: "https://observador.pt/factchecks/ha-uma-relacao-entre-o-lancamento-do-2g-3g-4g-e-5g-e-os-virus-que-surgiram-na-china/", tipo: secundaria }
-correcoes: []
+  - { id: solo, entidade: BioMedical Engineering OnLine, titulo: "Equivalence between solar irradiance and solar simulators in aging tests of sunglasses", data: "2016-08-26", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5000448/", tipo: secundaria }
+  - { id: balanco, entidade: NASA, titulo: "Climate and Earth's Energy Budget", data: "2009-01-14", url: "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/", tipo: primaria }
+  - { id: sorce, entidade: NASA, titulo: "Solar Radiation and Climate Experiment (SORCE) Fact Sheet", data: "2003-01-21", url: "https://science.nasa.gov/earth/earth-observatory/solar-radiation-and-climate-experiment-sorce-fact-sheet/", tipo: primaria }
+  - { id: comparacao, entidade: Environmental Health Perspectives, titulo: "Workgroup Report: Base Stations and Wireless Networks—Radiofrequency (RF) Exposures and Health Consequences (quadro 3)", data: "2007", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC1849947/", tipo: secundaria }
+  - { id: microondas, entidade: Radiation Protection Dosimetry, titulo: "Exposure assessment of microwave ovens and impact on total exposure in WLANs (quadro 3)", data: "2016", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4884883/", tipo: primaria }
+  - { id: antenas5g, entidade: Bioelectromagnetics, titulo: "In-Situ Measurements of Radiofrequency Electromagnetic Fields Around 5G Macro Base Stations in the UK (quadro 1)", data: "2025-07-01", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12207951/", tipo: primaria }
+  - { id: oms, entidade: OMS, titulo: "Radiation: Electromagnetic fields", data: "2016-08-04", url: "https://www.who.int/news-room/questions-and-answers/item/radiation-electromagnetic-fields", tipo: primaria }
+  - { id: wifi, entidade: International Journal of Environmental Research and Public Health, titulo: "Radio Frequency Electromagnetic Fields Exposure Assessment in Indoor Environments: A Review", data: "2019-03-17", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6466609/", tipo: secundaria }
+  - { id: ultravioleta, entidade: Anais Brasileiros de Dermatologia, titulo: "Solar ultraviolet radiation: properties, characteristics and amounts observed in Brazil and South America", data: "2015", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4516105/", tipo: secundaria }
+correcoes:
+  - { data: 2027-01-01, descricao: "Juntámos uma infografia com a intensidade de várias fontes de radiação. A classificação não muda." }

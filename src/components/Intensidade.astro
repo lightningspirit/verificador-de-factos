@@ -1,0 +1,81 @@
+---
+import { comparar, MAXIMO, posicao, potencia } from '../lib/intensidade';
+import type { Intensidade } from '../lib/esquema-intensidade';
+const { dados, ordem } = Astro.props as { dados: Intensidade; ordem: Map<string, number> };
+const emissores = dados.emissores.toSorted((a, b) => b.valor - a.valor);
+const base = emissores.find((e) => e.id === dados.base)!;
+const TIPOS = { radio: 'Ondas de rádio', luz: 'Luz e calor' };
+const OBTIDO = {
+  medido: 'Valor medido.',
+  estimado: 'Valor estimado a partir de medições.',
+  calculado: 'Valor calculado, não medido.',
+  referencia: 'Valor de referência.',
+  indicado: 'Valor indicado pela fonte, que não explica como o obteve.',
+};
+const MARCAS = [0.001, 0.01, 0.1, 1, 10, 100, 1000];
+const REAIS = [0, 250, 500, 750, 1000];
+const pct = (v: number) => `${posicao(v, 'passos')}%`;
+const real = (v: number) => `${posicao(v, 'real')}%`;
+const fontes = (ids: string[]) => ids.map((id) => ordem.get(id)!);
+---
+<section class="seccao intensidade" data-intensidade>
+  <h2>Que intensidade tem cada fonte de radiação?</h2>
+  <p class="lead">{dados.intro}</p>
+
+  <div class="int-controlos" data-controlos hidden>
+    <label class="int-comparar">Comparar com
+      <select data-base autocomplete="off">
+        {emissores.map((e) => <option value={e.id} selected={e.id === base.id}>{e.nome}</option>)}
+      </select>
+    </label>
+    <fieldset>
+      <legend>Escala</legend>
+      <label><input type="radio" name="escala" value="passos" checked autocomplete="off" /> Cada marca vale 10 vezes a anterior</label>
+      <label><input type="radio" name="escala" value="real" autocomplete="off" /> Tamanho real</label>
+    </fieldset>
+  </div>
+
+  <div class="int-eixo nota" aria-hidden="true">
+    <span>Watts por metro quadrado</span>
+    <svg data-eixo="passos">{MARCAS.map((m, i) => <text x={pct(m)} y="14" class={i % 2 ? 'impar' : undefined} text-anchor={m === MAXIMO ? 'end' : i ? 'middle' : 'start'}>{String(m).replace('.', ',')}</text>)}</svg>
+    <svg data-eixo="real" {...{ hidden: true }}>{REAIS.map((m, i) => <text x={real(m)} y="14" class={i % 2 ? 'impar' : undefined} text-anchor={m === MAXIMO ? 'end' : i ? 'middle' : 'start'}>{m}</text>)}</svg>
+  </div>
+  <ol class="emissores">
+    {emissores.map((e) => (
+      <li class={e.id === base.id ? 'base' : undefined} data-emissor={e.id} data-valor={e.valor}>
+        <details>
+          <summary>
+            <span class="int-nome"><b>{e.nome}</b><span class="nota">{TIPOS[e.tipo]} · {e.onde}</span></span>
+            <svg class="int-grafico" aria-hidden="true">
+              <g data-escala="passos">
+                {MARCAS.map((m) => <line class="marca-eixo" x1={pct(m)} x2={pct(m)} y1="0" y2="100%" />)}
+                {e.tipo === 'radio' && <line class="limite" x1={pct(e.limite ?? dados.limite.valor)} x2={pct(e.limite ?? dados.limite.valor)} y1="0" y2="100%" />}
+                {e.outros.map((o) => <circle class="outro" cx={pct(o.valor)} cy="50%" r="4.5" />)}
+                <circle class="maior" cx={pct(e.valor)} cy="50%" r="7" />
+              </g>
+              <g data-escala="real" {...{ hidden: true }}>
+                {REAIS.map((m) => <line class="marca-eixo" x1={real(m)} x2={real(m)} y1="0" y2="100%" />)}
+                <rect class="barra-real" x="0" y="25%" height="50%" width={real(e.valor)} />
+              </g>
+            </svg>
+            <span class="int-valor"><b>{potencia(e.valor)} <abbr title="watts por metro quadrado">W/m²</abbr></b><span class="nota" data-vezes>{e.id === base.id ? 'comparação' : comparar(e.valor, base.valor)}</span></span>
+          </summary>
+          <div class="int-detalhe">
+            <p>{e.texto}</p>
+            {e.outros.length > 0 && <ul>{e.outros.map((o) => <li>{o.onde}: <b>{potencia(o.valor)} W/m²</b></li>)}</ul>}
+            <p class="nota">{OBTIDO[e.obtido]}{e.tipo === 'luz' && ' O limite do 5G não se aplica à luz nem ao calor.'} {e.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {fontes(e.fontes).map((n, j) => <>{j > 0 && ', '}<a href={`#fonte-${n}`} aria-label={`Fonte ${n}`}>{n}</a></>)}</p>
+          </div>
+        </details>
+      </li>
+    ))}
+  </ol>
+  <p class="nota int-legenda" data-legenda="passos"><span class="int-chave maior"></span> valor principal <span class="int-chave outro"></span> outros valores <span class="int-chave limite"></span> limite legal para as ondas de rádio, que depende da frequência</p>
+  <p class="nota int-legenda" data-legenda="real" hidden>Em tamanho real, quase todas as barras das ondas de rádio são finas de mais para se verem.</p>
+  <div class="int-notas">
+    {[{ titulo: 'O limite legal', ...dados.limite }, ...dados.notas].map((n) => (
+      <div><h3>{n.titulo}</h3><p>{n.texto}</p><p class="nota">{n.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {fontes(n.fontes).map((f, j) => <>{j > 0 && ', '}<a href={`#fonte-${f}`} aria-label={`Fonte ${f}`}>{f}</a></>)}</p></div>
+    ))}
+  </div>
+  <p class="nota">{dados.criterio}</p>
+</section>
+<script>import '../scripts/intensidade';</script>

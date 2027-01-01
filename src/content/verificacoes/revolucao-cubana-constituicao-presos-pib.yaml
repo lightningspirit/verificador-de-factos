@@ -132,7 +132,7 @@ fontes:
   - id: catorceymedio
     entidade: 14ymedio
     titulo: El régimen cubano admite una caída del PIB del 12% en 2026
-    data: dezembro de 2026
+    data: 18 de dezembro de 2026
     url: https://www.14ymedio.com/cuba/regimen-cubano-admite-caida-pib_1_1134685.html
     tipo: secundaria
   - id: hrw-relatorio-2026
@@ -192,13 +192,13 @@ fontes:
   - id: aljazeera-cronologia
     entidade: Al Jazeera
     titulo: 'Cuba: Timeline of a revolution'
-    data: julho de 2009
+    data: 26 de julho de 2009
     url: https://www.aljazeera.com/focus/2009/07/2009726104942190404.html
     tipo: secundaria
   - id: nbc-frases
     entidade: NBC News
     titulo: "Fidel Castro Death: 'History Will Absolve Me' and Other Quotes"
-    data: novembro de 2016
+    data: 26 de novembro de 2016
     url: https://www.nbcnews.com/storyline/fidel-castros-death/fidel-castro-death-history-will-absolve-me-other-quotes-n688521
     tipo: secundaria
   - id: pbs-moncada
@@ -230,7 +230,7 @@ fontes:
   - id: gaesa
     entidade: Horizonte Cubano, Universidade de Columbia
     titulo: GAESA, the Invisible Elephant in Cuba’s Macroeconomic Stabilization
-    data: novembro de 2025
+    data: 19 de dezembro de 2025
     url: https://horizontecubano.law.columbia.edu/news/gaesa-invisible-elephant-cubas-macroeconomic-stabilization
     tipo: secundaria
   - id: npr-venezuela

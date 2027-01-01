@@ -7,7 +7,7 @@ modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
 versaoMetodo: "1.3"
 classificacao: incorreta
 motivo: É incorreta porque a lei não dá a nacionalidade só pelo local de nascimento. Os filhos de portugueses que nascem cá são logo portugueses, mas por causa dos pais. Para os filhos de estrangeiros, a lei pede outras condições.
-resposta: Não. Se os pais são estrangeiros, a regra geral pede duas coisas. Um deles tem de viver legalmente em Portugal há pelo menos cinco anos quando a criança nasce, e é preciso declarar que se quer ser português. Há exceções, e a regra muda muito de país para país.
+resposta: Não. Se os pais são estrangeiros, a regra geral pede duas coisas. Um deles tem de viver legalmente em Portugal há pelo menos cinco anos quando a criança nasce, e é preciso declarar que se quer ser português. Há exceções. Em nenhum destes casos se pede prova de que se sabe português.
 provas:
   - texto: A lei em vigor desde 19 de maio de 2026 pede cinco anos de residência legal de um dos pais, contados à data do nascimento, e uma declaração. Os filhos de estrangeiros ao serviço do seu Estado ficam fora desta regra.
     fontes: [lei2026]
@@ -19,6 +19,12 @@ provas:
     fontes: [lei2026]
   - texto: Quem nasce cá e não fica português pode sê-lo mais tarde. Um menor pode pedir a nacionalidade quando um dos pais tiver cinco anos de residência legal. Se estiver em idade escolar, tem de frequentar a escola. Há mais requisitos a partir da idade em que já responde por crimes.
     fontes: [lei2026]
+  - texto: Quem nasce cá não tem de provar que sabe português para ser português ao nascer, nem se fizer o pedido enquanto for menor. A lei não pede essa prova no registo nem na declaração.
+    fontes: [lei2026, regulamento2026]
+  - texto: A língua conta para outros casos. Um adulto que peça a nacionalidade por viver cá, mesmo que tenha nascido em Portugal, tem de provar, com teste ou certificado, que conhece a língua, a cultura, a história e os símbolos nacionais. Os netos de portugueses também, com provas adequadas à idade no caso dos menores.
+    fontes: [lei2026, regulamento2026]
+  - texto: Para os cidadãos de países de língua oficial portuguesa, a lei parte do princípio de que sabem português. Só não é assim se for claro que não compreendem ou não se fazem compreender. O sotaque, a variante ou os erros de gramática não bastam para o concluir, se não impedirem a comunicação. Estas pessoas continuam a ter de provar que conhecem a cultura, a história e os símbolos.
+    fontes: [lei2026, regulamento2026]
 nascimento:
   criterio: Escolhemos nove países com regras diferentes. São Portugal, cinco outros países da Europa ocidental, dois países de língua portuguesa e os Estados Unidos. Não representam o mundo todo. Simplificámos as regras e deixámos de fora casos especiais, como os apátridas e os filhos de diplomatas.
   paises:
@@ -28,32 +34,38 @@ nascimento:
       declaracao: true
       regra: Pede cinco anos de residência legal de um dos pais e uma declaração. Se um dos pais nasceu e vive em Portugal, a criança é logo portuguesa.
       depois: Um menor pode pedir a nacionalidade quando um dos pais tiver cinco anos de residência legal. Tem de frequentar a escola, se estiver em idade escolar.
-      fontes: [lei2026]
+      lingua: Não ao nascer, nem para o menor que pede mais tarde. Sim para um adulto que peça por viver cá, mesmo que tenha nascido em Portugal. Os cidadãos de países de língua portuguesa estão, em regra, dispensados da prova de língua.
+      fontes: [lei2026, regulamento2026]
     - nome: Espanha
       progenitorNascido: true
       regra: O tempo de residência dos pais não conta. Em regra, a criança só é espanhola ao nascer se um dos pais também nasceu em Espanha.
       depois: Quem nasceu em Espanha pode pedir a nacionalidade com um ano de residência legal. A regra geral é de dez anos.
-      fontes: [espanha]
+      lingua: Não ao nascer. Quem pede mais tarde, por residência, faz um exame de espanhol de nível A2. Os menores entregam certificados, por exemplo da escola, em vez do exame. Os cidadãos de vários países de língua espanhola não fazem o exame de língua.
+      fontes: [espanha, espanhalingua]
     - nome: França
       progenitorNascido: true
       regra: A criança é francesa ao nascer se um dos pais também nasceu em França.
       depois: Pode obter automaticamente a nacionalidade a partir dos 18 anos. Há outras condições, que não verificámos.
-      fontes: [euronews, rtpfranca]
+      lingua: Não ao nascer. Quem pede a nacionalidade tem de saber francês. Uma lei de 2024 subiu a exigência para o nível B2, segundo a Euronews. Não verificámos desde quando se aplica, nem se abrange quem nasceu em França.
+      fontes: [euronews, rtpfranca, francalingua, francalingua2]
     - nome: Alemanha
       residencia: [{ anos: 5, permanente: true }]
       regra: Pede cinco anos de residência legal de um dos pais. Até 2024 eram oito. Pede também residência permanente, mas esta condição não a confirmámos na lei.
       depois: Pode pedir a nacionalidade, em regra, com cinco anos de residência.
+      lingua: Não ao nascer. Quem pede mais tarde tem de mostrar um nível intermédio de alemão. Não verificámos as exceções.
       fontes: [alemanha, alemanha2025]
     - nome: Irlanda
       residencia: [{ anos: 3 }, { anos: 0, permanente: true }]
       regra: Um dos pais tem de ter vivido lá três dos quatro anos antes do nascimento, ou de poder viver no país sem restrições.
       depois: Pode pedir a naturalização. Segundo os ministros irlandeses, num processo de 2024, contam três anos de residência da criança ou dos pais. Está em discussão uma proposta que aumenta o prazo geral de cinco para oito anos.
+      lingua: Não ao nascer. A proposta em discussão cria uma exigência de língua para quem pede a naturalização. Por isso, concluímos que hoje ela não existe.
       fontes: [irlanda, irlanda2026]
     - nome: Reino Unido
       residencia: [{ anos: 0, permanente: true }]
       regra: Os anos não contam por si. Em regra, um dos pais tem de ter residência permanente quando a criança nasce. Basta também um dos pais ser irlandês e viver lá.
       depois: Pode pedir a nacionalidade se viver no país até aos 10 anos. Também a pode pedir enquanto for menor, se um dos pais passar a ter residência permanente.
-      fontes: [reinounido, reinounido2]
+      lingua: Não ao nascer. A partir dos 18 anos, pode ser preciso provar que se sabe inglês, no nível B1 ou superior. Há exceções, como ter 65 anos. Não confirmámos se a regra abrange quem nasceu no país e lá viveu até aos 10 anos.
+      fontes: [reinounido, reinounido2, reinounidolingua, reinounidolingua2]
     - nome: Brasil
       sempre: true
       regra: Basta nascer no país, mesmo com pais estrangeiros. A exceção são os pais que estão ao serviço do seu país.
@@ -79,20 +91,29 @@ limites:
   - Não conseguimos abrir as leis da Alemanha, da França e da Irlanda. Usámos notícias que as descrevem. A condição de residência permanente na Alemanha vem de resumos de páginas oficiais alemãs, que também não abrimos.
   - A regra francesa é a que as notícias descreviam em 2024 e 2025. Não verificámos mudanças posteriores na lei, nem as regras dos territórios ultramarinos.
   - Lemos as constituições do Brasil, dos Estados Unidos e de Angola em traduções ou cópias do Constitute Project. A versão de Angola é a de 2010 e a do Brasil inclui alterações até 2017. O «não» de Angola assenta só na Constituição.
+  - Nas regras sobre a língua, não conseguimos abrir as leis da Alemanha, da França e da Irlanda. No Brasil e nos Estados Unidos, quem nasce no país já é cidadão, e não verificámos o que se pede aos outros. Também não o verificámos em Angola.
+correcoes:
+  - { data: 2027-01-01, descricao: "Juntámos a questão da língua, em Portugal e noutros países: quando é preciso provar que se sabe a língua e quando não é. A classificação não muda." }
 fontes:
   - { id: lei2026, entidade: Diário da República, titulo: "Lei Orgânica n.º 1/2026, com a Lei da Nacionalidade republicada (artigos 1.º, 6.º e 37.º)", data: "2026-05-18", url: "https://files.diariodarepublica.pt/1s/2026/05/09500/0000200020.pdf", tipo: primaria }
+  - { id: regulamento2026, entidade: Diário da República, titulo: "Decreto-Lei n.º 234/2026, que altera o Regulamento da Nacionalidade Portuguesa (artigos 10.º, 10.º-A, 20.º e 25.º)", data: "2026-12-18", url: "https://files.diariodarepublica.pt/1s/2026/12/24400/0008900123.pdf", tipo: primaria }
   - { id: lei2024, entidade: Diário da República, titulo: "Lei Orgânica n.º 1/2024, com a versão anterior da Lei da Nacionalidade", data: "2024-03-05", url: "https://files.diariodarepublica.pt/1s/2024/03/04600/0000200019.pdf", tipo: primaria }
   - { id: lei1981, entidade: Diário da República, titulo: "Lei n.º 37/81, Lei da Nacionalidade (texto original)", data: "1981-10-03", url: "https://files.diariodarepublica.pt/1s/1981/10/22800/26482651.pdf", tipo: primaria }
   - { id: lei1959, entidade: Diário do Governo, titulo: "Lei n.º 2098, bases da nacionalidade portuguesa (Base I)", data: "1959-07-29", url: "https://files.diariodarepublica.pt/1s/1959/07/17200/08690874.pdf", tipo: primaria }
   - { id: espanha, entidade: Boletín Oficial del Estado, titulo: "Código Civil espanhol (artigos 17.º e 22.º)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763", tipo: primaria }
+  - { id: espanhalingua, entidade: Boletín Oficial del Estado, titulo: "Real Decreto 1004/2015, regulamento da nacionalidade por residência (artigo 6.º)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-12047", tipo: primaria }
   - { id: reinounido, entidade: Governo do Reino Unido, titulo: "Born in the UK from 1 July 2021 onwards", url: "https://www.gov.uk/check-british-citizenship/born-in-the-uk-from-1-july-2021-onwards", tipo: primaria }
   - { id: reinounido2, entidade: Governo do Reino Unido, titulo: "Apply for citizenship if you were born in the UK", url: "https://www.gov.uk/apply-citizenship-born-uk", tipo: primaria }
+  - { id: reinounidolingua, entidade: Governo do Reino Unido, titulo: "Prove your knowledge of English for citizenship and settling", url: "https://www.gov.uk/english-language", tipo: primaria }
+  - { id: reinounidolingua2, entidade: Governo do Reino Unido, titulo: "Who does not need to prove their knowledge of English", url: "https://www.gov.uk/english-language/exemptions", tipo: primaria }
   - { id: brasil, entidade: Constitute Project, titulo: "Constituição do Brasil, em inglês (artigo 12.º)", url: "https://www.constituteproject.org/constitution/Brazil_2017", tipo: primaria }
   - { id: eua, entidade: Constitute Project, titulo: "Constituição dos Estados Unidos (14.ª Emenda)", url: "https://www.constituteproject.org/constitution/United_States_of_America_1992", tipo: primaria }
   - { id: angola, entidade: Constitute Project, titulo: "Constituição de Angola, em inglês (artigo 9.º)", url: "https://www.constituteproject.org/constitution/Angola_2010", tipo: primaria }
   - { id: npr, entidade: NPR, titulo: "Supreme Court upholds birthright citizenship on constitutional grounds", data: "2026-06-30", url: "https://www.npr.org/2026/06/30/nx-s1-5839358/birthright-citizenship-decision-scotus-trump", tipo: secundaria }
   - { id: euronews, entidade: Euronews, titulo: "Fact check: Which European countries practice birthright citizenship?", data: "2025-01-29", url: "https://www.euronews.com/2025/01/29/fact-check-which-european-countries-practice-birthright-citizenship", tipo: secundaria }
   - { id: rtpfranca, entidade: RTP, titulo: "Poder de compra e imigração. As prioridades dos principais partidos nas eleições de França", data: "2024-06-26", url: "https://www.rtp.pt/noticias/mundo/poder-de-compra-e-imigracao-as-prioridades-dos-principais-partidos-nas-eleicoes-de-franca_n1581923", tipo: secundaria }
+  - { id: francalingua, entidade: Euronews, titulo: "France ups language level for residency: Here are the best European countries for English speakers", data: "2024-02-07", url: "https://www.euronews.com/travel/2024/02/07/struggling-to-learn-the-language-the-best-expat-countries-in-europe-for-english-speakers", tipo: secundaria }
+  - { id: francalingua2, entidade: Observador, titulo: "Novos testes de cidadania de francês têm dificuldade tão elevada que os próprios cidadãos chumbam", data: "2025-02-15", url: "https://observador.pt/2025/02/15/novos-testes-de-cidadania-de-frances-tem-dificuldade-tao-elevada-que-os-proprios-cidadaos-chumbam/", tipo: secundaria }
   - { id: alemanha, entidade: Al Jazeera, titulo: "German upper house approves bill easing citizenship rules", data: "2024-02-02", url: "https://www.aljazeera.com/news/2024/2/2/german-upper-house-approves-bill-easing-citizenship-rules", tipo: secundaria }
   - { id: alemanha2025, entidade: Al Jazeera, titulo: "Germany repeals little-used fast track citizenship scheme", data: "2025-10-09", url: "https://www.aljazeera.com/news/2025/10/9/germany-repeals-little-used-fast-track-citizenship-scheme", tipo: secundaria }
   - { id: irlanda, entidade: The Irish Times, titulo: "Child born in Ireland to mother with subsidiary protection not entitled to Irish passport, High Court rules", data: "2024-02-22", url: "https://www.irishtimes.com/crime-law/courts/2024/02/22/child-born-in-ireland-to-mother-with-subsidiary-protection-not-entitled-to-irish-passport-high-court-rules/", tipo: secundaria }

@@ -17,6 +17,8 @@ const esquemaPais = z
     regra: texto.max(220),
     /** O que a criança pode fazer mais tarde, se não for cidadã ao nascer. */
     depois: texto.max(260).optional(),
+    /** Se é preciso provar que se sabe a língua, ao nascer e mais tarde. */
+    lingua: texto.max(260).optional(),
     fontes: z.array(texto).min(1),
   })
   .refine((p) => !p.sempre || (!p.residencia.length && !p.progenitorNascido && !p.declaracao), 'Se basta nascer, não há outras condições')

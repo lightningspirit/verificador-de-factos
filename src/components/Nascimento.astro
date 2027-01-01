@@ -31,6 +31,7 @@ const conta = (e: string) => estados.filter((x) => x === e).length;
         <p class="estado" data-estado hidden>{ESTADOS[estados[i]]}</p>
         <p>{p.regra}</p>
         {p.depois && <details><summary>E mais tarde?</summary><p>{p.depois}</p></details>}
+        {p.lingua && <details><summary>É preciso saber a língua?</summary><p>{p.lingua}</p></details>}
         <p class="nota">{p.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {p.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#fonte-${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>
       </li>
     ))}

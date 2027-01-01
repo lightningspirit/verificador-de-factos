@@ -47,6 +47,20 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - A página do método usa exemplos de quatro verificações, indicadas em `src/pages/metodo.astro`. O build falha se uma delas sair ou se um exemplo mudar de classificação: escolhe então outro exemplo.
 - Se mudares os pontos ou as classificações, atualiza `src/pages/metodo.astro` e `VERSAO_METODO`.
 
+## Temáticas
+
+Uma categoria diz de que área é o artigo. Uma temática responde a perguntas sobre uma questão da atualidade, com afirmações de vários artigos e categorias. Um artigo pode estar em várias.
+
+- Um ficheiro por temática: `src/content/tematicas/<id>.yaml`. O link é `/tematicas/<id>/`. O formato está em `src/lib/tematicas.ts`. Usa um ficheiro existente como modelo.
+- São precisas pelo menos quatro verificações, de dois jornais. O build falha com menos.
+- O título e as perguntas são neutros: não dão a conclusão nem tomam partido.
+- Cada `resposta` usa só o que está nas verificações ligadas. Não juntes factos novos. Se os dados não chegam para responder, diz isso.
+- Se há várias posições, liga afirmações de todas as que já verificámos.
+- As afirmações indicam-se como `<id da verificação>#<número>` e aparecem por data do artigo, da mais recente para a mais antiga. A ordem no ficheiro não conta.
+- Uma temática não tem índice, nem contagem por pessoa.
+- Se corrigires uma verificação e mudares a ordem, o número ou a classificação das afirmações, procura o `<id>` em `src/content/tematicas/` e revê os números e as respostas.
+- Criar ou mudar uma temática espera pelo responsável. Não a juntes ao pull request de uma verificação nova: esse deixa de poder ter merge automático.
+
 ## Design
 
 Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, `--acento` para temas, links, foco e a barra por preencher do logótipo, e `--aviso` para o aviso de artigo com mais de um ano, sempre com ícone e texto. `--marcador` é só para o traço de marcador em «Em resumo», com o texto escuro (`--marcador-texto`) nos dois modos. O índice não tem cor. A linha média (`--fio`, com a cor `--linha-media`) é só para separar os artigos dentro de uma categoria da homepage. Fica entre a linha clara, que é para dentro de cada artigo, e a linha preta das categorias. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 no texto e 3:1 nos quadrados, nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha. O `'wasm-unsafe-eval'` é só para o Pagefind.

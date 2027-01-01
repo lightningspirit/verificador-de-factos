@@ -1,0 +1,62 @@
+---
+import Base from '../../layouts/Base.astro';
+import Autoria from '../../components/Autoria.astro';
+import Classe from '../../components/Classe.astro';
+import Origem from '../../components/Origem.astro';
+import Rigor from '../../components/Rigor.astro';
+import { dataISO, dataLonga } from '../../lib/verificacoes';
+import { todasTematicas } from '../../lib/tematicas-site';
+export async function getStaticPaths() {
+  return (await todasTematicas()).map((t) => ({ params: { id: t.id }, props: { t } }));
+}
+const { t } = Astro.props;
+---
+<Base seccao="/tematicas/" titulo={t.data.titulo} descricao={t.data.apresentacao}>
+  <div class="pagina">
+    <div class="abertura-tematica">
+      <div>
+        <p class="nota"><a class="tema" href="/tematicas/">Temáticas</a> · Atualizada a <time datetime={dataISO(t.atualizada)}>{dataLonga(t.atualizada)}</time></p>
+        <h1>{t.data.titulo}</h1>
+        <p class="lead">{t.data.apresentacao}</p>
+        <p class="nota">{t.total} afirmações de {t.verificacoes.length} artigos verificados, de {t.orgaos} jornais.</p>
+      </div>
+      <nav class="indice-perguntas" aria-label="Perguntas">
+        <h2>Nesta página</h2>
+        <ol>{t.perguntas.map((p, i) => <li><a href={`#pergunta-${i + 1}`}>{p.pergunta}</a></li>)}</ol>
+      </nav>
+    </div>
+
+    {t.perguntas.map((p, i) => (
+      <section class="questao" id={`pergunta-${i + 1}`}>
+        <div class="resposta">
+          <h2>{p.pergunta}</h2>
+          <p>{p.resposta}</p>
+        </div>
+        <ul>
+          {p.afirmacoes.map((a) => (
+            <li>
+              <Classe valor={a.classificacao} />
+              <div>
+                <h3><a href={a.href}>{a.texto}</a></h3>
+                <Autoria pessoa={a.pessoa} orgao={a.v.data.artigo.orgao} publicadoEm={a.v.data.artigo.publicadoEm} curta />
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    {t.data.porSaber.length > 0 && (
+      <section class="seccao"><h2>O que falta saber</h2><div class="texto"><ul>{t.data.porSaber.map((s) => <li>{s}</li>)}</ul></div></section>
+    )}
+
+    <section class="seccao">
+      <h2>Artigos verificados nesta temática</h2>
+      <ul class="artigos-tematica">
+        {t.verificacoes.map((v) => <li><p class="nota"><Origem v={v} curta /></p><h3><a href={v.href}>{v.data.titulo}</a></h3><Rigor v={v} /></li>)}
+      </ul>
+    </section>
+
+    <p class="nota regra-tematica">As afirmações aparecem da mais recente para a mais antiga. Uma temática não tem índice nem contagem por pessoa: junta só o que já verificámos e não mede quem acerta mais.</p>
+  </div>
+</Base>

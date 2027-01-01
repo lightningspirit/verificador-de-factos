@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import { dataLonga } from '../../lib/verificacoes';
+import { todasTematicas } from '../../lib/tematicas-site';
+const lista = await todasTematicas();
+---
+<Base titulo="Temáticas" descricao="As grandes questões da atualidade, pergunta a pergunta, com as afirmações já verificadas.">
+  <div class="entrada-tematicas">
+    <h1 class="titulo-categoria">Temáticas</h1>
+    <p class="lead">As grandes questões da atualidade, pergunta a pergunta, com as afirmações já verificadas.</p>
+  </div>
+  <div class="lista-tematicas">
+    {lista.map((t) => (
+      <article>
+        <p class="nota">{t.verificacoes.length} verificações · Atualizada a {dataLonga(t.atualizada)}</p>
+        <h2><a href={t.href}>{t.data.titulo}</a></h2>
+        <ul>{t.perguntas.map((p, i) => <li><a href={`${t.href}#pergunta-${i + 1}`}>{p.pergunta}</a></li>)}</ul>
+      </article>
+    ))}
+  </div>
+</Base>

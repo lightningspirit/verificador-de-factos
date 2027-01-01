@@ -64,7 +64,8 @@ A pesquisa só funciona com `npm run build` seguido de `npm run preview`.
 | Pasta ou ficheiro | Conteúdo |
 | --- | --- |
 | `src/content/verificacoes/` | As verificações, um ficheiro YAML por cada uma |
-| `src/lib/esquema.ts` | O formato desses ficheiros |
+| `src/content/tematicas/` | As temáticas, que juntam afirmações já verificadas por pergunta |
+| `src/lib/esquema.ts` e `src/lib/tematicas.ts` | O formato desses ficheiros |
 | `src/lib/indice.ts` | O cálculo do índice |
 | `src/pages/` | As páginas do site |
 | `src/config.ts` | O nome, o endereço e o link para comunicar erros |

@@ -9,12 +9,14 @@ import Contagem from '../../components/Contagem.astro';
 import { SITE } from '../../config';
 import { favicon } from '../../lib/favicons';
 import { slugTema } from '../../lib/temas';
+import { tematicasDe } from '../../lib/tematicas-site';
 import { dataISO, dataLonga, quemDisse, todas } from '../../lib/verificacoes';
 export async function getStaticPaths() {
   return (await todas()).map((v) => ({ params: { tema: slugTema(v.data.tema), id: v.id }, props: { v } }));
 }
 const { v } = Astro.props;
 const { data: d, resultado: r } = v;
+const tematicas = await tematicasDe(v.id);
 const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
 const naoVerificaveis = r.total - r.verificaveis;
 const item = JSON.stringify({ id: v.id, titulo: d.titulo, indice: r.indice, data: dataISO(d.verificadoEm) });
@@ -34,6 +36,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
           <button type="button" data-copiar={citacao}><svg viewBox="0 0 16 16" width="16" height="16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6.5 4C4 4.5 2.5 6.2 2.5 9v3h4V8.5h-4M13.5 4C11 4.5 9.5 6.2 9.5 9v3h4V8.5h-4" /></svg>Copiar citação</button>
         </div>
         <p class="nota" id="estado" role="status"></p>
+        {tematicas.map((t) => <p class="faz-parte"><span class="nota">Faz parte da temática</span> <a href={t.href}>{t.data.titulo}</a> <span class="nota">{t.verificacoes.length} verificações</span></p>)}
       </div>
       <aside aria-label="Índice e artigo original">
         <div class="pilha">

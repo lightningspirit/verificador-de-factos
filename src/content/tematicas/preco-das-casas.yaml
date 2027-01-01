@@ -1,0 +1,18 @@
+titulo: O preço das casas
+apresentacao: Os preços das casas em Portugal subiram mais do que na média europeia. Discute-se quanto subiram, se faltam casas, o que fez o dinheiro europeu e que peso tem a imigração.
+perguntas:
+  - pergunta: Quanto subiram os preços e as rendas?
+    resposta: De 2015 a 2025, os preços subiram 164% e as rendas 36%, contra 62% e 20,5% na União Europeia. Portugal lidera na subida do preço das casas entre os países do BIS, mas não na subida das rendas.
+    afirmacoes: [preco-real-casas-bis-quatro-anos#1, preco-real-casas-bis-quatro-anos#3, be-rendas-fundos-casas-vazias-lisboa#1, il-casas-66-rendas-36-por-cento#1, il-casas-66-rendas-36-por-cento#2, catarina-martins-renda-mil-euros-ministro#4]
+  - pergunta: Constroem-se casas suficientes?
+    resposta: Em 2025 concluíram-se 27.301 casas, o valor mais alto desde 2010. Em 2002 foram 125.708. Os dados não provam que construir mais, só por si, faz descer os preços.
+    afirmacoes: [guimaraes-pinto-construcao-casas-1998-2003#5, guimaraes-pinto-construcao-casas-1998-2003#8, guimaraes-pinto-construcao-casas-1998-2003#11, portugal-muitas-casas-poucas-casas#11, portugal-muitas-casas-poucas-casas#12]
+  - pergunta: O que aconteceu às casas do PRR?
+    resposta: Até agosto de 2026 ficaram concluídas 31.792 casas, das quais cerca de 12 mil são novas, segundo o Governo. Concluída não quer dizer entregue a uma família.
+    afirmacoes: [pedro-nuno-santos-32-mil-casas-prr#1, pedro-nuno-santos-32-mil-casas-prr#2, pedro-nuno-santos-32-mil-casas-prr#4, habitacao-prr-corte-528-milhoes#1, habitacao-prr-corte-528-milhoes#10]
+  - pergunta: Que peso tem a imigração?
+    resposta: Não está assente. Há uma estimativa para a cidade de Lisboa, mas não para o país. A lei do arrendamento apoiado não dá prioridade a nenhuma nacionalidade.
+    afirmacoes: [dois-milhoes-imigrantes-habitacao#1, dois-milhoes-imigrantes-habitacao#2, dois-milhoes-imigrantes-habitacao#7]
+porSaber:
+  - Quantas casas vazias pertencem a fundos ou a empresas. Não há dados públicos por tipo de proprietário.
+  - Quantas das casas concluídas com o PRR já foram entregues a famílias.

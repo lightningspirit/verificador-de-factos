@@ -88,8 +88,9 @@ afirmacoes:
     classificacao: nao-verificavel
     explicacao: >-
       É plausível, mas o peso da imigração não está assente. O economista Abel Mateus atribui-lhe 41% da subida
-      real dos preços na cidade de Lisboa desde 2011. O mesmo estudo aponta também a falta de construção, o
-      crédito e o turismo. É uma estimativa para Lisboa, não para o país.
+      real dos preços na cidade de Lisboa desde 2011, e ao turismo 14%. Diz também que faltam casas novas, e que
+      a restrição do crédito explica entre metade e três quartos da quebra da construção. É uma estimativa para
+      Lisboa, não para o país.
     fontes: [cnn-mateus]
 fontes:
   - id: eurostat-nacionalidade
@@ -159,3 +160,8 @@ correcoes:
     descricao: >-
       Retirámos uma fonte sobre a Construção Pública, porque o link deixou de funcionar. A outra fonte tem os mesmos dados.
       As classificações e o índice não mudaram.
+  - data: 2027-01-01
+    descricao: >-
+      Na explicação sobre o peso da imigração, o crédito aparecia ao lado do turismo, como causa da subida dos
+      preços. Segundo a notícia, a restrição do crédito explica a quebra da construção. Juntámos também o peso do
+      turismo. As classificações e o índice não mudaram.

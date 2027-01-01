@@ -1,0 +1,148 @@
+titulo: Par de buracos negros a 570 anos-luz confirma-se, mas há uma data trocada
+tema: Ciência
+verificadoEm: 2027-01-01
+resumo: >-
+  A descoberta e os números principais coincidem com os artigos científicos e com a NASA. Há um erro de data:
+  o texto diz que as deteções do Chandra foram feitas em 2021, mas 2021 é o ano em que se publicou a análise
+  de uma observação muito anterior. Os 570 anos-luz são a separação vista no plano do céu, e a fusão é uma
+  possibilidade, não uma certeza.
+artigo:
+  titulo: Um par de buracos negros supermassivos muito próximos um do outro poderá colidir para formar um gigante cósmico
+  autor: CNN
+  orgao: CNN Portugal
+  publicadoEm: 2027-01-01
+  url: https://cnnportugal.iol.pt/buracos-negros/buracos-negros-supermassivos/um-par-de-buracos-negros-supermassivos-muito-proximos-um-do-outro-podera-colidir-para-formar-um-gigante-cosmico/20270101/6b2c7361d34e442fdd39fe4c
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto integral lido no site da CNN Portugal a 1 de janeiro de 2027.
+dadosAte: 2027-01-01
+limites:
+  - A origem do par numa fusão de duas galáxias é a interpretação dos investigadores.
+  - A fusão futura, o prazo de cerca de 2 mil milhões de anos e a hipótese de já ter ocorrido são previsões. Não as classificámos.
+  - Não classificámos as opiniões sobre a importância da descoberta nem sobre a frequência destes pares.
+  - Não procurámos a versão original do texto em inglês.
+afirmacoes:
+  - texto: Os astrónomos detetaram dois buracos negros supermassivos separados por cerca de 570 anos-luz
+    classificacao: confirmada
+    explicacao: >-
+      Os dois artigos científicos indicam 175 parsecs, cerca de 570 anos-luz. É a separação projetada no plano
+      do céu: a distância real pode ser maior. O texto não o diz.
+    fontes: [apj, apjl, nasa]
+    central: true
+    destaque: true
+  - texto: A galáxia MG B2016+112 está a mais de 12 mil milhões de anos-luz da Terra
+    classificacao: confirmada
+    explicacao: >-
+      A equipa do Chandra indica cerca de 11,8 mil milhões de anos-luz, um pouco menos do que o artigo. É o
+      tempo que a luz demorou a chegar.
+    fontes: [chandra]
+  - texto: Em 2021, o Chandra detetou duas fontes distintas de raios X na galáxia
+    classificacao: enganadora
+    explicacao: >-
+      Em 2021 publicou-se a análise, não se fez a observação. Os autores usaram uma observação de arquivo de
+      7,8 mil segundos, já analisada num artigo de 2001.
+    fontes: [apj, chandra-2021]
+    destaque: true
+  - texto: Na altura, não era claro se a segunda fonte era um buraco negro ou um jato de matéria
+    classificacao: confirmada
+    explicacao: A NASA e o artigo científico dizem o mesmo.
+    fontes: [nasa, apj]
+  - texto: Novos dados do Chandra, mais longos, mostram gás denso a rodear a segunda fonte
+    classificacao: confirmada
+    explicacao: >-
+      A nova observação durou 175 mil segundos, entre dezembro de 2023 e março de 2025, cerca de 22 vezes mais
+      do que a de arquivo. Mostra forte absorção por gás à volta da fonte.
+    fontes: [apj]
+  - texto: O Very Large Telescope confirmou, de forma independente, dois núcleos galácticos ativos distintos
+    classificacao: confirmada
+    explicacao: >-
+      A análise dos dados do instrumento MUSE encontrou provas independentes de duas fontes de ionização
+      distintas. A prova de que a segunda é um buraco negro ativo vem sobretudo dos raios X.
+    fontes: [apjl, apj, nasa]
+  - texto: Os resultados saíram em dois artigos, na The Astrophysical Journal Letters e na The Astrophysical Journal
+    classificacao: confirmada
+    explicacao: >-
+      O artigo dos dados do VLT saiu na ApJL e o dos raios X na ApJ, ambos a 9 de dezembro de 2026. O texto não
+      indica a data.
+    fontes: [apj, apjl]
+  - texto: A lente gravitacional de outra galáxia permitiu distinguir os dois buracos negros
+    classificacao: confirmada
+    explicacao: Uma galáxia entre a Terra e o sistema divide e amplifica a luz. Sem esse efeito, o Chandra não os separava.
+    fontes: [nasa, chandra]
+  - texto: Apenas cerca de uma em cada mil galáxias distantes tem o alinhamento para uma lente forte
+    classificacao: nao-verificavel
+    explicacao: >-
+      É uma citação de uma autora dos estudos. Os levantamentos que abrimos medem outros grupos: cerca de 1 em
+      690 fontes de rádio compactas e 26 lentes em 50.836 quasares, cerca de 1 em 2.000.
+    fontes: [class, sqls]
+  - texto: Os buracos negros só ficariam ligados pela gravidade a menos de 100 anos-luz
+    classificacao: confirmada
+    explicacao: A NASA diz que teriam de estar a muito menos de 100 anos-luz. Hoje não estão ligados.
+    fontes: [nasa]
+  - texto: Vemos o sistema quando o universo tinha cerca de 2 mil milhões de anos
+    classificacao: confirmada
+    explicacao: É o valor indicado pela NASA.
+    fontes: [nasa]
+  - texto: É o par confirmado mais próximo de buracos negros supermassivos em crescimento nesta fase do universo
+    classificacao: confirmada
+    explicacao: >-
+      A NASA e os autores dizem que é a menor separação confirmada a esta distância. No universo próximo há pelo
+      menos um candidato mais apertado, ainda por confirmar.
+    fontes: [nasa, apjl]
+    destaque: true
+  - texto: Em UGC 4211, a cerca de 500 milhões de anos-luz, há um par separado por cerca de 750 anos-luz
+    classificacao: confirmada
+    explicacao: >-
+      O estudo de 2023 indica 230 parsecs de separação projetada, cerca de 750 anos-luz, e uma distância de
+      cerca de 153 megaparsecs, ou 500 milhões de anos-luz.
+    fontes: [ugc]
+fontes:
+  - id: apj
+    entidade: The Astrophysical Journal
+    titulo: Chandra X-Ray Spectral Evidence of the Dual Active Galactic Nucleus Nature of the Gravitational Lens MG B2016+112
+    data: 9 de dezembro de 2026
+    url: https://iopscience.iop.org/article/10.3847/1538-4357/aeaed4
+    tipo: primaria
+  - id: apjl
+    entidade: The Astrophysical Journal Letters
+    titulo: MUSE Spectroscopy of the Compact Dual AGN in the z = 3.273 Radio-loud Gravitational Lens MG B2016+112
+    data: 9 de dezembro de 2026
+    url: https://iopscience.iop.org/article/10.3847/2041-8213/aec41d
+    tipo: primaria
+  - id: nasa
+    entidade: NASA
+    titulo: NASA's Chandra Confirms Record-Breaking Black Hole Pair
+    data: 9 de dezembro de 2026
+    url: https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/
+    tipo: primaria
+  - id: chandra
+    entidade: Observatório de Raios X Chandra
+    titulo: 'MG B2016+112: record-breaking pair of black holes'
+    data: 9 de dezembro de 2026
+    url: https://chandra.si.edu/photo/2026/doubleagn/
+    tipo: primaria
+  - id: chandra-2021
+    entidade: Observatório de Raios X Chandra
+    titulo: 'MG B2016+112: álbum de 2021'
+    data: "2021"
+    url: https://chandra.harvard.edu/photo/2021/mgb2016/
+    tipo: primaria
+  - id: class
+    entidade: arXiv
+    titulo: 'The Cosmic Lens All-Sky Survey: II. Gravitational lens candidate selection and follow-up'
+    url: https://arxiv.org/abs/astro-ph/0211069
+    tipo: primaria
+  - id: sqls
+    entidade: arXiv
+    titulo: 'The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release'
+    url: https://arxiv.org/abs/1203.1087
+    tipo: primaria
+  - id: ugc
+    entidade: arXiv
+    titulo: 'UGC 4211: A Confirmed Dual Active Galactic Nucleus in the Local Universe at 230 pc Nuclear Separation'
+    url: https://arxiv.org/abs/2301.03609
+    tipo: primaria

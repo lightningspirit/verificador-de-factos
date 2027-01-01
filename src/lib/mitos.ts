@@ -1,9 +1,9 @@
 import { z } from 'astro/zod';
 import { quemDisse } from './autoria';
-import { esquemaCronologia } from './cronologia';
+import { esquemaCronologia } from './esquema-cronologia';
 import { esquemaVerificacao } from './esquema';
 import { esquemaIntensidade, fontesIntensidade } from './esquema-intensidade';
-import { esquemaNascimento } from './nascimento';
+import { esquemaNascimento } from './esquema-nascimento';
 import type { Item } from './verificacoes';
 
 const texto = z.string().trim().min(1);

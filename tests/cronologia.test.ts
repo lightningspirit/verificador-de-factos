@@ -1,5 +1,6 @@
 import { expect, it } from 'vitest';
-import { dataMarco, decada, esquemaCronologia, grupoDe, mostra, porDecada } from '../src/lib/cronologia';
+import { dataMarco, decada, grupoDe, mostra, porDecada } from '../src/lib/cronologia';
+import { esquemaCronologia } from '../src/lib/esquema-cronologia';
 
 const marco = (muda = {}) => ({ data: '1969-07-20', paises: ['EUA'], titulo: 'T', texto: 'X', fontes: ['a'], ...muda });
 const valida = (marcos: object[]) => esquemaCronologia.safeParse({ titulo: 'T', intro: 'I', criterio: 'C', marcos }).success;

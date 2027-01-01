@@ -17,3 +17,23 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+  # Abre o site gerado em cada browser. Corre ao mesmo tempo que «validar», para não atrasar os outros checks.
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # A transferência pode ficar presa: cada tentativa tem dois minutos.
+      - name: Instalar o browser
+        run: for i in 1 2 3; do timeout -k 5 120 npx playwright install --with-deps ${{ matrix.browser }} && exit 0; done; exit 1
+      - run: npx astro build
+      - run: npm run test:e2e -- --project ${{ matrix.browser }}

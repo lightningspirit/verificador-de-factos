@@ -4,6 +4,7 @@ import Calculadora from '../components/metodo/Calculadora.astro';
 import Percurso from '../components/metodo/Percurso.astro';
 import Perguntas from '../components/metodo/Perguntas.astro';
 import { SITE, VERSAO_METODO } from '../config';
+import { CLASSIFICACOES } from '../lib/indice';
 import { todas } from '../lib/verificacoes';
 const lista = await todas();
 const artigo = (id: string) => {
@@ -11,9 +12,10 @@ const artigo = (id: string) => {
   if (!v) throw new Error(`Método: falta a verificação de exemplo «${id}»`);
   return v;
 };
-const exemplo = artigo('portugal-muitas-casas-poucas-casas');
-const desatualizada = artigo('fogos-menos-1-por-cento-81-area-ardida');
-const incorreta = artigo('renovaveis-80-por-cento-primeiro-trimestre');
+const exemplo = artigo('cubanos-ninguem-fala-opiniao');
+const falta = CLASSIFICACOES.find((c) => !exemplo.resultado.contagem[c]);
+if (falta) throw new Error(`Método: o artigo de exemplo já não tem nenhuma afirmação «${falta}». Escolha outro com as cinco classificações.`);
+const naoVerificavel = artigo('portugal-muitas-casas-poucas-casas');
 const exemplos = [
   { rotulo: 'Preço das casas', item: artigo('precos-casas-lisboa-porto-2026') },
   { rotulo: 'Cortes no PRR', item: artigo('habitacao-prr-corte-528-milhoes') },
@@ -34,8 +36,8 @@ const exemplos = [
         <p class="titulo-metodo">Quatro perguntas dão a classificação</p>
         <p class="lead">Incorreta: o número está errado. Enganadora: o número existe, mas não prova o que o artigo diz.</p>
       </div>
-      <Perguntas item={exemplo} outros={{ desatualizada, incorreta }} />
-      <p class="nota">Exemplos do mesmo artigo: <a href={exemplo.href}>{exemplo.data.titulo}</a>. Duas exceções: «Incorreta», de <a href={incorreta.href}>{incorreta.data.titulo}</a>, e «Desatualizada», de <a href={desatualizada.href}>{desatualizada.data.titulo}</a>.</p>
+      <Perguntas item={exemplo} outros={{ 'nao-verificavel': naoVerificavel }} />
+      <p class="nota">Exemplos do mesmo artigo: <a href={exemplo.href}>{exemplo.data.titulo}</a>. Uma exceção: «Não verificável», de <a href={naoVerificavel.href}>{naoVerificavel.data.titulo}</a>.</p>
     </section>
 
     <section class="seccao" id="indice">

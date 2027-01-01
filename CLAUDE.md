@@ -6,6 +6,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 
 - `npm test`: testes do índice, do formato e dos guardados.
 - `npm run build`: verifica os tipos, valida todas as verificações e gera `dist/`.
+- `npm run test:e2e -- --project chromium`: abre o site de `dist/` num browser e usa as páginas interativas. Corre antes `npm run build`. O CI corre também em Firefox e WebKit. Se mudares um script em `src/scripts/`, junta ou atualiza o teste em `e2e/`.
 - `npm run dev`: servidor local.
 
 ## Publicar uma verificação
@@ -50,7 +51,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - Não escrevas nos ficheiros, commits ou pull requests nomes, emails ou links internos de quem trabalha no projeto.
 - Omite no nosso texto o nome de pessoas privadas. O título e o link do artigo original ficam como foram publicados.
 - Para corrigir uma página publicada, altera o ficheiro e acrescenta uma entrada em `correcoes`. Não mudes o nome do ficheiro.
-- A página do método usa exemplos de seis verificações, indicadas em `src/pages/metodo.astro`. O build falha se uma delas sair ou se um exemplo mudar de classificação: escolhe então outro exemplo.
+- A página do método usa exemplos de cinco verificações, indicadas em `src/pages/metodo.astro`. O artigo do diagrama tem de ter as cinco classificações. O build falha se uma delas sair, se o artigo do diagrama perder uma classificação ou se um exemplo mudar de classificação: escolhe então outro exemplo.
 - Se mudares os pontos ou as classificações, atualiza `src/pages/metodo.astro` e `VERSAO_METODO`.
 
 ## Temáticas

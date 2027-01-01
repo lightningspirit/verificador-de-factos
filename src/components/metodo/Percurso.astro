@@ -58,7 +58,7 @@ const fonte = (id: string) => d.fontes.find((f) => f.id === id)!;
     </svg>
     <div class="chegada">
       <Indice valor={r.indice} motivo={r.semIndice} grande />
-      <p class="nota">({fracao(r.pontos)}) pontos ÷ {r.verificaveis} verificáveis × {INDICE_MAXIMO} = {numero(r.exato!)}. O meio ponto mais próximo é {numero(r.indice!)}.</p>
+      <p class="nota">({fracao(r.pontos)}) pontos ÷ {r.verificaveis} verificáveis × {INDICE_MAXIMO} {Math.abs(r.exato! * 100 - Math.round(r.exato! * 100)) < 1e-9 ? '=' : '≈'} {numero(r.exato!)}. O meio ponto mais próximo é {numero(r.indice!)}.</p>
     </div>
   </div>
   <div class="detalhe">

@@ -3,7 +3,7 @@ ideia: As casas portuguesas são húmidas porque são mal construídas.
 tema: Habitação
 verificadoEm: 2027-01-01
 dadosAte: 2027-01-01
-modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+modelo: { nome: Claude Fable 5.2, id: claude-fable-5-2 }
 versaoMetodo: "1.3"
 classificacao: enganadora
 motivo: É enganadora porque dá uma só causa para todas as casas. A construção conta, mas o aquecimento, a ventilação e a manutenção também. E a maioria das pessoas não vive numa casa com este problema.

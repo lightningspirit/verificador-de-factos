@@ -17,6 +17,7 @@
   --marcador: light-dark(#ffe66b, #f0d650);
   --marcador-texto: #171717; /* escuro nos dois modos: o traço é sempre claro */
   --serif: 'Source Serif 4 Variable', Georgia, serif;
+  --fio: 1px dashed var(--suave); /* separa artigos dentro de uma categoria da homepage */
 }
 :root[data-tema='claro'] { color-scheme: light; }
 :root[data-tema='escuro'] { color-scheme: dark; }
@@ -287,8 +288,11 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .cabeca-tema h2 { font: 700 22px/1.2 var(--serif); }
 .cabeca-tema h2 a { color: var(--acento); }
 .tematica .destaque { border-top: 0; padding: 0 0 20px; }
-.tematica .titulos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; column-gap: 32px; border-top: 1px solid var(--linha); }
-.tematica .titulos li { align-content: start; border-top: 0; padding-bottom: 0; }
+/* A linha tracejada separa os artigos de uma categoria. A linha clara fica para dentro de cada artigo. */
+.tematica .titulos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; column-gap: 48px; border-top: var(--fio); }
+.tematica .titulos li { position: relative; grid-row: span 3; grid-template-rows: subgrid; row-gap: 6px; border-top: 0; padding-bottom: 0; }
+.tematica .titulos li:nth-child(even)::before { content: ''; position: absolute; inset: 14px auto 0 -24px; border-left: var(--fio); }
+.tematica .titulos .nota { font-size: 13px; }
 .tematica .titulos h3 { font-size: 17px; }
 .tematica:last-child::after { display: none; }
 @media (max-width: 1000px) {
@@ -304,8 +308,9 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 /* Os outros títulos só ficam lado a lado quando a coluna é larga. */
 @media (max-width: 640px), (min-width: 801px) and (max-width: 1099px) {
   .tematica .titulos { grid-template-columns: minmax(0, 1fr); }
-  .tematica .titulos li + li { border-top: 1px solid var(--linha); }
+  .tematica .titulos li + li { border-top: var(--fio); }
   .tematica .titulos li { padding-bottom: 16px; }
+  .tematica .titulos li:nth-child(even)::before { display: none; }
 }
 @media (max-width: 640px) {
   .tematica .destaque h3 { font-size: 24px; }

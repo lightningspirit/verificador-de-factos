@@ -46,7 +46,7 @@ const { destaque: d, pontos, ultimas, seccoes } = montarCapa(Astro.props.lista);
       </div>
       <Destaque v={primeiro} titulo="h3" semTema />
       <ul class="titulos">
-        {outros.map((v) => <li><h3><a href={v.href}>{v.data.titulo}</a></h3><Rigor v={v} /></li>)}
+        {outros.map((v) => <li><p class="nota"><Origem v={v} semTema curta /></p><h3><a href={v.href}>{v.data.titulo}</a></h3><Rigor v={v} /></li>)}
       </ul>
     </section>
   ))}

@@ -1,7 +1,9 @@
 ---
 import Aviso from './Aviso.astro';
+import { dataCurta } from '../lib/datas';
 import { dataLonga, type Item } from '../lib/verificacoes';
-interface Props { v: Item; semTema?: boolean }
-const { v, semTema } = Astro.props;
+interface Props { v: Item; semTema?: boolean; curta?: boolean }
+const { v, semTema, curta } = Astro.props;
+const data = (curta ? dataCurta : dataLonga)(v.data.artigo.publicadoEm);
 ---
-{!semTema && <><a class="tema" href={v.hrefTema}>{v.data.tema}</a> · </>}{v.data.artigo.orgao}, {dataLonga(v.data.artigo.publicadoEm)} <Aviso publicadoEm={v.data.artigo.publicadoEm} />
+{!semTema && <><a class="tema" href={v.hrefTema}>{v.data.tema}</a> · </>}{v.data.artigo.orgao}, {data} <Aviso publicadoEm={v.data.artigo.publicadoEm} />

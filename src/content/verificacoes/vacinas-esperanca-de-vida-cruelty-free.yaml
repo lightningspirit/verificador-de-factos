@@ -1,0 +1,229 @@
+titulo: 'Opinião sobre vacinas: a esperança de vida quase duplicou no século XX, mas não sobretudo graças a elas'
+tema: Ciência
+verificadoEm: 2027-01-01
+resumo: >-
+  As vacinas salvaram muitos milhões de vidas, mas não explicam a maior parte do aumento da esperança de vida no
+  século XX. Há métodos sem animais para testar cosméticos, o que o artigo ignora. Em Portugal, a falta de vacinas
+  não impede a matrícula na escola. As regras europeias sobre experiências com animais estão, em geral, bem descritas.
+artigo:
+  titulo: Sarampo, vacinas, produtos “cruelty-free” e o recuo da racionalidade
+  autor: António Coutinho
+  orgao: Observador
+  publicadoEm: 2017-04-19
+  url: https://observador.pt/opiniao/sarampo-vacinas-produtos-cruelty-free-e-o-recuo-da-racionalidade/
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto lido na página do artigo.
+dadosAte: 2027-01-01
+limites:
+  - É um texto de opinião. Não classificamos as opiniões sobre irracionalidade, religião, nacionalismo ou a obrigação de vacinar.
+  - O autor escreve «parece-me» quando diz que os testes em animais são necessários para todos os novos produtos de uso humano. Tratámos a frase como opinião.
+  - Os valores da esperança de vida mundial e europeia antes de 1950 são estimativas. A série usada não tem dados de Portugal antes de 1940.
+  - Não encontrámos um estudo que calcule a parte das vacinas em todo o aumento da esperança de vida do século XX. A classificação usa a cronologia e estudos sobre partes desse período.
+  - Não verificámos a fotogaleria a que o artigo responde, nem os produtos que mostrava.
+  - Não classificámos a referência ao cinto de segurança e ao capacete, que é só uma comparação.
+afirmacoes:
+  - texto: Devemos sobretudo às vacinas o aumento da esperança de vida no século XX
+    classificacao: incorreta
+    explicacao: >-
+      As vacinas contribuíram muito, mas não foram a causa principal. Entre 1900 e 2000, a esperança de vida mundial
+      subiu cerca de 34 anos. Cerca de três quartos dessa subida ocorreram até 1974, quando menos de 5% dos bebés do
+      mundo tinham acesso à vacinação de rotina. No início do século, o aumento é atribuído sobretudo a fatores não
+      médicos. Desde 1974, as vacinas explicam 40% da descida da mortalidade infantil no mundo e evitaram 154 milhões
+      de mortes.
+    fontes: [owid, oms, lancet, bunker]
+    destaque: true
+  - texto: As empresas «cruelty-free» só podem não inovar, vender produtos nunca testados ou testá-los em pessoas
+    classificacao: incorreta
+    explicacao: >-
+      Falta uma quarta opção: métodos validados sem animais. Por exemplo, a irritação da pele testa-se em pele humana
+      reconstruída em laboratório. Na União Europeia, os cosméticos precisam de uma avaliação de segurança, e a lei
+      proíbe testá-los em animais para cumprir essas regras. Ainda faltam alternativas validadas para alguns efeitos,
+      como os de longo prazo.
+    fontes: [cosmeticos, ngra]
+    destaque: true
+  - texto: Em Portugal, a inscrição nas escolas exige um certificado de vacinas em ordem
+    classificacao: enganadora
+    explicacao: >-
+      Uma lei de 1962 exige as vacinas contra a difteria e o tétano, mas não a do sarampo. Na prática, não é aplicada.
+      A Direção-Geral da Saúde diz que a falta de vacinas não impede a matrícula. Um despacho de 28 de abril de 2017,
+      posterior ao artigo, só manda as escolas comunicar os casos às autoridades de saúde.
+    fontes: [cnn]
+    destaque: true
+  - texto: Os projetos com animais exigem aprovação de comissões de ética independentes
+    classificacao: enganadora
+    explicacao: >-
+      Em Portugal, quem aprova é a Direção-Geral de Alimentação e Veterinária. A lei pede também um parecer do órgão
+      de bem-estar dos animais, mas esse parecer não é vinculativo e o órgão é criado pela própria instituição. A lei
+      europeia só diz que a avaliação pode ter em conta a opinião de partes independentes.
+    fontes: [dl113, diretiva]
+  - texto: As empresas inventaram a designação «cruelty-free» para aumentar a sua quota de mercado
+    classificacao: enganadora
+    explicacao: >-
+      A ideia vem do movimento de defesa dos animais, e não só das empresas. A campanha britânica «Beauty Without
+      Cruelty» («beleza sem crueldade») começou em 1959. Desde os anos 90, há associações que aprovam marcas
+      «cruelty-free». Não confirmámos quem usou primeiro a expressão exata.
+    fontes: [dowding, cfi]
+  - texto: A esperança de vida à nascença quase duplicou no século XX
+    classificacao: confirmada
+    explicacao: >-
+      No mundo, passou de cerca de 32 anos em 1900 para 66,4 em 2000, um pouco mais do dobro. Na Europa, subiu de
+      42,7 para 73,4 anos, mais 72%.
+    fontes: [owid]
+  - texto: Há décadas que existem organismos que velam pelo bem-estar dos animais de experiência, e os investigadores europeus estão sujeitos a eles
+    classificacao: confirmada
+    explicacao: >-
+      A União Europeia tem regras desde 1986. A diretiva de 2010 obriga cada instituição a ter um órgão responsável
+      pelo bem-estar dos animais e cada país a fazer inspeções.
+    fontes: [diretiva]
+  - texto: Os biotérios e os investigadores têm de estar certificados, após formação e prática comprovada
+    classificacao: confirmada
+    explicacao: >-
+      A lei exige autorização para os estabelecimentos. O pessoal precisa de formação adequada e trabalha com
+      supervisão até demonstrar competência.
+    fontes: [diretiva, dl113]
+  - texto: Todos os projetos com animais na Europa exigem aprovação de uma autoridade, que em Portugal é a DGAV
+    classificacao: confirmada
+    explicacao: >-
+      A diretiva proíbe projetos sem autorização prévia, com um procedimento simplificado para alguns casos. Em
+      Portugal, a autoridade é a Direção-Geral de Alimentação e Veterinária (DGAV).
+    fontes: [diretiva, dl113]
+  - texto: O princípio dos «3 R» (redução, refinamento e substituição) foi proposto em 1959
+    classificacao: confirmada
+    explicacao: Foi proposto nesse ano por William Russell e Rex Burch, num livro sobre técnicas experimentais.
+    fontes: [tresr]
+  - texto: Existem incentivos financeiros para aplicar os «3 R»
+    classificacao: confirmada
+    explicacao: No Reino Unido, por exemplo, um centro nacional dá bolsas a projetos que substituem, reduzem ou refinam o uso de animais.
+    fontes: [nc3rs]
+  - texto: A experimentação animal é necessária para todos os novos medicamentos
+    classificacao: confirmada
+    explicacao: >-
+      É a regra para novas substâncias ativas. A lei portuguesa pede estudos de toxicidade, e os de efeitos no feto
+      fazem-se normalmente em duas espécies de mamíferos. Há exceções: alguns estudos podem ser substituídos por
+      ensaios de laboratório validados ou omitidos com justificação.
+    fontes: [medicamento]
+  - texto: Há um surto de sarampo em Portugal
+    classificacao: confirmada
+    explicacao: >-
+      No dia do artigo, a Direção-Geral da Saúde indicava 21 casos confirmados desde janeiro de 2017. Uma jovem de
+      17 anos, não vacinada, morreu nesse dia.
+    fontes: [surto]
+  - texto: Não vacinar os filhos põe em risco a vida deles e a dos filhos dos outros
+    classificacao: confirmada
+    explicacao: >-
+      Quem não está vacinado tem mais risco de contrair a doença. Se a parte da população protegida desce muito, ficam
+      também em risco as pessoas que não podem ser vacinadas.
+    fontes: [sarampo, imunidade]
+  - texto: Vários tribunais federais americanos aceitam que as crianças não vacinadas não entrem nas escolas
+    classificacao: confirmada
+    explicacao: >-
+      Tribunais federais decidiram contra um direito a recusar as vacinas exigidas pelas escolas, por exemplo nos
+      casos Workman (2011) e Phillips (2015). As regras e as exceções variam em cada estado.
+    fontes: [tribunais]
+fontes:
+  - id: owid
+    entidade: Our World in Data
+    titulo: 'Life expectancy: mundo e Europa, 1900 a 2000'
+    url: https://ourworldindata.org/grapher/life-expectancy
+    tipo: secundaria
+  - id: oms
+    entidade: Organização Mundial da Saúde
+    titulo: Global immunization efforts have saved at least 154 million lives over the past 50 years
+    data: 24 de abril de 2024
+    url: https://www.who.int/news/item/24-04-2024-global-immunization-efforts-have-saved-at-least-154-million-lives-over-the-past-50-years
+    tipo: primaria
+  - id: lancet
+    entidade: The Lancet
+    titulo: 'Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization'
+    data: '2024'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11140691/
+    tipo: primaria
+  - id: bunker
+    entidade: Journal of the Royal College of Physicians of London
+    titulo: Medicine Matters after All (resumo)
+    data: '1995'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5401305/
+    tipo: primaria
+  - id: cosmeticos
+    entidade: União Europeia
+    titulo: Regulamento (CE) n.º 1223/2009, relativo aos produtos cosméticos, artigos 10.º e 18.º
+    data: 30 de novembro de 2009
+    url: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32009R1223
+    tipo: primaria
+  - id: ngra
+    entidade: PubMed Central
+    titulo: 'NGRA in Cosmetic Safety: Moving From the Frameworks and Case Studies to Wide Adoption'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13431049/
+    tipo: secundaria
+  - id: cnn
+    entidade: CNN Portugal
+    titulo: Governo recupera vacinação obrigatória para crianças poderem ser matriculadas na escola. Mas lei não é aplicada há anos
+    data: 9 de setembro de 2026
+    url: https://cnnportugal.iol.pt/vacinacao/vacinacao-obrigatoria/governo-recupera-vacinacao-obrigatoria-para-criancas-poderem-ser-matriculadas-na-escola-mas-lei-nao-e-aplicada-ha-anos/20260909/6a9eb3f5d34ed0733ba83cd2
+    tipo: secundaria
+  - id: dl113
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 113/2013, artigos 3.º, 31.º, 34.º, 43.º e 44.º
+    data: 7 de agosto de 2013
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2013-498488
+    tipo: primaria
+  - id: diretiva
+    entidade: União Europeia
+    titulo: Diretiva 2010/63/UE, relativa à proteção dos animais utilizados para fins científicos
+    data: 22 de setembro de 2010
+    url: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32010L0063
+    tipo: primaria
+  - id: dowding
+    entidade: Encyclopedia.com
+    titulo: Dowding, Lady Muriel (1908-1993)
+    url: https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/dowding-lady-muriel-1908-1993
+    tipo: secundaria
+  - id: cfi
+    entidade: Cruelty Free International
+    titulo: '1996: programa de aprovação de marcas'
+    url: https://www.crueltyfreeinternational.org/timeline/1996/
+    tipo: primaria
+  - id: tresr
+    entidade: Animals, via PubMed Central
+    titulo: 'The 3Rs Principle in Animal Experimentation: A Legal Review of the State of the Art in Europe and the Case in Italy'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9245475/
+    tipo: secundaria
+  - id: nc3rs
+    entidade: PubMed Central
+    titulo: The national centre for the replacement, refinement, and reduction of animals in research
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3284057/
+    tipo: secundaria
+  - id: medicamento
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 176/2006, Estatuto do Medicamento, anexo I, secção 4.2
+    data: 30 de agosto de 2006
+    url: https://files.diariodarepublica.pt/1s/2006/08/16700/62976383.pdf
+    tipo: primaria
+  - id: surto
+    entidade: Agência Lusa, no Observador
+    titulo: Exigência de vacinas nas escolas "não é uma questão premente"
+    data: 19 de abril de 2017
+    url: https://observador.pt/2017/04/19/exigencia-de-vacinas-nas-escolas-nao-e-uma-questao-premente/
+    tipo: secundaria
+  - id: sarampo
+    entidade: Observador
+    titulo: 'Perguntas e respostas sobre o sarampo'
+    data: 17 de abril de 2017
+    url: https://observador.pt/2017/04/17/perguntas-e-respostas-sarampo/
+    tipo: secundaria
+  - id: imunidade
+    entidade: Pathogens and Immunity
+    titulo: 'Compulsory Immunization Protects Against Infection: What Law and Society Can Do'
+    data: 20 de janeiro de 2020
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6993808/
+    tipo: secundaria
+  - id: tribunais
+    entidade: PubMed Central
+    titulo: Towards Eliminating Nonmedical Vaccination Exemptions Among School-Age Children
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8982917/
+    tipo: secundaria

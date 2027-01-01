@@ -83,8 +83,8 @@ afirmacoes:
     fontes: [sfari, fu2022]
   - texto: "Em 15% a 20% dos casos, é possível encontrar um único gene que causa o autismo."
     citado: Sean O'Leary
-    classificacao: confirmada
-    explicacao: "Uma revisão indica que as causas genéticas identificadas explicam 10% a 20% dos casos. Esse intervalo inclui alterações de vários genes, por isso a parte de um só gene pode ser menor."
+    classificacao: enganadora
+    explicacao: "A fonte mede outra coisa. Os genes já identificados, em conjunto, explicam só 10% a 20% dos casos, e parte são alterações de vários genes (cerca de 10% dos casos, segundo a mesma revisão). Os casos com um único gene serão menos."
     fontes: [revisao-genetica]
   - texto: "Nascimento prematuro, pais mais velhos, doença ou febre na gravidez e diabetes gestacional foram associados ao autismo."
     classificacao: confirmada

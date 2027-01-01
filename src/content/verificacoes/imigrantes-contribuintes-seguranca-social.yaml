@@ -3,7 +3,7 @@ tema: Imigração
 verificadoEm: 2026-12-31
 resumo: >-
   Os estrangeiros são 19,7% dos contribuintes da Segurança Social. O saldo de 16,3 mil milhões de euros exclui apoios como
-  o abono de família e o RSI. Com eles, desce para cerca de 14,4 mil milhões. O número de contribuintes estrangeiros
+  o abono de família e o RSI. Com eles, desce para cerca de 14,4 mil milhões. Nenhum dos dois valores conta as pensões. O número de contribuintes estrangeiros
   não «quase quadruplicou»: é 5,5 vezes maior. O que quase quadruplicou foi o seu peso no total.
 artigo:
   titulo: Imigrantes representam um quinto dos contribuintes para a Segurança Social e geraram saldo líquido de 16,3 mil milhões em dez anos
@@ -22,7 +22,7 @@ dadosAte: 2026-12-31
 limites:
   - «Imigrantes» são aqui pessoas de nacionalidade estrangeira. Quem já tem nacionalidade portuguesa não entra nesta conta.
   - O total de 1.115.541 conta quem descontou em algum momento de 2025. Num só mês são menos, cerca de 840 mil em dezembro de 2025.
-  - Não conseguimos abrir o relatório do Observatório das Migrações. O número de contribuintes em 2015 vem da notícia da RTP que o cita.
+  - O quadro do Conselho das Finanças Públicas não tem pensões. Não encontrámos o valor das pensões pagas a estrangeiros. Com elas, os saldos seriam mais baixos, mas não sabemos quanto.
   - O Governo considera que não se pode calcular um saldo exato, porque faltam receitas e despesas. Os saldos aqui indicados são só contribuições menos prestações.
   - Avaliámos sobretudo a parte sobre imigrantes. Não classificámos os números sobre a despesa com pensões e o Complemento Solidário para Idosos.
 afirmacoes:
@@ -40,8 +40,8 @@ afirmacoes:
     explicacao: >-
       O valor é do Conselho das Finanças Públicas, mas só desconta as prestações do regime contributivo, como o desemprego, a doença e
       a parentalidade. O mesmo relatório mostra mais 1,9 mil milhões em apoios não contributivos, como o abono de família e o RSI. Com
-      eles, o saldo é de cerca de 14,4 mil milhões. O texto refere o regime contributivo, mas nem ele nem o título
-      dizem que faltam os outros apoios. De 2015 a 2025 são onze anos, e não dez.
+      eles, o saldo é de cerca de 14,4 mil milhões. Nenhum dos dois saldos desconta as pensões, que o quadro do relatório não
+      inclui. O texto refere o regime contributivo, mas nem ele nem o título dizem que faltam os outros apoios e as pensões. De 2015 a 2025 são onze anos, e não dez.
     fontes: [cfp, observador-ss]
     central: true
     destaque: true
@@ -51,7 +51,7 @@ afirmacoes:
       O valor existe no relatório, mas mede outra coisa: o peso dos estrangeiros no total de contribuintes, que
       passou de 5,1% para 19,7%. O número de contribuintes passou de 204.150 para 1.115.541. É 5,5 vezes o número
       inicial.
-    fontes: [cfp, rtp-om]
+    fontes: [cfp, om]
     destaque: true
   - texto: Sem trabalhadores estrangeiros, o número de contribuintes teria praticamente estabilizado em 2024 e 2025
     classificacao: confirmada
@@ -62,9 +62,10 @@ afirmacoes:
   - texto: As contribuições de estrangeiros passaram de 481 milhões para 4,1 mil milhões de euros, e as prestações contributivas de 77 para 430 milhões
     classificacao: confirmada
     explicacao: >-
-      Os quatro valores estão no relatório e comparam 2015 com 2025. Com os apoios não contributivos, as
-      prestações de 2025 sobem para 822 milhões. As contribuições continuam a ser cinco vezes maiores.
-    fontes: [cfp]
+      Os quatro valores estão no relatório e comparam 2015 com 2025. As prestações são só desemprego, parentalidade e
+      doença: o quadro não tem pensões. Com os apoios não contributivos, as prestações de 2025 sobem para 822 milhões, também
+      sem pensões. As contribuições são cinco vezes esse valor.
+    fontes: [cfp, om]
   - texto: Mais de metade da subida do número de contribuintes em 2025 deve-se a estrangeiros
     classificacao: confirmada
     explicacao: >-
@@ -74,7 +75,8 @@ afirmacoes:
     classificacao: confirmada
     explicacao: >-
       É a explicação do Conselho das Finanças Públicas. O relatório avisa, e o artigo também, que o saldo pode diminuir
-      nas próximas décadas, quando estes trabalhadores tiverem direito a pensões.
+      nas próximas décadas, quando mais destes trabalhadores tiverem direito a pensões. As contas do
+      relatório não incluem as pensões que alguns estrangeiros já recebem.
     fontes: [cfp]
   - texto: A Segurança Social teve em 2025 um excedente máximo de 6,6 mil milhões de euros
     classificacao: confirmada
@@ -97,12 +99,12 @@ fontes:
     data: atualização de 10 de dezembro de 2026
     url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ergan?geo=PT&sex=T&unit=PC&age=Y15-64&sinceTimePeriod=2022
     tipo: primaria
-  - id: rtp-om
-    entidade: Lusa, via RTP
-    titulo: Imigrantes representam 14% das contribuições para a segurança social
+  - id: om
+    entidade: Observatório das Migrações
+    titulo: O contributo financeiro das pessoas de nacionalidade estrangeira para a Segurança Social, 2015–2025
     data: março de 2026
-    url: https://www.rtp.pt/noticias/economia/imigrantes-representam-14-das-contribuicoes-para-a-seguranca-social_n1725074
-    tipo: secundaria
+    url: https://om.aima.gov.pt/wp-content/uploads/2026/03/pessoas_de_nacionalidade_estrangeira_Seguranca_Social.pdf
+    tipo: primaria
   - id: observador-ss
     entidade: Observador
     titulo: Estrangeiros com contribuições pagas à Segurança Social em Portugal aumentaram mais de cinco vezes na última década
@@ -114,3 +116,7 @@ correcoes:
     descricao: >-
       «Quase quadruplicaram» passou de incorreta a enganadora: o valor está no relatório, mas mede o peso no
       total, e não o número de contribuintes. O índice não mudou.
+  - data: 2027-01-01
+    descricao: >-
+      Acrescentámos que os valores das prestações e os saldos de 16,3 e 14,4 mil milhões de euros não contam pensões. Abrimos
+      o estudo do Observatório das Migrações, que substitui a notícia da RTP como fonte. As classificações e o índice não mudaram.

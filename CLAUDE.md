@@ -27,7 +27,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - Não copies o artigo. Usa o link e citações curtas.
 - `central: true` só para o título ou a tese do artigo. Numa notícia, é o título do jornal: se o título atribui bem uma citação, está confirmado, mesmo que a citação esteja errada. Numa página sobre declarações de uma pessoa, é a frase que dá o título à nossa página. Se estiver incorreta, limita o índice a 4. Se for enganadora, limita a 6.
 - Contexto em falta: se o contexto inverte ou reduz muito a conclusão, classifica como enganadora. Se não muda a conclusão, fica confirmada e a explicação indica o contexto. Se a escolha não é evidente, a explicação diz porquê. O mesmo facto tem a mesma classificação em todas as páginas.
-- Números: desvio até 10%, ou arredondamento normal, é confirmada, com o valor exato na explicação. Uma troca de algarismos segue a mesma regra. Acima de 20%, ou com outra conclusão, é incorreta. Entre os dois, é enganadora. Se o número existe numa fonte identificada, mas mede outro grupo, período ou medida, é enganadora.
+- Números: desvio até 10%, ou arredondamento normal, é confirmada, com o valor exato na explicação. Uma troca de algarismos segue a mesma regra. Acima de 20%, ou com outra conclusão, é incorreta. Entre os dois, é enganadora. Se o número existe numa fonte identificada, mas mede outro grupo, período ou medida, é enganadora. Um valor certo com a data errada também. Nos dois casos, se o desvio face ao valor certo é até 10% e a conclusão é a mesma, é confirmada.
 - Dados revistos: se o valor novo difere até 10% e a conclusão é a mesma, é confirmada, com o valor novo na explicação. É desatualizada se difere mais ou se a conclusão muda.
 - Valores fixados por lei, como o salário mínimo ou uma taxa, têm de estar exatos: a margem de 10% não se aplica. Um valor errado é incorreta.
 - Não classifiques opiniões nem previsões. Indica-as em `limites`, com as contas que fizeste. Uma frase como «vamos recuperar o investimento até 2040» é uma previsão. Uma previsão publicada e identificada, como a do Orçamento, é um facto: verifica se está bem citada.
@@ -50,7 +50,7 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - Não escrevas nos ficheiros, commits ou pull requests nomes, emails ou links internos de quem trabalha no projeto.
 - Omite no nosso texto o nome de pessoas privadas. O título e o link do artigo original ficam como foram publicados.
 - Para corrigir uma página publicada, altera o ficheiro e acrescenta uma entrada em `correcoes`. Não mudes o nome do ficheiro.
-- A página do método usa exemplos de cinco verificações, indicadas em `src/pages/metodo.astro`. O build falha se uma delas sair ou se um exemplo mudar de classificação: escolhe então outro exemplo.
+- A página do método usa exemplos de seis verificações, indicadas em `src/pages/metodo.astro`. O build falha se uma delas sair ou se um exemplo mudar de classificação: escolhe então outro exemplo.
 - Se mudares os pontos ou as classificações, atualiza `src/pages/metodo.astro` e `VERSAO_METODO`.
 
 ## Temáticas

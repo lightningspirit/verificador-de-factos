@@ -4,7 +4,7 @@ verificadoEm: 2026-12-31
 resumo: >-
   O Governo considera moderada uma renda até 2.300 euros, e os preços das casas subiram três vezes mais do que na UE. Mas, nas notícias do debate,
   o ministro das Finanças disse que o limite inclui rendas de 1.000 euros, e não que esse valor é baixo. Uma renda de 1.000 euros fica abaixo
-  do salário médio líquido, mas acima do que ganham muitos trabalhadores. Não sabemos que indicador apoia a palavra «recordista».
+  do salário médio líquido, mas acima do que ganham muitos trabalhadores. «Recordista» é verdade para Lisboa num estudo sobre cidades, mas não para o país.
 artigo:
   titulo: Catarina vira discurso para Habitação e promete veto ao pacote do Governo. "É uma questão de regime"
   autor: Miguel Pereira Santos
@@ -20,9 +20,11 @@ acesso:
   nota: Lemos o texto completo publicado no Observador.
 dadosAte: 2026-12-31
 limites:
-  - Verificámos as afirmações de Catarina Martins na campanha presidencial, em janeiro de 2026, que o artigo cita ou resume.
+  - O índice avalia as afirmações de Catarina Martins na campanha presidencial, em janeiro de 2026, que o artigo cita ou resume.
   - Não vimos a gravação do debate parlamentar. Usámos as notícias da CNN Portugal e do Observador sobre o que o ministro disse.
-  - O artigo não diz que indicador apoia a palavra «recordista». Outro indicador pode dar outro resultado.
+  - >-
+    O artigo não diz que indicador apoia a palavra «recordista». Usámos um estudo sobre cidades e um indicador do Eurostat
+    sobre países. Não abrimos o estudo do Deutsche Bank, só a notícia da Euronews que o cita.
   - «Todo o pequeno comércio fechou», sobre o Porto, é uma forma de expressão. Não a classificámos.
 pessoas:
   - nome: Catarina Martins
@@ -55,13 +57,13 @@ afirmacoes:
     fontes: [cnn-debate, observador-debate]
   - texto: Portugal é «recordista» na diferença entre os salários e as rendas
     autor: Catarina Martins
-    classificacao: nao-verificavel
+    classificacao: enganadora
     explicacao: >-
-      O artigo não diz que indicador apoia esta frase. Nos dois que abrimos, Portugal não está em primeiro lugar, mas o
-      problema é grave. Em 2024, 30,3% dos inquilinos com renda de mercado gastavam mais de 40% do rendimento em habitação.
-      Era o sexto valor da UE, e a média era 19,2%. Entre as capitais, Lisboa era a segunda em que a renda mais pesava no
-      salário mínimo, atrás de Praga.
-    fontes: [eurostat-rendas, euronews-capitais]
+      Depende do que se mede. Num estudo do Deutsche Bank de 2025, Lisboa era a cidade europeia em que a renda mais pesava no
+      salário: um T1 no centro custava 116% do salário médio líquido. Mas é Lisboa, e não o país. Em Portugal, em 2024, 30,3%
+      dos inquilinos com renda de mercado gastavam mais de 40% do rendimento em habitação. Era o sexto valor da UE, e a média
+      era 19,2%. O artigo não diz que indicador apoia a frase.
+    fontes: [euronews-salarios, eurostat-rendas]
   - texto: Segundo o Eurostat, os preços da habitação cresceram mais do que a média da UE no 3.º trimestre de 2025
     autor: Catarina Martins
     classificacao: confirmada
@@ -99,11 +101,11 @@ fontes:
     data: dados de 2024
     url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_lvho07c?tenure=RENT_MKT&unit=PC&time=2024
     tipo: primaria
-  - id: euronews-capitais
+  - id: euronews-salarios
     entidade: Euronews
-    titulo: Which EU capitals have rents higher than minimum wages?
-    data: 11 de maio de 2026
-    url: https://www.euronews.com/business/2026/05/11/which-eu-capitals-have-rents-higher-than-minimum-wages
+    titulo: 'Can you afford to live here? Europe’s cities ranked by rent-to-salary ratio'
+    data: 22 de julho de 2025
+    url: https://www.euronews.com/2025/07/22/can-you-afford-to-live-here-europes-cities-ranked-by-rent-to-salary-ratio
     tipo: secundaria
   - id: eurostat-precos
     entidade: Eurostat
@@ -118,5 +120,5 @@ correcoes:
       primeiro lugar. O índice passou de 5,5 para 5.
   - data: 2027-01-01
     descricao: >-
-      «Recordista» passou de incorreta a não verificável: não sabemos que indicador a frase usa. Ficam quatro afirmações
-      verificáveis, e a página deixou de ter índice (era 5).
+      «Recordista» passou de incorreta a enganadora: num estudo sobre cidades europeias, Lisboa estava em primeiro lugar, mas
+      o país não. O índice passou de 5 para 5,5.

@@ -42,15 +42,15 @@ afirmacoes:
     central: true
     destaque: true
   - texto: Na reprogramação de maio de 2024, a habitação desceu para 2,8 mil milhões
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
-      Foi em maio de 2025. A adenda oficial de 13 de maio de 2025 mostra a descida de 3.226 para 2.824 milhões. Antes dela,
-      o plano em vigor, de outubro de 2024, ainda tinha 3.226 milhões. O erro vem da tabela do relatório final
-      da CNA-PRR, que indica «Maio 2024». O relatório anterior da mesma comissão indica maio de 2025.
+      O valor está certo, mas foi em maio de 2025. A adenda oficial de 13 de maio de 2025 mostra a descida de 3.226 para
+      2.824 milhões. Antes dela, o plano em vigor, de outubro de 2024, ainda tinha 3.226 milhões. O erro vem da tabela do
+      relatório final da CNA-PRR, que indica «Maio 2024». O relatório anterior da mesma comissão indica maio de 2025.
     fontes: [prr-adenda-2025, eco-tabela, cna-abril-2026]
     destaque: true
   - texto: No acordo de setembro de 2025, a verba recuperou para quase 2,9 mil milhões
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
       O valor está certo (2.857 milhões), mas a data não. A decisão de 29 de setembro de 2025 mantinha 2.824 milhões.
       A subida veio na proposta entregue em 31 de outubro e aprovada em 12 de dezembro de 2025. A tabela da CNA-PRR
@@ -182,5 +182,6 @@ correcoes:
     descricao: O índice passou de 5 para 5,5. O método 1.2 arredonda ao meio ponto mais próximo, em vez do número inteiro. As classificações não mudaram.
   - data: 2027-01-01
     descricao: >-
-      «16,4 mil milhões» passou de incorreta a confirmada. O desvio é de 1,5%. Explicámos porque fica confirmada a afirmação
-      sobre o corte de 528 milhões. O índice passou de 5,5 para 6.
+      «16,4 mil milhões» passou de incorreta a confirmada, porque o desvio é de 1,5%. As descidas e subidas com a data errada
+      passaram de incorretas a enganadoras, porque os valores estão certos. Explicámos porque fica confirmada a afirmação
+      sobre o corte de 528 milhões. O índice passou de 5,5 para 6,5.

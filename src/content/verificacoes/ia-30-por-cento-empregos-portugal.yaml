@@ -77,9 +77,10 @@ afirmacoes:
   - texto: Mais de 38 mil postos foram eliminados globalmente devido à IA generativa, segundo o The Wall Street Journal
     classificacao: nao-verificavel
     explicacao: >-
-      Não encontrámos a notícia original. Nos Estados Unidos, a IA foi citada em
-      121.401 cortes anunciados até outubro, cerca de 20% do total.
-    fontes: [challenger]
+      Não encontrámos a notícia original. O valor mais próximo que encontrámos é outro: 38.579 cortes anunciados em maio de
+      2026 com a IA como motivo, mas só nos Estados Unidos e num só mês. Não sabemos se é este o valor do artigo. Até
+      outubro, foram 121.401 nos Estados Unidos, cerca de 20% do total.
+    fontes: [challenger-maio, challenger]
 fontes:
   - id: ffms
     entidade: Fundação Francisco Manuel dos Santos
@@ -104,6 +105,12 @@ fontes:
     titulo: Job Cut Announcement Report, October 2026
     data: novembro de 2026
     url: https://www.challengergray.com/wp-content/uploads/2026/11/Challenger-Report-October-2026.pdf
+    tipo: primaria
+  - id: challenger-maio
+    entidade: Challenger, Gray & Christmas
+    titulo: Job Cut Announcement Report, May 2026
+    data: 4 de junho de 2026
+    url: https://www.challengergray.com/wp-content/uploads/2026/06/Challenger-Report-May-2026.pdf
     tipo: primaria
   - id: eco-algoritmos
     entidade: ECO

@@ -13,10 +13,10 @@ const artigo = (id: string) => {
 };
 const exemplo = artigo('portugal-muitas-casas-poucas-casas');
 const desatualizada = artigo('fogos-menos-1-por-cento-81-area-ardida');
-const incorreta = artigo('habitacao-prr-corte-528-milhoes');
+const incorreta = artigo('renovaveis-80-por-cento-primeiro-trimestre');
 const exemplos = [
   { rotulo: 'Preço das casas', item: artigo('precos-casas-lisboa-porto-2026') },
-  { rotulo: 'Cortes no PRR', item: incorreta },
+  { rotulo: 'Cortes no PRR', item: artigo('habitacao-prr-corte-528-milhoes') },
   { rotulo: 'Ciberataques', item: artigo('ciberataques-ia-2027') },
 ];
 ---
@@ -64,7 +64,7 @@ const exemplos = [
           <li>A página diz se um valor é provisório ou revisto.</li>
           <li>Se o artigo não foi lido na íntegra, a página diz isso.</li>
           <li>Contexto em falta: se o contexto inverte ou reduz muito a conclusão, a afirmação é enganadora. Se não muda a conclusão, fica confirmada, e a explicação indica o contexto. Se a escolha não é evidente, a explicação diz porquê.</li>
-          <li>Números: um desvio até 10%, ou um arredondamento normal, fica como confirmada, com o valor exato na explicação. Uma troca de algarismos segue a mesma regra. Acima de 20%, ou se a conclusão mudar, é incorreta. Entre os dois, é enganadora. Se o número existe numa fonte, mas mede outra coisa, é enganadora.</li>
+          <li>Números: um desvio até 10%, ou um arredondamento normal, fica como confirmada, com o valor exato na explicação. Uma troca de algarismos segue a mesma regra. Acima de 20%, ou se a conclusão mudar, é incorreta. Entre os dois, é enganadora. Se o número existe numa fonte, mas mede outra coisa ou é de outra data, é enganadora, exceto se o desvio for até 10% e a conclusão a mesma.</li>
           <li>Dados revistos: se o valor novo muda até 10% e a conclusão é a mesma, a afirmação fica confirmada, com o valor novo na explicação. Nos outros casos, é desatualizada.</li>
           <li>Valores fixados por lei, como o salário mínimo ou uma taxa de imposto, têm de estar exatos. A margem de 10% não se aplica: um valor errado é incorreto.</li>
           <li>Afirmação central: numa notícia, é o título do jornal. Numa página sobre declarações de uma pessoa, é a frase que dá o título à nossa página.</li>

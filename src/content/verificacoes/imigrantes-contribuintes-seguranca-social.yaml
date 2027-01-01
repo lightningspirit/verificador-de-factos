@@ -83,8 +83,10 @@ afirmacoes:
     explicacao: O valor é de 6.657 milhões, sem os fundos europeus FSE e FEAC. O arredondamento correto é 6,7 mil milhões.
     fontes: [cfp]
   - texto: Na Caixa Geral de Aposentações, havia 0,70 subscritores por aposentado no final de 2024
-    classificacao: enganadora
-    explicacao: O valor de 0,70 é do final de 2025. No final de 2024 era 0,73. O artigo atribui os dois valores ao mesmo ano.
+    classificacao: confirmada
+    explicacao: >-
+      O valor exato é 0,73. Os 0,70 são do final de 2025. O artigo escreve «2024» nas duas datas, mas a diferença é de 4% e a
+      conclusão é a mesma: o rácio desce.
     fontes: [cfp]
 fontes:
   - id: cfp
@@ -122,5 +124,4 @@ correcoes:
       o estudo do Observatório das Migrações, que substitui a notícia da RTP como fonte. As classificações e o índice não mudaram.
   - data: 2027-01-01
     descricao: >-
-      O rácio da Caixa Geral de Aposentações passou de incorreta a enganadora: o valor de 0,70 existe, mas é do final de
-      2025. O índice não mudou.
+      O rácio da Caixa Geral de Aposentações passou de incorreta a confirmada: a data está errada, mas o desvio é de 4%. O índice não mudou.

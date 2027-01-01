@@ -65,11 +65,13 @@ afirmacoes:
     fontes: [cge, tc-rnh, je-rnh, oe2027]
   - texto: "A verba destinada à habitação pública foi reduzida"
     autor: Paulo Raimundo
-    classificacao: enganadora
+    classificacao: confirmada
     explicacao: >-
       Os investimentos estruturantes em habitação passam de 2.905 milhões de euros em 2026 para 1.061 milhões em 2027: menos
-      63%. Mas a maior queda é no programa de apoio ao acesso à habitação, financiado em grande parte pelo PRR, que acabou. A
-      parte do parque público a custos acessíveis sobe, de 528 para 627 milhões.
+      63%. A maior queda é no programa de apoio ao acesso à habitação, que inclui dinheiro do PRR, e o PRR acabou. Os
+      empréstimos do Estado ao IHRU, o instituto público da habitação, também descem, de 1.285 para 970,8 milhões. A parte do
+      parque público a custos acessíveis sobe, de 528 para 627 milhões. Fica confirmada porque o total desce muito e o
+      relatório não mostra uma subida sem o PRR.
     fontes: [oe2027]
 fontes:
   - id: oe2027
@@ -109,5 +111,5 @@ correcoes:
       incorreto. É a regra nova dos números. O índice passou de 4,5 para 3,5.
   - data: 2027-01-01
     descricao: >-
-      A frase sobre a verba da habitação pública passou de confirmada a enganadora: a descida vem do fim do PRR, e a parte do
-      parque público sobe. É o mesmo critério que usámos para a saúde. O índice passou de 3,5 para 2,5.
+      Explicámos melhor duas classificações: a dos residentes não habituais e a da verba da habitação, com os empréstimos do
+      Estado ao instituto público da habitação. As classificações e o índice não mudaram.

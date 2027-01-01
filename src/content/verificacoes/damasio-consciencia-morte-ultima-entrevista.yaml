@@ -53,12 +53,12 @@ afirmacoes:
     fontes: [aware2, elsevier, martial]
   - texto: O que os doentes dizem ter visto fora do corpo, em experiências de quase-morte, está confirmado
     citado: Luís Portela
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
-      Não está confirmado como facto geral. No estudo AWARE, de 2014, só um caso foi verificável. No AWARE-II, de 2023,
-      nenhum dos 28 sobreviventes entrevistados identificou a imagem escondida, e um identificou o som. Os autores dizem
-      que a investigação não provou nem refutou o significado destes relatos.
-    fontes: [aware1, aware2, elsevier]
+      Há casos isolados em que o relato bateu certo: no estudo AWARE, de 2014, um caso foi verificável. Mas os testes
+      controlados não confirmam a regra. No AWARE-II, de 2023, nenhum dos 28 sobreviventes entrevistados identificou a
+      imagem escondida. Um identificou o som.
+    fontes: [aware1, aware2]
     destaque: true
   - texto: As experiências de quase-morte têm um quadro semelhante, independentemente do país, da cultura e da religião
     citado: Luís Portela

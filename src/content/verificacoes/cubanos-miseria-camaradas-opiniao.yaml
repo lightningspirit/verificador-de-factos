@@ -1,0 +1,345 @@
+titulo: 'Opinião sobre Cuba: a miséria confirma-se, mas há erros no salário, no ataque e na ONU'
+tema: Internacional
+verificadoEm: 2027-01-01
+manchete: true
+resumo: >-
+  Há erros. O ataque dos EUA fez pelo menos um ferido. O salário mínimo vale cerca de 3 euros, não 5. Os EUA não
+  vendem 1,2 mil milhões de dólares em alimentos a Cuba. A ONU já aprovou resoluções sobre Cuba. Não há registo de
+  festejos na ilha: festejaram exilados em Miami. A fome, a falta de liberdade política e o IDH em 101.º confirmam-se.
+artigo:
+  titulo: Não há camaradas miseráveis. E os cubanos que dizem que sim, mentem
+  autor: Joana Petiz
+  orgao: SAPO
+  publicadoEm: 2026-12-29
+  url: https://sapo.pt/artigo/nao-ha-camaradas-miseraveis-e-os-cubanos-que-dizem-que-sim-mentem-6b33ff2f4ecad1b7e5e499ed
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do SAPO.
+dadosAte: 2027-01-01
+limites:
+  - É um texto de opinião. Não classificamos o título, os juízos sobre o comunismo, a crítica a quem defende o regime nem a opinião sobre o direito de intervir.
+  - Não classificamos o que o artigo atribui a uma conversa entre um jornalista e um professor cubano, que não identificamos.
+  - Não classificamos as críticas a António Guterres sobre os uigures e sobre outros crimes, que são juízos.
+  - Os números de presos são de organizações não governamentais. O governo cubano não publica esta informação.
+  - O câmbio informal é um valor indicativo, calculado a partir de anúncios.
+  - O custo do cabaz é uma estimativa publicada em maio de 2026.
+  - A situação em Cuba está em curso e os dados podem mudar.
+afirmacoes:
+  - texto: 'A Constituição de Cuba proíbe expressamente alternativas políticas'
+    classificacao: confirmada
+    explicacao: >-
+      A Constituição de 2019 diz que o Partido Comunista é o único e a força dirigente da sociedade e do Estado, e que o sistema socialista é irrevogável.
+    fontes: [constituicao]
+  - texto: 'Em Cuba, perto de 1.500 pessoas foram presas por manifestarem oposição ao regime'
+    classificacao: enganadora
+    explicacao: >-
+      A Prisoners Defenders contava 1.360 presos políticos em 30 de novembro. O número inclui pessoas com outras restrições de liberdade, sem prisão. Em doze meses, passaram pela lista 1.544 pessoas, o que mede outro período.
+    fontes: [pd]
+    destaque: true
+  - texto: 'Quase 400 presos políticos são do último ano, incluindo 44 menores'
+    classificacao: enganadora
+    explicacao: >-
+      Foram 357 os novos presos políticos em doze meses, menos 11% do que 400. Os 44 presos que eram menores quando foram detidos contam-se em toda a lista de 1.360, não só no último ano.
+    fontes: [pd]
+  - texto: 'Há centenas de desaparecidos em Cuba'
+    classificacao: enganadora
+    explicacao: >-
+      A Cubalex registou 126 vítimas de desaparecimento forçado de janeiro a novembro de 2026. São casos em que as autoridades ocultam o paradeiro do detido, muitas vezes por um período. Não é um número de pessoas ainda desaparecidas.
+    fontes: [desaparecidos]
+  - texto: 'O ataque dos EUA não fez nem um ferido ligeiro'
+    classificacao: incorreta
+    explicacao: >-
+      Houve pelo menos um ferido, segundo o presidente de Cuba.
+    fontes: [ataque]
+    destaque: true
+  - texto: 'O salário mínimo de Cuba equivale a 5 euros por mês'
+    classificacao: incorreta
+    explicacao: >-
+      O salário mínimo é de 3.210 pesos desde julho. Em 28 de dezembro, o euro valia 1.006 pesos no mercado informal: são cerca de 3,2 euros.
+    fontes: [salario, cambio]
+    destaque: true
+  - texto: 'O cabaz básico para um adulto custa 30 vezes o salário mínimo'
+    classificacao: confirmada
+    explicacao: >-
+      Um estudo de maio estima o cabaz em cerca de 96.060 pesos, 29,9 vezes os 3.210 pesos do salário mínimo. É uma estimativa, não um valor oficial.
+    fontes: [cabaz, salario]
+  - texto: 'Há fome em Cuba'
+    classificacao: confirmada
+    explicacao: >-
+      Num inquérito do Observatório Cubano de Direitos Humanos, oito em cada dez pessoas deixaram de fazer uma refeição por falta de dinheiro ou de alimentos.
+    fontes: [ocdh]
+  - texto: 'Cuba esteve entre os três países da América Latina com maior índice de desenvolvimento humano'
+    classificacao: confirmada
+    explicacao: >-
+      Na série atual do PNUD, Cuba foi o terceiro país latino-americano de 2007 a 2009. Hoje é o 13.º entre 20. O artigo não indica o período.
+    fontes: [idh-serie]
+  - texto: 'Cuba esteve entre os três países da América Latina com maior rendimento por pessoa'
+    classificacao: incorreta
+    explicacao: >-
+      Na série atual do PNUD, Cuba fica entre o 16.º e o 19.º lugar entre 20 países. O relatório de 2014 deu um valor muito mais alto, que o próprio PNUD corrigiu em 2015 por estar mal calculado.
+    fontes: [idh-serie, pnud-2015]
+    destaque: true
+  - texto: 'A saúde e a educação universais e gratuitas deram a Cuba alfabetização plena e alta esperança de vida'
+    classificacao: confirmada
+    explicacao: >-
+      A UNESCO concluiu que a alfabetização é quase universal, segundo a Human Rights Watch. A esperança de vida era de 78,4 anos em 2025.
+    fontes: [hrw-fidel, idh-2026]
+  - texto: 'O índice de desenvolvimento humano de Cuba está agora em 101.º lugar, abaixo do meio da tabela'
+    classificacao: confirmada
+    explicacao: >-
+      Cuba é o 101.º no relatório de 2026. A tabela tem 193 países, e não 196.
+    fontes: [idh-2026]
+  - texto: 'Cuba sobreviveu com o apoio da União Soviética e, desde os anos 1990, da Venezuela e da China'
+    classificacao: confirmada
+    explicacao: >-
+      A União Soviética apoiou a economia cubana até 1991. Depois, a Venezuela passou a fornecer petróleo barato e a China tornou-se o principal parceiro comercial.
+    fontes: [perfil, npr]
+  - texto: 'Os Estados Unidos estão entre os principais fornecedores de Cuba, apesar do embargo'
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025, os Estados Unidos forneceram cerca de 13% das importações cubanas, segundo uma análise publicada pela Universidade de Columbia.
+    fontes: [comercio]
+  - texto: 'Os Estados Unidos fornecem a Cuba 1,2 mil milhões de dólares em alimentos'
+    classificacao: incorreta
+    explicacao: >-
+      Em 2025, todas as exportações dos Estados Unidos para Cuba, e não só os alimentos, somaram 810,8 milhões de dólares.
+    fontes: [comercio]
+    destaque: true
+  - texto: 'Nos últimos cinco anos, mais de 1 milhão de cubanos saíram do país, cerca de 10% da população'
+    classificacao: confirmada
+    explicacao: >-
+      Estima-se que 1,25 milhões emigraram entre 2021 e 2024. A Human Rights Watch refere uma perda de cerca de 10% da população, segundo o governo.
+    fontes: [pmc, hrw]
+  - texto: 'A esmagadora maioria dos emigrantes foi para os Estados Unidos'
+    classificacao: confirmada
+    explicacao: >-
+      De mais de um milhão de cubanos que saíram de 2021 ao início de 2025, cerca de 850 mil chegaram aos Estados Unidos. Desde então, mais cubanos vão para outros países, como o Brasil.
+    fontes: [npr-emigracao, emigracao-mapas]
+  - texto: 'Os emigrantes são quase todos qualificados e em idade ativa'
+    classificacao: enganadora
+    explicacao: >-
+      Cerca de três quartos estão em idade ativa, dos 15 aos 59 anos. Não há dados oficiais sobre as qualificações.
+    fontes: [pmc]
+  - texto: 'Os cubanos saíram à rua a festejar o ataque dos Estados Unidos'
+    classificacao: enganadora
+    explicacao: >-
+      Festejaram exilados cubanos em Miami. Não há registo de festejos na ilha: a agência EFE refere surpresa e desaprovação em Havana, e mostrou que um vídeo de festejos era antigo.
+    fontes: [miami, efe-video]
+    destaque: true
+  - texto: 'A ONU nunca moveu um dedo pelos direitos humanos em Cuba'
+    classificacao: incorreta
+    explicacao: >-
+      A Comissão de Direitos Humanos da ONU aprovou resoluções anuais sobre Cuba de 1991 a 1997, com um relator especial. Em 2024, um grupo de trabalho da ONU declarou arbitrárias detenções em Cuba.
+    fontes: [hrw-1999, pd]
+    destaque: true
+  - texto: 'A ONU nunca fez nada pelos direitos humanos no Irão nem pelas mulheres afegãs'
+    classificacao: incorreta
+    explicacao: >-
+      Em 2025, o Conselho de Direitos Humanos renovou o relator para o Irão e criou um mecanismo de investigação para o Afeganistão. O relator especial para o Afeganistão fez dois relatórios, um sobre mulheres e raparigas.
+    fontes: [hrw-irao, hrw-afeganistao]
+  - texto: 'António Guterres condenou com veemência o ataque dos Estados Unidos'
+    classificacao: confirmada
+    explicacao: >-
+      Em 28 de dezembro, Guterres disse que o ataque violou o direito internacional.
+    fontes: [onu-ataque]
+  - texto: 'Guterres dá os parabéns ao líder do Irão pela revolução'
+    classificacao: confirmada
+    explicacao: >-
+      Em fevereiro de 2026, felicitou o presidente iraniano pelo dia nacional, que assinala a revolução. A ONU diz que envia a mesma carta a todos os Estados no respetivo dia nacional.
+    fontes: [fox-irao]
+  - texto: 'Guterres aperta calorosamente a mão a Putin'
+    classificacao: confirmada
+    explicacao: >-
+      Os dois encontraram-se em outubro de 2024, na cimeira dos BRICS. Na reunião, Guterres disse a Putin que a invasão da Ucrânia viola a Carta da ONU.
+    fontes: [onu-putin, nav]
+  - texto: 'Guterres relativiza o terrorismo do Hamas ao dizer que o 7 de Outubro «não aconteceu no vácuo»'
+    classificacao: enganadora
+    explicacao: >-
+      A frase é verdadeira, mas no mesmo discurso Guterres disse que nada pode justificar a morte e o rapto deliberados de civis.
+    fontes: [onu-vacuo]
+  - texto: 'O ataque do Hamas de 7 de outubro de 2023 matou mais de 1.200 pessoas'
+    classificacao: confirmada
+    explicacao: >-
+      A Human Rights Watch indica 1.195 mortos, segundo dados de Israel.
+    fontes: [hamas]
+fontes:
+  - id: constituicao
+    entidade: 'Constitute Project'
+    titulo: 'Constituição da República de Cuba de 2019, texto em espanhol'
+    data: '2019'
+    url: https://www.constituteproject.org/constitution/Cuba_2019.html?lang=es
+    tipo: primaria
+  - id: pd
+    entidade: 'Prisoners Defenders'
+    titulo: 'Presos políticos em Cuba: 1.360 em novembro de 2026'
+    data: '9 de dezembro de 2026'
+    url: https://www.prisonersdefenders.org/2026/12/09/el-regimen-cubano-bate-su-record-con-1-360-presos-politicos-mientras-roba-alimentos-y-enseres-de-los-comedores-sociales/
+    tipo: primaria
+  - id: desaparecidos
+    entidade: 'Infobae, com dados da Cubalex'
+    titulo: 'Las desapariciones forzadas en Cuba se duplican en 2026'
+    data: '8 de dezembro de 2026'
+    url: https://www.infobae.com/cuba/2026/12/08/las-desapariciones-forzadas-en-cuba-se-duplican-en-2026-en-medio-del-cierre-de-tribunales/
+    tipo: secundaria
+  - id: ataque
+    entidade: 'Al Jazeera'
+    titulo: 'US launches military strike against Cuba'
+    data: '28 de dezembro de 2026'
+    url: https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba
+    tipo: secundaria
+  - id: salario
+    entidade: 'Infobae'
+    titulo: 'El salario mínimo de Cuba y la aritmética de una crisis'
+    data: '1 de outubro de 2026'
+    url: https://www.infobae.com/cuba/2026/10/01/el-salario-minimo-de-cuba-y-la-aritmetica-de-una-crisis-cuatro-dolares-frente-a-una-canasta-basica-de-casi-treinta-sueldos/
+    tipo: secundaria
+  - id: cambio
+    entidade: 'CiberCuba'
+    titulo: 'Así cierra el mercado informal de divisas en Cuba a pocas horas de finalizar el año'
+    data: '31 de dezembro de 2026'
+    url: https://www.cibercuba.com/noticias/2026-12-31-u1-e208933-s27061-nid349737-asi-cierra-mercado-informal-divisas-cuba-pocas-horas
+    tipo: secundaria
+  - id: cabaz
+    entidade: 'Horizonte Cubano, Universidade de Columbia'
+    titulo: 'La canasta básica y el salario medio en Cuba'
+    data: 'maio de 2026'
+    url: https://horizontecubano.law.columbia.edu/news/la-canasta-basica-y-el-salario-medio-en-cuba
+    tipo: secundaria
+  - id: ocdh
+    entidade: 'Observatório Cubano de Direitos Humanos'
+    titulo: 'IX Estudio sobre Derechos Sociales en Cuba'
+    data: '13 de agosto de 2026'
+    url: https://observacuba.org/derechos-sociales-cuba-2026-extrema-pobreza-y-rechazo-gestion-gobierno-ascienden/
+    tipo: primaria
+  - id: idh-serie
+    entidade: 'PNUD'
+    titulo: 'Relatório do Desenvolvimento Humano 2026, séries completas dos índices'
+    data: '2026'
+    url: https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Composite_indices_complete_time_series.csv
+    tipo: primaria
+  - id: idh-2026
+    entidade: 'PNUD'
+    titulo: 'Relatório do Desenvolvimento Humano 2026, tabela do IDH'
+    data: '2026'
+    url: https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf
+    tipo: primaria
+  - id: pnud-2015
+    entidade: 'PNUD'
+    titulo: 'Relatório do Desenvolvimento Humano 2015, anexo estatístico'
+    data: '2015'
+    url: https://hdr.undp.org/system/files/documents/hdr2015statisticalannex.pdf
+    tipo: primaria
+  - id: hrw-fidel
+    entidade: 'Human Rights Watch'
+    titulo: 'Cuba: Fidel Castro''s Record of Repression'
+    data: '26 de novembro de 2016'
+    url: https://www.hrw.org/news/2016/11/26/cuba-fidel-castros-record-repression
+    tipo: secundaria
+  - id: perfil
+    entidade: 'Al Jazeera'
+    titulo: 'Country profile: Cuba'
+    data: '19 de março de 2014'
+    url: https://www.aljazeera.com/features/2014/3/19/country-profile-cuba
+    tipo: secundaria
+  - id: npr
+    entidade: 'NPR'
+    titulo: 'Austerity Measures In Cuba Spark Fears Of A Return To Dark Economic Times'
+    data: '28 de setembro de 2016'
+    url: https://www.npr.org/sections/parallels/2016/09/28/495816977/austerity-measures-in-cuba-spark-fears-of-a-return-to-dark-economic-times
+    tipo: secundaria
+  - id: comercio
+    entidade: 'Horizonte Cubano, Universidade de Columbia'
+    titulo: 'Beyond Polarization: The Overlooked Economic Bridge Between Cuba and the United States'
+    data: '2026'
+    url: https://horizontecubano.law.columbia.edu/news/beyond-polarization-overlooked-economic-bridge-between-cuba-and-united-states
+    tipo: secundaria
+  - id: pmc
+    entidade: 'PubMed Central'
+    titulo: 'The Cuban health system amidst historic emigration, rapid demographic change, and increased international threats'
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13887640/
+    tipo: secundaria
+  - id: hrw
+    entidade: 'Human Rights Watch'
+    titulo: 'World Report 2026: Cuba'
+    url: https://www.hrw.org/world-report/2026/country-chapters/cuba
+    tipo: secundaria
+  - id: npr-emigracao
+    entidade: 'NPR, Code Switch'
+    titulo: 'The U.S., Cuba, and the people caught between'
+    data: '2026'
+    url: https://www.npr.org/transcripts/nx-s1-5696974
+    tipo: secundaria
+  - id: emigracao-mapas
+    entidade: 'Al Jazeera'
+    titulo: 'US strikes Cuba: The Caribbean island explained in maps and charts'
+    data: '28 de dezembro de 2026'
+    url: https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts
+    tipo: secundaria
+  - id: miami
+    entidade: 'OnCuba News'
+    titulo: 'Miami: centenares celebran en la Pequeña Habana el ataque a Cuba'
+    data: '28 de dezembro de 2026'
+    url: https://oncubanews.com/cuba-ee-uu/miami-centenares-celebran-en-la-pequena-habana-el-ataque-a-cuba/
+    tipo: secundaria
+  - id: efe-video
+    entidade: 'EFE, via Infobae'
+    titulo: 'No es un festejo en Cuba tras bombardeo de EE.UU., es un video antiguo'
+    data: '30 de dezembro de 2026'
+    url: https://www.infobae.com/america/agencias/2026/12/30/no-es-un-festejo-en-cuba-tras-bombardeo-de-eeuu-es-un-video-antiguo/
+    tipo: secundaria
+  - id: hrw-1999
+    entidade: 'Human Rights Watch'
+    titulo: 'World Report 1999: Cuba, o papel da comunidade internacional'
+    data: '1999'
+    url: https://www.hrw.org/legacy/worldreport99/americas/cuba3.html
+    tipo: secundaria
+  - id: hrw-irao
+    entidade: 'Human Rights Watch'
+    titulo: 'World Report 2026: Iran'
+    url: https://www.hrw.org/world-report/2026/country-chapters/iran
+    tipo: secundaria
+  - id: hrw-afeganistao
+    entidade: 'Human Rights Watch'
+    titulo: 'World Report 2026: Afghanistan'
+    url: https://www.hrw.org/world-report/2026/country-chapters/afghanistan
+    tipo: secundaria
+  - id: onu-ataque
+    entidade: 'ONU'
+    titulo: 'US military attack on Cuba violates international law says UN chief'
+    data: '28 de dezembro de 2026'
+    url: https://news.un.org/en/story/2026/12/1169081
+    tipo: primaria
+  - id: fox-irao
+    entidade: 'Fox News'
+    titulo: 'UN Secretary-General António Guterres congratulates Iran on anniversary'
+    data: 'fevereiro de 2026'
+    url: https://www.foxnews.com/world/un-chief-blasted-abjectly-tone-deaf-over-message-iran-marking-revolution-anniversary
+    tipo: secundaria
+  - id: onu-putin
+    entidade: 'ONU'
+    titulo: 'Guterres reitera a Putin que la invasión rusa viola la Carta de las Naciones Unidas'
+    data: 'outubro de 2024'
+    url: https://news.un.org/es/story/2024/10/1533791
+    tipo: primaria
+  - id: nav
+    entidade: 'Fox News'
+    titulo: 'Ukraine, others furious at UN chief for meeting Putin at BRICS summit'
+    data: 'outubro de 2024'
+    url: https://www.foxnews.com/world/ukraine-others-furious-un-chief-meeting-putin-brics-summit
+    tipo: secundaria
+  - id: onu-vacuo
+    entidade: 'ONU'
+    titulo: 'Israel-Palestine: Protection of civilians ''must be paramount'' in war Guterres tells Security Council'
+    data: '24 de outubro de 2023'
+    url: https://news.un.org/en/story/2023/10/1142742
+    tipo: primaria
+  - id: hamas
+    entidade: 'Human Rights Watch'
+    titulo: 'Questions and Answers: The Hamas-Led Armed Groups October 7, 2023 Assault on Israel'
+    data: '17 de julho de 2024'
+    url: https://www.hrw.org/news/2024/07/17/questions-and-answers-hamas-led-armed-groups-october-7-2023-assault-israel
+    tipo: secundaria

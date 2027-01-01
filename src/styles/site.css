@@ -71,6 +71,11 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .categorias a .nota { font-size: 10.5px; line-height: 1; transform: translateY(-4px); }
 .categorias a:hover { text-decoration: underline; }
 .categorias a[aria-current] { color: var(--acento); font-weight: 600; box-shadow: inset 0 -2px var(--acento); }
+/* Com ecrã tátil, as categorias ficam numa linha que desliza com o dedo, em todas as páginas. */
+@media (pointer: coarse) {
+  .categorias, .categorias.centro { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }
+  .categorias a { flex: none; }
+}
 .titulo-categoria .nota { font: 400 14px/1.5 'Libre Franklin Variable', Arial, sans-serif; letter-spacing: 0; white-space: nowrap; }
 .titulo-categoria { font: 700 clamp(32px, 4.2vw, 50px)/1.12 var(--serif); letter-spacing: -0.015em; padding-top: 32px; }
 
@@ -276,11 +281,13 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .ultimas .titulos li:first-child { border-top: 0; padding-top: 10px; }
 .titulos .tema { font-size: 13px; }
 .titulos h3 { font: 600 18px/1.3 var(--serif); text-wrap: pretty; }
-.rigor { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: 13px; white-space: nowrap; }
-.rigor .segmentos { gap: 2px; }
-.rigor .segmentos i { flex: none; width: 8px; height: 6px; border-color: var(--suave); }
-.rigor .segmentos i.cheio { background: var(--suave); }
-.rigor .segmentos i.meio { background: linear-gradient(to right, var(--suave) 50%, transparent 50%); }
+/* O índice dos títulos pequenos: o mesmo desenho do índice do artigo, em ponto pequeno. */
+.rigor { font-size: 13px; white-space: nowrap; }
+.indice.rigor { gap: 5px; max-width: none; margin-top: 2px; }
+.indice.rigor p { gap: 6px; }
+.indice.rigor strong { font-size: 22px; }
+.indice.rigor .segmentos { gap: 2px; width: 132px; }
+.indice.rigor .segmentos i { height: 5px; }
 .seccoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
 /* Cabeçalho, as quatro linhas do artigo e os outros títulos alinham com os da categoria ao lado. */
 .tematica { position: relative; display: grid; grid-row: span 6; grid-template: subgrid / minmax(0, 1fr); border-top: 1px solid var(--tinta); padding: 6px 0 40px; }
@@ -316,9 +323,6 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
   .tematica .destaque h3 { font-size: 24px; }
   .tematica .destaque .lead { -webkit-line-clamp: 3; }
   .pontos li { grid-template-columns: minmax(0, 1fr); }
-  /* No telemóvel, as categorias ficam numa linha que desliza, para o destaque aparecer logo. */
-  .categorias.centro { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }
-  .categorias.centro a { flex: none; }
   .capa-afirmacoes .cartao:nth-child(n + 4) { display: none; }
 }
 .grelha { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); column-gap: 40px; }

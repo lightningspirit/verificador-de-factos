@@ -4,6 +4,11 @@ import type { Item } from '../lib/verificacoes';
 interface Props { v: Item }
 const { indice } = Astro.props.v.resultado;
 ---
-<p class="rigor nota">
-  {indice === null ? 'Sem índice' : <><span>Índice {numero(indice)} de {INDICE_MAXIMO}</span><span class="segmentos" aria-hidden="true">{segmentos(indice).map((s) => <i class={s} />)}</span></>}
-</p>
+{indice === null ? (
+  <p class="rigor nota">Sem índice</p>
+) : (
+  <div class="indice rigor" role="img" aria-label={`Índice de rigor: ${numero(indice)} de ${INDICE_MAXIMO}`}>
+    <p><strong>{numero(indice)}</strong> de {INDICE_MAXIMO} · índice de rigor</p>
+    <div class="segmentos">{segmentos(indice).map((s) => <i class={s} />)}</div>
+  </div>
+)}

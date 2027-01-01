@@ -23,6 +23,7 @@ dadosAte: 2027-01-01
 limites:
   - "Os dados são da semana de 21 a 27 de dezembro, que inclui o Natal. Podem ser revistos. Referem-se, em geral, a Portugal continental."
   - "O relatório n.º 212 tem trocas de semana em algumas páginas: indica «semana 51» em valores que correspondem à semana 52. Comparámos com o relatório n.º 211."
+  - "O relatório n.º 212 não mostra a proporção de consultas por síndrome gripal: repete por lapso os dados das urgências. A subida vem só da conclusão da DGS."
   - "Os dados de mortalidade por doenças respiratórias são da semana 51 e os da situação na Europa são da semana 50."
   - "Não abrimos o boletim do INSA nem os dados originais das urgências. Usámos os relatórios da DGS."
   - "As recomendações de saúde da DGS, como usar a Linha SNS24 ou máscara, não são afirmações de facto e não foram classificadas."
@@ -31,7 +32,7 @@ afirmacoes:
     classificacao: confirmada
     explicacao: >-
       A DGS indica uma tendência crescente da atividade gripal e mais casos notificados de Covid-19: 1,7 por 100 mil
-      habitantes em sete dias, mais 30,8% do que na semana anterior. A incidência da Covid-19 continua baixa.
+      habitantes em sete dias, mais 30,8% do que na semana anterior.
     fontes: [r212]
     central: true
     destaque: true
@@ -39,7 +40,8 @@ afirmacoes:
     classificacao: confirmada
     explicacao: >-
       As consultas médicas caíram 44,1%, para 417.117, numa semana com o feriado de Natal. A proporção por infeção
-      respiratória aguda subiu para 4,9% e por síndrome gripal para 1,01%.
+      respiratória aguda subiu para 4,9%. Para a síndrome gripal, o resumo do relatório diz que subiu, mas não há um
+      valor fiável: a página das consultas repete o gráfico e o valor das urgências (1,01%).
     fontes: [r212]
   - texto: "Houve menos procura da Linha SNS24 e do INEM"
     classificacao: confirmada

@@ -67,6 +67,19 @@ const pesquisa = {
   },
 };
 
+// O CSS tem um nome fixo. Durante uma publicação, a página pode vir de uma versão e o CSS de outra:
+// com um hash no nome, o pedido dava 404 e a página ficava sem estilos.
+const nomes = {
+  build: {
+    rolldownOptions: {
+      output: {
+        assetFileNames: ({ names }) =>
+          names.some((n) => n.endsWith('.css')) ? '_astro/[name][extname]' : '_astro/[name].[hash][extname]',
+      },
+    },
+  },
+};
+
 export default defineConfig({
   integrations: [naoIndexar, enderecosAntigos, pesquisa],
   site: SITE.url,
@@ -74,5 +87,5 @@ export default defineConfig({
   trailingSlash: 'always',
   // Nada em linha: a política de segurança em public/_headers só aceita ficheiros do próprio site.
   build: { inlineStylesheets: 'never' },
-  vite: { build: { assetsInlineLimit: 0 } },
+  vite: { build: { assetsInlineLimit: 0 }, environments: { prerender: nomes, client: nomes } },
 });

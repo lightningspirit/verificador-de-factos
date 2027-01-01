@@ -1,9 +1,9 @@
-titulo: Cerca de 20% dos imigrantes receberam prestações sociais em 2025, e não «25 a 30%»
+titulo: Sem contar pensões, cerca de 20% dos imigrantes receberam prestações sociais em 2025, e não «25 a 30%»
 tema: Imigração
 verificadoEm: 2026-12-31
 resumo: >-
   O Chega estima que 25 a 30% dos imigrantes recebem prestações sociais. Os dados oficiais apontam para cerca de 20% ao longo
-  de 2025 e 13% num só mês. A descida do RSI nos Açores é real, mas já vinha de 2018, e os dados não mostram a parte do Chega. É também verdade que há
+  de 2025 e 13% num só mês, sem contar pensões. A descida do RSI nos Açores é real, mas já vinha de 2018, e os dados não mostram a parte do Chega. É também verdade que há
   apoios sem descontos prévios.
 artigo:
   titulo: Chega exige limitação de apoios para imigrantes como condição para viabilizar Prestação Social Única
@@ -23,7 +23,9 @@ limites:
   - O índice avalia as afirmações de André Ventura e do Chega que o artigo cita. O artigo atribui-as corretamente, mas não as confronta com dados.
   - Só três afirmações são verificáveis. Por isso, a página não tem índice.
   - Não encontrámos a origem da estimativa do Chega. O artigo não a indica.
-  - Os números de beneficiários vêm do Ministério do Trabalho e foram lidos no Observador e na RTP. As percentagens são cálculos nossos.
+  - Lemos a afirmação do Chega como apoios sociais, sem pensões, porque os exemplos dados são abonos e RSI. Não encontrámos dados sobre quantos estrangeiros recebem só uma pensão. Com eles, a percentagem seria maior do que 20,5%. Os residentes com 65 ou mais anos são 6,3% do total. Se todos recebessem uma pensão e nenhum outro apoio, seriam perto de 27%. É um máximo improvável, mas não inclui quem recebe pensão antes dos 65 anos.
+  - O estudo do Observatório das Migrações não diz que o número de beneficiários deixa de fora as pensões. Concluímos isso porque o valor total, 822 milhões de euros, é igual ao do quadro do Conselho das Finanças Públicas, que não tem pensões.
+  - O total de beneficiários do ano vem do Observatório das Migrações, com dados da Segurança Social. O valor de dezembro foi lido na RTP e o do RSI no Observador. As percentagens são cálculos nossos.
   - O total de beneficiários conta quem recebeu algum apoio durante o ano. Alguns já podem ter saído do país. O abono de uma criança também ajuda a família, que não entra na conta.
   - Não avaliámos a proposta de exigir cinco anos de contribuições. É uma opção política.
 pessoas:
@@ -35,11 +37,12 @@ afirmacoes:
     citado: André Ventura
     classificacao: incorreta
     explicacao: >-
-      Em 2025, 324,6 mil estrangeiros receberam alguma prestação. São 20,5% dos 1.585.854 residentes que a AIMA
+      Em 2025, 324,6 mil estrangeiros receberam alguma prestação, sem contar pensões. São 20,5% dos 1.585.854 residentes que a AIMA
       conta. Só em dezembro, foram 213 mil, ou 13,4%. A percentagem só chega a 29% se dividirmos pelos
       contribuintes, e não por todos os imigrantes. O RSI chegou a 11.756 estrangeiros, menos de 1%. O valor mais
-      baixo da estimativa, 25%, está 22% acima do valor oficial.
-    fontes: [observador-perfil, rtp-ss, aima-2025]
+      baixo da estimativa, 25%, está 22% acima do valor oficial. Não há dados sobre quem recebe só uma pensão. Com essas
+      pessoas, a percentagem seria maior, mas o Chega fala de abonos e de RSI.
+    fontes: [om, cfp, observador-perfil, rtp-ss, aima-2025]
     central: true
     destaque: true
   - texto: Há imigrantes que recebem apoios sem descontarem
@@ -48,7 +51,7 @@ afirmacoes:
     explicacao: >-
       Alguns apoios dependem dos rendimentos ou da família, e não dos descontos. É assim também para os portugueses. Em 2025, os
       estrangeiros receberam 392 milhões de euros desse tipo, sobretudo prestações familiares, e 430 milhões do regime
-      contributivo. Descontaram 4.149 milhões.
+      contributivo, sem contar pensões. Descontaram 4.149 milhões.
     fontes: [cfp]
     destaque: true
   - texto: Nos Açores, «conseguimos baixar em 40%» o Rendimento Social de Inserção
@@ -72,6 +75,12 @@ afirmacoes:
       desceu 5,2 milhões de euros entre 2020 e 2022, mas não diz para onde foi esse valor.
     fontes: [tribunal-contas]
 fontes:
+  - id: om
+    entidade: Observatório das Migrações
+    titulo: O contributo financeiro das pessoas de nacionalidade estrangeira para a Segurança Social, 2015–2025
+    data: março de 2026
+    url: https://om.aima.gov.pt/wp-content/uploads/2026/03/pessoas_de_nacionalidade_estrangeira_Seguranca_Social.pdf
+    tipo: primaria
   - id: observador-perfil
     entidade: Observador
     titulo: Quem são os contribuintes estrangeiros, onde trabalham e o que recebem da Segurança Social?
@@ -114,3 +123,7 @@ correcoes:
       «25 a 30%» passou de enganadora a incorreta: o desvio é superior a 20%. «Conseguimos baixar em 40%» passou
       de confirmada a enganadora: a descida já vinha de 2018. A página deixou de ter índice (era 7): o método 1.3
       exige pelo menos cinco afirmações verificáveis.
+  - data: 2027-01-01
+    descricao: >-
+      Acrescentámos, também no título, que os 20,5% e os 822 milhões de euros (430 + 392) não contam pensões, e que não há
+      dados sobre quem recebe só uma pensão. Juntámos o estudo do Observatório das Migrações. As classificações não mudaram.

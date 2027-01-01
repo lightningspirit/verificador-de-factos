@@ -81,6 +81,7 @@ Um mito é uma ideia que circula sem autor nem data. Uma verificação trata de 
 - `afirmacoes` liga afirmações já verificadas, como `<id da verificação>#<número>`. A verificação mostra a ligação ao mito. Se mudares a ordem ou a classificação dessas afirmações, procura o `<id>` também em `src/content/mitos/`.
 - `nascimento` (opcional) é a infografia interativa do mito da nacionalidade: as condições de cada país estão no ficheiro e a conta está em `src/lib/nascimento.ts`. Os estados distinguem-se por preto, linha dupla e cinzento, sempre com o nome escrito.
 - `cronologia` (opcional) é a cronologia interativa do mito da ida à Lua: os marcos estão no ficheiro, do mais antigo para o mais recente, e os filtros em `src/lib/cronologia.ts`. Cada marco tem data, países e fontes. O quadrado cheio é uma missão à Lua, sempre com a etiqueta escrita. Só o marco de que a página trata fica invertido.
+- `intensidade` (opcional) é a infografia interativa do mito do 5G: compara fontes de radiação na mesma grandeza, em watts por metro quadrado, sempre com a distância. Os valores estão no ficheiro e as contas em `src/lib/intensidade.ts`. Não juntes valores noutra grandeza, como a SAR de um telemóvel: vão para `notas`. O limite legal só aparece nas ondas de rádio.
 - No telemóvel, «Método» sai do menu e fica no rodapé, para o menu caber numa linha.
 - Criar ou mudar um mito espera pelo responsável. Um mito por pull request, e não o juntes ao de uma verificação nova.
 

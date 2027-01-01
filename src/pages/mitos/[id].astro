@@ -6,6 +6,7 @@ import Classe from '../../components/Classe.astro';
 import Cronologia from '../../components/Cronologia.astro';
 import ComTermos from '../../components/ComTermos.astro';
 import Definicoes from '../../components/Definicoes.astro';
+import Intensidade from '../../components/Intensidade.astro';
 import Nascimento from '../../components/Nascimento.astro';
 import { ligador } from '../../lib/glossario';
 import { todosTermos } from '../../lib/glossario-site';
@@ -54,6 +55,7 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
     </section>
 
     {d.nascimento && <Nascimento dados={d.nascimento} ordem={ordem} />}
+    {d.intensidade && <Intensidade dados={d.intensidade} ordem={ordem} />}
 
     <div class="colunas">
       {blocos.map((b) => (

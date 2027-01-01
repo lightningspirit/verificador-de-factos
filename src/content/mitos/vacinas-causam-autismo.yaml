@@ -16,8 +16,8 @@ provas:
   - texto: Em 2025, um comité da OMS analisou 31 estudos publicados desde 2010. Concluiu que não há uma relação de causa.
     fontes: [oms]
 verdade:
-  texto: Há crianças que mostram os primeiros sinais de autismo depois de uma vacina. No estudo de 1998, os pais de oito crianças ligaram as duas coisas. Mas uma coisa acontecer depois da outra não mostra que a primeira causou a segunda.
-  fontes: [lancet]
+  texto: O estudo de 1998 existiu, e os pais de oito das 12 crianças associaram mudanças de comportamento à vacina. Mas uma coisa acontecer depois da outra não mostra que a primeira causou a segunda. Em 2011, uma investigação publicada na revista BMJ concluiu que o estudo era fraudulento.
+  fontes: [lancet, pbs]
 origem:
   texto: Em 1998, um estudo com 12 crianças, na revista The Lancet, sugeriu que a vacina MMR podia causar autismo. Causou alarme em vários países, e alguns pais deixaram de vacinar os filhos. A revista retirou-o em 2010.
   fontes: [lancet, retirado, pbs]

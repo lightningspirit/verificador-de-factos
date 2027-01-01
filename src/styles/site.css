@@ -693,6 +693,81 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 }
 @media (forced-colors: active) { .base .int-nome b { text-decoration: underline; } .int-chave.maior { background: CanvasText; } }
 
+/* Evolução: linhas por ano. Distinguem-se pela espessura, pelo tracejado e pelo nome ao lado, nunca só pela cor. */
+.numeros, .fatores, .explicacoes { display: grid; gap: 32px; }
+.numeros > .resposta, .fatores > .resposta, .explicacoes > .resposta { max-width: 44em; }
+.resposta p.nota { font: 14px/1.5 'Libre Franklin Variable', Arial, sans-serif; }
+.evolucao { display: grid; gap: 16px; min-width: 0; margin: 0; border-top: 1px solid var(--linha); padding-top: 20px; }
+.evolucao figcaption { display: grid; gap: 8px; max-width: 44em; }
+.evolucao h3 { font: 600 22px/1.25 var(--serif); text-wrap: balance; }
+.evolucao figcaption p { font: 18px/1.5 var(--serif); }
+.evolucao > .nota { max-width: 70ch; }
+.ev-controlos { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 40px; font-size: 15px; font-weight: 600; }
+.ev-controlos select { min-height: 44px; margin-left: 8px; padding: 0 10px; font: inherit; color: inherit; background: var(--fundo); border: 1px solid var(--linha-media); border-radius: 0; }
+.ev-ano { display: flex; flex: 1 1 300px; align-items: center; gap: 12px; max-width: 520px; }
+.ev-ano output { min-width: 2.6em; font-variant-numeric: tabular-nums; }
+.ev-ano input { flex: 1; min-width: 0; height: 44px; margin: 0; accent-color: var(--acento); cursor: pointer; }
+.ev-corpo { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px 48px; align-items: start; }
+.ev-quadro { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 8px 10px; }
+.ev-quadro .nota { grid-column: 1 / -1; font-size: 13px; }
+.ev-quadro svg { width: 100%; overflow: visible; }
+.ev-valores, .ev-plano { height: 300px; }
+.ev-plano { touch-action: pan-y; cursor: crosshair; }
+.ev-anos { grid-column: 2; height: 20px; }
+.ev-quadro text { fill: var(--suave); font-size: 13px; font-variant-numeric: tabular-nums; }
+.ev-marca { stroke: var(--linha); }
+.ev-cursor { stroke: var(--linha-media); stroke-dasharray: 2 3; }
+.evolucao path, .ev-chave line { fill: none; stroke: var(--tinta); stroke-width: 3; }
+.evolucao path.segunda, .ev-chave .segunda { stroke-width: 2; stroke-dasharray: 7 4; }
+.evolucao path.terceira, .ev-chave .terceira { stroke: var(--suave); stroke-width: 1.5; }
+.evolucao path.resto, .ev-chave .resto { stroke: var(--linha-media); stroke-width: 1; opacity: 0.6; }
+.evolucao circle { fill: var(--tinta); stroke: var(--fundo); stroke-width: 2; }
+.evolucao circle.segunda { fill: var(--fundo); stroke: var(--tinta); }
+.evolucao circle.terceira { fill: var(--suave); }
+.evolucao circle.resto { display: none; }
+.ev-legenda { display: grid; gap: 6px; }
+.ev-legenda .nota { font-size: 13px; }
+.ev-legenda ul { list-style: none; padding: 0; }
+.ev-legenda li { border-top: 1px solid var(--linha); font-size: 15px; }
+.ev-legenda li > * { display: flex; align-items: center; gap: 10px; min-height: 40px; }
+.ev-legenda label { min-height: 44px; cursor: pointer; }
+.ev-legenda input { flex: none; width: 18px; height: 18px; margin: 0; accent-color: var(--acento); }
+.ev-legenda b { margin-left: auto; font-variant-numeric: tabular-nums; }
+.ev-legenda .principal, .ev-legenda .segunda { font-weight: 600; }
+.ev-chave { flex: none; width: 28px; height: 12px; }
+.ev-tabela summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--acento); font-size: 15px; font-weight: 600; cursor: pointer; }
+.ev-tabela summary::before { content: '+'; width: 16px; }
+.ev-tabela[open] summary::before { content: '−'; }
+.ev-tabela > div { max-height: 420px; overflow: auto; border: 1px solid var(--linha); }
+.ev-tabela table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.ev-tabela caption { padding: 10px 12px; text-align: left; }
+.ev-tabela th, .ev-tabela td { padding: 8px 12px; border-top: 1px solid var(--linha); text-align: right; }
+.ev-tabela th:first-child { text-align: left; }
+.grupos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 64px; }
+.grupos h3 { font: 600 22px/1.25 var(--serif); margin-bottom: 12px; }
+.grupos ul { list-style: none; padding: 0; }
+.grupos li { display: grid; gap: 6px; border-top: 1px solid var(--linha); padding: 12px 0 16px; }
+.grupos li p:first-child { font-size: 16px; }
+/* Explicações em debate: três colunas iguais. Cada barra é o total das vendas, e a parte cheia tem o nome e o valor escritos por cima. */
+.grupos.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px; }
+.tres h4 { font: 600 14px/1.4 'Libre Franklin Variable', Arial, sans-serif; margin: 20px 0 8px; }
+.tres p { font-size: 16px; }
+.partes { display: grid; gap: 16px; max-width: 44em; margin: 0; }
+.partes h3 { font: 600 22px/1.25 var(--serif); }
+.partes dl { display: grid; gap: 24px; margin: 0; }
+.partes dl > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 16px; font-size: 16px; }
+.partes dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.partes .resto { color: var(--suave); font-weight: 400; font-size: 14px; }
+.partes svg { grid-column: 1 / -1; width: 100%; height: 20px; border: 1px solid var(--tinta); }
+.partes .todo { fill: var(--fundo); }
+.partes .parte { fill: var(--tinta); }
+@media (max-width: 800px) {
+  .grupos.tres { grid-template-columns: minmax(0, 1fr); }
+  .ev-corpo, .grupos { grid-template-columns: minmax(0, 1fr); }
+  .ev-valores, .ev-plano { height: 240px; }
+}
+@media (forced-colors: active) { .evolucao path, .ev-chave line { stroke: CanvasText; } }
+
 /* Cronologia: marcos por data, com filtros por país. O quadrado cheio é uma missão à Lua, e a etiqueta diz o mesmo por escrito. */
 .cronologia { display: grid; gap: 20px; }
 .cronologia > h2 { margin: 0; }

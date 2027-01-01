@@ -65,6 +65,11 @@ Uma categoria diz de que área é o artigo. Uma temática responde a perguntas s
 - Se há várias posições, liga afirmações de todas as que já verificámos.
 - As afirmações indicam-se como `<id da verificação>#<número>` e aparecem por data do artigo, da mais recente para a mais antiga. A ordem no ficheiro não conta.
 - Uma temática não tem índice, nem contagem por pessoa.
+- `numeros` (opcional) junta dados que não vêm de artigos verificados: gráficos interativos (`graficos`), explicações em debate (`explicacoes`) e factos por fator (`fatores`). O formato está em `src/lib/esquema-numeros.ts`. Fica em secções próprias, sem classificação. As `respostas` continuam a usar só as verificações ligadas.
+  - Cada gráfico e cada ponto têm fonte, e um gráfico precisa de uma primária. Abre todas as fontes. Não uses valores lidos num gráfico ou num excerto de pesquisa.
+  - Usa a mesma série em todos os anos. A `leitura` descreve o que se vê, sem dizer a causa.
+  - Em `explicacoes`, todas têm a mesma estrutura: o que se diz, o que mostram os dados e o que falta saber. Não escolhas uma. Separa o domicílio fiscal da nacionalidade, e «empresas» de «fundos».
+  - As linhas distinguem-se pelo traço e pelo nome, sem cor. O gráfico está em `src/scripts/evolucao.ts` e as contas em `src/lib/evolucao.ts`.
 - Se corrigires uma verificação e mudares a ordem, o número ou a classificação das afirmações, procura o `<id>` em `src/content/tematicas/` e revê os números e as respostas.
 - Criar ou mudar uma temática espera pelo responsável. Não a juntes ao pull request de uma verificação nova: esse deixa de poder ter merge automático.
 

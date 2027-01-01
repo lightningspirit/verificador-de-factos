@@ -22,7 +22,7 @@ dadosAte: 2027-01-01
 limites:
   - Nas declarações, «confirmada» significa que a pessoa disse a frase. Não significa que o conteúdo é verdadeiro.
   - Os tweets foram lidos no serviço oficial de incorporação do X, que corta o texto longo.
-  - Não abrimos o estudo do CEPR, que atribui a subida da mortalidade infantil sobretudo às sanções impostas desde 2017.
+  - Não é possível medir quanto da subida da mortalidade infantil se deve às sanções e quanto a outras causas.
   - O Governo cubano usa 9,2 no discurso na ONU, em maio, e 9,9 em junho e em dezembro.
   - «Castigo colectivo» e outras apreciações de Rodríguez são opiniões e não foram classificadas.
 pessoas:
@@ -49,11 +49,12 @@ afirmacoes:
     citado: Bruno Rodríguez
     classificacao: enganadora
     explicacao: >-
-      A taxa de 9,9 é de 2025 e o cerco petrolífero começou em 2026, por isso não a explica. A subida já vinha
-      de trás: 4,9 em 2020 e 7,1 em 2024. Nesse período, Cuba teve também forte emigração e perdeu 24,8% dos
-      profissionais de saúde entre 2021 e 2024. As sanções dos EUA anteriores podem ter contribuído, mas o
-      artigo não separa os efeitos.
-    fontes: [pmc, minsap-2025, ordem-14380]
+      A taxa de 9,9 é de 2025 e o cerco petrolífero começou em 2026, por isso não a mostra. A subida já vinha
+      de trás: 4,9 em 2020 e 7,1 em 2024. Um estudo do CEPR diz que as sanções desde 2017 tiveram muito
+      provavelmente um papel importante, mas que ainda não há dados para medir o efeito do cerco de 2026.
+      Nesses anos, Cuba teve também a pandemia, forte emigração e perdeu 24,8% dos profissionais de saúde
+      entre 2021 e 2024.
+    fontes: [cepr, pmc, minsap-2025, ordem-14380]
     destaque: true
   - texto: A sobrevivência das crianças com cancro caiu de 85% para 65%
     citado: Bruno Rodríguez
@@ -106,6 +107,12 @@ fontes:
     entidade: OnCubaNews, com dados do Ministério da Saúde de Cuba
     titulo: 'Cuba reporta otro año de aumento en la tasa de mortalidad infantil: 9,9 al cierre de 2025'
     url: https://oncubanews.com/cuba/ciencia/salud-en-cuba/cuba-reporta-otro-ano-de-aumento-en-la-tasa-de-mortalidad-infantil/
+    tipo: secundaria
+  - id: cepr
+    entidade: CEPR
+    titulo: US Sanctions and the Sharp Rise in Infant Mortality in Cuba
+    data: 27 de abril de 2026
+    url: https://cepr.net/publications/us-sanctions-and-the-sharp-rise-in-infant-mortality-in-cuba/
     tipo: secundaria
   - id: pmc
     entidade: PubMed Central

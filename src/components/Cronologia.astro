@@ -1,0 +1,54 @@
+---
+import { dataMarco, GRUPOS, grupoDe, porDecada } from '../lib/cronologia';
+import type { Mito } from '../lib/mitos';
+const { dados, ordem } = Astro.props as { dados: NonNullable<Mito['cronologia']>; ordem: Map<string, number> };
+const conta = (id: string) => dados.marcos.filter((m) => m.paises.some((p) => grupoDe(p) === id)).length;
+---
+<section class="seccao cronologia" data-cronologia>
+  <h2>{dados.titulo}</h2>
+  <p class="lead">{dados.intro}</p>
+  <div class="cron-filtros" data-filtros hidden>
+    <div class="cron-paises" role="group" aria-label="Países a mostrar">
+      {GRUPOS.map((g) => <button type="button" aria-pressed="true" data-grupo={g.id}>{g.nome} <span class="nota">{conta(g.id)}</span></button>)}
+    </div>
+    <div class="opcoes">
+      <label><input type="checkbox" data-so-lua autocomplete="off" /> Só missões à Lua</label>
+      <label><input type="checkbox" data-so-pessoas autocomplete="off" /> Só com pessoas a bordo</label>
+    </div>
+    <p class="cron-total" aria-live="polite"><strong data-total>{dados.marcos.length}</strong> <span data-total-nome>marcos</span></p>
+    <button type="button" data-abrir="abrir">Abrir todos</button>
+  </div>
+  <p class="cron-legenda nota" aria-hidden="true"><span class="cron-marca lua"></span> Missão à Lua <span class="cron-marca"></span> Outro marco</p>
+  <div class="cron-decadas">
+    {porDecada(dados.marcos).map(([dec, marcos]) => (
+      <section class="decada" data-decada aria-labelledby={`decada-${dec}`}>
+        <h3 id={`decada-${dec}`}><span class="so-leitor">Década de </span>{dec}</h3>
+        <ol>
+          {marcos.map((m) => (
+            <li class:list={['marco', { lua: m.lua, principal: m.destaque }]} data-marco={JSON.stringify({ paises: m.paises, lua: m.lua, pessoas: m.pessoas })}>
+              <details open={m.destaque}>
+                <summary>
+                  <time datetime={m.data}>{dataMarco(m.data)}</time>
+                  <span class="cron-titulo">{m.titulo}</span>
+                  <span class="cron-etiquetas">
+                    {m.paises.map((p) => <span class="etiqueta pais">{p}</span>)}
+                    {m.lua && <span class="etiqueta">Lua</span>}
+                    {m.pessoas && <span class="etiqueta">Com pessoas</span>}
+                    {m.destaque && <span class="etiqueta">Esta página</span>}
+                  </span>
+                </summary>
+                <div class="cron-texto">
+                  <p>{m.texto}</p>
+                  <p class="nota">{m.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {m.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#fonte-${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>
+                </div>
+              </details>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+    <p class="nota" data-vazio hidden>Nenhum marco com estes filtros. Escolhe pelo menos um país.</p>
+  </div>
+  <p class="nota">{dados.criterio}</p>
+</section>
+<script>import '../scripts/cronologia';</script>

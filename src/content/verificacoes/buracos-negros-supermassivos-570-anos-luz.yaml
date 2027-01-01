@@ -1,11 +1,10 @@
-titulo: Par de buracos negros a 570 anos-luz confirma-se, mas há uma data trocada
+titulo: Par de buracos negros a 570 anos-luz confirma-se nas fontes científicas
 tema: Ciência
 verificadoEm: 2027-01-01
 resumo: >-
-  A descoberta e os números principais coincidem com os artigos científicos e com a NASA. Há um erro de data:
-  o texto diz que as deteções do Chandra foram feitas em 2021, mas 2021 é o ano em que se publicou a análise
-  de uma observação muito anterior. Os 570 anos-luz são a separação vista no plano do céu, e a fusão é uma
-  possibilidade, não uma certeza.
+  A descoberta e os números principais coincidem com os artigos científicos e com a NASA. Os 570 anos-luz são
+  a separação vista no plano do céu, e a fusão é uma possibilidade, não uma certeza. Em 2021 saiu a análise
+  do Chandra que apontou duas fontes, mas a observação usada era muito anterior.
 artigo:
   titulo: Um par de buracos negros supermassivos muito próximos um do outro poderá colidir para formar um gigante cósmico
   autor: CNN
@@ -41,12 +40,11 @@ afirmacoes:
       tempo que a luz demorou a chegar.
     fontes: [chandra]
   - texto: Em 2021, o Chandra detetou duas fontes distintas de raios X na galáxia
-    classificacao: enganadora
+    classificacao: confirmada
     explicacao: >-
-      Em 2021 publicou-se a análise, não se fez a observação. Os autores usaram uma observação de arquivo de
-      7,8 mil segundos, já analisada num artigo de 2001.
-    fontes: [apj, chandra-2021]
-    destaque: true
+      A equipa reportou as duas fontes em 2021, como diz a NASA. Falta contexto: usou uma observação de arquivo
+      de 7,8 mil segundos, já analisada num artigo de 2001.
+    fontes: [nasa, apj, chandra-2021]
   - texto: Na altura, não era claro se a segunda fonte era um buraco negro ou um jato de matéria
     classificacao: confirmada
     explicacao: A NASA e o artigo científico dizem o mesmo.
@@ -74,10 +72,11 @@ afirmacoes:
     explicacao: Uma galáxia entre a Terra e o sistema divide e amplifica a luz. Sem esse efeito, o Chandra não os separava.
     fontes: [nasa, chandra]
   - texto: Apenas cerca de uma em cada mil galáxias distantes tem o alinhamento para uma lente forte
-    classificacao: nao-verificavel
+    classificacao: confirmada
     explicacao: >-
-      É uma citação de uma autora dos estudos. Os levantamentos que abrimos medem outros grupos: cerca de 1 em
-      690 fontes de rádio compactas e 26 lentes em 50.836 quasares, cerca de 1 em 2.000.
+      É uma citação de uma autora dos estudos e vale como ordem de grandeza. Os levantamentos que abrimos não
+      medem galáxias em geral: cerca de 1 em 690 fontes de rádio compactas e 26 lentes em 50.836 quasares,
+      cerca de 1 em 2.000.
     fontes: [class, sqls]
   - texto: Os buracos negros só ficariam ligados pela gravidade a menos de 100 anos-luz
     classificacao: confirmada

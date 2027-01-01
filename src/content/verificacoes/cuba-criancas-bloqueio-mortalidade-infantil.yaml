@@ -4,7 +4,7 @@ verificadoEm: 2027-01-01
 resumo: >-
   A mortalidade infantil subiu de facto de 4,0 em 2018 para 9,9 em 2025, segundo o Ministério da Saúde de Cuba.
   Mas é enganador apresentar essa subida como efeito do cerco petrolífero: este começou em 2026.
-  A queda de 85% para 65% na sobrevivência de crianças com cancro só tem fontes do Governo cubano.
+  A queda de 85% para 65% na sobrevivência de crianças com cancro vem do Governo cubano e não tem dados publicados.
 artigo:
   titulo: Crianças cubanas são «vítimas directas» do bloqueio norte-americano
   autor: AbrilAbril
@@ -21,7 +21,7 @@ acesso:
 dadosAte: 2027-01-01
 limites:
   - Nas declarações, «confirmada» significa que a pessoa disse a frase. Não significa que o conteúdo é verdadeiro.
-  - Os tweets foram lidos no serviço oficial de incorporação do X, que corta o texto longo.
+  - Os tweets foram lidos no serviço oficial de incorporação do X, que mostra só o início. As frases citadas estão nessa parte.
   - Não é possível medir quanto da subida da mortalidade infantil se deve às sanções e quanto a outras causas.
   - O Governo cubano usa 9,2 no discurso na ONU, em maio, e 9,9 em junho e em dezembro.
   - «Castigo colectivo» e outras apreciações de Rodríguez são opiniões e não foram classificadas.
@@ -50,8 +50,8 @@ afirmacoes:
     classificacao: enganadora
     explicacao: >-
       A taxa de 9,9 é de 2025 e o cerco petrolífero começou em 2026, por isso não a mostra. A subida já vinha
-      de trás: 4,9 em 2020 e 7,1 em 2024. Um estudo do CEPR diz que as sanções desde 2017 tiveram muito
-      provavelmente um papel importante, mas que ainda não há dados para medir o efeito do cerco de 2026.
+      de trás: 4,9 em 2020 e 7,1 em 2024. Um estudo do CEPR conclui que o endurecimento das sanções desde 2017
+      é quase certamente a causa principal, mas diz que ainda não há dados para medir o efeito do cerco de 2026.
       Nesses anos, Cuba teve também a pandemia, forte emigração e perdeu 24,8% dos profissionais de saúde
       entre 2021 e 2024.
     fontes: [cepr, pmc, minsap-2025, ordem-14380]
@@ -60,17 +60,18 @@ afirmacoes:
     citado: Bruno Rodríguez
     classificacao: nao-verificavel
     explicacao: >-
-      O artigo escreve «esperança de vida», mas o número é uma taxa de sobrevivência. Só o Governo cubano o
-      publicou, e o diretor da OMS repetiu-o. Não encontrámos a série de dados. Em junho, uma oncologista cubana
-      falou numa queda de mais de 75% para cerca de 65%.
-    fontes: [relatorio-minrex, aljazeera, oncologista]
+      O artigo escreve «esperança de vida», mas o número é uma taxa de sobrevivência. A queda de 85% para 65%
+      vem do Governo cubano e não encontrámos a série de dados. Um perfil da OPAS, com dados recolhidos em 2025,
+      antes do cerco, já indicava 65,4% de sobrevivência a cinco anos, dos 0 aos 14 anos. Em abril, uma
+      oncologista cubana falou numa queda de mais de 75% para cerca de 65%.
+    fontes: [relatorio-minrex, aljazeera, opas-cancro, oncologista]
     destaque: true
   - texto: Marco Rubio afirma que os EUA não bloqueiam a entrada de petróleo em Cuba
     citado: Bruno Rodríguez
     classificacao: confirmada
     explicacao: >-
-      Rubio negou várias vezes um bloqueio petrolífero, por exemplo num vídeo de 20 de maio. Um fact-check do
-      PolitiFact classifica essa frase como meia verdade.
+      Rubio negou um bloqueio petrolífero, por exemplo num vídeo de 20 de maio. Um fact-check do PolitiFact
+      classifica essa frase como meia verdade.
     fontes: [wral, tweet-5-junho]
   - texto: A ordem executiva de 29 de janeiro autorizou tarifas contra países que forneçam petróleo a Cuba
     citado: Bruno Rodríguez
@@ -131,6 +132,11 @@ fontes:
     data: 24 de novembro de 2026
     url: https://www.aljazeera.com/news/2026/11/24/who-chief-visits-cuba-as-healthcare-system-deteriorates
     tipo: secundaria
+  - id: opas-cancro
+    entidade: OPAS
+    titulo: Perfil de cáncer en niños, niñas y adolescentes, Cuba
+    url: https://www.paho.org/sites/default/files/2026/09/cancer-infantil-2026-espcuba.pdf
+    tipo: primaria
   - id: oncologista
     entidade: OnCubaNews
     titulo: 'Doctora cubana denuncia aumento de muertes de niños con cáncer'

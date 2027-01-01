@@ -1,0 +1,95 @@
+titulo: "Cerca de 600 mortes por ano na estrada: certo, mas a comparação com a UE já não é a mais recente"
+tema: Segurança
+verificadoEm: 2027-01-01
+manchete: true
+resumo: >-
+  Entre 2016 e 2025 morreram em média 611 pessoas por ano nas estradas, contando as mortes até 30 dias. Os feridos, o custo de 7,2 mil milhões e a idade dos carros também estão certos. A comparação com a União Europeia usa dados de 2024 como os mais recentes. Já há dados de 2025: 51 mortes por milhão em Portugal e 43 na União.
+artigo:
+  titulo: "Morreram cerca de 600 pessoas por ano nas estradas na última década. \"É uma brutalidade\""
+  autor: "Carla Quirino"
+  orgao: "RTP"
+  publicadoEm: 2027-01-01
+  url: https://www.rtp.pt/noticias/pais/morreram-cerca-de-600-pessoas-por-ano-nas-estradas-na-ultima-decada-e-uma-brutalidade_n1788848
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: "Texto completo lido na página da RTP em 1 de janeiro de 2027."
+dadosAte: 2026-12-16
+limites:
+  - "As opiniões do presidente da Prevenção Rodoviária Portuguesa, por exemplo sobre o ensino da condução, não são classificadas."
+  - "Não abrimos o relatório da ACAP. A idade média dos carros vem de notícias que citam a associação."
+  - "Os dados europeus de 2025 vêm do relatório da ANSR, que cita a Comissão Europeia."
+  - "O custo é uma estimativa. Não encontrámos um valor oficial mais recente do que o de 2023."
+afirmacoes:
+  - texto: "Morreram cerca de 600 pessoas por ano nas estradas na última década"
+    classificacao: confirmada
+    explicacao: >-
+      Entre 2016 e 2025 morreram 6.114 pessoas, em média 611 por ano. O valor anual variou entre 536, em 2020, e 700, em 2018. Estes números contam as mortes até 30 dias após o acidente. Só com as mortes no local ou no transporte, o total é mais baixo: 450 em 2025, contra 586 a 30 dias.
+    fontes: [eurostat, ansr-2025]
+    central: true
+    destaque: true
+  - texto: "Mesmo nos anos da pandemia, apesar dos confinamentos, morreram mais de 500 pessoas na estrada"
+    classificacao: confirmada
+    explicacao: >-
+      Morreram 536 pessoas em 2020 e 561 em 2021, contando as mortes até 30 dias.
+    fontes: [eurostat]
+  - texto: "Há cerca de 2.700 feridos graves e mais de 45 mil feridos ligeiros por ano"
+    classificacao: confirmada
+    explicacao: >-
+      São os valores de 2025, o ano mais recente: 2.738 feridos graves e 45.713 feridos leves. Em 2024 foram 2.626 e 44.607.
+    fontes: [ansr-2025]
+  - texto: "O custo económico e social é de cerca de 7,2 mil milhões de euros por ano, cerca de 3% do PIB, em 2023"
+    classificacao: confirmada
+    explicacao: >-
+      A ANSR indica 7,2 mil milhões de euros em 2023, ou 3,0% do PIB. O total inclui os acidentes só com danos materiais. Os acidentes com vítimas custaram 6,2 mil milhões. A estimativa parte de um estudo de 2021, com valores de 2019.
+    fontes: [ansr-2023]
+  - texto: "Em 2024, o valor mais recente, Portugal teve 58,1 mortes por milhão de habitantes e a UE 44,4"
+    classificacao: desatualizada
+    explicacao: >-
+      Os valores de 2024 existem, mas não são os mais recentes. A Comissão Europeia publicou os de 2025 em outubro de 2026: 51 mortes por milhão em Portugal e 43 na União. A diferença passou de cerca de 31% para cerca de 19%. Outra série do Eurostat indica para 2024 cerca de 55 por milhão (5,5 por 100 mil). Portugal continua acima da média.
+    fontes: [ansr-2025, eurostat, eurostat-2024]
+    destaque: true
+  - texto: "No final de 2025, os carros ligeiros de passageiros tinham em média 14,3 anos, segundo a ACAP"
+    classificacao: confirmada
+    explicacao: >-
+      A ACAP indica 14,3 anos nas notícias mais recentes. Para 2024, o valor era de 14,1 anos.
+    fontes: [acap-sapo, acap-je]
+fontes:
+  - id: eurostat
+    entidade: "Eurostat"
+    titulo: "Mortes em acidentes rodoviários por tipo de via (sdg_11_40), 2016 a 2024"
+    data: "26 de novembro de 2026"
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_11_40?geo=PT&geo=EU27_2020&tra_infr=TOTAL&sinceTimePeriod=2016
+    tipo: primaria
+  - id: eurostat-2024
+    entidade: "Eurostat"
+    titulo: "Mortes em acidentes rodoviários por milhão de habitantes (tran_sf_roadus), 2024"
+    data: "5 de novembro de 2026"
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_sf_roadus?geo=PT&geo=EU27_2020&unit=P_MHAB&sex=T&age=TOTAL&pers_cat=TOTAL&sinceTimePeriod=2023
+    tipo: primaria
+  - id: ansr-2025
+    entidade: "ANSR"
+    titulo: "Relatório anual 2025: sinistralidade a 30 dias e fiscalização rodoviária, edição síntese"
+    data: "dezembro de 2026"
+    url: https://observatorioansr.pt/wp-content/uploads/2026/12/Relatorio-Anual-de-Sinistralidade-a-30-dias-e-fiscalizacao-rodoviaria-de-2025-Edicao-Sintese-1.pdf
+    tipo: primaria
+  - id: ansr-2023
+    entidade: "ANSR"
+    titulo: "Relatório anual de sinistralidade a 30 dias, fiscalização e contraordenações rodoviárias 2023"
+    url: https://ansr.pt/sites/default/files/noticias-docs/Relat%C3%B3rio%20Anual%20de%20Sinistralidade%20a%2030%20dias,%20fiscaliza%C3%A7%C3%A3o%20e%20contraordena%C3%A7%C3%B5es%20rodovi%C3%A1rias%202023.pdf
+    tipo: primaria
+  - id: acap-sapo
+    entidade: "SAPO"
+    titulo: "28,3% dos automóveis em Portugal têm mais de 20 anos, diz a ACAP"
+    data: "30 de dezembro de 2026"
+    url: https://sapo.pt/artigo/28-3-dos-automoveis-em-portugal-tem-mais-de-20-anos-diz-a-acap-6b3577b0a27590ca0e53916a
+    tipo: secundaria
+  - id: acap-je
+    entidade: "Jornal Económico"
+    titulo: "«Portugal tem um dos parques automóveis mais envelhecidos da Europa», lamenta secretário-geral da ANECRA"
+    data: "7 de agosto de 2026"
+    url: https://jornaleconomico.sapo.pt/noticias/portugal-tem-um-dos-parques-automoveis-mais-envelhecidos-da-europa-lamenta-secretario-geral-da-anecra/
+    tipo: secundaria

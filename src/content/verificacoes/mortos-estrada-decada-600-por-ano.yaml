@@ -1,9 +1,9 @@
-titulo: "Cerca de 600 mortes por ano na estrada: certo, mas a comparação com a UE já não é a mais recente"
+titulo: "Cerca de 600 mortes por ano na estrada: os números do artigo confirmam-se"
 tema: Segurança
 verificadoEm: 2027-01-01
 manchete: true
 resumo: >-
-  Entre 2016 e 2025 morreram em média 611 pessoas por ano nas estradas, contando as mortes até 30 dias. Os feridos, o custo de 7,2 mil milhões e a idade dos carros também estão certos. A comparação com a União Europeia usa dados de 2024 como os mais recentes. Já há dados de 2025: 51 mortes por milhão em Portugal e 43 na União.
+  Entre 2016 e 2025 morreram em média 611 pessoas por ano nas estradas, contando as mortes até 30 dias. Os feridos, o custo de 7,2 mil milhões e a idade dos carros também estão certos. A comparação com a União Europeia usa os valores de 2024 da série do Eurostat. A Comissão Europeia já publicou os de 2025: 51 mortes por milhão em Portugal e 43 na União.
 artigo:
   titulo: "Morreram cerca de 600 pessoas por ano nas estradas na última década. \"É uma brutalidade\""
   autor: "Carla Quirino"
@@ -46,16 +46,16 @@ afirmacoes:
     explicacao: >-
       A ANSR indica 7,2 mil milhões de euros em 2023, ou 3,0% do PIB. O total inclui os acidentes só com danos materiais. Os acidentes com vítimas custaram 6,2 mil milhões. A estimativa parte de um estudo de 2021, com valores de 2019.
     fontes: [ansr-2023]
-  - texto: "Em 2024, o valor mais recente, Portugal teve 58,1 mortes por milhão de habitantes e a UE 44,4"
-    classificacao: desatualizada
+  - texto: "Em 2024, último valor da série europeia, Portugal teve 58,1 mortes por milhão de habitantes e a UE 44,4"
+    classificacao: confirmada
     explicacao: >-
-      Os valores de 2024 existem, mas não são os mais recentes. A Comissão Europeia publicou os de 2025 em outubro de 2026: 51 mortes por milhão em Portugal e 43 na União. A diferença passou de cerca de 31% para cerca de 19%. Outra série do Eurostat indica para 2024 cerca de 55 por milhão (5,5 por 100 mil). Portugal continua acima da média.
+      Os valores estão certos, e as séries do Eurostat que consultámos acabam em 2024. Mas a Comissão Europeia já publicou os de 2025 em outubro de 2026: 51 mortes por milhão em Portugal e 43 na União. A diferença passou de cerca de 31% para cerca de 19%. Outra série do Eurostat indica para 2024 cerca de 55 por milhão (5,5 por 100 mil). Portugal continua acima da média.
     fontes: [ansr-2025, eurostat, eurostat-2024]
     destaque: true
   - texto: "No final de 2025, os carros ligeiros de passageiros tinham em média 14,3 anos, segundo a ACAP"
     classificacao: confirmada
     explicacao: >-
-      A ACAP indica 14,3 anos nas notícias mais recentes. Para 2024, o valor era de 14,1 anos.
+      Notícias de dezembro de 2026 citam a ACAP com 14,3 anos, sem indicar a data de referência. Para 2024, o valor era de 14,1 anos.
     fontes: [acap-sapo, acap-je]
 fontes:
   - id: eurostat

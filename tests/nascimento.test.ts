@@ -30,6 +30,7 @@ it('um dos pais ter nascido no país dispensa a declaração', () => {
 });
 it('recusa regras que se contradizem', () => {
   expect(valido()).toBe(true);
+  expect(valido({ lingua: 'L' })).toBe(true);
   expect(valido({ sempre: true })).toBe(true);
   expect(valido({ sempre: true, progenitorNascido: true })).toBe(false);
   expect(valido({ declaracao: true })).toBe(false);

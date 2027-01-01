@@ -69,13 +69,13 @@ Não voltes a rever um commit que já tem um comentário de revisão. Só contam
 
 ## Merge
 
-A proteção do `main` tem de exigir os checks `validar` e `Workers Builds: verificador-de-factos` e o ramo atualizado. Confirma-o em `rules/branches/main`. Se faltar algum, não faças merge: o pull request espera pelo responsável.
+A proteção do `main` tem de exigir os checks `validar` e `Workers Builds: verificador-de-factos`. Confirma-o em `rules/branches/main`. Se faltar algum, não faças merge: o pull request espera pelo responsável. O ramo não tem de estar atualizado com o `main`.
 
 Pode haver outros merges ao mesmo tempo:
 
-1. Se o ramo está atrás do `main`, atualiza-o. Se há conflito, pede a correção num comentário.
-2. Confirma que a atualização não mudou a verificação revista e que o check `validar` e o build do Cloudflare passaram no último commit.
-3. Faz merge com o `sha` desse commit, para não publicar alterações que não foram revistas. Se o GitHub o recusar porque o `main` avançou, volta ao passo 1. Se o recusar por outra razão, não procures outro caminho: avisa o responsável.
+1. Não atualizes o ramo só porque está atrás do `main`. Se há conflito, pede a correção num comentário.
+2. Se o ramo mudou depois da revisão, confirma que a verificação revista é a mesma. Confirma que o check `validar` e o build do Cloudflare passaram no último commit.
+3. Faz merge com o `sha` desse commit, para não publicar alterações que não foram revistas. Se o GitHub o recusar porque o ramo mudou, volta ao passo 2. Se o recusar por outra razão, não procures outro caminho: avisa o responsável.
 4. Espera pelo check `validar` e pelo build do Cloudflare no commit de merge. Se um deles falhar, não faças mais merges e avisa o responsável.
 
 Nunca faças merge com checks em falta, pendentes ou falhados. Nunca desligues um teste para o fazer passar.

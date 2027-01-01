@@ -1,0 +1,33 @@
+pergunta: As vacinas causam autismo?
+ideia: As vacinas que se dão às crianças podem causar autismo.
+tema: Ciência
+verificadoEm: 2027-01-01
+dadosAte: 2027-01-01
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.3"
+classificacao: incorreta
+motivo: É incorreta porque os estudos com muitas crianças, em vários países, não encontram mais autismo nas vacinadas.
+resposta: Não. Um estudo com 657 461 crianças na Dinamarca não encontrou mais casos de autismo nas vacinadas contra o sarampo. Um comité da OMS analisou 31 estudos e chegou à mesma conclusão. O estudo que lançou a dúvida, em 1998, foi retirado.
+provas:
+  - texto: Na Dinamarca, os investigadores seguiram 657 461 crianças. O risco de autismo não foi maior nas que receberam a vacina MMR.
+    fontes: [dinamarca]
+  - texto: Uma análise de vários estudos, com mais de 1,2 milhões de crianças, não encontrou relação entre as vacinas e o autismo.
+    fontes: [meta]
+  - texto: Em 2025, um comité da OMS analisou 31 estudos publicados desde 2010. Concluiu que não há uma relação de causa.
+    fontes: [oms]
+verdade:
+  texto: Muitas crianças recebem o diagnóstico de autismo depois de serem vacinadas. Uma coisa acontecer depois da outra não mostra que a primeira causou a segunda. Os estudos comparam crianças com e sem vacina para responder a isso.
+  fontes: [dinamarca, meta]
+origem:
+  texto: Em 1998, um estudo com 12 crianças, na revista The Lancet, ligou a vacina MMR ao autismo, com base no que disseram os pais de oito delas. A revista retirou-o em 2010.
+  fontes: [lancet, retirado]
+afirmacoes: ["autismo-vacinas-cdc-o-que-saber#1", "autismo-vacinas-cdc-o-que-saber#8", "autismo-vacinas-cdc-o-que-saber#9"]
+limites:
+  - Lemos os resumos dos dois estudos e a nota da OMS, não os artigos completos.
+  - Esta página não avalia outros efeitos das vacinas. Não substitui o conselho de um médico.
+fontes:
+  - { id: dinamarca, entidade: Annals of Internal Medicine, titulo: "Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study", data: "2019", url: "https://europepmc.org/article/MED/30831578", tipo: primaria }
+  - { id: meta, entidade: Vaccine, titulo: "Vaccines are not associated with autism (meta-análise)", data: "2014", url: "https://europepmc.org/article/MED/24814559", tipo: primaria }
+  - { id: oms, entidade: Organização Mundial da Saúde, titulo: "New analysis reaffirms there is no link between vaccines and autism", data: "2025-12-11", url: "https://www.who.int/news/item/11-12-2025-who-expert-group-s-new-analysis-reaffirms-there-is-no-link-between-vaccines-and-autism", tipo: primaria }
+  - { id: lancet, entidade: The Lancet, titulo: "Ileal-lymphoid-nodular hyperplasia (estudo de 1998, retirado)", data: "1998", url: "https://europepmc.org/article/MED/9500320", tipo: primaria }
+  - { id: retirado, entidade: The Lancet, titulo: "Retraction: Ileal-lymphoid-nodular hyperplasia", data: "2010", url: "https://europepmc.org/article/MED/20137807", tipo: primaria }

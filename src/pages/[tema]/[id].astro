@@ -12,6 +12,7 @@ import { SITE } from '../../config';
 import { favicon } from '../../lib/favicons';
 import { ligador } from '../../lib/glossario';
 import { todosTermos } from '../../lib/glossario-site';
+import { mitosDe } from '../../lib/mitos-site';
 import { slugTema } from '../../lib/temas';
 import { tematicasDe } from '../../lib/tematicas-site';
 import { dataISO, dataLonga, quemDisse, todas } from '../../lib/verificacoes';
@@ -20,6 +21,7 @@ export async function getStaticPaths() {
 }
 const { v } = Astro.props;
 const { data: d, resultado: r } = v;
+const mitos = await mitosDe(v.id);
 const tematicas = await tematicasDe(v.id);
 // Cortados por ordem de leitura: a ligação fica na primeira vez que o termo aparece.
 const { cortar, usados } = ligador(await todosTermos(), v.id);
@@ -46,6 +48,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
         </div>
         <p class="nota" id="estado" role="status"></p>
         {tematicas.map((t) => <p class="faz-parte"><span class="nota">Faz parte da temática</span> <a href={t.href}>{t.data.titulo}</a> <span class="nota">{t.verificacoes.length} verificações</span></p>)}
+        {mitos.map((m) => <p class="faz-parte"><span class="nota">Ajuda a responder ao mito</span> <a href={m.href}>{m.data.pergunta}</a></p>)}
       </div>
       <aside aria-label="Índice e artigo original">
         <div class="pilha">

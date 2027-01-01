@@ -1,8 +1,8 @@
-titulo: O pedido para travar o despejo é real, mas a conta do benefício fiscal engana
+titulo: O pedido para travar o despejo é real, mas a conta do benefício fiscal está errada
 tema: Habitação
 verificadoEm: 2027-01-01
 resumo: >-
-  A frase mais frágil não é sobre este caso. A associação de inquilinos diz que outro senhorio ganha 8 mil
+  O erro não é sobre este caso. A associação de inquilinos diz que outro senhorio ganha 8 mil
   euros com uma isenção total de impostos. A isenção tem condições e só abrange o imposto sobre as rendas.
   Com a taxa atual, a poupança seria de cerca de 3240 euros. O título está certo. A lei também não deixa
   terminar sem motivo um contrato de 1937. Não vimos a carta do senhorio nem o contrato.
@@ -38,9 +38,9 @@ pessoas:
 afirmacoes:
   - texto: O acordo dá ao senhorio da Estrela «benefícios fiscais» de «cerca de 8 mil euros», por «isenção total de pagamento de impostos»
     citado: Pedro Ventura
-    classificacao: enganadora
+    classificacao: incorreta
     explicacao: >-
-      A isenção existe, mas só para o IRS ou IRC das rendas. Exige um contrato de pelo menos três anos, uma renda
+      O valor é cerca de 2,5 vezes o que resulta da lei. A isenção existe, mas só para o IRS ou IRC das rendas. Exige um contrato de pelo menos três anos, uma renda
       até ao limite legal e o registo no IHRU. A proposta noticiada, de 800, 900 e 1000 euros por mês, soma
       32 400 euros em três anos. Sem a isenção, a taxa de IRS para estas rendas é hoje de 10%, ou 3240 euros.
       Os 8 mil euros só se aproximam da conta com a taxa geral de 25%: 8100 euros.

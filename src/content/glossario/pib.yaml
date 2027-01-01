@@ -1,0 +1,8 @@
+termo: PIB
+nome: Produto Interno Bruto
+grupo: Economia
+formas: ["PIB"]
+curta: "O valor final de tudo o que se produz num país durante um período. Serve também para comparar dívidas e despesas entre países."
+fonte:
+  entidade: "União Europeia, Sistema Europeu de Contas (SEC 2010)"
+  url: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32013R0549

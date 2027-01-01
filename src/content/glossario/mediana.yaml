@@ -1,0 +1,7 @@
+termo: Mediana
+grupo: Ler os números
+formas: ["mediana", "medianas"]
+curta: "O valor do meio: metade está abaixo e metade está acima. Ao contrário da média, quase não muda com poucos valores muito altos."
+fonte:
+  entidade: "OCDE, glossário de termos estatísticos"
+  url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2008/09/oecd-glossary-of-statistical-terms_g1gh9ad7/9789264055087-en.pdf

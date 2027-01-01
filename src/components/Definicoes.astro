@@ -1,0 +1,12 @@
+---
+import type { Termo } from '../lib/glossario';
+interface Props { termos: Iterable<Termo> }
+---
+{[...Astro.props.termos].map(({ id, href, data: t }) => (
+  <div class="definicao" id={`termo-${id}`} popover role="dialog" aria-label={t.termo}>
+    <button type="button" popovertarget={`termo-${id}`} popovertargetaction="hide" aria-label="Fechar"><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" /></svg></button>
+    <p><strong>{t.termo}</strong>{t.nome && <span class="nota">{t.nome}</span>}</p>
+    <p>{t.curta}</p>
+    <a class="toque" href={href}>Ver no glossário</a>
+  </div>
+))}

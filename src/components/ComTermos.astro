@@ -1,0 +1,5 @@
+---
+import type { Pedaco } from '../lib/glossario';
+interface Props { pedacos: Pedaco[] }
+---
+{Astro.props.pedacos.map((p) => (p.termo ? <a class="termo" href={p.termo.href} data-termo={p.termo.id}>{p.texto}</a> : p.texto))}

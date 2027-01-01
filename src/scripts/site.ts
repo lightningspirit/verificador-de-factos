@@ -73,6 +73,36 @@ if (acoes) {
   });
 }
 
+// Glossário: um toque mostra a definição; sem JavaScript, ou num novo separador, o link abre a página do termo
+document.querySelectorAll<HTMLAnchorElement>('[data-termo]').forEach((a) => {
+  const definicao = document.getElementById(`termo-${a.dataset.termo}`);
+  if (!definicao?.showPopover) return;
+  a.setAttribute('aria-haspopup', 'dialog');
+  // O browser fecha a definição antes do clique: sem isto, um segundo toque na palavra voltava a abri-la.
+  let aberta = false;
+  a.addEventListener('pointerdown', () => (aberta = definicao.matches(':popover-open')));
+  a.addEventListener('click', (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    if (!aberta) definicao.showPopover({ source: a });
+    else definicao.hidePopover();
+    aberta = false;
+  });
+});
+
+// Grupos do glossário: no computador estão sempre à vista (ver site.css), e o estado tem de dizer o mesmo
+const largo = matchMedia('(min-width: 801px)');
+const grupos = document.querySelectorAll<HTMLDetailsElement>('details.grupo-termos');
+const ajustarGrupos = () =>
+  grupos.forEach((g) => {
+    g.open = largo.matches;
+    g.querySelector('summary')!.tabIndex = largo.matches ? -1 : 0;
+  });
+if (grupos.length) {
+  ajustarGrupos();
+  largo.addEventListener('change', ajustarGrupos);
+}
+
 // Listas de guardados
 const listas = document.querySelectorAll<HTMLElement>('[data-guardados]');
 const pintar = () => {

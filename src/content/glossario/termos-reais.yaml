@@ -1,0 +1,7 @@
+termo: Termos reais e nominais
+grupo: Ler os números
+formas: ["termos reais", "termos nominais", "valores nominais", "preços nominais", "são nominais"]
+curta: "Um valor nominal usa os preços do momento. Em termos reais, já se descontou a subida dos preços."
+fonte:
+  entidade: "União Europeia, Sistema Europeu de Contas (SEC 2010)"
+  url: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32013R0549

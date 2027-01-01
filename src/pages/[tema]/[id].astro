@@ -5,9 +5,13 @@ import Aviso from '../../components/Aviso.astro';
 import Calculo from '../../components/Calculo.astro';
 import Indice from '../../components/Indice.astro';
 import Classe from '../../components/Classe.astro';
+import ComTermos from '../../components/ComTermos.astro';
+import Definicoes from '../../components/Definicoes.astro';
 import Contagem from '../../components/Contagem.astro';
 import { SITE } from '../../config';
 import { favicon } from '../../lib/favicons';
+import { ligador } from '../../lib/glossario';
+import { todosTermos } from '../../lib/glossario-site';
 import { slugTema } from '../../lib/temas';
 import { tematicasDe } from '../../lib/tematicas-site';
 import { dataISO, dataLonga, quemDisse, todas } from '../../lib/verificacoes';
@@ -17,6 +21,11 @@ export async function getStaticPaths() {
 const { v } = Astro.props;
 const { data: d, resultado: r } = v;
 const tematicas = await tematicasDe(v.id);
+// Cortados por ordem de leitura: a ligação fica na primeira vez que o termo aparece.
+const { cortar, usados } = ligador(await todosTermos(), v.id);
+const resumo = cortar(d.resumo);
+const explicacoes = d.afirmacoes.map((a) => cortar(a.explicacao));
+const limites = d.limites.map(cortar);
 const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
 const naoVerificaveis = r.total - r.verificaveis;
 const item = JSON.stringify({ id: v.id, titulo: d.titulo, indice: r.indice, data: dataISO(d.verificadoEm) });
@@ -30,7 +39,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
         <p class="nota"><a class="tema" href={v.hrefTema}>{d.tema}</a> · Verificado a <time datetime={dataISO(d.verificadoEm)}>{dataLonga(d.verificadoEm)}</time></p>
         <h1>{d.titulo}</h1>
         <Aviso publicadoEm={d.artigo.publicadoEm} completo />
-        <section class="resumo"><h2><mark>Em resumo</mark></h2><p class="lead">{d.resumo}</p></section>
+        <section class="resumo"><h2><mark>Em resumo</mark></h2><p class="lead"><ComTermos pedacos={resumo} /></p></section>
         <div class="acoes" id="acoes" data-item={item} hidden>
           <button type="button" id="guardar" aria-pressed="false"><svg viewBox="0 0 16 16" width="16" height="16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 2h9v12L8 10.5 3.5 14z" /></svg><span>Guardar neste browser</span></button>
           <button type="button" data-copiar={citacao}><svg viewBox="0 0 16 16" width="16" height="16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6.5 4C4 4.5 2.5 6.2 2.5 9v3h4V8.5h-4M13.5 4C11 4.5 9.5 6.2 9.5 9v3h4V8.5h-4" /></svg>Copiar citação</button>
@@ -66,7 +75,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
               <Autoria pessoa={quemDisse(d, a)} orgao={d.artigo.orgao} publicadoEm={d.artigo.publicadoEm} />
             </div>
             <div>
-              <p>{a.explicacao}</p>
+              <p><ComTermos pedacos={explicacoes[i]} /></p>
               {a.central && <p class="nota">{a.autor ? 'Afirmação principal desta verificação.' : 'Afirmação central do artigo.'}</p>}
               {a.fontes.length > 0 && <p class="nota">{a.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {a.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#fonte-${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>}
             </div>
@@ -92,7 +101,7 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
           <div><dt>Revisão da página</dt><dd>{d.correcoes.length + 1}</dd></div>
         </dl>
       </section>
-      <section class="seccao"><h2>Limites</h2><div class="texto"><ul>{d.limites.map((l) => <li>{l}</li>)}</ul></div></section>
+      <section class="seccao"><h2>Limites</h2><div class="texto"><ul>{limites.map((l) => <li><ComTermos pedacos={l} /></li>)}</ul></div></section>
     </div>
 
     <section class="seccao">
@@ -108,5 +117,6 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
       <h2>Correções</h2>
       {d.correcoes.length === 0 ? <p class="nota">Sem correções.</p> : <ul class="lista">{d.correcoes.map((c) => <li><span class="nota">{dataLonga(c.data)}</span><span>{c.descricao}</span></li>)}</ul>}
     </section>
+    <Definicoes termos={usados} />
   </div>
 </Base>

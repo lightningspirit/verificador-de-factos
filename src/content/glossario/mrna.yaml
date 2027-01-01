@@ -1,0 +1,8 @@
+termo: mRNA
+nome: RNA mensageiro
+grupo: Ciência
+formas: ["mRNA"]
+curta: "Uma molécula que leva às células as instruções para fabricar uma proteína. Algumas vacinas usam-na para ensinar o corpo a defender-se."
+fonte:
+  entidade: "Organização Mundial da Saúde"
+  url: https://www.who.int/teams/health-product-policy-and-standards/standards-and-specifications/norms-and-standards/vaccine-standardization/mrna-vaccines

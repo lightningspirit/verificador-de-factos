@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import Origem from '../../components/Origem.astro';
+import Rigor from '../../components/Rigor.astro';
+import { glossario } from '../../lib/glossario-site';
+export async function getStaticPaths() {
+  const todos = await glossario();
+  return todos.map((t) => ({ params: { id: t.id }, props: { t, vizinhos: todos.filter((o) => o.data.grupo === t.data.grupo && o.id !== t.id) } }));
+}
+const { t: { data: d, verificacoes }, vizinhos } = Astro.props;
+---
+<Base titulo={d.termo} descricao={d.curta}>
+  <div class="pagina">
+    <div class="abertura-tematica">
+      <div>
+        <p class="nota"><a class="tema" href="/glossario/">Glossário</a> · {d.grupo}</p>
+        <h1>{d.termo}</h1>
+        {d.nome && <p class="nome-termo">{d.nome}</p>}
+        <p class="lead">{d.curta}</p>
+        {d.texto && <p class="texto">{d.texto}</p>}
+        <p class="nota">Fonte: <a href={d.fonte.url} rel="noopener">{d.fonte.entidade}</a></p>
+      </div>
+      {vizinhos.length > 0 && (
+        <nav class="indice-perguntas" aria-label="Outros termos">
+          <h2>{d.grupo}</h2>
+          <ol>{vizinhos.map((o) => <li><a href={o.href}>{o.data.termo}</a></li>)}</ol>
+        </nav>
+      )}
+    </div>
+    <section class="seccao">
+      <h2>{verificacoes.length === 1 ? 'Aparece em 1 verificação' : `Aparece em ${verificacoes.length} verificações`}</h2>
+      <ul class="artigos-tematica">
+        {verificacoes.map((v) => <li><p class="nota"><Origem v={v} curta /></p><h3><a href={v.href}>{v.data.titulo}</a></h3><Rigor v={v} /></li>)}
+      </ul>
+    </section>
+  </div>
+</Base>

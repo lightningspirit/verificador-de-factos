@@ -1,0 +1,7 @@
+termo: Eurostat
+grupo: Instituições e fontes
+formas: ["Eurostat"]
+curta: "O serviço de estatística da União Europeia. Trabalha com os institutos de estatística de cada país."
+fonte:
+  entidade: "União Europeia, Regulamento (CE) n.º 223/2009"
+  url: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32009R0223

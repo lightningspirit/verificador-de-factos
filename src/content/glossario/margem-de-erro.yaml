@@ -1,0 +1,8 @@
+termo: Margem de erro
+grupo: Ler os números
+formas: ["margem de erro"]
+curta: "A distância provável entre o resultado de um inquérito e o valor verdadeiro, porque só se perguntou a uma parte das pessoas."
+texto: Se a diferença entre dois resultados cabe na margem de erro, pode ser só acaso.
+fonte:
+  entidade: "Eurostat, manual sobre a precisão dos inquéritos"
+  url: https://ec.europa.eu/eurostat/documents/3859598/5927001/KS-RA-13-029-EN.PDF

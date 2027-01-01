@@ -1,0 +1,8 @@
+termo: Excedente e défice
+grupo: Economia
+formas: ["excedente orçamental", "excedente", "excedentes", "défice", "défices"]
+exceto: ["revolucao-cubana-constituicao-presos-pib", "catarina-martins-mina-borralha-agua", "escaloes-irs-2026-taxa-marginal"]
+curta: "A diferença entre o que o Estado recebe e o que gasta num período. Se sobra, há excedente. Se falta, há défice."
+fonte:
+  entidade: "União Europeia, Sistema Europeu de Contas (SEC 2010)"
+  url: https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:32013R0549

@@ -1,0 +1,7 @@
+termo: Inflação
+grupo: Economia
+formas: ["inflação"]
+curta: "A subida geral dos preços. Se a inflação desce, mas continua acima de zero, os preços sobem mais devagar."
+fonte:
+  entidade: "OCDE, glossário de termos estatísticos"
+  url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2008/09/oecd-glossary-of-statistical-terms_g1gh9ad7/9789264055087-en.pdf

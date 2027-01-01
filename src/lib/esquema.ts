@@ -14,6 +14,7 @@ export const esquemaVerificacao = z
     tema: texto.refine(temaValido, 'Escolha outro tema: este não pode ser usado como endereço'),
     verificadoEm: data,
     resumo: texto.max(600),
+    manchete: z.boolean().default(false),
     artigo: z.strictObject({
       titulo: texto,
       autor: texto,

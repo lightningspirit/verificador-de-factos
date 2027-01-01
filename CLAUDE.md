@@ -33,7 +33,9 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - `pessoas` tem uma entrada por cada nome usado em `autor` ou `citado`: `nome`, `cargo` à data da declaração e `data` da declaração. Se não sabes o dia, deixa `data` vazia. Não uses a data do artigo.
 - Nenhum político aparece com o partido: usa o cargo público, como «deputado», e não o cargo no partido. A regra é igual para todos.
 - A página não tem índice com menos de cinco afirmações verificáveis, ou se as afirmações não têm todas o mesmo `autor`. Não juntes afirmações fracas só para chegar a cinco.
-- `destaque: true` mostra a afirmação em `/afirmacoes/`. As nove primeiras aparecem também na homepage. Usa poucas por artigo.
+- `destaque: true` mostra a afirmação em `/afirmacoes/`. As seis primeiras aparecem também na homepage. Usa poucas por artigo.
+- `manchete: true` (opcional) põe a verificação no destaque da homepage. Decide em cada verificação nova. Usa-o só se o assunto interessa a muitas pessoas, é atual e a página tem índice. Não o uses numa página sobre declarações de uma só pessoa. O destaque é a verificação marcada com o `verificadoEm` mais recente; com a mesma data, a do artigo mais recente. Não tires a marca das verificações antigas.
+- As categorias da homepage estão em `CATEGORIAS_CAPA`, em `src/lib/capa.ts`, em número par. Nenhuma verificação aparece duas vezes no destaque, nas «Últimas» e nas categorias.
 - `tema` é a categoria e a base do link. Usa um tema que já exista, com a mesma grafia, e cria outro só se nenhum servir. Não o mudes depois de publicar: o link `/<tema>/<id>/` deixa de funcionar.
 - `/verificacoes/<id>/` redireciona sempre para o artigo. O build cria `_redirects`. Os guardados do leitor usam este link.
 - O índice é calculado e arredondado ao meio ponto mais próximo. Não o escrevas no ficheiro.
@@ -47,6 +49,6 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 
 ## Design
 
-Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, `--acento` para temas, links, foco e a barra por preencher do logótipo, e `--aviso` para o aviso de artigo com mais de um ano, sempre com ícone e texto. `--marcador` é só para o traço de marcador em «Em resumo», com o texto escuro (`--marcador-texto`) nos dois modos. O índice não tem cor. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 no texto e 3:1 nos quadrados, nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha. O `'wasm-unsafe-eval'` é só para o Pagefind.
+Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, `--acento` para temas, links, foco e a barra por preencher do logótipo, e `--aviso` para o aviso de artigo com mais de um ano, sempre com ícone e texto. `--marcador` é só para o traço de marcador em «Em resumo», com o texto escuro (`--marcador-texto`) nos dois modos. O índice não tem cor. A linha tracejada (`--fio`) é só para separar os artigos dentro de uma categoria da homepage: a linha clara fica para dentro de cada artigo. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 no texto e 3:1 nos quadrados, nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha. O `'wasm-unsafe-eval'` é só para o Pagefind.
 
 O logótipo (`src/components/Marca.astro`) são três barras do índice, a última só em contorno: medimos o rigor, não garantimos que está tudo certo. `public/favicon.svg` é o mesmo símbolo, com margem e alinhado aos píxeis a 16 px. Muda os dois em conjunto.

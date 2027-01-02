@@ -31,15 +31,17 @@ afirmacoes:
     explicacao: >-
       É o contrário. A taxa de 10% foi criada em maio de 2026, noutro diploma, e aplicava-se às rendas desde janeiro desse ano, até
       2.300 euros por mês. O artigo 106.º do Orçamento revoga-a. Estas rendas voltam à taxa geral de 25%, ou a outra mais baixa
-      nos contratos longos. É essa revogação, junta com o IVA zero, que o Presidente enviou ao Tribunal Constitucional.
-    fontes: [lei-oe2027, dl-97, pr-orcamento, eco-senhorios]
+      nos contratos longos. É essa revogação, junta com o IVA zero, que o Presidente enviou ao Tribunal Constitucional. O
+      primeiro-ministro disse em novembro que não ia mudar a taxa destas rendas, mas a lei publicada acaba com ela.
+    fontes: [lei-oe2027, dl-97, pr-orcamento, eco-senhorios, je-iva]
     destaque: true
   - texto: Na função pública, as remunerações até 2.679,17 euros sobem 60,52 euros e, acima desse valor, 2,3%
     classificacao: incorreta
     explicacao: >-
       As subidas estão certas, mas o limite não. O decreto-lei publicado a 31 de dezembro fixa-o em 2.631,30 euros. É um valor fixado
       por lei, e por isso tem de estar exato. O efeito é pequeno: quem ganha entre os dois valores recebe mais do que os 60,52 euros,
-      mas a diferença não passa de 1,10 euros por mês. A Lusa tinha noticiado o valor do artigo em dezembro.
+      mas a diferença não passa de 1,10 euros por mês. A Lusa tinha noticiado o valor do artigo em dezembro. Na tabela
+      remuneratória única, os níveis 6 a 38 sobem 60,52 euros.
     fontes: [dl-236a, nam-salarios]
   - texto: O Orçamento prevê aumentar para mil euros a dedução máxima das rendas no IRS
     classificacao: enganadora
@@ -122,7 +124,7 @@ afirmacoes:
     explicacao: >-
       É a regra do contrato da Lusoponte. Na Classe 1, a Ponte 25 de Abril passou de 2,25 para 2,35 euros, e a Vasco da Gama de 3,40
       para 3,55. São subidas de 4,4%.
-    fontes: [ra-setembro, ra-pontes]
+    fontes: [eco-pontes, sapo-pontes]
   - texto: Em 2027, subir os impostos dos combustíveis acima das taxas do fim de 2026 exige autorização do Parlamento
     classificacao: confirmada
     explicacao: >-
@@ -162,7 +164,7 @@ afirmacoes:
     explicacao: >-
       O artigo 217.º do Orçamento impede que as propinas passem os valores de 2026/2027. Abrange também os mestrados, os doutoramentos
       e os cursos técnicos superiores. O Governo queria atualizá-las pela inflação.
-    fontes: [lei-oe2027, ed-propinas]
+    fontes: [lei-oe2027, eco-propinas]
 fontes:
   - id: lei-oe2027
     entidade: Diário da República
@@ -318,21 +320,26 @@ fontes:
     data: 31 de dezembro de 2026
     url: https://24noticias.sapo.pt/atualidade/artigos/portagens-sobem-em-2027-viajar-de-lisboa-ao-porto-vai-custar-26-euros
     tipo: secundaria
-  - id: ra-setembro
-    entidade: Razão Automóvel
-    titulo: Portagens em 2027 vão ter maior aumento desde 2023
-    data: 28 de dezembro de 2026
-    url: https://www.razaoautomovel.com/noticias/portagens-vao-ter-maior-aumento-desde-2023/
+  - id: eco-pontes
+    entidade: ECO
+    titulo: Portagens na ponte 25 de Abril sobem 10 cêntimos em 2023. E 15 cêntimos na ponte Vasco da Gama
+    data: 22 de dezembro de 2022
+    url: https://eco.sapo.pt/2022/12/22/portagens-na-ponte-25-de-abril-sobem-10-centimos-em-2023-e-15-centimos-na-ponte-vasco-da-gama/
     tipo: secundaria
-  - id: ra-pontes
-    entidade: Razão Automóvel
-    titulo: Pontes 25 de Abril e Vasco da Gama estão mais caras em 2027
-    data: janeiro de 2027
-    url: https://www.razaoautomovel.com/noticias/precos-portagens-ponte-25-de-abril-ponte-vasco-da-gama-tejo-2027/
+  - id: sapo-pontes
+    entidade: SAPO
+    titulo: Quanto custa passar a Ponte 25 de Abril e a Vasco da Gama em 2027?
+    data: 2 de janeiro de 2027
+    url: https://sapo.pt/artigo/quanto-custa-passar-a-ponte-25-de-abril-e-a-vasco-da-gama-em-2027-6b38cead8a37cc8e250d504d
     tipo: secundaria
-  - id: ed-propinas
-    entidade: Executive Digest
-    titulo: 'Propinas congeladas em 2027: estudantes não vão pagar mais no próximo ano letivo'
-    data: 8 de dezembro de 2026
-    url: https://executivedigest.sapo.pt/propinas-congeladas-em-2027-estudantes-nao-vao-pagar-mais-no-proximo-ano-letivo-e-ha-diplomas-e-certidoes-que-passam-a-ser-gratuitos-veja-as-mudancas/
+  - id: eco-propinas
+    entidade: ECO
+    titulo: Governo descongela valor das propinas a partir de 2027/2028
+    data: 8 de outubro de 2026
+    url: https://eco.sapo.pt/2026/10/08/governo-descongela-valor-das-propinas-a-partir-de-2027-2028/
     tipo: secundaria
+correcoes:
+  - data: 2027-01-02
+    descricao: >-
+      Trocámos três fontes, sobre as portagens das pontes e as propinas, por outras de acesso mais fácil. Completámos as explicações
+      sobre o IRS das rendas moderadas e sobre os aumentos na função pública. As classificações e o índice não mudaram.

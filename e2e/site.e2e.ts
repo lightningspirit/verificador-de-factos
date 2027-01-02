@@ -1,4 +1,5 @@
-import { expect, paginaCom, primeiraEm, test } from './base';
+import { existsSync, readFileSync } from 'node:fs';
+import { dist, expect, paginaCom, paginas, primeiraEm, test } from './base';
 
 const verificacao = paginaCom('id="guardar"');
 const PAGINAS = [
@@ -160,4 +161,20 @@ test('temática com números: o ano, a base e o país mudam os valores', async (
   await outro.check();
   await expect(grafico.locator(`[data-serie="${n}"]`)).toHaveClass('segunda');
   await expect(grafico.locator('path.segunda')).toHaveCount(1);
+});
+
+test('mapa do site: tem todas as páginas, menos as que não devem ser indexadas', () => {
+  const mapa = [...readFileSync(new URL('sitemap.xml', dist), 'utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+  const esperadas = paginas.map((p) => p.link).filter((l) => !/\/pagina\/\d+\/$/.test(l) && !['/guardados/', '/pesquisa/'].includes(l));
+  expect(mapa.sort()).toEqual(esperadas.sort());
+});
+
+test('partilha: cada página indica uma imagem que existe e dados estruturados válidos', () => {
+  for (const { link, html } of paginas) {
+    const imagem = html.match(/property="og:image" content="([^"]+)"/)?.[1];
+    expect(imagem, link).toBeTruthy();
+    expect(existsSync(new URL(`.${new URL(imagem!).pathname}`, dist)), `${link}: ${imagem}`).toBe(true);
+    const dados = html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)?.[1];
+    if (dados) expect(JSON.parse(dados)['@graph'].length, link).toBeGreaterThan(0);
+  }
 });

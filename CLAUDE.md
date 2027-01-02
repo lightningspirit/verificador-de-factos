@@ -120,6 +120,15 @@ O glossário explica siglas, instituições e conceitos que aparecem nas verific
 - A definição é neutra e não muda com o tempo: não ponhas valores do ano, nem quem governa.
 - Criar ou mudar um termo espera pelo responsável. Não o juntes ao pull request de uma verificação nova: esse deixa de poder ter merge automático.
 
+## Pesquisa e partilha
+
+- Tudo é automático no build. Numa verificação, num mito ou numa temática nova, não há nada a fazer.
+- Os endereços completos vêm de `SITE.url`, em `src/config.ts`. Não os escrevas noutro sítio. `indexar` só muda com o pedido do responsável: os passos estão em `docs/lancamento.md`.
+- `/sitemap.xml` (`src/pages/sitemap.xml.ts`) tem todas as páginas, menos as listas da página 2 em diante e as que usam `indexar={false}`. Se criares uma página fora das coleções, junta-a. O teste em `e2e/` compara o mapa com `dist/`. Só põe `lastmod` se a data for certa.
+- Os dados estruturados estão em `src/lib/dados.ts`. Só dizem o que a página mostra. O `ClaimReview` é só para os mitos, que têm uma só ideia e uma só classificação. Uma verificação tem várias afirmações.
+- As imagens de partilha (`/partilha/…`) estão em `src/lib/partilha.ts`, com as cores do modo claro. O `satori` só lê `.woff`: não atualizes `@fontsource/source-serif-4` e `@fontsource/libre-franklin` para a versão 6, que só tem `.woff2`.
+- «Mais sobre» mostra as três verificações seguintes do mesmo tema, só pela ordem das datas. Não é uma escolha.
+
 ## Design
 
 Preto, branco, cinzentos e linhas de 1 px. A cor é só para apontamentos com significado: uma cor por classificação, sempre com o nome escrito, `--acento` para temas, links, foco e a barra por preencher do logótipo, e `--aviso` para o aviso de artigo com mais de um ano, sempre com ícone e texto. `--marcador` é só para o traço de marcador em «Em resumo», com o texto escuro (`--marcador-texto`) nos dois modos. O índice não tem cor. A sombra, ténue, é só para o que abre por cima da página: a definição do glossário e o painel da pesquisa. A linha média (`--fio`, com a cor `--linha-media`) é só para separar os artigos dentro de uma categoria da homepage. Fica entre a linha clara, que é para dentro de cada artigo, e a linha preta das categorias. As cores estão no início de `src/styles/site.css`, com contraste mínimo de 4,5:1 no texto e 3:1 nos quadrados, nos dois modos. O CSP em `public/_headers` não aceita scripts nem estilos em linha. O `'wasm-unsafe-eval'` é só para o Pagefind.

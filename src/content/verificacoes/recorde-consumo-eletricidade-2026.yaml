@@ -19,45 +19,44 @@ acesso:
   nota: "Texto do artigo lido na RTP a 2 de janeiro de 2027."
 dadosAte: 2027-01-02
 limites:
-  - "Não abrimos o comunicado anual da REN sobre 2026. Os valores do ano vêm do ECO, que o cita. Comparámo-los com os comunicados da REN até novembro e com o de 2025."
+  - "Os valores anuais são os nossos totais dos dados mensais do REN Data Hub. O comunicado anual da REN sobre 2026 não foi aberto. As origens do gás vêm do ECO, que cita a REN."
   - "Os dados de 2026 são provisórios e podem ser revistos."
-  - "A explicação da diferença de 1,2 TWh pela bombagem é uma leitura nossa."
 afirmacoes:
   - texto: "Portugal bate recorde de consumo de eletricidade em 2026"
     classificacao: confirmada
-    explicacao: "A REN registou 53,1 TWh em 2025, o máximo anterior. Até novembro de 2026 o consumo já crescia 2,8%. Para o ano, a REN indica 54,5 TWh. A frase do artigo sobre «tanta energia» só se aplica à eletricidade: o consumo de gás desceu."
-    fontes: [ren-2025, ren-novembro, eco]
+    explicacao: "Os dados da REN dão 54,5 TWh em 2026 e 53,0 TWh em 2025, o máximo anterior. A frase do artigo sobre «tanta energia» só se aplica à eletricidade: o consumo de gás desceu."
+    fontes: [ren-dados, ren-2025]
     central: true
     destaque: true
   - texto: "O consumo foi de 54,5 TWh, mais 2,6% do que em 2025, acima do anterior máximo de 53,03 TWh"
     classificacao: confirmada
-    explicacao: "54,5 TWh são mais 2,6% do que os 53,1 TWh de 2025. O comunicado da REN de 2025 indica 53,1 TWh e não 53,03 TWh: a diferença é de 0,1%."
-    fontes: [ren-2025, eco]
+    explicacao: "A REN regista 54,47 TWh em 2026 e 53,04 TWh em 2025. A subida calculada é de 2,7%."
+    fontes: [ren-dados]
   - texto: "As renováveis produziram 34,7 TWh (36,9 TWh em 2025) e abasteceram 62% do consumo (68% em 2025)"
     classificacao: confirmada
-    explicacao: "34,7 em 54,5 TWh seriam 64%. A REN usa como base a soma das renováveis, do gás e do saldo importador: 55,7 TWh. Assim, dá 62%. A diferença de 1,2 TWh deve ser a bombagem de água nas barragens: é a nossa leitura. Em 2025, a REN indicou 37 TWh e 68%."
-    fontes: [eco, ren-2025]
+    explicacao: "A REN regista 34,7 TWh em 2026 e 36,9 TWh em 2025. 34,7 em 54,5 TWh seriam 64%. A REN usa como base a soma das renováveis, do gás e do saldo importador: 55,7 TWh. Assim, dá 62%. A diferença de 1,2 TWh corresponde sobretudo à bombagem de água nas barragens, descontada a produção que ela permite."
+    fontes: [ren-dados]
     destaque: true
   - texto: "A eólica representou 23% do consumo, a hídrica 22%, a solar 12% e a biomassa 5%"
     classificacao: confirmada
-    explicacao: "A soma é 62%. Até novembro, a REN indicava 23%, 22%, 13% e 5%."
-    fontes: [eco, ren-novembro]
+    explicacao: "Os dados da REN dão 23%, 22%, 12% e 5%. A soma é 62%."
+    fontes: [ren-dados]
   - texto: "A produção solar aumentou 10% em 2026"
     classificacao: confirmada
-    explicacao: "Até outubro, a REN já indicava um crescimento de 10%."
-    fontes: [eco, ren-outubro]
+    explicacao: "A produção solar passou de 6,1 para 6,75 TWh: mais 11%."
+    fontes: [ren-dados]
   - texto: "A produção hídrica ficou acima da média pelo terceiro ano consecutivo"
     classificacao: nao-verificavel
     explicacao: "Não abrimos os índices anuais da REN de 2024 e de 2026 completos."
     fontes: []
   - texto: "A produção não renovável foi de 7,7 TWh, menos 3% do que em 2025, e 14% do consumo"
     classificacao: confirmada
-    explicacao: "Em 2025 foram 7,9 TWh. A descida calculada é de 2,5%."
-    fontes: [eco, ren-2025]
+    explicacao: "A REN regista 7,7 TWh em 2026 e 7,9 TWh em 2025. A descida calculada é de 2,4%."
+    fontes: [ren-dados]
   - texto: "O saldo importador foi de 13,3 TWh, o maior de sempre, e 23,9% do consumo (17,2% em 2025)"
     classificacao: confirmada
-    explicacao: "Em 2025 foram 9,3 TWh. Até outubro de 2026, a quota já era a mais alta de sempre para esse período. Sobre 54,5 TWh, os 13,3 TWh seriam 24,4%: a REN usa a base de 55,7 TWh, que dá 23,9%. É mais ou menos um quarto."
-    fontes: [eco, ren-2025, ren-outubro]
+    explicacao: "A REN regista 13,3 TWh em 2026 e 9,3 TWh em 2025. Sobre 54,5 TWh seriam 24,4%: a REN usa a base de 55,7 TWh, que dá 23,9%. É mais ou menos um quarto. Até outubro, a REN já indicava a quota mais alta de sempre para esse período."
+    fontes: [ren-dados, ren-outubro]
     destaque: true
   - texto: "A quota mais alta anterior do saldo importador era de 20,3%, em 1981"
     classificacao: nao-verificavel
@@ -65,20 +64,20 @@ afirmacoes:
     fontes: []
   - texto: "A ponta de consumo chegou a 10.265 MW no dia 20 de janeiro"
     classificacao: confirmada
-    explicacao: "Em fevereiro, a REN indicava 10.254 MW no mesmo dia, e em julho 10.261 MW. A diferença é de 0,1% ou menos."
-    fontes: [eco, ren-janeiro]
+    explicacao: "Os dados da REN mostram 10.265 MW às 19h45 do dia 20 de janeiro."
+    fontes: [ren-pico-inverno]
   - texto: "A ponta de produção solar chegou a 3.806 MW em agosto"
     classificacao: confirmada
-    explicacao: "A REN indicou, em setembro, cerca de 3.850 MW em agosto. A diferença é de 1%. O artigo diz que foi no dia 10, o que não confirmámos em fonte primária."
-    fontes: [eco, ren-agosto]
+    explicacao: "Os dados da REN mostram 3.806 MW às 13h15 do dia 10 de agosto."
+    fontes: [ren-pico-solar]
   - texto: "O consumo de gás foi de 44,2 TWh, menos 1,9% do que em 2025"
     classificacao: confirmada
-    explicacao: "Em 2025 foram 45,0 TWh. A descida calculada é de 1,8%."
-    fontes: [eco, ren-2025]
+    explicacao: "A REN regista 44,1 TWh em 2026 e 45,0 TWh em 2025. A descida calculada é de 2,0%."
+    fontes: [ren-dados-gas]
   - texto: "O consumo de gás para produzir eletricidade foi de 14,1 TWh, mais 1,8%"
     classificacao: confirmada
-    explicacao: "Em 2025 foram 13,8 TWh: a subida calculada, com valores arredondados, é de 2,2%. Até novembro ainda havia uma descida de 1,5%, por isso dezembro teve de ser forte."
-    fontes: [eco, ren-2025, ren-novembro]
+    explicacao: "A REN regista 14,0 TWh no mercado elétrico em 2026 e 13,8 TWh em 2025. A subida calculada é de 1,6%."
+    fontes: [ren-dados-gas]
   - texto: "O gás chegou quase todo por Sines; a interligação com Espanha deu entradas de cerca de 4%"
     classificacao: confirmada
     explicacao: "Até novembro, 96% do gás chegou por Sines. No saldo com Espanha, Portugal foi exportador."
@@ -88,23 +87,31 @@ afirmacoes:
     explicacao: "Até novembro, a REN indicava 54% da Nigéria e 35% dos Estados Unidos."
     fontes: [eco, ren-novembro]
 fontes:
+  - id: ren-dados
+    entidade: "REN"
+    titulo: "Data Hub: balanço mensal de eletricidade (2025 e 2026)"
+    url: https://datahub.ren.pt/pt/eletricidade/balanco-mensal/
+    tipo: primaria
+  - id: ren-dados-gas
+    entidade: "REN"
+    titulo: "Data Hub: balanço mensal de gás (2025 e 2026)"
+    url: https://datahub.ren.pt/pt/gas/balanco-mensal/
+    tipo: primaria
+  - id: ren-pico-inverno
+    entidade: "REN"
+    titulo: "Data Hub: balanço diário de 20 de janeiro de 2026"
+    url: https://datahub.ren.pt/pt/eletricidade/balanco-diario/?date=2026-01-20
+    tipo: primaria
+  - id: ren-pico-solar
+    entidade: "REN"
+    titulo: "Data Hub: balanço diário de 10 de agosto de 2026"
+    url: https://datahub.ren.pt/pt/eletricidade/balanco-diario/?date=2026-08-10
+    tipo: primaria
   - id: ren-2025
     entidade: "REN"
     titulo: "Consumo de energia elétrica atinge valor mais elevado de sempre em 2025"
     data: "1 de janeiro de 2026"
     url: https://www.ren.pt/media/noticias/consumo-de-energia-eletrica-atinge-valor-mais-elevado-de-sempre-em-2025
-    tipo: primaria
-  - id: ren-janeiro
-    entidade: "REN"
-    titulo: "Consumo de energia elétrica bate recordes em janeiro"
-    data: "2 de fevereiro de 2026"
-    url: https://www.ren.pt/media/noticias/consumo-de-energia-eletrica-bate-recordes-em-janeiro
-    tipo: primaria
-  - id: ren-agosto
-    entidade: "REN"
-    titulo: "Produção de energia solar atinge novos máximos"
-    data: "1 de setembro de 2026"
-    url: https://www.ren.pt/media/noticias/producao-de-energia-solar-atinge-novos-maximos
     tipo: primaria
   - id: ren-outubro
     entidade: "REN"
@@ -124,3 +131,6 @@ fontes:
     data: "1 de janeiro de 2027"
     url: https://eco.sapo.pt/2027/01/01/pais-bate-recorde-de-consumo-de-eletricidade-em-2026/
     tipo: secundaria
+correcoes:
+  - data: 2027-01-02
+    descricao: "Confirmámos os valores de 2026 nos dados da REN. Atualizámos as explicações e as fontes. As classificações não mudaram."

@@ -1,0 +1,115 @@
+titulo: 'Fim de carreira de Nuno Santos: lesão, datas, jogos e títulos batem certo'
+tema: Desporto
+verificadoEm: 2027-01-02
+resumo: >-
+  Não encontrámos erros. A lesão, os oito jogos seguintes e os quatro títulos de campeão estão certos. Os 26 meses
+  contam o tempo desde a lesão: nesse período, o jogador ainda competiu entre fevereiro e maio de 2026.
+artigo:
+  titulo: 'A brutal honestidade de Nuno Santos depois do adeus ao futebol: “Estou sem rumo em termos psicológicos”'
+  autor: Expresso
+  orgao: SAPO
+  publicadoEm: 2027-01-02
+  url: https://sapo.pt/artigo/a-brutal-honestidade-de-nuno-santos-depois-do-adeus-ao-futebol-estou-sem-rumo-em-termos-psicologicos-6b38ce5d425707e5ab87fd01
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: Texto lido na página do SAPO em 2 de janeiro de 2027.
+dadosAte: 2027-01-02
+limites:
+  - Não verificámos nem classificámos o que o jogador diz sobre o seu estado psicológico, nem as suas opiniões sobre treinadores e colegas.
+  - Não abrimos a entrevista original do Record. Verificámos os factos, não a exatidão das citações.
+afirmacoes:
+  - texto: Nuno Santos anunciou a 21 de dezembro, aos 31 anos, o fim da carreira por razões físicas
+    classificacao: confirmada
+    explicacao: >-
+      O anúncio foi em 21 de dezembro de 2026. Tinha 31 anos e vinha de uma longa recuperação de uma
+      lesão no joelho direito.
+    fontes: [dn-adeus, sapo-adeus]
+    central: true
+    destaque: true
+  - texto: A lesão aconteceu a 26 de outubro de 2024, num lance do jogo com o Famalicão
+    classificacao: confirmada
+    explicacao: O Sporting venceu por 3-0 em Famalicão.
+    fontes: [rtp-regresso, abola-marco]
+  - texto: Nuno Santos rompeu o tendão rotuliano
+    classificacao: confirmada
+    explicacao: Foi uma rotura do tendão rotuliano do joelho direito.
+    fontes: [rtp-regresso]
+  - texto: Depois da lesão, fez alguns minutos em oito jogos pelo Sporting
+    classificacao: confirmada
+    explicacao: >-
+      São oito jogos na equipa principal, em 2026. Fez ainda um jogo pela equipa B, em 1 de fevereiro.
+    fontes: [sapo-adeus, rtp-regresso]
+  - texto: Esteve parado durante 26 meses
+    classificacao: confirmada
+    explicacao: >-
+      Da lesão ao anúncio passaram quase 26 meses, mas não esteve sempre parado. Voltou em 1 de fevereiro de 2026,
+      parou de novo em março com uma lesão muscular e o último jogo foi em 4 de maio. Sem competir, foram cerca de 24
+      meses, pela nossa conta. A diferença é de cerca de 8%, dentro da margem de 10%, e a conclusão não muda.
+    fontes: [rtp-regresso, abola-marco, abola-recaida, nm-perfil]
+  - texto: Chegou ao Sporting em 2020, vindo do Rio Ave
+    classificacao: confirmada
+    explicacao: O Rio Ave anunciou a transferência em 21 de agosto de 2020.
+    fontes: [rioave]
+  - texto: Foi quatro vezes campeão nacional, a primeira como jogador do Benfica
+    classificacao: confirmada
+    explicacao: >-
+      Foi campeão pelo Benfica em 2015/16, com dois jogos oficiais pela equipa principal nessa época, um deles na Liga.
+      Pelo Sporting, ganhou três campeonatos: 2020/21, 2023/24 e 2024/25.
+    fontes: [nm-perfil, wikisporting, abola-recaida, rtp-regresso]
+  - texto: Nunca foi à seleção nacional
+    classificacao: confirmada
+    explicacao: Nunca jogou pela seleção principal. Jogou pelas seleções jovens, até aos sub-21.
+    fontes: [nm-perfil, sapo-adeus]
+fontes:
+  - id: rioave
+    entidade: Rio Ave FC
+    titulo: Nuno Santos transfere-se para o Sporting CP
+    data: 21 de agosto de 2020
+    url: https://rioavefc.pt/noticias/nuno-santos-transfere-se-para-o-sporting-cp/
+    tipo: primaria
+  - id: rtp-regresso
+    entidade: RTP/Lusa
+    titulo: II Liga. Nuno Santos regressa ao serviço da equipa B do Sporting após 15 meses
+    data: 1 de fevereiro de 2026
+    url: https://www.rtp.pt/noticias/futebol-nacional/ii-liga-nuno-santos-regressa-ao-servico-da-equipa-b-do-sporting-apos-15-meses_d1715001
+    tipo: secundaria
+  - id: abola-marco
+    entidade: A Bola
+    titulo: Já se sabe o tempo de paragem de Nuno Santos no Sporting
+    data: 23 de março de 2026
+    url: https://www.abola.pt/noticias/ja-se-sabe-o-tempo-de-paragem-de-nuno-santos-no-sporting-2026032315570983982
+    tipo: secundaria
+  - id: abola-recaida
+    entidade: A Bola
+    titulo: Recaída na reta final de Nuno Santos no Sporting
+    data: 15 de dezembro de 2026
+    url: https://www.abola.pt/noticias/recaida-na-reta-final-de-nuno-santos-no-sporting-2026121521572368665
+    tipo: secundaria
+  - id: dn-adeus
+    entidade: Diário de Notícias
+    titulo: Nuno Santos comunica fim de carreira aos 31 anos
+    data: 21 de dezembro de 2026
+    url: https://www.dn.pt/11x11/sporting-nuno-santos-comunica-fim-de-carreira-aos-31-anos
+    tipo: secundaria
+  - id: sapo-adeus
+    entidade: SAPO
+    titulo: Sporting anuncia fim da carreira de Nuno Santos aos 31 anos
+    data: 21 de dezembro de 2026
+    url: https://sapo.pt/artigo/sporting-anuncia-fim-da-carreira-de-nuno-santos-aos-31-anos-6b290f1dc9c3a0186749bba1
+    tipo: secundaria
+  - id: nm-perfil
+    entidade: Notícias ao Minuto
+    titulo: Nuno Santos conquistou, festejou e sonhou com um Puskas antes do adeus
+    data: 21 de dezembro de 2026
+    url: https://www.noticiasaominuto.com/desporto/3103168/perfil-nuno-santos-conquistou-festejou-e-sonhou-com-um-puskas-antes-do-adeus-prematuro
+    tipo: secundaria
+  - id: wikisporting
+    entidade: Wiki Sporting
+    titulo: Nuno Santos
+    data: consultado em 2 de janeiro de 2027
+    url: https://www.wikisporting.com/index.php?title=Nuno_Santos
+    tipo: secundaria

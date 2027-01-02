@@ -2,8 +2,11 @@ titulo: As mortes na estrada
 apresentacao: Portugal tem mais mortes na estrada por habitante do que a média da União Europeia. Os totais mudam com a forma de contar, só no local e no transporte ou até 30 dias depois do acidente.
 perguntas:
   - pergunta: Quantas pessoas morrem por ano?
-    resposta: Em 2025 morreram 450 pessoas no local ou no transporte e 586 se contarmos os 30 dias seguintes. Até 29 de dezembro de 2026 eram 481 na primeira contagem, um valor provisório.
-    afirmacoes: [mortos-estrada-decada-600-por-ano#1, mortos-estrada-decada-600-por-ano#5, sinistralidade-psp-gnr-passagem-de-ano-2026#2, sinistralidade-psp-gnr-passagem-de-ano-2026#3, mortos-estrada-operacao-natal-ano-novo-2026#1]
+    resposta: Em 2025 morreram 450 pessoas no local ou no transporte e 586 se contarmos os 30 dias seguintes. Em 2026 foram cerca de 484 na primeira contagem, um valor provisório.
+    afirmacoes: [mortos-estrada-decada-600-por-ano#1, mortos-estrada-decada-600-por-ano#5, sinistralidade-psp-gnr-passagem-de-ano-2026#2, sinistralidade-psp-gnr-passagem-de-ano-2026#3, mortos-estrada-operacao-natal-ano-novo-2026#1, mais-mortos-estrada-2026-que-2016#2]
+  - pergunta: Morre mais gente do que há dez anos?
+    resposta: Sim, segundo dados provisórios. No Continente, foram entre 464 e 470 mortos em 2026 e 445 em 2016, no local ou no transporte. Os mortos não desceram só na pandemia, também em 2018, 2019, 2024 e 2025.
+    afirmacoes: [mais-mortos-estrada-2026-que-2016#1, mais-mortos-estrada-2026-que-2016#4, mais-mortos-estrada-2026-que-2016#7]
   - pergunta: Onde acontecem mais mortes?
     resposta: Dentro das localidades, com cerca de 55% das mortes de 2025. As autoestradas tiveram 10% das mortes no local ou no transporte.
     afirmacoes: [motociclos-quarto-mortes-autoestradas-brisa#7, sinistralidade-psp-gnr-passagem-de-ano-2026#7, motociclos-quarto-mortes-autoestradas-brisa#1]

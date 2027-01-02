@@ -1,15 +1,15 @@
-import { visivel, type Marco } from '../lib/cronologia';
+import { visivel, type MarcoFiltro } from '../lib/cronologia';
 
 const raiz = document.querySelector<HTMLElement>('[data-cronologia]');
 if (raiz) {
   const um = <T extends HTMLElement>(s: string) => raiz.querySelector<T>(s)!;
   const todos = <T extends HTMLElement>(s: string) => [...raiz.querySelectorAll<T>(s)];
   const botoes = todos<HTMLButtonElement>('[data-grupo]');
-  const lua = um<HTMLInputElement>('[data-so-lua]');
-  const pessoas = um<HTMLInputElement>('[data-so-pessoas]');
+  const lua = raiz.querySelector<HTMLInputElement>('[data-so-lua]');
+  const pessoas = raiz.querySelector<HTMLInputElement>('[data-so-pessoas]');
   const abrir = um<HTMLButtonElement>('[data-abrir]');
   const marcos = todos('[data-marco]').map((li) => ({
-    li, detalhe: li.querySelector('details')!, dados: JSON.parse(li.dataset.marco!) as Pick<Marco, 'paises' | 'lua' | 'pessoas' | 'essencial'>,
+    li, detalhe: li.querySelector('details')!, dados: JSON.parse(li.dataset.marco!) as MarcoFiltro,
   }));
   const decadas = todos('[data-decada]');
   const modo = raiz.querySelector<HTMLButtonElement>('[data-modo-botao]');
@@ -24,7 +24,7 @@ if (raiz) {
     abrir.dataset.abrir = fechados ? 'abrir' : 'fechar';
   };
   const filtrar = () => {
-    const filtro = { grupos: new Set(botoes.filter(ligado).map((b) => b.dataset.grupo!)), lua: lua.checked, pessoas: pessoas.checked };
+    const filtro = { grupos: new Set(botoes.filter(ligado).map((b) => b.dataset.grupo!)), lua: !!lua?.checked, pessoas: !!pessoas?.checked };
     for (const m of marcos) m.li.hidden = !visivel(m.dados, filtro, tudo());
     for (const d of decadas) d.hidden = !d.querySelector('[data-marco]:not([hidden])');
     const n = visiveis().length;
@@ -38,7 +38,7 @@ if (raiz) {
   };
 
   for (const b of botoes) b.addEventListener('click', () => { b.setAttribute('aria-pressed', String(!ligado(b))); filtrar(); });
-  for (const campo of [lua, pessoas]) campo.addEventListener('input', filtrar);
+  for (const campo of [lua, pessoas]) campo?.addEventListener('input', filtrar);
   abrir.addEventListener('click', () => {
     const estado = abrir.dataset.abrir === 'abrir';
     for (const m of visiveis()) m.detalhe.open = estado;

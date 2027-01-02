@@ -8,6 +8,7 @@ import ComTermos from '../../components/ComTermos.astro';
 import Definicoes from '../../components/Definicoes.astro';
 import Intensidade from '../../components/Intensidade.astro';
 import Nascimento from '../../components/Nascimento.astro';
+import { vistaPaises } from '../../lib/cronologia';
 import { alteradoEm, dadosMito } from '../../lib/dados';
 import { ligador } from '../../lib/glossario';
 import { todosTermos } from '../../lib/glossario-site';
@@ -43,7 +44,7 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
       </aside>
     </div>
 
-    {d.cronologia && <Cronologia dados={d.cronologia} ordem={ordem} />}
+    {d.cronologia && <Cronologia dados={vistaPaises(d.cronologia)} ordem={ordem} />}
 
     <section class="seccao">
       <h2>O que mostram os dados</h2>

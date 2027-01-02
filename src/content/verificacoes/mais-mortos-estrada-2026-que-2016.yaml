@@ -3,7 +3,7 @@ tema: Segurança
 verificadoEm: 2027-01-02
 manchete: true
 resumo: >-
-  Morreu mais gente na estrada em 2026 do que em 2016. Mas os «menos 40» de 2016 comparam só o Continente com o país todo. No Continente, a diferença é de cerca de 25. É falso que só os anos da Covid tenham tido descidas e que os dados só contem mortes no local. Os números de fiscalização são de quatro dias, não de toda a operação.
+  Morreu mais gente na estrada em 2026 do que em 2016. Mas os «menos 40» de 2016 comparam só o Continente com o país todo. No Continente, a diferença é de 19 a 25. É falso que só os anos da Covid tenham tido descidas e que os dados só contem mortes no local. Os números de fiscalização são de quatro dias, não de toda a operação.
 artigo:
   titulo: "Mais mortos na estrada em 2026 do que há dez anos"
   autor: "João Carlos Rodrigues"
@@ -19,6 +19,7 @@ acesso:
   nota: "Texto completo e infografia lidos na página do Correio da Manhã em 2 de janeiro de 2027."
 dadosAte: 2026-12-31
 limites:
+  - "Não sabemos se a morte registada pela PSP de 28 a 31 foi no Continente ou nas ilhas. As seis mortes desses dias explicam o intervalo de 464 a 470."
   - "Os dados de 2026 são preliminares. A soma do ano inteiro junta a ANSR até 27 de dezembro e os balanços de 28 a 31."
   - "Não há dados de 2016 a 24 horas para os Açores e a Madeira nas fontes que abrimos. A 30 dias, as duas regiões tiveram 28 mortos (Eurostat)."
   - "O artigo não dá o número de acidentes de 2016. Comparámos os acidentes com vítimas de 2016 e 2025 e, em 2026, o total de acidentes com o de 2017."
@@ -31,7 +32,7 @@ afirmacoes:
   - texto: "Há mais mortos na estrada em 2026 do que há dez anos"
     classificacao: confirmada
     explicacao: >-
-      Em 2016 morreram 445 pessoas no Continente. Em 2026, no Continente, foram cerca de 470. No país todo foram cerca de 484. Nos dois casos há mais mortos.
+      Em 2016 morreram 445 pessoas no Continente. Em 2026, no Continente, foram entre 464 e 470. No país todo foram cerca de 484. Nos dois casos há mais mortos.
     fontes: [ansr-2025, ansr-diario, balanco-31, eurostat-regioes]
     central: true
     destaque: true
@@ -46,9 +47,9 @@ afirmacoes:
       Os três números estão certos, mas são só do Continente. Os de 2026 que o artigo compara incluem os Açores e a Madeira. A conclusão não muda.
     fontes: [ansr-2025, eurostat-regioes]
   - texto: "Em 2016 morreram menos 40 pessoas do que em 2026"
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
-      A conta tira 445, só do Continente, a 485, do país todo. No Continente, 2026 teve cerca de 470 mortos: mais cerca de 25 do que em 2016.
+      A conta tira 445, só do Continente, a 485, do país todo. No Continente, 2026 teve entre 464 e 470 mortos: mais 19 a 25 do que em 2016. A diferença está muito inflacionada, mas não é incorreta: resulta de juntar dois territórios e a conclusão, mais mortos em 2026, não muda.
     fontes: [ansr-2025, ansr-diario, balanco-31]
     destaque: true
   - texto: "Em 2026 houve 2.932 feridos graves e 45.024 feridos ligeiros"
@@ -98,7 +99,7 @@ afirmacoes:
     classificacao: enganadora
     explicacao: >-
       Os números são só de 28 a 31 de dezembro, e não de toda a operação, que começou a 18.
-    fontes: [balanco-31]
+    fontes: [balanco-31, balanco-cnn]
   - texto: "Estão anunciados o regresso da Brigada de Trânsito e alterações ao Código da Estrada"
     classificacao: confirmada
     explicacao: >-
@@ -146,6 +147,12 @@ fontes:
     titulo: "GNR e PSP contabilizam 21 mortos nas estradas durante as operações de Natal e Ano Novo"
     data: "1 de janeiro de 2027"
     url: https://24noticias.sapo.pt/atualidade/artigos/gnr-e-psp-contabilizam-21-mortos-nas-estradas-durante-as-operacoes-de-natal-e-ano-novo
+    tipo: secundaria
+  - id: balanco-cnn
+    entidade: "CNN Portugal"
+    titulo: "Morreram 21 pessoas nas estradas portuguesas durante a quadra festiva"
+    data: "1 de janeiro de 2027"
+    url: https://cnnportugal.iol.pt/acidentes-rodoviarios/mortes-nas-estradas/21-pessoas-morreram-nas-estradas-portuguesas-durante-a-quadra-festiva/20270101/6b3784b00cf2bb75e800f4d1
     tipo: secundaria
   - id: a1-dois-mortos
     entidade: "SAPO"

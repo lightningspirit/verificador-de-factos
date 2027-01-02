@@ -35,6 +35,9 @@ test('método: a calculadora recalcula o índice', async ({ page }) => {
   await page.goto('/metodo/');
   const calc = page.locator('[data-calculadora]');
   await expect(calc).toBeVisible();
+  // Começa vazia: quem lê põe os números que quiser.
+  await expect(calc.locator('output')).toHaveText(['0', '0', '0', '0', '0']);
+  await expect(calc.locator('[data-sem-indice]')).toHaveText('Junte afirmações');
   const por = async (classe: string, alvo: number) => {
     const linha = calc.locator(`[data-classe=${classe}]`);
     const falta = alvo - Number(await linha.locator('output').textContent());
@@ -50,9 +53,17 @@ test('método: a calculadora recalcula o índice', async ({ page }) => {
   await expect(calc.locator('[data-indice]')).toHaveText('4');
   await por('confirmada', 0);
   await expect(calc.locator('[data-sem-indice]')).toBeVisible();
-  await calc.locator('[data-exemplo]').nth(1).click();
-  await expect(calc.locator('[data-exemplo]').nth(1)).toHaveAttribute('aria-pressed', 'true');
-  await expect(calc.locator('[data-indice]')).toBeVisible();
+  await expect(calc.locator('[data-sem-indice]')).toHaveText('Sem índice');
+  await calc.getByRole('button', { name: 'Limpar' }).click();
+  await expect(calc.locator('output')).toHaveText(['0', '0', '0', '0', '0']);
+  await expect(calc.getByRole('radio', { name: 'Sem erro' })).toBeChecked();
+});
+
+test('método: a versão indicada numa verificação leva ao registo', async ({ page }) => {
+  await page.goto(verificacao);
+  await page.getByRole('link', { name: /^Versão \d/ }).click();
+  await expect(page).toHaveURL(/\/metodo\/#versao-[\d.]+$/);
+  await expect(page.locator(`[id="${new URL(page.url()).hash.slice(1)}"]`)).toBeInViewport();
 });
 
 test('pesquisa: o painel leva à página de resultados, e o filtro funciona', async ({ page }) => {

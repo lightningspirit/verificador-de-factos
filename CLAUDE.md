@@ -51,8 +51,8 @@ Site estático (Astro, Cloudflare Workers Static Assets). Um ficheiro YAML por v
 - Não escrevas nos ficheiros, commits ou pull requests nomes, emails ou links internos de quem trabalha no projeto.
 - Omite no nosso texto o nome de pessoas privadas. O título e o link do artigo original ficam como foram publicados.
 - Para corrigir uma página publicada, altera o ficheiro e acrescenta uma entrada em `correcoes`. Não mudes o nome do ficheiro.
-- A página do método usa exemplos de cinco verificações, indicadas em `src/pages/metodo.astro`. O artigo do diagrama tem de ter as cinco classificações. O build falha se uma delas sair, se o artigo do diagrama perder uma classificação ou se um exemplo mudar de classificação: escolhe então outro exemplo.
-- Se mudares os pontos ou as classificações, atualiza `src/pages/metodo.astro` e `VERSAO_METODO`.
+- A página do método usa exemplos de duas verificações, indicadas em `src/pages/metodo.astro`. O artigo do diagrama tem de ter as cinco classificações. O build falha se uma delas sair, se o artigo do diagrama perder uma classificação ou se um exemplo mudar de classificação: escolhe então outro exemplo.
+- Se mudares os pontos, as classificações ou uma regra, atualiza `src/pages/metodo.astro` e junta uma versão no início de `src/lib/versoes-metodo.ts`, com a data e o que mudou para o leitor. `VERSAO_METODO` é a primeira versão dessa lista. Não mudes as versões antigas: cada página tem um link para a sua.
 
 ## Temáticas
 

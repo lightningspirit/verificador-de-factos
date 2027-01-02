@@ -1,3 +1,5 @@
+import { VERSOES_METODO } from './lib/versoes-metodo';
+
 // O nome é provisório. Para o mudar, altere só este ficheiro (e o "name" em wrangler.jsonc).
 export const SITE = {
   nome: 'Verificador de Factos',
@@ -9,4 +11,5 @@ export const SITE = {
   // Link para comunicar erros, na página Método. Se ficar vazio, a página mostra que o contacto ainda não existe.
   contacto: 'https://github.com/lightningspirit/verificador-de-factos/issues/new?template=erro.yml',
 };
-export const VERSAO_METODO = '1.4';
+/** A versão em vigor é a primeira do registo. */
+export const VERSAO_METODO = VERSOES_METODO[0].versao;

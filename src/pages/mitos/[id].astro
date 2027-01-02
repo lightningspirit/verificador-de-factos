@@ -94,7 +94,7 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
         <dl class="ficha">
           <div><dt>Modelo</dt><dd>{d.modelo.nome}</dd></div>
           <div><dt>Identificador</dt><dd>{d.modelo.id}</dd></div>
-          <div><dt>Método</dt><dd><a href="/metodo/">Versão {d.versaoMetodo}</a></dd></div>
+          <div><dt>Método</dt><dd><a href={`/metodo/#versao-${d.versaoMetodo}`}>Versão {d.versaoMetodo}</a></dd></div>
           <div><dt>Dados até</dt><dd>{dataLonga(d.dadosAte)}</dd></div>
           <div><dt>Revisão da página</dt><dd>{d.correcoes.length + 1}</dd></div>
         </dl>

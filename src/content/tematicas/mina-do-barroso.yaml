@@ -16,3 +16,174 @@ perguntas:
 porSaber:
   - A sentença sobre a declaração ambiental de 2023.
   - A decisão do tribunal sobre as razões que o Governo invocou para retomar os trabalhos.
+cronologia:
+  titulo: "Cronologia: a mina do Barroso, de 2006 a 2026"
+  intro: "Do primeiro contrato de exploração aos bloqueios de outubro de 2026: as licenças, os tribunais, a contestação e as decisões europeias."
+  criterio: "Escolhemos os passos que mudaram o projeto, as licenças, os processos em tribunal e a contestação pública. Não é uma lista completa. Não lemos as sentenças: o resultado dos processos vem da lista da própria Savannah, que é parte interessada. Quando a fonte não dá o dia, indicamos o mês ou o ano."
+  periodo: ano
+  assuntos:
+    - { id: projeto, nome: "Empresa e projeto" }
+    - { id: estado, nome: "Estado e licenças" }
+    - { id: tribunais, nome: "Tribunais e investigação" }
+    - { id: contestacao, nome: "Contestação" }
+    - { id: europa, nome: "União Europeia" }
+  marcos:
+    - { data: "2006-05-12", assuntos: [estado, projeto], titulo: "O Estado concede a exploração da mina", texto: "O contrato é por 30 anos e vai para outra empresa, antes da Savannah. Abrange minerais como o feldspato e o quartzo.", essencial: true, fontes: [contas, estudo] }
+    - { data: "2016", assuntos: [estado], titulo: "Uma adenda junta o lítio ao contrato", texto: "É este contrato, já com o lítio, que a Junta de Freguesia de Covas do Barroso contesta mais tarde em tribunal.", fontes: [estudo, processos] }
+    - { data: "2017-05", assuntos: [projeto], titulo: "A Savannah compra 75% do projeto", texto: "A empresa britânica fica com a totalidade em junho de 2019.", essencial: true, fontes: [contas] }
+    - { data: "2018", assuntos: [contestacao], titulo: "A FAO distingue o sistema agrícola do Barroso", texto: "A agência da ONU inclui a região na lista do património agrícola mundial. Os opositores e o Ministério Público invocam depois esta distinção contra a mina.", fontes: [fao, rtp-mp, consulta] }
+    - { data: "2020-06", assuntos: [projeto, estado], titulo: "A Savannah entrega o estudo de impacte ambiental", texto: "A Agência Portuguesa do Ambiente (APA) começa a avaliar a ampliação da mina.", fontes: [contas] }
+    - { data: "2021-04-22", assuntos: [contestacao, estado], titulo: "Abre a primeira consulta pública", texto: "Dura até 16 de julho. O relatório regista «forte oposição» ao projeto.", essencial: true, fontes: [consulta] }
+    - { data: "2022-01", assuntos: [tribunais, contestacao], titulo: "A Junta de Freguesia vai a tribunal contra o contrato", texto: "O tribunal rejeita a ação em fevereiro de 2023, porque foi posta contra a entidade errada. A Junta apresenta outra em abril.", fontes: [processos] }
+    - { data: "2023-03", assuntos: [projeto, estado], titulo: "A Savannah entrega o projeto revisto", texto: "A primeira avaliação não chegou ao fim: a APA propôs uma fase extra. A nova consulta pública decorre em março e abril.", fontes: [contas] }
+    - { data: "2023-05-30", assuntos: [estado], titulo: "A APA aprova a ampliação, com condições", texto: "É a declaração de impacte ambiental. A empresa tem ainda de mostrar, no projeto final, que cumpre as condições.", essencial: true, fontes: [processos, contas] }
+    - { data: "2023-09", assuntos: [tribunais, contestacao], titulo: "A Junta contesta a declaração ambiental", texto: "Pede ao tribunal de Mirandela que a declare nula. No fim de 2026, a ação continuava sem sentença.", fontes: [processos, ptgreen] }
+    - { data: "2023-11-07", assuntos: [tribunais], titulo: "O Ministério Público investiga as concessões de lítio", texto: "A Operação Influencer abrange as minas do Barroso e de Montalegre. Uma das suspeitas é sobre a aprovação ambiental. São suspeitas: em outubro de 2026, a investigação continuava aberta.", fontes: [rtp-influencer, cnn-influencer, eco-influencer] }
+    - { data: "2024-02", assuntos: [tribunais], titulo: "O Ministério Público defende anular a declaração", texto: "Diz que a declaração ambiental viola a lei e aponta o risco para o património agrícola. É um parecer: a decisão é do tribunal.", fontes: [rtp-mp] }
+    - { data: "2024-12-06", assuntos: [estado], titulo: "O Governo autoriza a primeira servidão", texto: "A empresa pode entrar em terrenos sem acordo dos donos, para fazer prospeção.", fontes: [processos, lusa-servidao] }
+    - { data: "2025-02", assuntos: [tribunais, contestacao], titulo: "Uma providência cautelar trava os trabalhos 15 dias", texto: "Três proprietários contestam a servidão. O Governo invoca o interesse público e os trabalhos recomeçam. O processo é arquivado em setembro, com os trabalhos já feitos.", fontes: [processos, lusa-retoma] }
+    - { data: "2025-03-25", assuntos: [europa], titulo: "Bruxelas declara a mina projeto estratégico", texto: "A mina do Barroso fica na primeira lista de 47 projetos da União Europeia para matérias-primas críticas.", essencial: true, fontes: [mining, ce, lusa-retoma] }
+    - { data: "2025-06", assuntos: [europa, contestacao], titulo: "Três associações pedem a Bruxelas que recue", texto: "Dizem que a Comissão Europeia não avaliou bem os riscos ambientais e sociais. A Comissão rejeita o pedido em novembro.", fontes: [lusa-queixa, cnn-estatuto] }
+    - { data: "2025-09", assuntos: [tribunais], titulo: "O tribunal rejeita anular o contrato da mina", texto: "É a segunda ação da Junta de Freguesia. A decisão é da primeira instância e admitia recurso. A empresa divulga-a em outubro.", essencial: true, fontes: [processos, lusa-contrato] }
+    - { data: "2026-01", assuntos: [estado, projeto], titulo: "O Estado dá um apoio até 110 milhões de euros", texto: "O apoio à Savannah é a fundo perdido e depende de condições.", fontes: [contas, ptgreen] }
+    - { data: "2026-05-06", assuntos: [estado], titulo: "O Governo autoriza a segunda servidão", texto: "Abrange 228 hectares de baldio e de terrenos privados, para sondagens e poços.", essencial: true, fontes: [servidao-2026, lusa-servidao] }
+    - { data: "2026-06-09", assuntos: [tribunais, contestacao], titulo: "Os trabalhos param cerca de 20 dias", texto: "O tribunal tinha admitido, a 29 de maio, uma providência cautelar dos baldios. O Governo invoca o interesse público e a empresa anuncia a retoma a 29 de junho.", fontes: [lusa-retoma, nm-suspensao] }
+    - { data: "2026-06-29", assuntos: [contestacao], titulo: "A Assembleia Municipal pede a suspensão da mina", texto: "A Assembleia Municipal de Boticas aprova a moção por larga maioria.", fontes: [lusa-mocao] }
+    - { data: "2026-10", assuntos: [contestacao], titulo: "Moradores bloqueiam os trabalhos no baldio", texto: "São três dias seguidos de bloqueio, no fim do mês. Segundo a associação local, a empresa retira depois a máquina. A empresa diz que não havia trabalhos previstos.", essencial: true, fontes: [cnn-bloqueio, udcb] }
+    - { data: "2026-11-05", assuntos: [projeto, estado], titulo: "A Savannah entrega o projeto final à APA", texto: "O relatório tem de mostrar que o projeto cumpre as condições de 2023. Vai a consulta pública até 4 de dezembro. A decisão é esperada em janeiro de 2027.", essencial: true, fontes: [ptgreen] }
+  verificadoEm: 2027-01-02
+  dadosAte: 2027-01-02
+  modelo:
+    nome: Claude Opus 5.6
+    id: claude-opus-5-6
+  fontes:
+    - id: contas
+      entidade: "Savannah Resources"
+      titulo: "Relatório e contas de 2025"
+      data: "abril de 2026"
+      url: https://savannahresources.com/wp-content/uploads/2026/05/Financial-Results-for-the-Year-Ended-31-Dec-2025.pdf
+      tipo: primaria
+    - id: estudo
+      entidade: "Savannah Resources"
+      titulo: "Resumo do estudo de viabilidade do projeto"
+      data: "julho de 2026"
+      url: https://savannahresources.com/wp-content/uploads/2026/07/BLP-DFS-Executive-Summary_Final.pdf
+      tipo: primaria
+    - id: processos
+      entidade: "Savannah Resources"
+      titulo: "Nova decisão judicial favorável à Savannah Resources, com a lista dos processos"
+      data: "21 de outubro de 2025"
+      url: https://savannahresources.com/wp-content/uploads/2025/11/Nova-Decisao-Judical-favoravel-a-Savannah-Resources.pdf
+      tipo: primaria
+    - id: fao
+      entidade: "FAO"
+      titulo: "Barroso Agro-Sylvo-Pastoral System, Portugal"
+      url: https://www.fao.org/giahs/giahs-around-the-world/portugal-barroso-agro-sylvo-pastoral-system/en
+      tipo: primaria
+    - id: consulta
+      entidade: "Agência Portuguesa do Ambiente"
+      titulo: "Relatório da consulta pública da ampliação da Mina do Barroso"
+      data: "2021"
+      url: https://siaia.apambiente.pt/AIADOC/AIA3353/rcp_mina_%20barroso_%20aia3353202353111255.pdf
+      tipo: primaria
+    - id: rtp-influencer
+      entidade: "Lusa, via RTP"
+      titulo: "Associação insta MP a suspender de imediato mina do Barroso em Boticas"
+      data: "10 de novembro de 2023"
+      url: https://www.rtp.pt/noticias/economia/associacao-insta-mp-a-suspender-de-imediato-mina-do-barroso-em-boticas_n1528662
+      tipo: secundaria
+    - id: cnn-influencer
+      entidade: "CNN Portugal"
+      titulo: "Operação Influencer não travou projeto do Lítio em Boticas"
+      data: "17 de novembro de 2023"
+      url: https://cnnportugal.iol.pt/crise-politica/operacao-influencer/operacao-influencer-nao-travou-projeto-do-litio-em-boticas-processo-continua-a-avancar-para-fase-de-execucao/20231117/65564439d34e371fc0b9f150
+      tipo: secundaria
+    - id: eco-influencer
+      entidade: "ECO"
+      titulo: "Influencer. Ministra avisa que uma investigação “não pode prolongar-se indefinidamente”"
+      data: "2 de outubro de 2026"
+      url: https://eco.sapo.pt/2026/10/02/influencer-ministra-avisa-que-uma-investigacao-nao-pode-prolongar-se-indefinidamente/
+      tipo: secundaria
+    - id: rtp-mp
+      entidade: "Lusa, via RTP"
+      titulo: "MP defende nulidade da Declaração de Impacto Ambiental da mina do Barroso"
+      data: "fevereiro de 2024"
+      url: https://www.rtp.pt/noticias/pais/mp-defende-nulidade-da-declaracao-de-impacto-ambiental-da-mina-do-barroso_n1549355
+      tipo: secundaria
+    - id: ce
+      entidade: "Comissão Europeia"
+      titulo: "Projetos estratégicos escolhidos, com a lista de 25 de março de 2025"
+      url: https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/strategic-projects-under-crma/selected-projects_en
+      tipo: primaria
+    - id: mining
+      entidade: "Mining.com"
+      titulo: "EU selects 47 strategic projects to secure critical minerals access"
+      data: "25 de março de 2025"
+      url: https://www.mining.com/?p=1174709
+      tipo: secundaria
+    - id: lusa-queixa
+      entidade: "Lusa, via Observador"
+      titulo: "Savannah lamenta mentiras e argumentos reciclados contra mina do Barroso"
+      data: "13 de junho de 2025"
+      url: https://observador.pt/2025/06/13/savannah-lamenta-mentiras-e-argumentos-reciclados-contra-mina-do-barroso/
+      tipo: secundaria
+    - id: lusa-contrato
+      entidade: "Lusa, via Observador"
+      titulo: "Tribunal indefere ação para anular contrato de concessão da mina em Boticas"
+      data: "21 de outubro de 2025"
+      url: https://observador.pt/2025/10/21/tribunal-indefere-acao-para-anular-contrato-de-concessao-da-mina-em-boticas/
+      tipo: secundaria
+    - id: cnn-estatuto
+      entidade: "Lusa, via CNN Portugal"
+      titulo: "Savannah diz que Comissão Europeia reafirma e reforça mina do Barroso"
+      data: "4 de dezembro de 2025"
+      url: https://cnnportugal.iol.pt/litio/ong/savannah-diz-que-comissao-europeia-reafirma-e-reforca-mina-do-barroso/20251204/69315da1d34e3caad84c01af
+      tipo: secundaria
+    - id: servidao-2026
+      entidade: "Savannah Resources"
+      titulo: "Comunicado sobre a servidão administrativa"
+      data: "6 de maio de 2026"
+      url: https://savannahresources.com/wp-content/uploads/2026/05/Servidao-Administrativa-publicada-em-Diario-da-Republica.pdf
+      tipo: primaria
+    - id: lusa-servidao
+      entidade: "Lusa, via Observador"
+      titulo: "Providência cautelar quer suspender servidão administrativa em Boticas"
+      data: "27 de maio de 2026"
+      url: https://observador.pt/2026/05/27/providencia-cautelar-quer-suspender-servidao-administrativa-em-boticas/
+      tipo: secundaria
+    - id: nm-suspensao
+      entidade: "Notícias ao Minuto"
+      titulo: "Mina do Barroso. Savannah acata providência cautelar e suspende trabalhos"
+      data: "junho de 2026"
+      url: https://www.noticiasaominuto.com/pais/3002835/mina-do-barroso-savannah-acata-providencia-cautelar-e-suspende-trabalhos
+      tipo: secundaria
+    - id: lusa-retoma
+      entidade: "Lusa, via Observador"
+      titulo: "Lítio: Savannah pode retomar trabalhos em Boticas após suspensão de 20 dias"
+      data: "29 de junho de 2026"
+      url: https://observador.pt/2026/06/29/litio-savannah-pode-retomar-trabalhos-em-boticas-apos-suspensao-de-20-dias/
+      tipo: secundaria
+    - id: lusa-mocao
+      entidade: "Lusa, via Observador"
+      titulo: "Lítio: moção aprovada pela Assembleia Municipal de Boticas pede suspensão da mina"
+      data: "30 de junho de 2026"
+      url: https://observador.pt/2026/06/30/litio-mocao-aprovada-pela-assembleia-municipal-de-boticas-pede-suspensao-da-mina/
+      tipo: secundaria
+    - id: cnn-bloqueio
+      entidade: "Lusa, via CNN Portugal"
+      titulo: "Lítio: opositores à mina repetem bloqueio aos trabalhos da Savannah em Boticas"
+      data: "27 de outubro de 2026"
+      url: https://cnnportugal.iol.pt/litio/boticas/litio-opositores-a-mina-repetem-bloqueio-aos-trabalhos-da-savannah-em-boticas/20261027/6ae06e45d34e53c759c781fa
+      tipo: secundaria
+    - id: udcb
+      entidade: "Unidos em Defesa de Covas do Barroso"
+      titulo: "Savannah retira máquina de perfuração do baldio"
+      data: "30 de outubro de 2026"
+      url: https://udcb.pt/comunicados/savannah-retira-maquina-de-perfuracao-do-baldio
+      tipo: secundaria
+    - id: ptgreen
+      entidade: "Jornal PT Green"
+      titulo: "Savannah reconhece que anulação da DIA em tribunal pode afetar projeto da Mina do Barroso"
+      data: "26 de novembro de 2026"
+      url: https://sapo.pt/artigo/savannah-reconhece-que-anulacao-da-dia-em-tribunal-pode-afetar-projeto-da-mina-do-barroso-6b07dae1ed7962199d2056bc
+      tipo: secundaria

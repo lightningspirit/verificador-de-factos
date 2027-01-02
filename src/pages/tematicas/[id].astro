@@ -2,11 +2,13 @@
 import Base from '../../layouts/Base.astro';
 import Autoria from '../../components/Autoria.astro';
 import Classe from '../../components/Classe.astro';
+import Cronologia from '../../components/Cronologia.astro';
 import Evolucao from '../../components/Evolucao.astro';
 import Origem from '../../components/Origem.astro';
 import Referencias from '../../components/Referencias.astro';
 import Rigor from '../../components/Rigor.astro';
 import { dataISO, dataLonga } from '../../lib/verificacoes';
+import { vistaAssuntos } from '../../lib/cronologia';
 import { dadosTematica } from '../../lib/dados';
 import { escrever } from '../../lib/evolucao';
 import { todasTematicas } from '../../lib/tematicas-site';
@@ -15,6 +17,8 @@ export async function getStaticPaths() {
 }
 const { t } = Astro.props;
 const n = t.data.numeros;
+const c = t.data.cronologia;
+const ordemCronologia = new Map(c?.fontes.map((f, i) => [f.id, i + 1]));
 const ordem = new Map(n?.fontes.map((f, i) => [f.id, i + 1]));
 ---
 <Base seccao="/tematicas/" titulo={t.data.titulo} descricao={t.data.apresentacao} imagemPropria dados={dadosTematica(t)}>
@@ -28,13 +32,17 @@ const ordem = new Map(n?.fontes.map((f, i) => [f.id, i + 1]));
       </div>
       <nav class="indice-perguntas" aria-label="Perguntas">
         <h2>Nesta página</h2>
-        <ol>{t.perguntas.map((p, i) => <li><a href={`#pergunta-${i + 1}`}>{p.pergunta}</a></li>)}
+        <ol>
+          {c && <li><a href="#cronologia">Cronologia</a></li>}
+          {t.perguntas.map((p, i) => <li><a href={`#pergunta-${i + 1}`}>{p.pergunta}</a></li>)}
           {n?.explicacoes && <li><a href="#explicacoes">{n.explicacoes.titulo}</a></li>}
           {n && <li><a href="#numeros">Os números, ano a ano</a></li>}
           {n?.fatores && <li><a href="#fatores">{n.fatores.titulo}</a></li>}
         </ol>
       </nav>
     </div>
+
+    {c && <Cronologia dados={vistaAssuntos(c)} ordem={ordemCronologia} prefixo="fonte-cronologia-" />}
 
     {t.perguntas.map((p, i) => (
       <section class="questao" id={`pergunta-${i + 1}`}>
@@ -136,6 +144,18 @@ const ordem = new Map(n?.fontes.map((f, i) => [f.id, i + 1]));
       </section>
     )}
 
-    <p class="nota regra-tematica">As afirmações aparecem da mais recente para a mais antiga. Uma temática não tem índice nem contagem por pessoa: {n ? 'as respostas juntam só o que já verificámos, e os números têm fontes próprias' : 'junta só o que já verificámos'}. Não mede quem acerta mais.</p>
+    {c && (
+      <section class="seccao">
+        <h2>Fontes da cronologia</h2>
+        <p class="nota">Factos recolhidos por nós nestas fontes. Não têm classificação. Verificados a {dataLonga(c.verificadoEm)}, com o modelo {c.modelo.nome} ({c.modelo.id}).</p>
+        <ol class="fontes">
+          {c.fontes.map((f, i) => (
+            <li id={`fonte-cronologia-${i + 1}`}><a href={f.url} rel="noopener">{f.entidade}. {f.titulo}</a>{f.data && `, ${f.data}`}. <span class="nota">Fonte {f.tipo === 'primaria' ? 'primária' : 'secundária'}.</span></li>
+          ))}
+        </ol>
+      </section>
+    )}
+
+    <p class="nota regra-tematica">As afirmações aparecem da mais recente para a mais antiga. Uma temática não tem índice nem contagem por pessoa: {n || c ? `as respostas juntam só o que já verificámos, e ${n && c ? 'os números e a cronologia têm' : n ? 'os números têm' : 'a cronologia tem'} fontes próprias` : 'junta só o que já verificámos'}. Não mede quem acerta mais.</p>
   </div>
 </Base>

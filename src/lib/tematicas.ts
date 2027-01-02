@@ -1,5 +1,6 @@
 import { z } from 'astro/zod';
 import { quemDisse } from './autoria';
+import { esquemaCronologiaTematica } from './esquema-cronologia';
 import { esquemaNumeros } from './esquema-numeros';
 import type { Item } from './verificacoes';
 
@@ -24,6 +25,8 @@ export const esquemaTematica = z.strictObject({
     )
     .min(2),
   porSaber: z.array(texto).default([]),
+  /** Cronologia interativa, com fontes próprias. Os marcos não têm classificação. */
+  cronologia: esquemaCronologiaTematica.optional(),
   /** Gráficos e factos com fonte própria, que não vêm de artigos verificados. Ficam numa secção à parte. */
   numeros: esquemaNumeros.optional(),
 });
@@ -59,6 +62,6 @@ export function montarTematica(id: string, data: z.infer<typeof esquemaTematica>
     verificacoes,
     orgaos,
     total: new Set(data.perguntas.flatMap((p) => p.afirmacoes)).size,
-    atualizada: new Date(Math.max(...verificacoes.map((v) => +v.data.verificadoEm), ...(data.numeros ? [+data.numeros.verificadoEm] : []))),
+    atualizada: new Date(Math.max(...verificacoes.map((v) => +v.data.verificadoEm), ...[data.numeros, data.cronologia].flatMap((x) => (x ? [+x.verificadoEm] : [])))),
   };
 }

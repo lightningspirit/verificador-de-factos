@@ -149,8 +149,8 @@ numeros:
             fontes: [ed-iscte, eco-fmi, lusa-apoios]
       - titulo: Impostos
         pontos:
-          - texto: As rendas de habitação pagam 25% de IRS, ou menos em contratos longos. Até ao fim de 2029, pagam 10%, ou menos se tiverem direito a uma taxa mais baixa, quando a renda não passa de 2,5 salários mínimos de 2026, ou seja, 2.300 euros por mês.
-            fontes: [cirs-72, dl-97]
+          - texto: As rendas de habitação pagam 25% de IRS, ou menos em contratos longos. Em 2026, as rendas até 2.300 euros por mês pagavam 10%. O Orçamento do Estado para 2027 acabou com essa taxa. O Presidente da República anunciou que pede ao Tribunal Constitucional que avalie a norma.
+            fontes: [cirs-72, dl-97, lei-oe2027, pr-orcamento]
           - texto: Um particular não pode descontar às rendas os juros do empréstimo. Se as outras despesas passarem das rendas, o prejuízo só abate a rendas dos seis anos seguintes, e nunca ao salário.
             fontes: [cirs-41, cirs-55]
           - texto: Quando um residente vende uma casa com lucro, em regra só metade desse lucro conta para o IRS. Não paga se vender a casa onde vive e usar todo o dinheiro da venda, sem a parte do empréstimo, para comprar outra para viver. Há também uma isenção para quem compra casas para arrendar com renda limitada. As duas têm prazos e condições.
@@ -170,6 +170,8 @@ numeros:
     - { id: eco-fmi, entidade: ECO, titulo: "FMI defende fim da garantia pública para os jovens comprarem casa", data: 24 de junho de 2026, url: "https://eco.sapo.pt/2026/06/24/fmi-defende-fim-da-garantia-publica-para-os-jovens-comprarem-casa/", tipo: secundaria }
     - { id: cirs-72, entidade: Autoridade Tributária, titulo: "Código do IRS, artigo 72.º, taxas especiais", url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs72.aspx", tipo: primaria }
     - { id: dl-97, entidade: Autoridade Tributária, titulo: "Decreto-Lei n.º 97/2026, artigo 2.º, e Estatuto dos Benefícios Fiscais, artigo 45.º-C", data: 20 de maio de 2026, url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/decreto-lei-97-2026.pdf", tipo: primaria }
+    - { id: lei-oe2027, entidade: Diário da República, titulo: "Lei n.º 71-D/2026, Orçamento do Estado para 2027, artigo 106.º", data: 31 de dezembro de 2026, url: "https://diariodarepublica.pt/dr/detalhe/lei/71-d-2026-1208661855", tipo: primaria }
+    - { id: pr-orcamento, entidade: Presidência da República, titulo: "Presidente da República promulga Lei do Orçamento do Estado para 2027 e requer a fiscalização sucessiva de normas", data: 23 de dezembro de 2026, url: "https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/12/presidente-da-republica-promulga-lei-do-orcamento-do-estado-para-2027-e-requer-a-fiscalizacao-sucessiva-de-normas-ao-tribunal-constitucional/", tipo: primaria }
     - { id: cirs-41, entidade: Autoridade Tributária, titulo: "Código do IRS, artigo 41.º, deduções às rendas", url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs41.aspx", tipo: primaria }
     - { id: cirs-55, entidade: Autoridade Tributária, titulo: "Código do IRS, artigo 55.º, dedução de perdas", url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs55.aspx", tipo: primaria }
     - { id: cirs-43, entidade: Autoridade Tributária, titulo: "Código do IRS, artigo 43.º, mais-valias", url: "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs43.aspx", tipo: primaria }

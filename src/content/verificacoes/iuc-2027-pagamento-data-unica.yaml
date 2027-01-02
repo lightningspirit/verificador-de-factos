@@ -1,0 +1,154 @@
+titulo: 'O pagamento do IUC muda mesmo em 2027, mas o calendário de abril só começa em 2028'
+tema: Transportes
+verificadoEm: 2027-01-02
+manchete: true
+resumo: >-
+  O artigo está certo nos valores, nos meses e nas datas. O IUC deixa de depender do mês da matrícula. Falta dizer com
+  clareza que em 2027 ninguém paga pelo calendário de abril: até 500 euros, paga-se em outubro; acima disso, em julho e
+  outubro, ou tudo em julho. Os carros com matrícula nova têm um prazo próprio.
+artigo:
+  titulo: É desta que o pagamento do IUC vai mudar. Isto é tudo o que precisa de saber para 2027
+  autor: Nuno Mandeiro
+  orgao: CNN Portugal
+  publicadoEm: 2027-01-01
+  url: https://cnnportugal.iol.pt/iuc/iuc-2027/e-desta-que-o-pagamento-do-iuc-vai-mudar-isto-e-tudo-o-que-precisa-de-saber-para-2027/20270101/6b0d69890cf22114c9129731
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página da CNN Portugal em 2 de janeiro de 2027.
+dadosAte: 2027-01-02
+limites:
+  - Não encontrámos nenhuma retificação ao decreto-lei. O Código do IUC no Portal das Finanças já tem a nova redação.
+  - O artigo não fala de outras regras novas. Se falhar uma prestação do calendário normal, as restantes vencem logo. Quem cancelar a matrícula em 2027, antes do aniversário dela, pode pedir a anulação do imposto desse ano, nas categorias A a E.
+  - Não classificámos a opinião do Governo de que a mudança torna o sistema mais previsível e eficiente. A frase citada está no decreto-lei com uma pequena diferença na forma do verbo.
+  - Não ouvimos a conferência de imprensa do ministro. Usámos a notícia oficial do Governo.
+pessoas:
+  - nome: António Leitão Amaro
+    cargo: ministro da Presidência
+    data: 2026-07-09
+afirmacoes:
+  - texto: 'Título: é desta que o pagamento do IUC vai mudar, em 2027'
+    classificacao: confirmada
+    explicacao: >-
+      O Decreto-Lei n.º 161/2026 produz efeitos desde 1 de janeiro de 2027. O imposto passa a seguir o ano civil e deixa de
+      depender do mês da matrícula. O Orçamento para 2027 não altera estas regras: só mantém o adicional para carros a gasóleo.
+    fontes: [dl-161, ciuc-4, oe-2027]
+    central: true
+  - texto: O imposto passa a ser liquidado por contribuinte, com todos os veículos juntos, e pago numa data única para todos os condutores
+    classificacao: confirmada
+    explicacao: >-
+      A liquidação junta os veículos registados em nome da pessoa a 1 de janeiro. «Data única» é uma simplificação: o
+      calendário é comum, mas os meses dependem do valor. No ano da matrícula, há um prazo próprio de 30 dias. Fica
+      confirmada porque o mês da matrícula deixa de contar nos anos seguintes e o próprio artigo explica as prestações.
+    fontes: [dl-161, ciuc-16, ciuc-17]
+  - texto: O Governo diz que o modelo anterior não tinha um prazo uniforme e obrigava a verificações mensais quem tem vários veículos
+    classificacao: confirmada
+    explicacao: As citações estão no texto de abertura do decreto-lei. No modelo anterior, o imposto era pago no mês de aniversário da matrícula de cada veículo.
+    fontes: [dl-161]
+  - texto: O fracionamento é semelhante ao do IMI, que pode ser pago em duas prestações
+    classificacao: confirmada
+    explicacao: >-
+      O decreto-lei faz a mesma comparação. Os limites de 100 e 500 euros são iguais. Falta um pormenor: acima de 500 euros,
+      o IMI paga-se em três prestações, como o IUC. Os meses são outros: maio, agosto e novembro.
+    fontes: [dl-161, cimi-120]
+  - texto: Quem paga menos de 100 euros não pode dividir o valor e paga em abril
+    classificacao: confirmada
+    explicacao: O limite inclui os 100 euros exatos. Conta a soma de todos os veículos, não cada um. Esta regra só se aplica a partir de 2028, porque 2027 tem um calendário próprio.
+    fontes: [ciuc-17, dl-161]
+  - texto: Entre 100 e 500 euros, pode pagar-se em duas prestações, em abril e em outubro
+    classificacao: confirmada
+    explicacao: A lei diz «superior a 100 €» e «igual ou inferior a 500 €». Com 100 euros exatos, só há uma prestação. Também só se aplica a partir de 2028.
+    fontes: [ciuc-17, dl-161]
+  - texto: Acima de 500 euros, pode pagar-se em três vezes, em abril, julho e outubro
+    classificacao: confirmada
+    explicacao: É o que diz o artigo 17.º do Código do IUC. Também só se aplica a partir de 2028.
+    fontes: [ciuc-17, dl-161]
+  - texto: Os contribuintes podem continuar a optar pelo pagamento integral numa única prestação
+    classificacao: confirmada
+    explicacao: >-
+      A citação é da notícia do Governo de 9 de julho. No calendário normal, paga-se tudo até ao fim de abril. Em 2027, quem
+      deve mais de 500 euros pode pagar tudo em julho. O artigo não refere esta opção.
+    fontes: [gov-noticia, ciuc-17, dl-161]
+  - texto: Em 2027, quem paga menos de 500 euros pode pagar tudo em outubro. Acima desse valor, pode pagar em julho e outubro
+    classificacao: confirmada
+    explicacao: >-
+      Os valores e os meses estão certos, e os 500 euros exatos também se pagam em outubro. O artigo diz que «podem optar»,
+      mas a lei não prevê pagamento em abril de 2027. Até 500 euros, outubro é o único mês. Acima disso, também se pode pagar
+      tudo em julho. Fica confirmada porque quem seguir o artigo paga no prazo certo.
+    fontes: [dl-161, lei-27, gov-comunicado]
+    destaque: true
+  - texto: A regra de 2027 evita que as famílias paguem o imposto no fim de 2026 e outra vez quatro meses depois, em abril
+    classificacao: confirmada
+    explicacao: >-
+      De dezembro a abril são quatro meses. O decreto-lei diz que a regra evita um esforço financeiro acrescido. A imprensa
+      deu a mesma razão quando a proposta chegou ao Parlamento.
+    fontes: [dl-161, sabado]
+  - texto: O Conselho de Ministros de 9 de julho aprovou a mudança, com medidas de simplificação, mobilidade e ação climática
+    classificacao: confirmada
+    explicacao: A data está no comunicado e no próprio decreto-lei, publicado a 4 de agosto. Antes, o Parlamento tinha autorizado o Governo a mudar o Código, na Lei n.º 27/2026.
+    fontes: [gov-comunicado, gov-noticia, dl-161, lei-27]
+  - texto: O objetivo é «reforçar a simplificação administrativa, melhorar o funcionamento dos serviços públicos» e responder à transição climática
+    citado: António Leitão Amaro
+    classificacao: confirmada
+    explicacao: A notícia do Governo atribui a frase ao ministro. Ele falava do conjunto das decisões desse dia, que incluíam o instituto dos transportes e as licenças de emissão, e não só do IUC.
+    fontes: [gov-noticia]
+fontes:
+  - id: dl-161
+    titulo: Decreto-Lei n.º 161/2026, que altera o Código do Imposto Único de Circulação
+    entidade: Diário da República
+    data: 4 de agosto de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2026-1154275218
+    tipo: primaria
+  - id: lei-27
+    titulo: Lei n.º 27/2026, que autoriza o Governo a alterar o Código do IUC
+    entidade: Diário da República
+    data: 5 de junho de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/lei/27-2026-1129514949
+    tipo: primaria
+  - id: ciuc-4
+    titulo: Código do IUC, artigo 4.º (incidência temporal)
+    entidade: Portal das Finanças
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/iuc/Pages/iuc4.aspx
+    tipo: primaria
+  - id: ciuc-16
+    titulo: Código do IUC, artigo 16.º (liquidação)
+    entidade: Portal das Finanças
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/iuc/Pages/iuc16.aspx
+    tipo: primaria
+  - id: ciuc-17
+    titulo: Código do IUC, artigo 17.º (prazo para liquidação e pagamento)
+    entidade: Portal das Finanças
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/iuc/Pages/iuc17.aspx
+    tipo: primaria
+  - id: cimi-120
+    titulo: Código do IMI, artigo 120.º (prazo de pagamento)
+    entidade: Portal das Finanças
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimi/Pages/cimi120.aspx
+    tipo: primaria
+  - id: oe-2027
+    titulo: Lei n.º 71-D/2026, Orçamento do Estado para 2027 (adicional de IUC)
+    entidade: Diário da República
+    data: 31 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/lei/71-d-2026-1208661855
+    tipo: primaria
+  - id: gov-comunicado
+    titulo: Comunicado do Conselho de Ministros de 9 de julho de 2026
+    entidade: Governo de Portugal
+    data: 10 de julho de 2026
+    url: https://portugal.gov.pt/pt/gc25/governo/comunicados-do-conselho-de-ministros/comunicado-do-conselho-de-ministros-de-9-de-julho-de-2026-1
+    tipo: primaria
+  - id: gov-noticia
+    titulo: Conselho de Ministros aprova medidas de simplificação fiscal, mobilidade e ação climática
+    entidade: Governo de Portugal
+    data: 9 de julho de 2026
+    url: https://portugal.gov.pt/pt/gc25/comunicacao/noticias/conselho-de-ministros-aprova-medidas-de-simplificacao-fiscal-mobilidade-e-acao-climatica
+    tipo: primaria
+  - id: sabado
+    titulo: Proposta sobre pagamento do IUC chega ao Parlamento e prevê ano transitório em 2027
+    entidade: Sábado
+    data: 7 de janeiro de 2026
+    url: https://www.sabado.pt/dinheiro/detalhe/proposta-sobre-pagamento-do-iuc-chega-ao-parlamento-e-preve-ano-transitorio-em-2027
+    tipo: secundaria

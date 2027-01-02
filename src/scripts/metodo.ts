@@ -1,4 +1,4 @@
-import { CLASSIFICACOES, INDICE_MAXIMO, MOTIVOS, calcularIndice, fracao, numero, pontosDe, segmentos, type Classificacao } from '../lib/indice';
+import { CLASSIFICACOES, INDICE_MAXIMO, MINIMO_VERIFICAVEIS, MOTIVOS, calcularIndice, fracao, numero, pontosDe, segmentos, type Classificacao } from '../lib/indice';
 
 // Percurso: escolher uma afirmação no diagrama
 const percurso = document.querySelector<HTMLElement>('[data-percurso]');
@@ -42,9 +42,10 @@ const calc = document.querySelector<HTMLElement>('[data-calculadora]');
 if (calc) {
   const MAXIMO = 30;
   const $ = (s: string) => calc.querySelector<HTMLElement>(s)!;
-  const exemplos = [...calc.querySelectorAll<HTMLButtonElement>('[data-exemplo]')];
+  const limpar = calc.querySelector<HTMLButtonElement>('[data-limpar]')!;
   const radios = [...calc.querySelectorAll<HTMLInputElement>('[name=central]')];
-  let contagem = {} as Record<Classificacao, number>;
+  const vazia = () => Object.fromEntries(CLASSIFICACOES.map((c) => [c, 0])) as Record<Classificacao, number>;
+  let contagem = vazia();
   let central = '' as '' | 'enganadora' | 'incorreta';
   const pintar = () => {
     const lista = CLASSIFICACOES.flatMap((c) =>
@@ -59,12 +60,14 @@ if (calc) {
       const p = pontosDe(c);
       linha.querySelector('[data-parcela]')!.textContent = c === 'nao-verificavel' ? 'não conta' : `× ${fracao(p)} = ${fracao(p * contagem[c])}`;
     }
+    limpar.disabled = r.total === 0;
     radios.forEach((x) => (x.checked = x.value === central));
     $('[data-com-indice]').hidden = r.indice === null;
     $('[data-sem-indice]').hidden = r.indice !== null;
     if (r.indice === null || r.exato === null || r.arredondado === null) {
-      $('[data-conta]').textContent = `${r.verificaveis} de ${r.total} afirmações são verificáveis.`;
-      $('[data-regra]').textContent = r.total ? `${MOTIVOS[r.semIndice ?? 'metade']} A página não mostra índice.` : 'Junte afirmações para calcular.';
+      $('[data-sem-indice]').textContent = r.total ? 'Sem índice' : 'Junte afirmações';
+      $('[data-conta]').textContent = r.total ? `Afirmações verificáveis: ${r.verificaveis} de ${r.total}.` : 'Use os botões + para dizer quantas afirmações há de cada classificação.';
+      $('[data-regra]').textContent = r.total ? `${MOTIVOS[r.semIndice ?? 'metade']} A página não mostra índice.` : `O índice aparece a partir de ${MINIMO_VERIFICAVEIS} afirmações verificáveis.`;
       return;
     }
     const antes = r.arredondado;
@@ -81,19 +84,18 @@ if (calc) {
       ? `O título ou a tese é ${r.limite.classificacao === 'incorreta' ? 'incorreto' : 'enganador'}: o índice não passa de ${r.limite.maximo}.${r.limitado ? ` Desce de ${numero(antes)} para ${numero(r.indice)}.` : ' Aqui, o limite não altera o resultado.'}`
       : 'O título e a tese não têm erro: não há limite.';
   };
-  const livre = () => exemplos.forEach((e) => e.setAttribute('aria-pressed', 'false'));
-  const carregar = (b: HTMLButtonElement) => {
-    ({ contagem, central } = JSON.parse(b.dataset.exemplo!));
-    exemplos.forEach((e) => e.setAttribute('aria-pressed', String(e === b)));
+  limpar.addEventListener('click', () => {
+    contagem = vazia();
+    central = '';
     pintar();
-  };
-  exemplos.forEach((b) => b.addEventListener('click', () => carregar(b)));
+    // O botão fica desativado e perdia o foco.
+    calc.querySelector<HTMLButtonElement>('[data-soma="1"]')!.focus();
+  });
   calc.querySelectorAll<HTMLElement>('[data-soma]').forEach((b) =>
     b.addEventListener('click', () => {
       const c = b.closest<HTMLElement>('[data-classe]')!.dataset.classe as Classificacao;
       contagem[c] = Math.min(MAXIMO, Math.max(0, contagem[c] + Number(b.dataset.soma)));
       if (c === central && contagem[c] === 0) central = '';
-      livre();
       pintar();
     }),
   );
@@ -101,10 +103,9 @@ if (calc) {
     x.addEventListener('change', () => {
       central = x.value as typeof central;
       if (central && contagem[central] === 0) contagem[central] = 1;
-      livre();
       pintar();
     }),
   );
-  carregar(exemplos[0]);
+  pintar();
   calc.hidden = false;
 }

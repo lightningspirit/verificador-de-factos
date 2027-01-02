@@ -411,7 +411,7 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
   margin-top: 44px; border-top: 1px solid var(--tinta); padding-top: 20px;
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 40px; font-size: 14px; color: var(--suave);
 }
-.rodape p { max-width: 38em; }
+.rodape p { flex: 1 1 24em; text-wrap: pretty; }
 .rodape nav { display: flex; flex-wrap: wrap; gap: 0 20px; }
 @media print { .menu, .categorias, .pesquisa, .acoes, .rodape nav, #tema { display: none !important; } }
 
@@ -477,8 +477,8 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 .folha-ramo dl { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 32px; }
 
 .calculadora { background: var(--caixa); border: 1px solid var(--linha); border-top: 2px solid var(--tinta); padding: 18px clamp(14px, 3vw, 28px) 24px; }
-.exemplos { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-bottom: 18px; border-bottom: 1px solid var(--linha); }
-.exemplos button { background: var(--fundo); }
+.calculadora [data-limpar] { background: var(--fundo); margin-top: 10px; }
+.calculadora [data-limpar]:disabled { opacity: 0.45; cursor: default; }
 .mesa { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px clamp(32px, 6vw, 88px); padding-top: 8px; }
 .contador { display: grid; grid-template-columns: 1fr auto 104px; align-items: center; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--linha); }
 .contador .classe { justify-self: start; }
@@ -501,10 +501,13 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 .limites { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 40px; font-size: 15px; }
 .limites li { border-top: 1px solid var(--linha); padding-top: 12px; }
 .limites strong { display: block; font-size: 24px; }
-.metodo > .regras { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 56px; font-size: 15px; }
-.regras section { display: grid; gap: 10px; align-content: start; }
-.regras h2 { font: 600 22px/1.25 var(--serif); }
-.regras ul { padding-left: 20px; display: grid; gap: 6px; }
+.metodo .colunas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 40px; font-size: 15px; }
+.colunas section { display: grid; gap: 10px; align-content: start; }
+.metodo .colunas :is(h2, h3), .versoes h3 { font: 600 22px/1.25 var(--serif); margin: 0; }
+.colunas ul, .versoes ul { list-style: disc; padding-left: 20px; display: grid; gap: 6px; }
+.versoes { list-style: none; padding: 0; margin: 0; font-size: 15px; }
+.versoes > li { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 40px; padding: 16px 0; border-top: 1px solid var(--linha); scroll-margin-top: 16px; }
+.versoes > li > ul { grid-column: 2 / -1; }
 
 @media (max-width: 1000px) {
   .etapas, .fluxo { display: block; height: auto; }
@@ -520,7 +523,8 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
   .chegada { border: 1px solid var(--linha); padding: 16px; }
 }
 @media (max-width: 760px) {
-  .detalhe dl, .folha-ramo dl, .mesa, .limites, .metodo > .regras { grid-template-columns: minmax(0, 1fr); }
+  .detalhe dl, .folha-ramo dl, .mesa, .limites, .metodo .colunas, .versoes > li { grid-template-columns: minmax(0, 1fr); }
+  .versoes > li > ul { grid-column: 1; }
   .detalhe dl { min-height: 210px; }
   .perguntas > li { grid-template-columns: 28px minmax(0, 1fr); position: relative; }
   .pergunta { grid-column: 1 / -1; padding-bottom: 14px; }

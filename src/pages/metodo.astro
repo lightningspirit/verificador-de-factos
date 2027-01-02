@@ -5,7 +5,8 @@ import Percurso from '../components/metodo/Percurso.astro';
 import Perguntas from '../components/metodo/Perguntas.astro';
 import { SITE, VERSAO_METODO } from '../config';
 import { CLASSIFICACOES } from '../lib/indice';
-import { todas } from '../lib/verificacoes';
+import { dataLonga, todas } from '../lib/verificacoes';
+import { VERSOES_METODO } from '../lib/versoes-metodo';
 const lista = await todas();
 const artigo = (id: string) => {
   const v = lista.find((x) => x.id === id);
@@ -16,11 +17,6 @@ const exemplo = artigo('cubanos-ninguem-fala-opiniao');
 const falta = CLASSIFICACOES.find((c) => !exemplo.resultado.contagem[c]);
 if (falta) throw new Error(`Método: o artigo de exemplo já não tem nenhuma afirmação «${falta}». Escolha outro com as cinco classificações.`);
 const naoVerificavel = artigo('portugal-muitas-casas-poucas-casas');
-const exemplos = [
-  { rotulo: 'Preço das casas', item: artigo('precos-casas-lisboa-porto-2026') },
-  { rotulo: 'Cortes no PRR', item: artigo('habitacao-prr-corte-528-milhoes') },
-  { rotulo: 'Ciberataques', item: artigo('ciberataques-ia-2027') },
-];
 ---
 <Base titulo="Método" descricao="Como cada artigo é verificado e como se calcula o índice de rigor.">
   <div class="pagina metodo">
@@ -44,9 +40,9 @@ const exemplos = [
       <h2>Índice de rigor</h2>
       <div class="entrada">
         <p class="titulo-metodo">Experimente o cálculo</p>
-        <p class="lead">O índice vai de 0 a 9. Somam-se os pontos, divide-se pelas afirmações verificáveis e multiplica-se por 9. O resultado é arredondado ao meio ponto mais próximo.</p>
+        <p class="lead">O índice vai de 0 a 9. Somam-se os pontos, divide-se pelas afirmações verificáveis e multiplica-se por 9. O resultado é arredondado ao meio ponto mais próximo. Ponha os números que quiser.</p>
       </div>
-      <Calculadora exemplos={exemplos} />
+      <Calculadora />
       <ul class="limites">
         <li><strong class="serif">Máximo 6</strong> Se uma afirmação central ou o título for enganador.</li>
         <li><strong class="serif">Máximo 4</strong> Se uma afirmação central ou o título estiver incorreto.</li>
@@ -55,25 +51,45 @@ const exemplos = [
       <p class="nota">Esta escala é própria deste site. Não é uma norma externa. O índice não avalia opiniões, intenções nem orientação política.</p>
     </section>
 
-    <div class="seccao regras">
-      <section>
-        <h2>Regras de verificação</h2>
-        <ul>
-          <li>As fontes primárias têm prioridade, como o INE ou o relatório original. Cada página indica se a fonte é primária ou secundária.</li>
-          <li>Um <a href="/mitos/">mito</a> é uma ideia que circula sem autor nem data. Usa as mesmas classificações, mas não tem índice: o índice mede um artigo com várias afirmações.</li>
-          <li>As percentagens e as somas são recalculadas.</li>
-          <li>As comparações têm de usar o mesmo período e a mesma série de dados.</li>
-          <li>A página diz se um valor é provisório ou revisto.</li>
-          <li>Se o artigo não foi lido na íntegra, a página diz isso.</li>
-          <li>Contexto em falta: se o contexto inverte ou reduz muito a conclusão, a afirmação é enganadora. Se não muda a conclusão, fica confirmada, e a explicação indica o contexto. Se a escolha não é evidente, a explicação diz porquê.</li>
-          <li>Números: um desvio até 10%, ou um arredondamento normal, fica como confirmada, com o valor exato na explicação. Uma troca de algarismos segue a mesma regra. Acima de 20%, ou se a conclusão mudar, é incorreta. Entre os dois, é enganadora. Se o número existe numa fonte, mas mede outra coisa ou é de outra data, é enganadora, exceto se o desvio for até 10% e a conclusão a mesma.</li>
-          <li>Dados revistos: se o valor novo muda até 10% e a conclusão é a mesma, a afirmação fica confirmada, com o valor novo na explicação. Nos outros casos, é desatualizada.</li>
-          <li>Valores fixados por lei, como o salário mínimo ou uma taxa de imposto, têm de estar exatos. A margem de 10% não se aplica: um valor errado é incorreto.</li>
-          <li>Afirmação central: numa notícia, é o título do jornal. Numa página sobre declarações de uma pessoa, é a frase que dá o título à nossa página.</li>
-          <li>Opiniões e previsões não são classificadas. Se a página faz contas sobre uma previsão, mostra-as nos limites. Quando o artigo cita uma previsão publicada, como a do Orçamento, verificamos se está bem citada, e não se vai acontecer.</li>
-          <li>Nas páginas sobre declarações, cada afirmação indica quem a fez.</li>
-        </ul>
-      </section>
+    <section class="seccao" id="regras">
+      <h2>Regras de verificação</h2>
+      <div class="colunas">
+        <section>
+          <h3>Fontes e contexto</h3>
+          <ul>
+            <li>As fontes primárias têm prioridade, como o INE ou o relatório original. Cada página indica se a fonte é primária ou secundária.</li>
+            <li>As percentagens e as somas são recalculadas.</li>
+            <li>As comparações têm de usar o mesmo período e a mesma série de dados.</li>
+            <li>A página diz se um valor é provisório ou revisto.</li>
+            <li>Se o artigo não foi lido na íntegra, a página diz isso.</li>
+            <li>Contexto em falta: se inverte ou reduz muito a conclusão, a afirmação é enganadora. Se não muda a conclusão, fica confirmada, e a explicação indica o contexto. Se a escolha não é evidente, a explicação diz porquê.</li>
+          </ul>
+        </section>
+        <section>
+          <h3>Números</h3>
+          <ul>
+            <li>Desvio até 10%, ou arredondamento normal: confirmada, com o valor exato na explicação. Uma troca de algarismos segue a mesma regra.</li>
+            <li>Desvio entre 10% e 20%: enganadora.</li>
+            <li>Desvio acima de 20%, ou se a conclusão mudar: incorreta.</li>
+            <li>O número existe numa fonte, mas mede outra coisa ou é de outra data: enganadora, exceto se o desvio for até 10% e a conclusão a mesma.</li>
+            <li>Dados revistos: se o valor novo muda até 10% e a conclusão é a mesma, fica confirmada, com o valor novo na explicação. Nos outros casos, é desatualizada.</li>
+            <li>Valores fixados por lei, como o salário mínimo ou uma taxa de imposto, têm de estar exatos. Um valor errado é incorreto.</li>
+          </ul>
+        </section>
+        <section>
+          <h3>O que se classifica</h3>
+          <ul>
+            <li>Opiniões e previsões não são classificadas. Se a página faz contas sobre uma previsão, mostra-as nos limites.</li>
+            <li>Quando o artigo cita uma previsão publicada, como a do Orçamento, verificamos se está bem citada, e não se vai acontecer.</li>
+            <li>Afirmação central: numa notícia, é o título do jornal. Numa página sobre declarações de uma pessoa, é a frase que dá o título à nossa página.</li>
+            <li>Nas páginas sobre declarações, cada afirmação indica quem a fez.</li>
+            <li>Um <a href="/mitos/">mito</a> é uma ideia que circula sem autor nem data. Usa as mesmas classificações, mas não tem índice: o índice mede um artigo com várias afirmações.</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <div class="seccao colunas">
       <section>
         <h2>Artigos originais</h2>
         <p>O site não copia os artigos. Mostra o título, o autor, a data, o link e as afirmações verificadas, em citação curta ou resumidas.</p>
@@ -90,7 +106,18 @@ const exemplos = [
         <p>O site não tem contas, cookies nem estatísticas. As verificações guardadas e a escolha do modo claro ou escuro ficam só no seu browser. A pesquisa também corre no browser: o que escreve não é enviado para o servidor.</p>
       </section>
     </div>
-    <p class="nota">Versão {VERSAO_METODO} do método</p>
+    <section class="seccao" id="versoes">
+      <h2>Alterações ao método</h2>
+      <p class="nota">Está em vigor a versão {VERSAO_METODO}. Cada página indica a versão com que foi verificada.</p>
+      <ol class="versoes">
+        {VERSOES_METODO.map(({ versao, data, mudancas }) => (
+          <li id={`versao-${versao}`}>
+            <div><h3>Versão {versao}</h3><time class="nota" datetime={data}>{dataLonga(new Date(data))}</time></div>
+            <ul>{mudancas.map((m) => <li>{m}</li>)}</ul>
+          </li>
+        ))}
+      </ol>
+    </section>
   </div>
 </Base>
 <script>import '../scripts/metodo';</script>

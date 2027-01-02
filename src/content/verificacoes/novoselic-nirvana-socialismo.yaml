@@ -1,0 +1,126 @@
+titulo: 'Novoselic e o socialismo: o título junta duas frases diferentes'
+tema: Internacional
+verificadoEm: 2027-01-02
+resumo: >-
+  Krist Novoselic disse que as novas gerações não se lembram da União Soviética. Mas não disse que elas só querem cliques
+  e gostos: falava de ativistas-influenciadores que chegaram a cargos públicos. O título e a última citação juntam as
+  duas ideias. O resto do artigo confirma-se.
+artigo:
+  titulo: 'Krist Novoselic (Nirvana) contra o “socialismo”: “As novas gerações não se lembram da União Soviética, só querem cliques e ''gostos''”'
+  autor: BLITZ
+  orgao: SAPO
+  publicadoEm: 2027-01-02
+  url: https://sapo.pt/artigo/krist-novoselic-nirvana-contra-o-socialismo-as-novas-geracoes-nao-se-lembram-da-uniao-sovietica-so-querem-cliques-e-gostos-6b38d7f78a37cc8e250e2a9f
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.3'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do SAPO em 2 de janeiro de 2027.
+dadosAte: 2027-01-02
+limites:
+  - Não ouvimos a gravação da entrevista. Comparámos as citações com o texto publicado pela estação de rádio e com transcrições de outros sites.
+  - O New York Post publicou um excerto editado da entrevista. Não o abrimos.
+  - Não classificámos as opiniões de Novoselic sobre o socialismo, nem a ideia de que as pessoas na estrada estavam fartas do comunismo, que é a interpretação dele.
+pessoas:
+  - nome: Krist Novoselic
+    cargo: músico
+afirmacoes:
+  - texto: 'Título: «As novas gerações não se lembram da União Soviética, só querem cliques e ''gostos''»'
+    citado: Krist Novoselic
+    classificacao: enganadora
+    explicacao: >-
+      A primeira parte está certa: disse que os millennials e a Geração Z não se lembram da União Soviética. A segunda
+      não era sobre eles. Os cliques, gostos, partilhas e subscrições eram a crítica a uma mistura de influenciadores e
+      ativistas políticos que estão agora em cargos públicos. No fim do artigo, a mesma junção aparece como uma só
+      citação. As palavras são dele, mas aplicadas a outro grupo: por isso é enganadora e não incorreta.
+    fontes: [kiro, fansite]
+    central: true
+    destaque: true
+  - texto: O socialismo é cada vez mais popular entre os jovens norte-americanos
+    classificacao: confirmada
+    explicacao: >-
+      Segundo a Gallup, o socialismo ganhou terreno sobretudo entre os jovens e os democratas. Em agosto de 2026, 57% dos
+      adultos dos 18 aos 34 anos viam-no de forma positiva e 43% viam assim o capitalismo.
+    fontes: [gallup]
+  - texto: O baixista dos Nirvana fundou em 2024 o seu próprio partido, de caráter centrista
+    classificacao: confirmada
+    explicacao: Fundou em 2024 o Cascade Party, no estado de Washington, que se apresenta como alternativa centrista.
+    fontes: [spokesman, wikipedia]
+  - texto: Disse no programa «The John Curley Show» que é fixe, hoje em dia, ser socialista nos Estados Unidos
+    citado: Krist Novoselic
+    classificacao: confirmada
+    explicacao: >-
+      A frase é dele, numa entrevista à rádio KIRO, com um apresentador substituto. É irónica: chamou-lhe uma moda
+      («hipster thing»).
+    fontes: [kiro]
+  - texto: 'Sobre quem defende o socialismo: «Não se lembram do que aconteceu na Alemanha de Leste e na União Soviética»'
+    citado: Krist Novoselic
+    classificacao: confirmada
+    explicacao: A citação corresponde ao que disse na entrevista.
+    fontes: [kiro, fansite]
+  - texto: Em 1989, na primeira digressão europeia, os Nirvana entraram na Alemanha de Leste três dias após a queda do muro e viram Trabants a caminho do Ocidente
+    citado: Krist Novoselic
+    classificacao: confirmada
+    explicacao: >-
+      O muro abriu a 9 de novembro de 1989 e os Nirvana tocaram em Berlim Ocidental a 11. Novoselic descreve a estrada de
+      trânsito através da Alemanha de Leste, cheia de Trabants que iam para o Ocidente, e diz que as pessoas estavam
+      fartas do comunismo.
+    fontes: [kiro, gazette, berlim, concerto]
+  - texto: Novoselic é filho de emigrantes jugoslavos
+    classificacao: confirmada
+    explicacao: Nasceu nos Estados Unidos, filho de imigrantes croatas vindos da Jugoslávia.
+    fontes: [wikipedia]
+  - texto: '«Vi o que significa ''igualdade'' num sistema socialista; quer dizer que todos são pobres»'
+    citado: Krist Novoselic
+    classificacao: confirmada
+    explicacao: >-
+      Disse-o sobre o ano que viveu na Jugoslávia, por volta de 1980. A palavra que usou foi «equity», mais próxima de
+      «equidade» do que de «igualdade». O sentido da frase mantém-se. Classificamos a citação, não a opinião.
+    fontes: [kiro, fansite]
+fontes:
+  - id: kiro
+    titulo: Nirvana bassist, political activist questions socialism's appeal in Seattle (texto e excerto da entrevista)
+    entidade: KIRO Newsradio (MyNorthwest)
+    data: '2026-12-28'
+    url: https://mynorthwest.com/john-curley/socialisms-appeal-in-seattle/4315632
+    tipo: primaria
+  - id: fansite
+    titulo: Krist Novoselic Talks Yugoslavia, the Fall of the Berlin Wall, and Socialism on KIRO Newsradio
+    entidade: The Krist Novoselic Dedication Page (site de fãs)
+    data: '2026-12'
+    url: https://www.novoselic.com/news/krist-novoselic-kiro-newsradio-east-germany-yugoslavia-socialism-2026/
+    tipo: secundaria
+  - id: gazette
+    titulo: Nirvana co-founder Krist Novoselic warns young Americans against socialism
+    entidade: The Express Gazette
+    url: https://www.express-gazette.com/us-politics/nirvana-co-founder-krist-novoselic-warns-young-americans-against-socialism-345070
+    tipo: secundaria
+  - id: gallup
+    titulo: Socialism's Positive Rating Tops 40% for First Time
+    entidade: Gallup
+    data: '2026-09-23'
+    url: https://news.gallup.com/poll/714653/socialism-positive-rating-tops-first-time.aspx
+    tipo: primaria
+  - id: spokesman
+    titulo: Nirvana's Krist Novoselic launches centrist Cascade Party
+    entidade: The Spokesman-Review
+    data: '2024-07-24'
+    url: https://spokesman.com/stories/2024/jul/24/nirvanas-krist-novoselic-launches-centrist-cascade
+    tipo: secundaria
+  - id: wikipedia
+    titulo: Krist Novoselic
+    entidade: Wikipédia (em inglês)
+    url: https://en.wikipedia.org/wiki/Krist_Novoselic
+    tipo: secundaria
+  - id: berlim
+    titulo: Opening and fall of the Berlin Wall
+    entidade: Berlin.de
+    url: https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html
+    tipo: primaria
+  - id: concerto
+    titulo: Nirvana em Berlim, 11 de novembro de 1989
+    entidade: Live Nirvana
+    url: https://www.livenirvana.com/concerts/89/89-11-11.php
+    tipo: secundaria

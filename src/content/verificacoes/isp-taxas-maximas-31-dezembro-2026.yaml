@@ -18,9 +18,8 @@ versaoMetodo: '1.3'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no 24 Notícias.
-dadosAte: 2026-12-31
+dadosAte: 2027-01-02
 limites:
-  - Na manhã de 31 de dezembro de 2026, não encontrámos a Lei do Orçamento do Estado para 2027 no Diário da República. A regra sobre o imposto vem das notícias da Lusa e do Observador, não do texto da lei.
   - As taxas aplicam-se só ao continente.
   - O artigo diz que a subida serve para o Governo não ter de ir ao Parlamento. As portarias não indicam esse motivo. Verificámos o efeito, não a intenção.
   - Não classificámos o efeito nos postos. O próprio artigo diz que é incerto. A estimativa de 11 e 17,8 cêntimos é de fontes de mercado não identificadas.
@@ -66,15 +65,15 @@ afirmacoes:
   - texto: Em 2027, qualquer aumento acima das taxas em vigor a 31 de dezembro de 2026 tem de ser aprovado pelo Parlamento
     classificacao: confirmada
     explicacao: >-
-      Segundo a Lusa, o Orçamento para 2027 fixa como limites máximos, no continente, os valores «em vigor a 31 de dezembro de 2026». O
-      Governo fixa as taxas por portaria só até esse limite. O Observador descreve a mesma regra.
-    fontes: [lusa-oe2027, observador]
+      O artigo 126.º do Orçamento diz que, em 2027, os limites máximos das taxas no continente «correspondem aos valores das taxas unitárias em
+      vigor a 31 de dezembro de 2026». O Governo só fixa as taxas por portaria até esse limite. Para o passar, é preciso mudar a lei.
+    fontes: [lei-oe2027, codigo]
   - texto: Com as taxas de 31 de dezembro, o Governo pode subir o imposto em 2027 sem ir ao Parlamento, até esses valores
     classificacao: confirmada
     explicacao: >-
-      É o efeito da regra descrita pela Lusa. Face às taxas de 1 de janeiro, a margem é de 15,9 cêntimos por litro na gasolina e de 10,8 no
+      É o efeito da regra do Orçamento. Face às taxas de 1 de janeiro, a margem é de 15,9 cêntimos por litro na gasolina e de 10,8 no
       gasóleo, sem IVA. Sem a subida de um dia, o limite seria de 47,156 e 30,568 cêntimos.
-    fontes: [lusa-oe2027, observador, portaria-611-a, portaria-611-b, portaria-2018, codigo]
+    fontes: [lei-oe2027, lusa-oe2027, portaria-583-a, portaria-611-a, portaria-611-b, portaria-2018, codigo]
     destaque: true
   - texto: A atualização da taxa de carbono para 2027 agravaria os preços em cerca de dois cêntimos por litro, mais IVA
     classificacao: confirmada
@@ -131,6 +130,12 @@ fontes:
     data: Orçamento do Estado para 2018
     url: https://app.parlamento.pt/OE2018/A92A_CIEC.pdf
     tipo: primaria
+  - id: lei-oe2027
+    entidade: Diário da República
+    titulo: Lei n.º 71-D/2026, Orçamento do Estado para 2027, artigo 126.º
+    data: 31 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/lei/71-d-2026-1208661855
+    tipo: primaria
   - id: lusa-oe2027
     entidade: Agência Lusa, no Observador
     titulo: ISP em 2027 não poderá superar 47,156 cêntimos por litro na gasolina e 30,568 no gasóleo
@@ -143,4 +148,8 @@ fontes:
     data: 30 de dezembro de 2026
     url: https://observador.pt/2026/12/30/governo-aprova-enorme-aumento-de-impostos-sobre-combustiveis-por-um-dia-para-fintar-parlamento-volta-a-baixar-a-1-de-janeiro/
     tipo: secundaria
-correcoes: []
+correcoes:
+  - data: 2027-01-02
+    descricao: >-
+      A Lei do Orçamento do Estado para 2027 foi publicada a 31 de dezembro de 2026. Acrescentámos o texto da lei como fonte da regra
+      sobre o limite do imposto. As classificações e o índice não mudaram.

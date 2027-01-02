@@ -1,0 +1,98 @@
+titulo: A queda de 38% nas chegadas pelo Canal da Mancha está certa, mas a explicação não é toda do Governo britânico
+tema: Imigração
+verificadoEm: 2027-01-02
+resumo: >-
+  Os números estão certos: 25.636 chegadas em 2026, menos 38% do que em 2025 e o valor mais baixo desde 2020. Há um erro
+  de atribuição: o comunicado do Governo britânico não atribui a descida ao anterior Governo conservador. Essa leitura é
+  da agência Associated Press, e não do Governo.
+artigo:
+  titulo: Chegadas de migrantes ao Reino Unido pelo Canal da Mancha caem 38% e atingem o mínimo desde 2020
+  autor: 24 Notícias
+  orgao: 24 Notícias
+  publicadoEm: 2027-01-01
+  url: https://24noticias.sapo.pt/atualidade/artigos/chegadas-de-migrantes-ao-reino-unido-pelo-canal-da-mancha-caem-38-e-atingem-o-minimo-desde-2020
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo no 24 Notícias.
+dadosAte: 2027-01-02
+limites:
+  - Os números de 2026 são provisórios. O Ministério do Interior publica depois os valores finais nas estatísticas trimestrais.
+  - O ficheiro diário vai até 28 de dezembro de 2026. De 29 a 31 de dezembro, a página dos últimos sete dias indica zero chegadas.
+  - As chegadas contam as pessoas detetadas. Não contam quem chegou sem ser detetado.
+  - Não avaliámos a frase sobre as manifestações, os motins e o apoio ao partido Reform UK. É uma interpretação.
+afirmacoes:
+  - texto: Chegaram 25.636 migrantes ao Reino Unido pelo Canal da Mancha em 2026
+    classificacao: confirmada
+    explicacao: >-
+      A soma dos valores diários do Ministério do Interior dá 25.636 pessoas, em 377 embarcações.
+    fontes: [ho-diario, ho-semana, ho-comunicado]
+    central: true
+    destaque: true
+  - texto: As chegadas caíram 38% em relação a 2025
+    classificacao: confirmada
+    explicacao: >-
+      Em 2025 chegaram 41.472 pessoas e em 2026 chegaram 25.636, na mesma série. A descida é de 38,2%.
+    fontes: [ho-diario, ho-comunicado]
+    central: true
+    destaque: true
+  - texto: É o número mais baixo desde 2020, ou seja, dos últimos seis anos
+    classificacao: confirmada
+    explicacao: >-
+      Em 2020 chegaram 8.462 pessoas. Todos os anos seguintes tiveram mais do que em 2026: o mais próximo foi 2021, com
+      28.526.
+    fontes: [ho-diario, ho-comunicado]
+    central: true
+  - texto: O pico foi em 2022, com 45.774 chegadas
+    classificacao: confirmada
+    explicacao: >-
+      A estatística trimestral, que tem os valores finais, indica 45.774 em 2022. O ficheiro diário, com valores
+      operacionais, soma 45.755. Nas duas séries, 2022 é o ano com mais chegadas.
+    fontes: [ho-trimestral, ho-diario]
+  - texto: O Governo britânico associa a descida às patrulhas, à vigilância em França e a regras mais duras deste Governo e do anterior, conservador
+    classificacao: enganadora
+    explicacao: >-
+      No comunicado de 31 de dezembro, o Governo atribui a descida à sua ação contra as redes de tráfico, à cooperação com
+      França e a medidas contra a imigração ilegal. Não atribui nada ao Governo anterior e diz que a descida aconteceu
+      porque este Governo agiu. A referência às regras do Governo conservador é da agência Associated Press, como contexto.
+    fontes: [ho-comunicado, ap]
+    destaque: true
+  - texto: O primeiro-ministro disse que agora é preciso tornar completamente inviável o modelo de negócio das pequenas embarcações
+    classificacao: confirmada
+    explicacao: >-
+      A frase está no comunicado oficial, onde o primeiro-ministro também atribui o mínimo de seis anos ao trabalho do
+      Governo. O apelo à vigilância não está no comunicado: é referido pela Associated Press.
+    fontes: [ho-comunicado, ap]
+fontes:
+  - id: ho-diario
+    entidade: Ministério do Interior do Reino Unido
+    titulo: Migrants detected crossing the English Channel in small boats, série diária
+    data: 29 de dezembro de 2026
+    url: https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats
+    tipo: primaria
+  - id: ho-semana
+    entidade: Ministério do Interior do Reino Unido
+    titulo: Small boat arrivals, last 7 days
+    data: consultado a 2 de janeiro de 2027
+    url: https://www.gov.uk/government/publications/migrants-detected-crossing-the-english-channel-in-small-boats/migrants-detected-crossing-the-english-channel-in-small-boats-last-7-days
+    tipo: primaria
+  - id: ho-comunicado
+    entidade: Governo do Reino Unido
+    titulo: 2026 wraps with the lowest small boat arrivals in 6 years
+    data: 31 de dezembro de 2026
+    url: https://www.gov.uk/government/news/2026-wraps-with-the-lowest-small-boat-arrivals-in-6-years
+    tipo: primaria
+  - id: ho-trimestral
+    entidade: Ministério do Interior do Reino Unido
+    titulo: How many people come to the UK via illegal entry routes?, ano até setembro de 2026
+    url: https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-september-2026/how-many-people-come-to-the-uk-via-illegal-entry-routes
+    tipo: primaria
+  - id: ap
+    entidade: Associated Press (PBS NewsHour)
+    titulo: Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026
+    data: 1 de janeiro de 2027
+    url: https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026
+    tipo: secundaria

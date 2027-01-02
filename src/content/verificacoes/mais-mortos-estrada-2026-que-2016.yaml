@@ -1,0 +1,161 @@
+titulo: "Mortos na estrada em 2026 e em 2016: há mais, mas a diferença é menor"
+tema: Segurança
+verificadoEm: 2027-01-02
+manchete: true
+resumo: >-
+  Morreu mais gente na estrada em 2026 do que em 2016. Mas os «menos 40» de 2016 comparam só o Continente com o país todo. No Continente, a diferença é de cerca de 25. É falso que só os anos da Covid tenham tido descidas e que os dados só contem mortes no local. Os números de fiscalização são de quatro dias, não de toda a operação.
+artigo:
+  titulo: "Mais mortos na estrada em 2026 do que há dez anos"
+  autor: "João Carlos Rodrigues"
+  orgao: "Correio da Manhã"
+  publicadoEm: 2027-01-02
+  url: https://www.cmjornal.pt/portugal/detalhe/mais-mortos-na-estrada-em-2026-do-que-ha-dez-anos
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: "Texto completo e infografia lidos na página do Correio da Manhã em 2 de janeiro de 2027."
+dadosAte: 2026-12-31
+limites:
+  - "Os dados de 2026 são preliminares. A soma do ano inteiro junta a ANSR até 27 de dezembro e os balanços de 28 a 31."
+  - "Não há dados de 2016 a 24 horas para os Açores e a Madeira nas fontes que abrimos. A 30 dias, as duas regiões tiveram 28 mortos (Eurostat)."
+  - "O artigo não dá o número de acidentes de 2016. Comparámos os acidentes com vítimas de 2016 e 2025 e, em 2026, o total de acidentes com o de 2017."
+  - "Não verificámos se há cursos da Brigada de Trânsito a decorrer em Portalegre."
+  - "A ideia de um «falhanço quase total» é uma opinião."
+pessoas:
+  - nome: "Alain Areal"
+    cargo: "presidente da Prevenção Rodoviária Portuguesa"
+afirmacoes:
+  - texto: "Há mais mortos na estrada em 2026 do que há dez anos"
+    classificacao: confirmada
+    explicacao: >-
+      Em 2016 morreram 445 pessoas no Continente. Em 2026, no Continente, foram cerca de 470. No país todo foram cerca de 484. Nos dois casos há mais mortos.
+    fontes: [ansr-2025, ansr-diario, balanco-31, eurostat-regioes]
+    central: true
+    destaque: true
+  - texto: "Em 2026 morreram pelo menos 485 pessoas em acidentes de viação"
+    classificacao: confirmada
+    explicacao: >-
+      A ANSR indica 478 mortos até 27 de dezembro. Nos últimos quatro dias, a GNR registou cinco e a PSP um. São 484. O jornal junta uma vítima do choque em cadeia na A1 que a contagem oficial não tem.
+    fontes: [ansr-diario, balanco-31]
+  - texto: "Em 2016 houve 445 mortos, 2.102 feridos graves e 39.121 feridos ligeiros"
+    classificacao: confirmada
+    explicacao: >-
+      Os três números estão certos, mas são só do Continente. Os de 2026 que o artigo compara incluem os Açores e a Madeira. A conclusão não muda.
+    fontes: [ansr-2025, eurostat-regioes]
+  - texto: "Em 2016 morreram menos 40 pessoas do que em 2026"
+    classificacao: incorreta
+    explicacao: >-
+      A conta tira 445, só do Continente, a 485, do país todo. No Continente, 2026 teve cerca de 470 mortos: mais cerca de 25 do que em 2016.
+    fontes: [ansr-2025, ansr-diario, balanco-31]
+    destaque: true
+  - texto: "Em 2026 houve 2.932 feridos graves e 45.024 feridos ligeiros"
+    classificacao: confirmada
+    explicacao: >-
+      São os valores da ANSR para o país até 27 de dezembro, não para o ano inteiro. No Continente são 2.723 e 43.206.
+    fontes: [ansr-diario]
+  - texto: "Em 2026 houve mais acidentes, mais mortos e mais feridos do que em 2016"
+    classificacao: confirmada
+    explicacao: >-
+      No Continente, os feridos graves subiram de 2.102 para 2.723 e os ligeiros de 39.121 para 43.206, já até 27 de dezembro. Os mortos também são mais. Os acidentes com vítimas passaram de 32.299 em 2016 para 37.259 em 2025. Em 2026, o total de acidentes supera o de 2017.
+    fontes: [ansr-2025, ansr-diario]
+  - texto: "Só nos anos da Covid, com os confinamentos, houve uma redução dos índices de sinistralidade"
+    classificacao: incorreta
+    explicacao: >-
+      No Continente, os mortos também desceram em 2018, 2019, 2024 e 2025, sem confinamentos. Passaram de 510 em 2017 para 508 e 474, e de 467 em 2023 para 463 e 442. Os feridos graves desceram em 2018.
+    fontes: [ansr-2025]
+    destaque: true
+  - texto: "Há mais mortos, feridos graves e acidentes em 2026 do que em 2025"
+    classificacao: confirmada
+    explicacao: >-
+      Até 27 de dezembro: 478 mortos contra 440, 2.932 feridos graves contra 2.829 e 150.834 acidentes contra 145.299.
+    fontes: [ansr-diario]
+  - texto: "Estes dados contam apenas as vítimas cujo óbito foi declarado no local do acidente"
+    classificacao: incorreta
+    explicacao: >-
+      A contagem a 24 horas da ANSR inclui quem morre no local ou durante o transporte para o hospital. Por isso, morrer a caminho do hospital não explica que uma vítima da A1 fique fora. A GNR só indica um morto nesse acidente, e não diz porquê.
+    fontes: [ansr-2025, a1-dois-mortos]
+  - texto: "O objetivo era reduzir para metade o número de vítimas e de acidentes"
+    classificacao: enganadora
+    explicacao: >-
+      A meta de 2017 para 2020 era reduzir para metade os mortos. A estratégia para 2030 quer reduzir para metade os mortos e os feridos graves, face a 2019. Nenhuma fixa uma meta para os acidentes nem para todos os feridos.
+    fontes: [pense, visao-zero]
+    destaque: true
+  - texto: "Em todos os anos da última década morreram cerca de 600 pessoas, e mais de 500 nos anos da pandemia"
+    citado: "Alain Areal"
+    classificacao: confirmada
+    explicacao: >-
+      A 30 dias, de 2016 a 2024 os valores anuais vão de 536 a 700. Nos anos da pandemia morreram 536 e 561 pessoas. Estes valores incluem quem morre até 30 dias depois. Não se comparam com os 485 do artigo.
+    fontes: [eurostat-30]
+  - texto: "Na operação Natal e Ano Novo morreram 22 pessoas"
+    classificacao: confirmada
+    explicacao: >-
+      O balanço oficial é de 21 mortos desde 18 de dezembro. O jornal junta a segunda vítima do choque em cadeia na A1. A operação termina a 3 de janeiro.
+    fontes: [balanco-31, a1-dois-mortos]
+  - texto: "Nesta operação, a GNR fiscalizou 33.272 condutores e deteve 108 por álcool; a PSP deteve outros 58"
+    classificacao: enganadora
+    explicacao: >-
+      Os números são só de 28 a 31 de dezembro, e não de toda a operação, que começou a 18.
+    fontes: [balanco-31]
+  - texto: "Estão anunciados o regresso da Brigada de Trânsito e alterações ao Código da Estrada"
+    classificacao: confirmada
+    explicacao: >-
+      A 30 de outubro, o ministro da Administração Interna apontou a Brigada de Trânsito para os primeiros meses de 2027 e um novo Código da Estrada no mesmo ano. A brigada ainda depende do Parlamento.
+    fontes: [eco-bt]
+fontes:
+  - id: ansr-2025
+    entidade: "ANSR"
+    titulo: "Relatório Anual de Sinistralidade a 24 horas e fiscalização rodoviária de 2025"
+    data: "2026"
+    url: https://observatorioansr.pt/wp-content/uploads/2026/07/Relatorio-Anual-de-Sinistralidade-24h-e-fiscalizacao-rodoviaria-de-2025.pdf
+    tipo: primaria
+  - id: ansr-diario
+    entidade: "ANSR"
+    titulo: "Relatório Diário de Sinistralidade: acumulado de 1 de janeiro a 27 de dezembro"
+    data: "28 de dezembro de 2026"
+    url: https://observatorioansr.pt/relatorio-diario/
+    tipo: primaria
+  - id: eurostat-regioes
+    entidade: "Eurostat"
+    titulo: "Mortes em acidentes rodoviários por região (tran_r_acci), 2016"
+    data: "24 de novembro de 2026"
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_r_acci?victim=KIL&unit=NR&geo=PT&geo=PT20&geo=PT30&sinceTimePeriod=2015&untilTimePeriod=2019
+    tipo: primaria
+  - id: eurostat-30
+    entidade: "Eurostat"
+    titulo: "Mortes em acidentes rodoviários por tipo de via (sdg_11_40), 2016 a 2024"
+    data: "26 de novembro de 2026"
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_11_40?geo=PT&geo=EU27_2020&tra_infr=TOTAL&sinceTimePeriod=2016
+    tipo: primaria
+  - id: pense
+    entidade: "Governo de Portugal"
+    titulo: "Plano Estratégico Nacional de Segurança Rodoviária visa reduzir as vítimas mortais para mais de metade até 2020"
+    data: "29 de março de 2017"
+    url: https://portugal.gov.pt/gc21/comunicacao/noticias/20170329-seai-seguranca-rodoviaria
+    tipo: primaria
+  - id: visao-zero
+    entidade: "Governo de Portugal"
+    titulo: "«Estratégia Nacional de Segurança Rodoviária – Visão Zero 2030» aprovada em Conselho de Ministros"
+    data: "2026"
+    url: https://portugal.gov.pt/gc25/comunicacao/comunicados/estrategia-nacional-de-seguranca-rodoviaria-visao-zero-2030-aprovada-em-conselho-de-ministros-
+    tipo: primaria
+  - id: balanco-31
+    entidade: "24 Notícias"
+    titulo: "GNR e PSP contabilizam 21 mortos nas estradas durante as operações de Natal e Ano Novo"
+    data: "1 de janeiro de 2027"
+    url: https://24noticias.sapo.pt/atualidade/artigos/gnr-e-psp-contabilizam-21-mortos-nas-estradas-durante-as-operacoes-de-natal-e-ano-novo
+    tipo: secundaria
+  - id: a1-dois-mortos
+    entidade: "SAPO"
+    titulo: "Acidente em cadeia na A1 provoca dois mortos e sete feridos junto a Fátima"
+    data: "19 de dezembro de 2026"
+    url: https://sapo.pt/artigo/acidente-em-cadeia-na-a1-provoca-dois-mortos-e-sete-feridos-junto-a-fatima-6b268363b87d6f3c0575eba4
+    tipo: secundaria
+  - id: eco-bt
+    entidade: "ECO"
+    titulo: "Brigada de Trânsito deverá começar nos primeiros meses de 2027, diz MAI"
+    data: "30 de outubro de 2026"
+    url: https://eco.sapo.pt/2026/10/30/brigada-de-transito-devera-comecar-nos-primeiros-meses-de-2027-diz-mai/
+    tipo: secundaria

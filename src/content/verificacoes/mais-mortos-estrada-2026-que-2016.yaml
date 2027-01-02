@@ -88,8 +88,8 @@ afirmacoes:
     citado: "Alain Areal"
     classificacao: confirmada
     explicacao: >-
-      A 30 dias, de 2016 a 2024 os valores anuais vão de 536 a 700. Nos anos da pandemia morreram 536 e 561 pessoas. Estes valores incluem quem morre até 30 dias depois. Não se comparam com os 485 do artigo.
-    fontes: [eurostat-30]
+      A 30 dias, de 2016 a 2024 os valores anuais do país vão de 536 a 704. Nos anos da pandemia morreram 536 e 561 pessoas. Estes valores incluem quem morre até 30 dias depois. Não se comparam com os 485 do artigo.
+    fontes: [eurostat-regioes]
   - texto: "Na operação Natal e Ano Novo morreram 22 pessoas"
     classificacao: confirmada
     explicacao: >-
@@ -120,15 +120,9 @@ fontes:
     tipo: primaria
   - id: eurostat-regioes
     entidade: "Eurostat"
-    titulo: "Mortes em acidentes rodoviários por região (tran_r_acci), 2016"
+    titulo: "Mortes em acidentes rodoviários por região (tran_r_acci), 2015 a 2024"
     data: "24 de novembro de 2026"
-    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_r_acci?victim=KIL&unit=NR&geo=PT&geo=PT20&geo=PT30&sinceTimePeriod=2015&untilTimePeriod=2019
-    tipo: primaria
-  - id: eurostat-30
-    entidade: "Eurostat"
-    titulo: "Mortes em acidentes rodoviários por tipo de via (sdg_11_40), 2016 a 2024"
-    data: "26 de novembro de 2026"
-    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_11_40?geo=PT&geo=EU27_2020&tra_infr=TOTAL&sinceTimePeriod=2016
+    url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_r_acci?victim=KIL&unit=NR&geo=PT&geo=PT20&geo=PT30&sinceTimePeriod=2015
     tipo: primaria
   - id: pense
     entidade: "Governo de Portugal"

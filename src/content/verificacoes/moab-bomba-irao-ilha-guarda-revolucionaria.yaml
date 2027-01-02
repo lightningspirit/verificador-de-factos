@@ -1,0 +1,157 @@
+titulo: EUA usaram a MOAB no Irão, mas o alvo confirmado foi uma ilha, não um «complexo subterrâneo»
+tema: Internacional
+verificadoEm: 2027-01-02
+manchete: true
+resumo: >-
+  Dois erros. O alvo confirmado pelo comando militar dos EUA é uma ilha usada pela Guarda Revolucionária:
+  nenhuma fonte que abrimos fala num complexo subterrâneo. E a sigla MOAB é de «Massive Ordnance Air Blast»;
+  «Mother of All Bombs» é a alcunha. O resto está certo.
+artigo:
+  titulo: O que é a MOAB, "mãe de todas as bombas" usada pelos Estados Unidos no Irão?
+  autor: SIC Notícias, com texto da Lusa
+  orgao: SAPO
+  publicadoEm: 2027-01-02
+  url: https://sapo.pt/artigo/o-que-e-a-moab-mae-de-todas-as-bombas-usada-pelos-estados-unidos-no-irao-6b38b993425707e5ab868449
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: Texto completo lido a 2 de janeiro de 2027, na versão atualizada às 08:48. O artigo pode mudar depois.
+dadosAte: 2027-01-02
+limites:
+  - O ataque é recente e a informação pode mudar.
+  - Não abrimos o artigo do Axios que a notícia cita. O site recusou o acesso.
+  - O nome da ilha, Farsi, vem de meios de comunicação que citam responsáveis não identificados. O comando militar dos EUA não a nomeou.
+  - A frase sobre a dimensão da nova onda de ataques e o risco de agravar o conflito é uma opinião. Não a classificámos.
+afirmacoes:
+  - texto: Os EUA usaram a bomba GBU-43/B (MOAB) num ataque ao Irão
+    classificacao: confirmada
+    explicacao: >-
+      O comando militar dos EUA para a região (CENTCOM) publicou que lançou uma GBU-43 na primeira hora da
+      retoma das operações. Foi a 1 de janeiro nos EUA, já 2 de janeiro em Lisboa.
+    fontes: [centcom-moab, abc]
+    central: true
+    destaque: true
+  - texto: A MOAB foi lançada contra um complexo subterrâneo da Guarda Revolucionária
+    classificacao: enganadora
+    explicacao: >-
+      O alvo era da Guarda Revolucionária, mas o CENTCOM descreve-o como a presença desta força numa ilha.
+      Não fala num complexo subterrâneo. A Fox News, citada pela notícia, também indica uma ilha, e o vídeo
+      do CENTCOM mostra a explosão junto a edifícios à superfície. O complexo de túneis foi o alvo de 2017,
+      no Afeganistão.
+    fontes: [centcom-moab, fox, twz]
+    destaque: true
+  - texto: A bomba foi lançada por um avião MC-130
+    classificacao: confirmada
+    explicacao: >-
+      A Air & Space Forces Magazine, que cita responsáveis dos EUA, indica um MC-130. A Fox News indica um
+      C-130, a família a que o MC-130 pertence.
+    fontes: [airforces-ataque, fox]
+  - texto: É a primeira utilização desta bomba em quase uma década
+    classificacao: confirmada
+    explicacao: A utilização anterior foi a 13 de abril de 2017. São cerca de nove anos e nove meses.
+    fontes: [fox, pbs]
+  - texto: A MOAB é o maior engenho explosivo convencional do arsenal dos EUA
+    classificacao: confirmada
+    explicacao: >-
+      Tem cerca de 8,5 toneladas de explosivo. A bomba antibunker GBU-57 é mais pesada (30.000 libras contra
+      21.000 libras), mas leva muito menos explosivo (5.740 libras contra 18.700).
+    fontes: [airforces-moab, airforces-mop]
+  - texto: A detonação equivale a 11 toneladas de TNT
+    classificacao: confirmada
+    explicacao: >-
+      É o valor divulgado desde 2017. Se forem toneladas norte-americanas, são cerca de 10 toneladas métricas,
+      uma diferença de cerca de 9%.
+    fontes: [pbs]
+  - texto: A sigla MOAB quer dizer «Mother of All Bombs»
+    classificacao: enganadora
+    explicacao: >-
+      O nome oficial é «Massive Ordnance Air Blast». «Mother of All Bombs», mãe de todas as bombas, é a
+      alcunha, feita com as mesmas iniciais.
+    fontes: [centcom-moab, airforces-moab]
+    destaque: true
+  - texto: A MOAB foi usada pela primeira vez no Afeganistão e a última vez em abril de 2017
+    classificacao: confirmada
+    explicacao: A primeira utilização em combate foi a 13 de abril de 2017. Não há registo de outra até agora.
+    fontes: [airforces-moab, airforces-ataque]
+  - texto: Em 2017, o alvo foi um complexo subterrâneo do Estado Islâmico
+    classificacao: confirmada
+    explicacao: Foi um complexo de túneis no distrito de Achin, na província de Nangarhar.
+    fontes: [pbs]
+  - texto: O CENTCOM confirmou operações de combate em grande escala contra a Guarda Revolucionária
+    classificacao: confirmada
+    explicacao: O CENTCOM escreveu que iniciou «major combat operations» contra a Guarda Revolucionária.
+    fontes: [centcom-operacoes]
+  - texto: O Irão retaliou com uma onda de ataques com mísseis balísticos
+    classificacao: confirmada
+    explicacao: >-
+      A Guarda Revolucionária anunciou ataques com mísseis e drones. A Arábia Saudita e a Jordânia disseram
+      ter intercetado mísseis balísticos vindos do Irão.
+    fontes: [cbs, gulfnews]
+fontes:
+  - id: centcom-moab
+    entidade: CENTCOM (rede X)
+    titulo: Lançamento de uma GBU-43 sobre uma ilha iraniana
+    data: 2 de janeiro de 2027
+    url: https://x.com/CENTCOM/status/2139186972681785378
+    tipo: primaria
+  - id: centcom-operacoes
+    entidade: CENTCOM (rede X)
+    titulo: Início de operações de combate contra a Guarda Revolucionária
+    data: 2 de janeiro de 2027
+    url: https://x.com/CENTCOM/status/2139161443886829708
+    tipo: primaria
+  - id: abc
+    entidade: ABC News
+    titulo: "What we know about Iran strikes, including US using 'Mother of All Bombs' and B-1 bombers"
+    data: 2 de janeiro de 2027
+    url: https://abcnews.com/Politics/iran-strikes-including-us-mother-bombs-1-bombers/story?id=139305779
+    tipo: secundaria
+  - id: fox
+    entidade: Fox News
+    titulo: US drops MOAB 'mother of all bombs' on Iran as Trump says campaign not over
+    data: 1 de janeiro de 2027
+    url: https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over
+    tipo: secundaria
+  - id: twz
+    entidade: The War Zone
+    titulo: This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf
+    data: 1 de janeiro de 2027
+    url: https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf
+    tipo: secundaria
+  - id: airforces-ataque
+    entidade: Air & Space Forces Magazine
+    titulo: US, Israel Launch Large-Scale Airstrikes Against Iran
+    data: 1 de janeiro de 2027
+    url: https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/
+    tipo: secundaria
+  - id: airforces-moab
+    entidade: Air & Space Forces Magazine
+    titulo: "GBU-43 MOAB, ficha da arma"
+    url: https://www.airandspaceforces.com/weapons/gbu-43-moab/
+    tipo: secundaria
+  - id: airforces-mop
+    entidade: Air & Space Forces Magazine
+    titulo: "GBU-57 Massive Ordnance Penetrator, ficha da arma"
+    url: https://www.airandspaceforces.com/weapons/gbu-57-mop/
+    tipo: secundaria
+  - id: pbs
+    entidade: PBS NewsHour
+    titulo: U.S. drops largest non-nuclear bomb on ISIS target in Afghanistan
+    data: 13 de abril de 2017
+    url: https://www.pbs.org/newshour/world/pentagon-u-s-dropped-largest-non-nuclear-bomb-afghanistan
+    tipo: secundaria
+  - id: cbs
+    entidade: CBS News
+    titulo: "Cobertura ao minuto: ataques ao Irão e retaliação"
+    data: 2 de janeiro de 2027
+    url: https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+    tipo: secundaria
+  - id: gulfnews
+    entidade: Gulf News
+    titulo: Iran attacks Gulf states, Jordan and Israel in retaliation
+    data: 2 de janeiro de 2027
+    url: https://gulfnews.com/world/gulf/iran-attacks-gulf-states-and-israel-as-jordan-shoots-down-seven-missiles-1.500802968
+    tipo: secundaria

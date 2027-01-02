@@ -2,14 +2,16 @@
 import Base from '../../layouts/Base.astro';
 import Origem from '../../components/Origem.astro';
 import Rigor from '../../components/Rigor.astro';
+import { dadosTermo } from '../../lib/dados';
 import { glossario } from '../../lib/glossario-site';
 export async function getStaticPaths() {
   const todos = await glossario();
   return todos.map((t) => ({ params: { id: t.id }, props: { t, vizinhos: todos.filter((o) => o.data.grupo === t.data.grupo && o.id !== t.id) } }));
 }
-const { t: { data: d, verificacoes }, vizinhos } = Astro.props;
+const { t, vizinhos } = Astro.props;
+const { data: d, verificacoes } = t;
 ---
-<Base titulo={d.termo} descricao={d.curta}>
+<Base titulo={d.termo} descricao={d.curta} dados={dadosTermo(t)}>
   <div class="pagina">
     <div class="abertura-tematica">
       <div>

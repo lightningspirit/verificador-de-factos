@@ -18,8 +18,8 @@ export const test = base.extend<{ semErros: void }>({
   ],
 });
 
-const dist = new URL('../dist/', import.meta.url);
-const paginas = readdirSync(dist, { recursive: true, encoding: 'utf8' })
+export const dist = new URL('../dist/', import.meta.url);
+export const paginas = readdirSync(dist, { recursive: true, encoding: 'utf8' })
   .filter((f) => f.endsWith('index.html'))
   .sort()
   .map((f) => ({ link: `/${f.replaceAll('\\', '/').slice(0, -'index.html'.length)}`, html: readFileSync(new URL(f, dist), 'utf8') }));

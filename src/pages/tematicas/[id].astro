@@ -7,6 +7,7 @@ import Origem from '../../components/Origem.astro';
 import Referencias from '../../components/Referencias.astro';
 import Rigor from '../../components/Rigor.astro';
 import { dataISO, dataLonga } from '../../lib/verificacoes';
+import { dadosTematica } from '../../lib/dados';
 import { escrever } from '../../lib/evolucao';
 import { todasTematicas } from '../../lib/tematicas-site';
 export async function getStaticPaths() {
@@ -16,7 +17,7 @@ const { t } = Astro.props;
 const n = t.data.numeros;
 const ordem = new Map(n?.fontes.map((f, i) => [f.id, i + 1]));
 ---
-<Base seccao="/tematicas/" titulo={t.data.titulo} descricao={t.data.apresentacao}>
+<Base seccao="/tematicas/" titulo={t.data.titulo} descricao={t.data.apresentacao} imagemPropria dados={dadosTematica(t)}>
   <div class="pagina">
     <div class="abertura-tematica">
       <div>

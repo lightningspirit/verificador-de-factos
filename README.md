@@ -70,6 +70,7 @@ A pesquisa só funciona com `npm run build` seguido de `npm run preview`.
 | `src/lib/esquema.ts`, `src/lib/tematicas.ts` e `src/lib/mitos.ts` | O formato desses ficheiros |
 | `src/lib/indice.ts` | O cálculo do índice |
 | `src/pages/` | As páginas do site |
+| `src/lib/dados.ts` e `src/lib/partilha.ts` | Os dados estruturados e as imagens de partilha |
 | `src/config.ts` | O nome, o endereço e o link para comunicar erros |
 
 O site é feito com [Astro](https://astro.build/) e a pesquisa com [Pagefind](https://pagefind.app/).
@@ -86,7 +87,7 @@ Em **Workers & Pages**, crie uma aplicação a partir do repositório:
 
 O repositório não precisa de segredos.
 
-O site pede aos motores de busca que não o indexem. No lançamento, mude `indexar` para `true` em `src/config.ts`.
+O site pede aos motores de busca que não o indexem. Os passos do lançamento estão em [docs/lancamento.md](docs/lancamento.md).
 
 </details>
 

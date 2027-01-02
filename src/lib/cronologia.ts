@@ -32,6 +32,10 @@ export const grupoDe = (p: Pais) => GRUPOS.find((g) => (g.paises as readonly Pai
 export const mostra = (m: Pick<Marco, 'paises' | 'lua' | 'pessoas'>, f: Filtro) =>
   m.paises.some((p) => f.grupos.has(grupoDe(p))) && (!f.lua || m.lua) && (!f.pessoas || m.pessoas);
 
+/** Fechada, a cronologia mostra só os marcos essenciais, sem filtros. Aberta, mostra o que os filtros deixam. */
+export const visivel = (m: Pick<Marco, 'paises' | 'lua' | 'pessoas' | 'essencial'>, f: Filtro, tudo: boolean) =>
+  tudo ? mostra(m, f) : m.essencial;
+
 /** Os marcos por década, pela ordem do ficheiro. */
 export function porDecada<T extends { data: string }>(marcos: readonly T[]) {
   const grupos = new Map<number, T[]>();

@@ -43,6 +43,8 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
       </aside>
     </div>
 
+    {d.cronologia && <Cronologia dados={d.cronologia} ordem={ordem} />}
+
     <section class="seccao">
       <h2>O que mostram os dados</h2>
       <ul class="provas">
@@ -80,8 +82,6 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
         </ul>
       </section>
     )}
-
-    {d.cronologia && <Cronologia dados={d.cronologia} ordem={ordem} />}
 
     <div class="colunas">
       <section class="seccao">

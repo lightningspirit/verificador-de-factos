@@ -14,8 +14,10 @@ const esquemaMarco = z.strictObject({
   lua: z.boolean().default(false),
   /** Ia gente a bordo. */
   pessoas: z.boolean().default(false),
-  /** O marco de que a página trata. Fica aberto e realçado. */
+  /** O marco de que a página trata. Fica realçado. */
   destaque: z.boolean().default(false),
+  /** Aparece antes de o leitor abrir a lista completa. */
+  essencial: z.boolean().default(false),
   fontes: z.array(texto).min(1),
 });
 
@@ -28,7 +30,12 @@ export const esquemaCronologia = z
     marcos: z.array(esquemaMarco).min(8),
   })
   .refine((c) => c.marcos.every((m, i) => i === 0 || c.marcos[i - 1].data <= m.data), 'Os marcos ficam do mais antigo para o mais recente')
-  .refine((c) => c.marcos.filter((m) => m.destaque).length <= 1, 'Só um marco pode ter destaque');
+  .refine((c) => c.marcos.filter((m) => m.destaque).length <= 1, 'Só um marco pode ter destaque')
+  .refine((c) => {
+    const n = c.marcos.filter((m) => m.essencial).length;
+    return n === 0 || (n >= 4 && n <= 12);
+  }, 'Os marcos essenciais são entre 4 e 12, ou nenhum')
+  .refine((c) => !c.marcos.some((m) => m.essencial) || c.marcos.every((m) => !m.destaque || m.essencial), 'O marco em destaque também é essencial');
 
 export type Cronologia = z.infer<typeof esquemaCronologia>;
 export type Marco = Cronologia['marcos'][number];

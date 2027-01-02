@@ -1,4 +1,4 @@
-import { mostra, type Marco } from '../lib/cronologia';
+import { visivel, type Marco } from '../lib/cronologia';
 
 const raiz = document.querySelector<HTMLElement>('[data-cronologia]');
 if (raiz) {
@@ -9,9 +9,11 @@ if (raiz) {
   const pessoas = um<HTMLInputElement>('[data-so-pessoas]');
   const abrir = um<HTMLButtonElement>('[data-abrir]');
   const marcos = todos('[data-marco]').map((li) => ({
-    li, detalhe: li.querySelector('details')!, dados: JSON.parse(li.dataset.marco!) as Pick<Marco, 'paises' | 'lua' | 'pessoas'>,
+    li, detalhe: li.querySelector('details')!, dados: JSON.parse(li.dataset.marco!) as Pick<Marco, 'paises' | 'lua' | 'pessoas' | 'essencial'>,
   }));
   const decadas = todos('[data-decada]');
+  const modo = raiz.querySelector<HTMLButtonElement>('[data-modo-botao]');
+  const tudo = () => raiz.dataset.modo !== 'resumo';
   const ligado = (b: HTMLElement) => b.getAttribute('aria-pressed') === 'true';
   const visiveis = () => marcos.filter((m) => !m.li.hidden);
 
@@ -23,13 +25,15 @@ if (raiz) {
   };
   const filtrar = () => {
     const filtro = { grupos: new Set(botoes.filter(ligado).map((b) => b.dataset.grupo!)), lua: lua.checked, pessoas: pessoas.checked };
-    for (const m of marcos) m.li.hidden = !mostra(m.dados, filtro);
+    for (const m of marcos) m.li.hidden = !visivel(m.dados, filtro, tudo());
     for (const d of decadas) d.hidden = !d.querySelector('[data-marco]:not([hidden])');
     const n = visiveis().length;
     um('[data-total]').textContent = String(n);
     um('[data-total-nome]').textContent = n === 1 ? 'marco' : 'marcos';
     um('[data-vazio]').hidden = n > 0;
     abrir.disabled = n === 0;
+    um('[data-filtros]').hidden = !tudo();
+    um('[data-criterio]').hidden = !tudo();
     botaoAbrir();
   };
 
@@ -51,6 +55,19 @@ if (raiz) {
     for (const m of marcos) visto.observe(m.li);
   }
 
-  um('[data-filtros]').hidden = false;
+  // Fechada, a cronologia cabe antes dos dados da página. O botão abre a lista inteira, com os filtros.
+  modo?.addEventListener('click', () => {
+    const abre = !tudo();
+    raiz.dataset.modo = abre ? 'tudo' : 'resumo';
+    modo.setAttribute('aria-expanded', String(abre));
+    modo.textContent = abre ? 'Ver só os marcos principais' : `Ver os ${marcos.length} marcos`;
+    filtrar();
+    // A lista muda de tamanho: o leitor volta ao início dela. Ao abrir, o teclado continua nos filtros.
+    if (raiz.getBoundingClientRect().top < 0) raiz.scrollIntoView({ block: 'start' });
+    if (abre) botoes[0]?.focus({ preventScroll: true });
+  });
+  const mais = raiz.querySelector<HTMLElement>('[data-mais]');
+  if (mais) mais.hidden = false;
+
   filtrar();
 }

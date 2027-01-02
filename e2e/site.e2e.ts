@@ -175,6 +175,27 @@ test('mito do 5G: a comparação e a escala mudam', async ({ page }) => {
   await expect(page.locator('[data-escala="passos"]:not([hidden])')).toHaveCount(0);
 });
 
+test('mito dos salários: a medida muda a ordem e o botão mostra todos os países', async ({ page }) => {
+  await page.goto(paginaCom('data-paises'));
+  const linhas = page.locator('[data-pais]:visible');
+  const principais = await linhas.count();
+  const nomes = () => page.locator('[data-pais]').evaluateAll((l) => l.map((e) => (e as HTMLElement).dataset.pais));
+  const antes = await nomes();
+  const base = page.locator('[data-lista] .base');
+  const valor = (await base.locator('[data-valor]').textContent())!;
+  await page.getByRole('radio', { name: 'Com o poder de compra' }).check();
+  await expect(base.locator('[data-valor]')).not.toHaveText(valor);
+  await expect(page.locator('p[data-frase]:visible')).toHaveText(/^Com o poder de compra/);
+  expect(await nomes()).not.toEqual(antes);
+  await page.getByRole('radio', { name: 'Em euros' }).check();
+  await expect(base.locator('[data-valor]')).toHaveText(valor);
+  expect(await nomes()).toEqual(antes);
+  await page.getByRole('button', { name: /^Ver os \d+ países$/ }).click();
+  await expect(linhas).toHaveCount(antes.length);
+  await page.getByRole('button', { name: 'Ver só os países principais' }).click();
+  await expect(linhas).toHaveCount(principais);
+});
+
 test('temática com números: o ano, a base e o país mudam os valores', async ({ page }) => {
   await page.goto('/tematicas/preco-das-casas/');
   const grafico = page.locator('[data-evolucao]').filter({ has: page.locator('[data-base]') }).filter({ has: page.locator('[data-comparar]') }).first();

@@ -725,6 +725,17 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 .evolucao circle.segunda { fill: var(--fundo); stroke: var(--tinta); }
 .evolucao circle.terceira { fill: var(--suave); }
 .evolucao circle.resto { display: none; }
+.ev-plano [hidden] { display: none; }
+/* Datas assinaladas: o número no gráfico é o da lista por baixo. */
+.ev-quadro.com-marcos { row-gap: 26px; }
+.ev-data { stroke: var(--linha-media); }
+.ev-plano text { font-weight: 600; }
+.ev-marcos .nota { font-size: 13px; margin-bottom: 4px; }
+.ev-marcos ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); column-gap: 32px; list-style: none; padding: 0; }
+.ev-marcos button { display: flex; align-items: baseline; gap: 8px; width: 100%; min-height: 44px; padding: 10px 0; font: inherit; font-size: 15px; text-align: left; color: inherit; background: none; border: 0; border-top: 1px solid var(--linha); cursor: pointer; }
+.ev-marcos button:disabled { cursor: auto; }
+.ev-marcos button:enabled:hover { color: var(--acento); }
+.ev-marcos button span { min-width: 1em; color: var(--suave); font-size: 13px; font-weight: 600; }
 .ev-legenda { display: grid; gap: 6px; }
 .ev-legenda .nota { font-size: 13px; }
 .ev-legenda ul { list-style: none; padding: 0; }

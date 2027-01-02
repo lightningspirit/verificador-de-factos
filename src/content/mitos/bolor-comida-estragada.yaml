@@ -1,0 +1,52 @@
+pergunta: Um alimento com bolor está todo estragado?
+ideia: Se a comida tem bolor, está toda estragada. Não basta cortar a parte com bolor.
+tema: Ciência
+verificadoEm: 2027-01-02
+dadosAte: 2027-01-02
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.4"
+classificacao: enganadora
+motivo: É enganadora e não incorreta porque é um bom conselho para a maior parte dos alimentos. Mas não vale para todos. No queijo duro e nos enchidos secos, há autoridades públicas que admitem tirar só o bolor.
+resposta: Nem sempre, mas na dúvida deite fora. Em alimentos moles ou húmidos, como compota, iogurte ou fruta mole, as toxinas podem estar onde não se vê bolor. No pão, o conselho também é deitar fora. Num queijo duro ou enchido seco com pouco bolor, a autoridade suíça aceita tirar essa parte com margem larga.
+provas:
+  - texto: O que se vê não é tudo. O bolor é um fungo com filamentos finos, que podem crescer para dentro do alimento sem se verem. Alguns bolores produzem toxinas, as micotoxinas. Quase todas resistem ao calor, por isso cozinhar ou torrar não resolve.
+    fontes: [bfr, oms]
+  - texto: O conselho oficial na Suíça separa os alimentos pela água que têm. Diz que não basta tirar a parte com bolor e manda deitar fora o alimento. A exceção são os produtos com pouca água, como o queijo duro e os enchidos secos, se a parte com bolor for tirada com uma margem generosa. Com muito bolor em vários sítios, vai tudo para o lixo.
+    fontes: [suica]
+  - texto: Na Alemanha, a regra é mais apertada. O instituto público que avalia os riscos dos alimentos manda deitar fora a comida com bolor e só abre exceção para salame e presunto inteiro, curados ao ar. Não inclui o queijo duro nas exceções.
+    fontes: [bfr]
+  - texto: Na compota, tirar a parte de cima não chega. Num ensaio com compota de maçã guardada a 15 °C, uma toxina, a patulina, apareceu em todas as camadas de um frasco com cerca de 6 cm de altura. Nas duas camadas de cima, uma porção normal passava o valor de segurança. A 4 °C, a temperatura do frigorífico, o resumo do estudo indica que esta toxina não se formou.
+    fontes: [compota]
+  - texto: No pão, o resultado é menos claro. Em cinco tipos de pão, quase todas as substâncias do bolor ficaram no sítio infetado e logo por baixo. A exceção foi a citrinina, uma toxina que apareceu em quase todas as zonas analisadas, também a 3 cm da mancha. Em casa, não se sabe que bolor é.
+    fontes: [pao]
+  - texto: No queijo duro, a margem conta. Em queijo Comté, as toxinas chegaram a 1,6 cm de profundidade. Os autores aceitam tirar o bolor enquanto é só branco. Se já está azul, aconselham a deitar fora o queijo, porque já tinha quantidades importantes de toxinas.
+    fontes: [comte]
+  - texto: No Reino Unido, as regras para as empresas deixam aproveitar blocos grandes de queijo duro. Em manchas pequenas, basta tirar a mancha. Com mais bolor, mandam tirar também 1 cm de queijo à volta, ou 2 cm se o bolor entrou no queijo. No queijo mole, mandam deitar tudo fora, porque o bolor entra mais fundo.
+    fontes: [reinounido]
+  - texto: Na fruta, depende do estado. Em maçãs, 2% a 6% da patulina passou da parte podre para a parte sã à volta. Em tomate-cereja, um estudo de 2026 encontrou toxinas em zonas sem bolor à vista. Com pouco bolor, a parte a mais de 1 cm era aceitável. Com o bolor já avançado, nenhuma parte era.
+    fontes: [maca, tomate]
+verdade:
+  texto: Deitar fora é a escolha mais segura, e é a única aconselhada para a maior parte dos alimentos. A olho, não se sabe se um bolor produz toxinas nem até onde chegaram. Há também bolores que fazem parte do alimento, como no queijo Brie, no Camembert ou em alguns salames. Esses podem comer-se.
+  fontes: [suica, bfr, viral]
+origem:
+  texto: Não encontrámos a primeira vez. O conselho de deitar fora a comida com bolor é dado por autoridades públicas, mas com exceções que a frase deixa cair. Em Portugal, o Viral tratou o tema por causa de vídeos no TikTok sobre cortar o bolor do queijo.
+  fontes: [suica, bfr, viral]
+limites:
+  - Esta página não é um conselho médico. Não trata de alergias ao bolor, de grávidas nem de pessoas com as defesas em baixo.
+  - Não encontrámos uma recomendação oficial portuguesa sobre cortar a parte com bolor. Usámos as da Suíça, da Alemanha e do Reino Unido, que não dizem todas o mesmo.
+  - As regras britânicas são para empresas que aproveitam queijo, e não para consumidores.
+  - Lemos só os resumos dos estudos sobre a compota, o queijo Comté e as maçãs.
+  - Nos estudos, os investigadores puseram no alimento bolores escolhidos, muitas vezes a temperaturas mais altas do que as do frigorífico. Mostram o que pode acontecer, e não com que frequência acontece em casa.
+  - Não conseguimos abrir a página do Departamento de Agricultura dos Estados Unidos sobre este tema.
+fontes:
+  - { id: suica, entidade: Serviço Federal da Segurança Alimentar e dos Assuntos Veterinários (Suíça), titulo: "Mycotoxines", url: "https://www.blv.admin.ch/fr/mycotoxines", tipo: primaria }
+  - { id: bfr, entidade: Instituto Federal de Avaliação de Riscos (Alemanha), titulo: "Mould in foods – health risks and how to avoid them", data: "2026-03-24", url: "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/mould-in-foods-health-risks-and-how-to-avoid-them/", tipo: primaria }
+  - { id: oms, entidade: OMS, titulo: "Mycotoxins", data: "2023-10-02", url: "https://www.who.int/news-room/fact-sheets/detail/mycotoxins", tipo: primaria }
+  - { id: reinounido, entidade: Food Standards Agency (Reino Unido), titulo: "Cheese recovery guidance", data: "2026-10-06", url: "https://www.gov.uk/government/publications/cheese-recovery-guidance/cheese-recovery-guidance", tipo: primaria }
+  - { id: compota, entidade: International Journal of Food Microbiology, titulo: "Distribution of mycotoxins produced by Penicillium spp. inoculated in apple jam and crème fraiche during chilled storage", data: "2018-12-07", url: "https://europepmc.org/article/MED/30553178", tipo: primaria }
+  - { id: pao, entidade: "Food Chemistry: X", titulo: "Mycotoxin contamination in moldy slices of bread is mostly limited to the immediate vicinity of the visible infestation", data: "2024-06-18", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11231700/", tipo: primaria }
+  - { id: comte, entidade: Food Microbiology, titulo: "Production and migration of ochratoxin A and citrinin in Comté cheese by an isolate of Penicillium verrucosum", data: "2019-04-02", url: "https://europepmc.org/article/MED/31027818", tipo: primaria }
+  - { id: maca, entidade: Food Additives and Contaminants, titulo: "Patulin distribution in Fuji and Golden apples contaminated with Penicillium expansum", data: "2006-12-01", url: "https://europepmc.org/article/MED/17118875", tipo: primaria }
+  - { id: tomate, entidade: Toxins, titulo: "From Surface Colonies to Internal Contamination: Alternaria alternata Growth, Toxinogenesis, and Mycotoxin Migration Dynamics in Cherry Tomato", data: "2026-01-27", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12945233/", tipo: primaria }
+  - { id: viral, entidade: Viral, titulo: "Queijo com bolor: Deitar fora ou descartar apenas a parte contaminada?", url: "https://viral.sapo.pt/artigos/queijo-com-bolor-deitar-fora-ou-descartar-apenas-a-parte-contaminada/", tipo: secundaria }
+correcoes: []

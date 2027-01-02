@@ -66,7 +66,7 @@ button:hover, button[aria-pressed='true'] { border-color: var(--acento); color: 
 .menu a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
 .menu a:hover { text-decoration: underline; }
 .menu a[aria-current] { color: var(--acento); box-shadow: inset 0 -2px var(--acento); }
-.novo { margin-left: 5px; padding: 0 4px; border: 1px solid var(--acento); color: var(--acento); font-size: 11px; font-weight: 600; line-height: 1.4; }
+.novo { margin-left: 3px; padding: 0 3px; background: var(--acento); color: var(--fundo); font-size: 9px; font-weight: 600; line-height: 12px; transform: translateY(-7px); }
 
 .categorias { display: flex; flex-wrap: wrap; column-gap: clamp(16px, 2.4vw, 28px); border-bottom: 1px solid var(--tinta); font-size: 13px; }
 .categorias a { display: inline-flex; align-items: center; gap: 3px; min-height: 44px; text-decoration: none; }
@@ -581,9 +581,9 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 @media (max-width: 430px) { .menu { justify-content: space-between; column-gap: 10px; font-size: 13px; }
   /* O método fica no rodapé, para o menu caber numa linha. */
   .menu a[href$='/metodo/'] { display: none; }
-  /* Por cima da palavra, para não ocupar largura. */
+  /* No canto da palavra, para não ocupar largura. */
   .menu a:has(.novo) { position: relative; }
-  .novo { position: absolute; top: 1px; right: 0; padding: 0 3px; font-size: 10px; line-height: 1.1; } }
+  .novo { position: absolute; top: 1px; right: -9px; transform: none; } }
 
 /* Mitos */
 .lista-mitos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }

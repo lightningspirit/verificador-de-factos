@@ -1,0 +1,154 @@
+titulo: Banco de Fomento anuncia 8,2 mil milhões, que não são dinheiro todo pago pelo banco
+tema: Economia
+verificadoEm: 2027-01-02
+resumo: >-
+  Os 8,2 mil milhões juntam crédito de bancos comerciais com garantia, subvenções aprovadas do PRR e investimento do banco. Só 362 milhões
+  das subvenções de 1.460 milhões estavam pagos a 9 de dezembro. Por isso, a «execução» de 116% do PRR é enganadora. O peso de 2,7% do PIB
+  usa o PIB de 2025: com o de 2026, fica perto de 2,5%.
+artigo:
+  titulo: Banco Português de Fomento mobiliza 8,2 mil milhões para a economia
+  autor: ECO
+  orgao: ECO
+  publicadoEm: 2027-01-01
+  url: https://eco.sapo.pt/2027/01/01/banco-portugues-de-fomento-mobiliza-82-mil-milhoes-para-a-economia/
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: Lemos o texto completo publicado no ECO.
+dadosAte: 2027-01-02
+limites:
+  - O artigo baseia-se na apresentação «2026 - Ano de Conquistas do Grupo BPF». Não a encontrámos publicada e não a abrimos. Comparámos o artigo com os relatos do Jornal Económico e da Executive Digest sobre o mesmo documento.
+  - Os números do banco sobre 2026 não foram auditados. Alguns incluem operações contratadas com documentos ainda por entregar.
+  - O plano de atividades 2026-2028 apontava para 500 milhões por ano em instrumentos de capital. A meta de 300 milhões no artigo pode medir outra coisa.
+  - A mudança das equipas para dois edifícios em 2027 é uma previsão. Não a classificámos.
+afirmacoes:
+  - texto: O Banco de Fomento mobilizou 8,2 mil milhões de euros para a economia em 2026
+    classificacao: confirmada
+    explicacao: >-
+      É o número do banco. A soma de 6.258 milhões de crédito com garantia, 1.460 milhões de subvenções aprovadas, 382 milhões de capital e 55 milhões
+      de banca de investimento dá 8.155 milhões. Mobilizar não é pagar. O crédito é concedido pelos bancos comerciais, e as subvenções são fundos do PRR.
+    fontes: [eco, jornal-economico, executive-digest]
+    central: true
+    destaque: true
+  - texto: O valor equivale a 2,7% do PIB
+    classificacao: confirmada
+    explicacao: >-
+      8,2 mil milhões são 2,66% do PIB de 2025 (308,5 mil milhões). O PIB de 2026 ainda não é conhecido. Com a estimativa do Orçamento para 2027
+      (325,5 mil milhões), são 2,52%.
+    fontes: [eurostat-pib, oe2027, jornal-economico]
+    destaque: true
+  - texto: O banco superou o objetivo de mobilizar 8 mil milhões
+    classificacao: confirmada
+    explicacao: O plano de atividades 2026-2028 fixava 8.000 milhões para 2026. O banco anuncia 8.200 milhões.
+    fontes: [pao, jornal-economico]
+  - texto: Foram apoiadas 25.043 empresas, acima do objetivo de 20 mil
+    classificacao: confirmada
+    explicacao: O Jornal Económico e a Executive Digest indicam o mesmo número, do balanço do banco.
+    fontes: [jornal-economico, executive-digest]
+  - texto: O financiamento com garantia (6.258 milhões) e o capital investido (382 milhões) superaram as metas
+    classificacao: confirmada
+    explicacao: >-
+      As metas eram 6.000 milhões e 300 milhões. Os 382 milhões foram para 95 empresas. O plano de atividades apontava para 500 milhões por ano em capital.
+    fontes: [jornal-economico, pao]
+  - texto: Os projetos estruturantes somaram 3.814 milhões, abaixo do objetivo de 5 mil milhões
+    classificacao: confirmada
+    explicacao: O desvio é de 1.186 milhões, ou 24% abaixo do objetivo.
+    fontes: [jornal-economico]
+    destaque: true
+  - texto: Falharam as metas de recomendações encerradas (66%), satisfação (76%) e garantias face ao crédito (159%)
+    classificacao: confirmada
+    explicacao: >-
+      As metas eram mais de 90%, mais de 80% e 200%. Faltam no artigo duas metas falhadas. A rentabilidade foi 1,9%, abaixo de 2%. O risco médio da nova
+      produção foi 5,3, quando o objetivo era cerca de 4. Ao todo, falharam seis das dez metas.
+    fontes: [jornal-economico]
+  - texto: O banco teve uma execução de 116% no PRR, com 122% no IFIC e 113% no Fundo de Capitalização
+    classificacao: enganadora
+    explicacao: >-
+      No IFIC, os 122% são aprovações face à dotação (1.460 de 1.200 milhões). Não são pagamentos. A 9 de dezembro estavam pagos 362 milhões, cerca de 25%
+      do aprovado. No Fundo de Capitalização, 1.186 milhões foram dirigidos a empresas elegíveis.
+    fontes: [jornal-economico, eco]
+    destaque: true
+  - texto: O IFIC disponibilizou 1.460 milhões de euros a 3.397 empresas
+    classificacao: enganadora
+    explicacao: >-
+      Os 1.460 milhões foram aprovados. A 9 de dezembro, só 362 milhões estavam pagos. O investimento associado é de 3.035 milhões.
+    fontes: [jornal-economico]
+    destaque: true
+  - texto: O financiamento nas linhas nacionais de garantia subiu de 5.015 milhões em 2025 para 5.813 milhões
+    classificacao: confirmada
+    explicacao: >-
+      A subida é de 15,9%. Em 2026, as operações incluem algumas aprovadas em 2025 e outras ainda com documentos por entregar.
+    fontes: [jornal-economico, bcp-cgd]
+  - texto: Os 6.259 milhões são o valor mais alto desde 1995, só atrás dos 8.947 milhões de 2020
+    classificacao: confirmada
+    explicacao: >-
+      A frase quer dizer que é o segundo valor mais alto da série. Em 2020 houve as linhas covid. Não vimos a série publicada pelo banco.
+    fontes: [jornal-economico]
+  - texto: O BCP liderou as garantias com 1.210 milhões (21%), seguido da CGD (926) e do Santander (839)
+    classificacao: confirmada
+    explicacao: Sobre 5.813 milhões, são 20,8%, 15,9% e 14,4%.
+    fontes: [bcp-cgd, executive-digest]
+  - texto: Três projetos estratégicos receberam 55 milhões, num investimento total de 779 milhões
+    classificacao: confirmada
+    explicacao: Os valores por projeto são 9, 40 e 5 milhões, que somam 54 milhões com arredondamentos. O investimento soma 779 milhões.
+    fontes: [jornal-economico]
+  - texto: Portugal está no top 3 europeu dos bancos de fomento em novo financiamento em percentagem do PIB
+    classificacao: nao-verificavel
+    explicacao: >-
+      É um cálculo do banco. Os dados de 2026 dos outros países não estavam disponíveis a 31 de dezembro e o banco não os publicou. Em junho, o banco
+      dizia que estava no top 5 em 2025, com 2,2% do PIB. O mesmo valor, sobre o PIB de 2025, seria 2,1%.
+    fontes: [bpf-2025]
+  - texto: O grupo tem 760 colaboradores, mais 24% que em 2024, com salário médio mais 22% e 7,3 milhões em prémios
+    classificacao: nao-verificavel
+    explicacao: Os valores só aparecem nos relatos do balanço. Não encontrámos estes dados nos relatórios publicados pelo banco.
+    fontes: []
+fontes:
+  - id: eco
+    entidade: ECO
+    titulo: Banco Português de Fomento mobiliza 8,2 mil milhões para a economia
+    data: 1 de janeiro de 2027
+    url: https://eco.sapo.pt/2027/01/01/banco-portugues-de-fomento-mobiliza-82-mil-milhoes-para-a-economia/
+    tipo: secundaria
+  - id: jornal-economico
+    entidade: Jornal Económico
+    titulo: Banco de Fomento cumpre quatro das dez metas de 2026 mas consegue mobilizar 8,2 mil milhões para a economia
+    data: 1 de janeiro de 2027
+    url: https://jornaleconomico.sapo.pt/noticias/banco-de-fomento-cumpre-quatro-das-dez-metas-de-2026-mas-consegue-mobilizar-82-mil-milhoes-para-a-economia/
+    tipo: secundaria
+  - id: executive-digest
+    entidade: Executive Digest
+    titulo: Banco de Fomento financiou 6.258 ME com garantia e mobilizou 8.200 ME em 2026
+    data: 1 de janeiro de 2027
+    url: https://executivedigest.sapo.pt/banco-de-fomento-financiou-6-258-me-com-garantia-e-mobilizou-8-200-me-em-2026/
+    tipo: secundaria
+  - id: bcp-cgd
+    entidade: ECO
+    titulo: BCP, CGD e Santander somam 51% do crédito garantido pelo BPF
+    data: 1 de janeiro de 2027
+    url: https://eco.sapo.pt/2027/01/01/bcp-cgd-e-santander-somam-51-do-credito-garantido-pelo-bpf/
+    tipo: secundaria
+  - id: eurostat-pib
+    entidade: Eurostat
+    titulo: PIB a preços correntes (nama_10_gdp), Portugal
+    data: 23 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table
+    tipo: primaria
+  - id: oe2027
+    entidade: Ministério das Finanças
+    titulo: Orçamento do Estado 2027, síntese
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc22_Sintese_OE.pdf
+    tipo: primaria
+  - id: pao
+    entidade: Banco Português de Fomento
+    titulo: Síntese do Plano de Atividades e Orçamento 2026-2028
+    url: https://www.bpfomento.pt/fotos/documentos/sintese_plano_de_atividades_e_orcamento_2026_2028_11543670676a5f5ff525d9d.pdf
+    tipo: primaria
+  - id: bpf-2025
+    entidade: Banco Português de Fomento
+    titulo: BPF apresentou os resultados desde janeiro de 2025
+    data: 1 de junho de 2026
+    url: https://www.bpfomento.pt/pt/noticias/bpf-apresentou-os-resultados-desde-janeiro-de-2025-10-75-m-para-32-mil-empresas-num-crescimento-e-impacto-sem-precedentes/
+    tipo: primaria

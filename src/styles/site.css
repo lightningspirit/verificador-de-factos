@@ -583,7 +583,7 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
   .menu a[href$='/metodo/'] { display: none; }
   /* No canto da palavra, para não ocupar largura. */
   .menu a:has(.novo) { position: relative; }
-  .novo { position: absolute; top: 1px; right: -9px; transform: none; } }
+  .novo { position: absolute; top: 5px; right: -10px; padding: 0 2px; font-size: 6px; line-height: 8px; transform: none; } }
 
 /* Mitos */
 .lista-mitos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }

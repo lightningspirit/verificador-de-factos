@@ -1,13 +1,13 @@
-titulo: 'Última entrevista de Damásio: a frase do título sobre a consciência depois da morte é de Luís Portela'
+titulo: 'Última entrevista de Damásio: a CNN mudou o título que usava palavras de Luís Portela'
 tema: Ciência
 verificadoEm: 2027-01-01
 manchete: true
 resumo: >-
-  A frase do título não é de António Damásio. É de Luís Portela, o outro orador, e Damásio responde que não há evidência
-  definitiva. Não está demonstrado que a consciência exista sem cérebro, nem que haja transmissão de pensamento. Os 78%
-  de um ensaio de Pádua medem outra coisa. A morte de Damásio, o livro e a subida da esperança de vida confirmam-se.
+  O primeiro título usava palavras de Luís Portela como se fossem de António Damásio. A CNN Portugal mudou-o e diz
+  porquê numa nota. As palavras do novo título são de Damásio. Não está demonstrado que a consciência exista sem cérebro,
+  nem que haja transmissão de pensamento. Os 78% de um ensaio de Pádua medem outra coisa.
 artigo:
-  titulo: '"Já há alguma evidência científica de que a consciência pode sobreviver à morte física": a última entrevista de António Damásio à CNN'
+  titulo: 'IA é o "perfeito desastre humano". Ausência de "vulnerabilidade" é o "aspeto trágico que pode levar à nossa destruição": a última entrevista de António Damásio à CNN'
   autor: Anselmo Crespo
   orgao: CNN Portugal
   publicadoEm: 2027-01-01
@@ -18,8 +18,8 @@ modelo:
 versaoMetodo: '1.3'
 acesso:
   tipo: integral
-  nota: Texto completo lido na página da CNN Portugal em 1 de janeiro de 2027.
-dadosAte: 2027-01-01
+  nota: Texto completo lido na página da CNN Portugal em 1 de janeiro de 2027. Título novo e nota lidos a 2 de janeiro.
+dadosAte: 2027-01-02
 limites:
   - O texto é uma transcrição de uma conversa de setembro de 2026. Não ouvimos a gravação. Alguns nomes e palavras parecem mal transcritos.
   - Dos estudos AWARE e do modelo neurocientífico de 2025 lemos os resumos, não o texto integral.
@@ -29,15 +29,23 @@ pessoas:
   - nome: António Damásio
     cargo: neurocientista
 afirmacoes:
-  - texto: 'Título: «Já há alguma evidência científica de que a consciência pode sobreviver à morte física», na última entrevista de António Damásio'
-    classificacao: enganadora
+  - texto: 'Título: IA é o «perfeito desastre humano». A falta de «vulnerabilidade» é o «aspeto trágico que pode levar à nossa destruição»'
+    citado: António Damásio
+    classificacao: confirmada
     explicacao: >-
-      Quem diz a ideia é Luís Portela, não António Damásio. O título junta duas frases dele e não diz de quem são. Portela
-      diz também que a sobrevivência não está cientificamente demonstrada. Damásio responde que não há evidência definitiva
-      e que algumas dessas experiências têm explicação biológica.
-    fontes: [artigo, aware2]
+      É o título atual. Damásio disse que vivemos um momento de «perfeito desastre humano», em grande parte devido à IA,
+      que pode levar à nossa destruição e é um aspeto trágico. O título junta a isto a falta de vulnerabilidade, que
+      Damásio refere logo a seguir como o que poderia ter evitado a situação. A conclusão não muda.
+    fontes: [artigo]
     central: true
     destaque: true
+  - texto: 'Primeiro título: «Já há alguma evidência científica de que a consciência pode sobreviver à morte física», na última entrevista de Damásio'
+    classificacao: enganadora
+    explicacao: >-
+      A ideia é de Luís Portela, não de António Damásio. O título juntava duas frases de Portela sem dizer de quem eram.
+      Damásio respondeu que não há evidência definitiva. A CNN Portugal mudou o título e explica numa nota que a versão
+      inicial correspondia a uma citação de Portela.
+    fontes: [artigo, aware2]
   - texto: António Damásio morreu aos 82 anos
     classificacao: confirmada
     explicacao: Nasceu em Lisboa a 25 de fevereiro de 1944 e morreu a 31 de dezembro de 2026.
@@ -125,7 +133,7 @@ afirmacoes:
     fontes: [npr]
 fontes:
   - id: artigo
-    titulo: A última entrevista de António Damásio à CNN (transcrição)
+    titulo: A última entrevista de António Damásio à CNN (transcrição, título atual e nota)
     entidade: CNN Portugal
     data: '2027-01-01'
     url: https://cnnportugal.iol.pt/cerebro-e-corpo/longevidade/ja-ha-alguma-evidencia-cientifica-de-que-a-consciencia-pode-sobreviver-a-morte-fisica-a-ultima-entrevista-de-antonio-damasio-a-cnn/20270101/6b3783670cf2bb75e800f4d0
@@ -219,3 +227,9 @@ fontes:
     data: '2026-09-13'
     url: https://www.npr.org/2026/09/13/nx-s1-5967558/ai-ceos-call-for-industry-slowdown
     tipo: secundaria
+correcoes:
+  - data: 2027-01-02
+    descricao: >-
+      A CNN Portugal mudou o título do artigo, com uma nota. O primeiro título era «"Já há alguma evidência científica de
+      que a consciência pode sobreviver à morte física": a última entrevista de António Damásio à CNN». Passámos a
+      classificar o título novo, confirmado, como título do artigo. O primeiro fica na página, como enganador, sem limitar o índice.

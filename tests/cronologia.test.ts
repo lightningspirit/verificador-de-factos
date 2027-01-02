@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import { dataMarco, decada, grupoDe, mostra, porPeriodo, visivel, vistaAssuntos, vistaPaises } from '../src/lib/cronologia';
-import { esquemaCronologia, esquemaCronologiaTematica } from '../src/lib/esquema-cronologia';
+import { esquemaCronologia, esquemaCronologiaAssuntos, esquemaCronologiaTematica } from '../src/lib/esquema-cronologia';
 
 const marco = (muda = {}) => ({ data: '1969-07-20', paises: ['EUA'], titulo: 'T', texto: 'X', fontes: ['a'], ...muda });
 const valida = (marcos: object[]) => esquemaCronologia.safeParse({ titulo: 'T', intro: 'I', criterio: 'C', marcos }).success;
@@ -77,4 +77,10 @@ it('a mesma vista serve países e assuntos', () => {
   expect([lua.grupos, lua.etiquetas]).toEqual([['urss'], ['URSS', 'Rússia']]);
   const t = vistaAssuntos(esquemaCronologiaTematica.parse(tematica())).marcos[0];
   expect([t.grupos, t.etiquetas]).toEqual([['a', 'b'], ['A', 'B']]);
+});
+it('num mito, a cronologia com assuntos usa as fontes do mito', () => {
+  const { verificadoEm, dadosAte, modelo, fontes, ...mito } = tematica() as Record<string, unknown>;
+  expect(esquemaCronologiaAssuntos.safeParse(mito).success).toBe(true);
+  expect(esquemaCronologiaAssuntos.safeParse({ ...mito, fontes }).success).toBe(false);
+  expect(esquemaCronologiaAssuntos.safeParse({ ...mito, assuntos: [{ id: 'x', nome: 'X' }, { id: 'y', nome: 'Y' }] }).success).toBe(false);
 });

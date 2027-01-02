@@ -136,8 +136,8 @@ test('mito da Lua: a cronologia abre inteira e os filtros mudam os marcos à vis
   await expect(page.locator('[data-so-lua]')).toBeHidden();
 });
 
-test('temática: a cronologia abre fechada e os assuntos mudam os marcos à vista', async ({ page }) => {
-  await page.goto('/tematicas/cuba/');
+for (const [onde, link, prefixo] of [['temática', '/tematicas/cuba/', '#fonte-cronologia-'], ['mito das vacinas', '/mitos/vacinas-causam-autismo/', '#fonte-']]) test(`${onde}: a cronologia abre fechada e os assuntos mudam os marcos à vista`, async ({ page }) => {
+  await page.goto(link);
   const marcos = page.locator('[data-marco]:visible');
   await expect(page.locator('[data-filtros]')).toBeHidden();
   const principais = await marcos.count();
@@ -149,7 +149,7 @@ test('temática: a cronologia abre fechada e os assuntos mudam os marcos à vist
   await expect(assunto).toHaveAttribute('aria-pressed', 'false');
   await expect.poll(() => marcos.count()).toBeLessThan(todos);
   await expect(page.locator('[data-cronologia] [data-total]')).toHaveText(String(await marcos.count()));
-  const fonte = marcos.locator('a[href^="#fonte-cronologia-"]').first();
+  const fonte = marcos.locator(`a[href^="${prefixo}"]`).first();
   await expect(page.locator((await fonte.getAttribute('href'))!)).toHaveCount(1);
 });
 

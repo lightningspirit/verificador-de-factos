@@ -52,16 +52,41 @@ export const esquemaCronologia = z
 export type Cronologia = z.infer<typeof esquemaCronologia>;
 export type Marco = Cronologia['marcos'][number];
 
-/** Cronologia de uma temática: os filtros são assuntos, escritos no ficheiro, e as fontes são próprias. */
+/** O que é comum às cronologias com filtros por assunto, escritos no ficheiro. */
+const comAssuntos = {
+  titulo: texto.max(80),
+  intro: texto.max(240),
+  criterio: texto.max(400),
+  /** Décadas para uma história longa, anos para uma curta. */
+  periodo: z.enum(['decada', 'ano']).default('decada'),
+  assuntos: z.array(z.strictObject({ id: z.string().regex(/^[a-z0-9-]+$/), nome: texto.max(30) })).min(2).max(6),
+  marcos: z.array(z.strictObject({ ...base, assuntos: z.array(texto).min(1).max(3) })).min(8),
+};
+/** O que há de errado nos assuntos: repetidos, por definir ou sem marcos. */
+function errosAssuntos(c: { assuntos: { id: string }[]; marcos: { assuntos: string[] }[] }) {
+  const ids = c.assuntos.map((a) => a.id);
+  const usados = new Set(c.marcos.flatMap((m) => m.assuntos));
+  return [
+    ...(new Set(ids).size !== ids.length ? ['Há assuntos com o mesmo id'] : []),
+    ...[...usados].filter((id) => !ids.includes(id)).map((id) => `O assunto «${id}» não existe`),
+    ...ids.filter((id) => !usados.has(id)).map((id) => `O assunto «${id}» não é usado`),
+  ];
+}
+
+/** Cronologia de um mito com filtros por assunto. As fontes são as do mito. */
+export const esquemaCronologiaAssuntos = z
+  .strictObject(comAssuntos)
+  .refine(emOrdem, ERRO_ORDEM)
+  .refine(contaEssenciais, ERRO_ESSENCIAIS)
+  .superRefine((c, ctx) => {
+    for (const message of errosAssuntos(c)) ctx.addIssue({ code: 'custom', path: ['marcos'], message });
+  });
+export type CronologiaAssuntos = z.infer<typeof esquemaCronologiaAssuntos>;
+
+/** Cronologia de uma temática: também com assuntos, mas com fontes próprias. */
 export const esquemaCronologiaTematica = z
   .strictObject({
-    titulo: texto.max(80),
-    intro: texto.max(240),
-    criterio: texto.max(400),
-    /** Décadas para uma história longa, anos para uma curta. */
-    periodo: z.enum(['decada', 'ano']).default('decada'),
-    assuntos: z.array(z.strictObject({ id: z.string().regex(/^[a-z0-9-]+$/), nome: texto.max(30) })).min(2).max(6),
-    marcos: z.array(z.strictObject({ ...base, assuntos: z.array(texto).min(1).max(3) })).min(8),
+    ...comAssuntos,
     verificadoEm,
     dadosAte,
     modelo,
@@ -71,14 +96,10 @@ export const esquemaCronologiaTematica = z
   .refine(contaEssenciais, ERRO_ESSENCIAIS)
   .superRefine((c, ctx) => {
     const erro = (message: string) => ctx.addIssue({ code: 'custom', path: ['marcos'], message });
-    const assuntos = c.assuntos.map((a) => a.id);
     const ids = c.fontes.map((f) => f.id);
-    const usados = new Set(c.marcos.flatMap((m) => m.assuntos));
     const usadas = new Set(c.marcos.flatMap((m) => m.fontes));
-    if (new Set(assuntos).size !== assuntos.length) erro('Há assuntos com o mesmo id');
+    errosAssuntos(c).forEach(erro);
     if (new Set(ids).size !== ids.length) erro('Há fontes com o mesmo id');
-    for (const id of usados) if (!assuntos.includes(id)) erro(`O assunto «${id}» não existe`);
-    for (const id of assuntos) if (!usados.has(id)) erro(`O assunto «${id}» não é usado`);
     for (const id of usadas) if (!ids.includes(id)) erro(`A fonte «${id}» não existe`);
     for (const id of ids) if (!usadas.has(id)) erro(`A fonte «${id}» não é usada`);
     if (!c.fontes.some((f) => f.tipo === 'primaria')) erro('A cronologia precisa de uma fonte primária');

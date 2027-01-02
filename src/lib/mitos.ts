@@ -1,6 +1,6 @@
 import { z } from 'astro/zod';
 import { quemDisse } from './autoria';
-import { esquemaCronologia } from './esquema-cronologia';
+import { esquemaCronologia, esquemaCronologiaAssuntos } from './esquema-cronologia';
 import { esquemaVerificacao } from './esquema';
 import { esquemaIntensidade, fontesIntensidade } from './esquema-intensidade';
 import { esquemaNascimento } from './esquema-nascimento';
@@ -30,8 +30,8 @@ export const esquemaMito = z
     origem: contexto,
     /** Infografia interativa: quem é cidadão ao nascer, em cada país. Só no mito da nacionalidade. */
     nascimento: esquemaNascimento.optional(),
-    /** Cronologia interativa: marcos de vários países, por data. Só no mito da ida à Lua. */
-    cronologia: esquemaCronologia.optional(),
+    /** Cronologia interativa: marcos por data, com filtros por país (ida à Lua) ou por assunto (vacinas). */
+    cronologia: z.union([esquemaCronologia, esquemaCronologiaAssuntos]).optional(),
     /** Infografia interativa: a intensidade de cada fonte de radiação. Só no mito do 5G. */
     intensidade: esquemaIntensidade.optional(),
     /** Gráfico interativo com valores por ano, no formato dos gráficos das temáticas. */

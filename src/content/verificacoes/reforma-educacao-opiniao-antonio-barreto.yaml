@@ -1,0 +1,425 @@
+titulo: 'Opinião sobre a reforma da educação: o acesso cresceu, mas os testes não mostram a queda descrita'
+tema: Educação
+verificadoEm: 2027-01-02
+manchete: true
+resumo: >-
+  Há erros e há partes certas. Os testes internacionais caíram desde 2015, mas não mostram que a qualidade diminuiu
+  mais do que a quantidade aumentou. Há balanços publicados da Lei de Bases, os documentos da reforma indicam motivos
+  e a lei deu mais competências às escolas e às autarquias. A diferença entre público e privado cresceu nos exames,
+  mas não no PISA. Confirmam-se os progressos no acesso à escola e os ficheiros centrais com dados de cada aluno,
+  professor e aula.
+artigo:
+  titulo: A reforma da educação
+  autor: António Barreto
+  orgao: Público
+  publicadoEm: 2027-01-02
+  url: https://www.publico.pt/2027/01/02/opiniao/opiniao/reforma-educacao-2199965
+modelo:
+  nome: Claude Fable 5.2
+  id: claude-fable-5-2
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: O site do Público recusa o acesso automático. Lemos o texto do artigo, fornecido ao projeto a 2 de janeiro de 2027.
+dadosAte: 2027-01-02
+limites:
+  - É um texto de opinião. Não classificamos as perguntas, os juízos sobre a reforma nem as intenções atribuídas ao ministro.
+  - >-
+    Não classificamos a frase de que a educação «quer dar aos alunos» telemóveis e redes sociais, porque é uma intenção
+    atribuída. A lei restringe o uso de telemóveis com internet nas escolas até ao 9.º ano (Decreto-Lei n.º 95/2025,
+    alterado pelo Decreto-Lei n.º 176/2026).
+  - >-
+    As perguntas do artigo partem da ideia de que a reforma valoriza o desporto e desvaloriza a História, a Geografia e
+    as ciências. Não as classificamos. Hoje, a formação geral do secundário já tem Português, Filosofia, uma língua
+    estrangeira e Educação Física. A proposta junta-lhes a Matemática. As outras disciplinas passam a ser de opção, em
+    vez de dependerem do curso escolhido.
+  - >-
+    «Qualidade» não tem uma medida única. Usámos os testes com séries comparáveis, que começam em 1995 (TIMSS) e em 2000
+    (PISA). Não medem a cultura geral, a arte nem o ambiente nas aulas, e não há resultados comparáveis de 1986.
+  - Os testes não mostram a causa das subidas e das descidas.
+  - Não encontrámos o texto legal da reforma nem o diagnóstico completo que a apresentação cita. Usámos o comunicado e a apresentação do Governo.
+  - >-
+    Não verificámos as frases sobre a formação cultural e artística e os «exames de cruzinhas». O artigo admite «talvez»
+    classificações por inteligência artificial. Os documentos que lemos referem a inteligência artificial como matéria a
+    aprender, não como forma de classificar provas.
+  - Não avaliámos se o ensino privado cresceu por ter melhores resultados. Os dados mostram o crescimento, não a causa.
+afirmacoes:
+  - texto: 'Na educação, «a quantidade aumentou muito, a qualidade diminuiu muito mais»'
+    classificacao: incorreta
+    explicacao: >-
+      A quantidade aumentou, mas os testes comparáveis não mostram uma descida maior. No PISA, entre 2000 e 2025, a
+      matemática passou de 454 para 460 pontos, as ciências de 459 para 482 e a leitura de 470 para 462. Houve uma subida
+      até 2015 e uma queda acentuada depois: menos 32 pontos em matemática, 36 em leitura e 19 em ciências. No TIMSS, a
+      matemática do 4.º ano passou de 442 pontos em 1995 para 517 em 2023. A queda recente é real, mas não apaga a subida
+      anterior em todas as áreas.
+    fontes: [pisa-2025, timss]
+    destaque: true
+  - texto: '«Não foram feitos ou divulgados balanços dos últimos quarenta anos»'
+    classificacao: incorreta
+    explicacao: >-
+      O Conselho Nacional de Educação publicou em 2017 um balanço dos 30 anos da Lei de Bases. O volume I tem 494 páginas.
+      Publica também, todos os anos, o relatório «Estado da Educação». Em 2026, a Revista Lusófona de Educação dedicou um
+      número aos 40 anos da lei. O artigo escreve «que se saiba». Não encontrámos um balanço dos 40 anos feito pelo
+      ministério.
+    fontes: [cne-balanco, cne-estado-2025, lusofona]
+    destaque: true
+  - texto: 'Não há mais participação das autarquias na educação'
+    classificacao: incorreta
+    explicacao: >-
+      Em 2014, a OCDE escreveu que os municípios tinham mais responsabilidades desde 2008, como a ação social escolar, os
+      edifícios e o pessoal não docente até ao 3.º ciclo. Desde 2019, a lei dá às câmaras municipais a construção e a
+      manutenção das escolas do básico e do secundário e o recrutamento do pessoal não docente. O Governo de então falou
+      em mil escolas e 43 mil trabalhadores a transferir. As decisões pedagógicas continuam nas escolas e no ministério.
+    fontes: [ocde-2014, dl-21-2019, governo-2019]
+  - texto: 'Não há mais autonomia da escola'
+    classificacao: incorreta
+    explicacao: >-
+      A lei dá hoje mais autonomia às escolas. O regime de 2008 prevê contratos de autonomia e o de 2018 permite-lhes
+      gerir até 25% da carga horária. Em 2014, a OCDE escreveu que as escolas portuguesas tinham ganho autonomia no
+      currículo e na gestão interna. Mas essa autonomia continua a ser pequena: em 2011, as escolas tomavam 22% das
+      decisões no 3.º ciclo, contra 41% na média da OCDE.
+    fontes: [dl-75-2008, dl-55-2018, ocde-2014]
+  - texto: 'Surpreende «a falta de considerandos e de reflexão sobre os motivos da reforma»'
+    classificacao: incorreta
+    explicacao: >-
+      A apresentação do Governo começa com os motivos: a queda nos testes PISA, as desigualdades, a passagem entre ciclos,
+      a carga letiva e a rigidez do secundário. O comunicado repete-os. Pode discutir-se se bastam, mas não faltam.
+      A apresentação cita um diagnóstico de novembro de 2026, que não encontrámos publicado.
+    fontes: [apresentacao, comunicado]
+    destaque: true
+  - texto: 'Os documentos nem aludem às consequências da Lei de Bases de 1986 e das reformas feitas depois'
+    classificacao: enganadora
+    explicacao: >-
+      É verdade para a lei de 1986: os documentos só a referem como lei a alterar. Mas aludem a reformas posteriores. A
+      apresentação usa a avaliação externa do regime curricular de 2018. O comunicado diz que a estrutura dos ciclos nunca
+      foi adaptada à escolaridade obrigatória de 12 anos, aprovada em 2009, e que o Conselho Nacional de Educação alerta
+      desde 2008 para a passagem brusca do 4.º para o 5.º ano.
+    fontes: [apresentacao, comunicado]
+  - texto: 'Entre o público e o privado há «mais diferenças, mais desigualdade e sempre a favor do privado»'
+    classificacao: enganadora
+    explicacao: >-
+      As duas medidas não dizem o mesmo. Nos exames do secundário, a diferença cresceu: entre as 50 escolas com melhor
+      média, as públicas eram 23 em 2005, 12 em 2015 e 6 em 2023. A diferença entre as médias passou de 1,6 valores em
+      2023 para 1,9 em 2024. No PISA, que testa uma amostra dos alunos de 15 anos, não se confirma: em 2025, o privado
+      teve mais 7 pontos em ciências, 6 em leitura e 13 em matemática, sem significado estatístico. Um estudo conclui que
+      a diferença diminuiu entre 2009 e 2018. «Sempre» também não se confirma: na tabela de 2025 que desconta o
+      contexto social, 38 das primeiras 50 escolas são públicas.
+    fontes: [rtp-ranking-2023, rtp-exames-2024, pisa-2025, estudo-privado, rtp-ranking]
+    destaque: true
+  - texto: 'A reforma inclui um esforço para, «através de ficheiros centrais», vigiar e controlar professores, aulas e alunos, «um a um»'
+    classificacao: confirmada
+    explicacao: >-
+      Os ficheiros existem. Um despacho de outubro de 2026 obriga as escolas a enviar para os sistemas centrais do
+      ministério os registos de cada aluno, a assiduidade de cada docente e o sumário de cada aula, com o nome de quem a
+      deu. O ministério diz que serve para ter dados fiáveis, contar as aulas dadas, encontrar alunos sem aulas e validar
+      o serviço e as remunerações dos professores. Os sindicatos veem nisto um instrumento de controlo. «Vigiar» é a
+      leitura do autor. A apresentação de 11 de dezembro não fala destes sistemas: o despacho chama-lhes «reforma dos
+      sistemas de informação» do ministério.
+    fontes: [despacho-12412, cnn-sumarios, apresentacao]
+    destaque: true
+  - texto: 'As primeiras reações à reforma «foram benevolentes»'
+    classificacao: confirmada
+    explicacao: >-
+      A maior parte das reações conhecidas foi favorável ou cautelosa. O presidente do Conselho das Escolas disse que «a
+      primeira impressão é positiva» e uma associação de diretores chamou «consensuais» às reformas. O SIPE não se
+      manifestou contra e a FNE pediu consenso e garantias. No Parlamento, um partido considerou a reforma positiva,
+      outro admitiu apoiar partes dela e outro criticou a falta de estudos. A exceção foi a Fenprof, que rejeitou a
+      reforma e acusou o ministério de querer reduzir o número de professores.
+    fontes: [cm-diretores, observador-sindicatos, dn-partidos, fenprof]
+  - texto: 'Os alunos do privado têm vantagens, como se vê nos «rankings»'
+    classificacao: confirmada
+    explicacao: >-
+      No ranking dos exames do secundário de 2025, a média foi de 14,15 valores no privado e de 11,83 no público. A
+      primeira escola pública está em 38.º lugar. Estas médias não descontam a origem social dos alunos. Na tabela que
+      compara cada escola com o resultado esperado, 38 das primeiras 50 são públicas.
+    fontes: [rtp-ranking]
+  - texto: 'O ensino privado «tem aumentado significativamente»'
+    classificacao: confirmada
+    explicacao: >-
+      O privado tinha 10,9% dos alunos em 1986 e 21,1% em 2025, do pré-escolar ao superior. A subida fez-se sobretudo até
+      2010, quando chegou a 21,8%. Desceu para 19,1% em 2015 e voltou a subir.
+    fontes: [pordata-privado]
+  - texto: 'Há mais acesso à escola pré-primária'
+    classificacao: confirmada
+    explicacao: >-
+      A taxa real de escolarização no pré-escolar passou de 26,7% em 1986 para 91,8% em 2025.
+    fontes: [pordata-taxa]
+  - texto: 'Há menos analfabetos'
+    classificacao: confirmada
+    explicacao: >-
+      A taxa de analfabetismo desceu de 11,0% em 1991 para 5,2% em 2011 e para 3,1% em 2021, segundo os Censos.
+    fontes: [censos-2011, observador-censos]
+  - texto: 'Há mais apoios para as famílias necessitadas'
+    classificacao: confirmada
+    explicacao: >-
+      No ensino superior, os estudantes com bolsa passaram de 10.943 em 1991 para 78.870 em 2025, de 5,9% para 17,3% dos
+      alunos. Até ao secundário, a despesa da ação social escolar no Continente passou de 47 milhões de euros em 1993
+      para 250 milhões em 2019, a preços de cada ano. A série muda em 2023. Não avaliámos se os apoios são suficientes.
+    fontes: [pordata-bolseiros, pordata-bolseiros-pct, pordata-ase]
+  - texto: 'Há mais formação técnica e ensino profissional'
+    classificacao: confirmada
+    explicacao: >-
+      Os cursos profissionais do secundário tinham 2.088 alunos em 1990 e 115.948 em 2025, 30% dos alunos do secundário.
+    fontes: [pordata-secundario]
+  - texto: 'Há mais estudantes que seguem para o secundário e para o superior'
+    classificacao: confirmada
+    explicacao: >-
+      A taxa real de escolarização no secundário passou de 17,8% em 1986 para 84,8% em 2025. No superior, os alunos
+      passaram de 106.216 para 456.032.
+    fontes: [pordata-taxa, pordata-alunos]
+  - texto: 'O número de professores aumentou nos últimos quarenta anos'
+    classificacao: confirmada
+    explicacao: >-
+      Eram 127.061 em 1986 e 149.442 em 2025, do pré-escolar ao secundário: mais 18%. Mas são menos do que em 2005, quando
+      eram 185.157.
+    fontes: [pordata-docentes]
+  - texto: 'Se hoje há menos alunos em alguns graus, «é simplesmente porque há menos pessoas»'
+    classificacao: confirmada
+    explicacao: >-
+      É a razão principal. Entre 1986 e 2025, os alunos do básico desceram de 1.639.405 para 959.793, com menos alunos nos
+      três ciclos. As taxas de escolarização indicam que a população com a idade do 1.º ciclo desceu cerca de 38%. Mas os
+      alunos desse ciclo desceram 53%, porque há também menos alunos fora da idade normal, como os repetentes.
+    fontes: [pordata-alunos, pordata-bruta]
+  - texto: 'Há menos leitura entre os alunos'
+    classificacao: confirmada
+    explicacao: >-
+      Entre 2007 e 2019, os alunos que não leram nenhum livro por prazer num ano passaram de 12,5% para 17,4% no 3.º
+      ciclo e de 11,3% para 26,2% no secundário. O estudo aponta como um dos fatores a relação mais fraca das famílias com a leitura. Não encontrámos
+      dados comparáveis mais recentes.
+    fontes: [plep]
+  - texto: 'A reforma prevê uma nova divisão dos ciclos e um novo arranjo curricular'
+    classificacao: confirmada
+    explicacao: >-
+      A proposta cria o ensino primário, do 1.º ao 6.º ano, e o ensino secundário, do 7.º ao 12.º. Acaba com os quatro
+      cursos científico-humanísticos e cria cinco disciplinas comuns e duas de opção. A apresentação diz que a nova
+      estrutura fica alinhada com a referência internacional dos níveis de ensino.
+    fontes: [comunicado, apresentacao]
+  - texto: 'A reforma arranca já este ano com um piloto, e com outro no ano seguinte'
+    classificacao: confirmada
+    explicacao: >-
+      O piloto do ensino primário começa no ano letivo de 2027/28 e o do secundário em 2028/29.
+    fontes: [comunicado]
+  - texto: 'Está previsto um período de dois meses para debate'
+    classificacao: nao-verificavel
+    explicacao: >-
+      O Governo prevê a consulta pública no primeiro trimestre de 2027, mas não encontrámos a duração. Os documentos
+      indicam dois períodos de dois meses, para outras coisas: as reuniões com entidades, em dezembro e janeiro, e a
+      consulta das Aprendizagens Essenciais, em janeiro e fevereiro.
+    fontes: [comunicado, apresentacao]
+  - texto: 'No ensino público há «mais indisciplina, mais faltas, mais atrasos»'
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos uma série comparável de 40 anos. No PISA 2025, 7% dos alunos disseram ter faltado um dia inteiro nas
+      duas semanas anteriores, contra 22% na média da OCDE. Chegaram atrasados 56%, contra 50%. Estes valores incluem o
+      privado e não mostram a evolução.
+    fontes: [dn-pisa]
+fontes:
+  - id: comunicado
+    entidade: Governo de Portugal
+    titulo: Comunicado sobre a proposta de Reforma da Escolaridade Obrigatória
+    data: 11 de dezembro de 2026
+    url: https://portugal.gov.pt/gc25/comunicacao/comunicados/governo-aprova-proposta-de-reforma-da-escolaridade-obrigatoria-para-discussao-publica
+    tipo: primaria
+  - id: apresentacao
+    entidade: Ministério da Educação, Ciência e Inovação
+    titulo: Reforma da Escolaridade Obrigatória, apresentação (cópia publicada pelo Diário de Notícias)
+    data: 11 de dezembro de 2026
+    url: https://images.assettype.com/dn/2026-12-11/yf4tbl9o/ReformaEscolaridadeObrigat_ria_11122026.pdf
+    tipo: primaria
+  - id: pisa-2025
+    entidade: EduQA
+    titulo: Relatório Nacional PISA 2025
+    data: setembro de 2026
+    url: https://eduqa.pt/wp-content/uploads/2026/09/Relatorio-PISA-2025.pdf
+    tipo: primaria
+  - id: timss
+    entidade: IEA, TIMSS 2023
+    titulo: Evolução dos resultados de matemática no 4.º ano, 1995 a 2023
+    data: '2024'
+    url: https://timss2023.org/wp-content/uploads/2024/11/1-1-9-10_ach-g4m-trend.pdf
+    tipo: primaria
+  - id: cne-balanco
+    entidade: Conselho Nacional de Educação
+    titulo: 'Lei de Bases do Sistema Educativo: balanço e prospetiva, volume I'
+    data: julho de 2017
+    url: https://www.cnedu.pt/content/edicoes/outras_publicacoes/af_lei_de_bases_vol-i.pdf
+    tipo: primaria
+  - id: lusofona
+    entidade: Revista Lusófona de Educação
+    titulo: Editorial do número 71, dedicado aos 40 anos da Lei de Bases
+    data: '2026'
+    url: https://revistas.ulusofona.pt/index.php/rleducacao/article/download/11845/6418
+    tipo: primaria
+  - id: dl-21-2019
+    entidade: Diário da República (cópia da Câmara Municipal de Sousel)
+    titulo: Decreto-Lei n.º 21/2019, competências dos municípios na educação
+    data: 30 de janeiro de 2019
+    url: https://cm-sousel.pt/wp-content/uploads/2025/12/DL-n.o-21_2019-de-30-de-Janeiro.pdf
+    tipo: primaria
+  - id: governo-2019
+    entidade: Governo de Portugal
+    titulo: Governo transfere competências para municípios na educação e na cultura
+    url: https://portugal.gov.pt/gc21/comunicacao/noticias/governo-transfere-competencias-para-municipios-na-educacao-e-na-cultura
+    tipo: primaria
+  - id: dl-75-2008
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 75/2008, autonomia, administração e gestão das escolas
+    data: 22 de abril de 2008
+    url: https://files.dre.pt/1s/2008/04/07900/0234102356.pdf
+    tipo: primaria
+  - id: dl-55-2018
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 55/2018, currículo dos ensinos básico e secundário
+    data: 6 de julho de 2018
+    url: https://files.dre.pt/1s/2018/07/12900/0292802943.pdf
+    tipo: primaria
+  - id: estudo-privado
+    entidade: Large-scale Assessments in Education
+    titulo: Estudo sobre a diferença entre escolas privadas e públicas no PISA em Portugal
+    data: '2025'
+    url: https://ora.ox.ac.uk/objects/uuid:191806dd-fcb4-4b2d-83ea-1d1c960a802c/files/rws859h095
+    tipo: primaria
+  - id: pordata-alunos
+    entidade: PORDATA
+    titulo: Alunos matriculados, total e por nível de ensino
+    data: 1961 a 2025
+    url: https://www.pordata.pt/portugal/alunos+matriculados+total+e+por+nivel+de+ensino-1002
+    tipo: primaria
+  - id: pordata-privado
+    entidade: PORDATA
+    titulo: Alunos matriculados no ensino privado, em percentagem do total
+    data: 1961 a 2025
+    url: https://www.pordata.pt/portugal/alunos+matriculados+no+ensino+privado+em+percentagem+do+total+de+alunos+matriculados+total+e+por+nivel+de+ensino-3025
+    tipo: primaria
+  - id: pordata-taxa
+    entidade: PORDATA
+    titulo: Taxa real de escolarização
+    data: 1961 a 2025
+    url: https://www.pordata.pt/portugal/taxa+real+de+escolarizacao-987
+    tipo: primaria
+  - id: pordata-bruta
+    entidade: PORDATA
+    titulo: Taxa bruta de escolarização por nível de ensino
+    data: 1961 a 2025
+    url: https://www.pordata.pt/portugal/taxa+bruta+de+escolarizacao+por+nivel+de+ensino-434
+    tipo: primaria
+  - id: pordata-docentes
+    entidade: PORDATA
+    titulo: Docentes em exercício nos ensinos pré-escolar, básico e secundário
+    data: 1961 a 2025
+    url: https://www.pordata.pt/portugal/docentes+em+exercicio+nos+ensinos+pre+escolar++basico+e+secundario+total+e+por+nivel+de+ensino-240
+    tipo: primaria
+  - id: pordata-secundario
+    entidade: PORDATA
+    titulo: Alunos matriculados no ensino secundário, por modalidade
+    data: 1961 a 2025
+    url: https://www.pordata.pt/portugal/alunos+matriculados+no+ensino+secundario+total+e+por+modalidade+de+ensino-1042
+    tipo: primaria
+  - id: censos-2011
+    entidade: INE (cópia da Câmara Municipal de Gondomar)
+    titulo: Censos 2011, resultados definitivos, página 38
+    data: '2012'
+    url: https://www.cm-gondomar.pt/wp-content/uploads/2017/03/4._Census2011_ResultadosDefinitivos_Portugal-1.pdf
+    tipo: primaria
+  - id: observador-censos
+    entidade: Observador
+    titulo: Notícia sobre os resultados definitivos dos Censos 2021
+    data: 23 de novembro de 2022
+    url: https://observador.pt/2022/11/23/pela-segunda-vez-desde-que-ha-registos-a-populacao-de-portugal-baixou-segundo-os-resultados-definitivos-dos-censos-2021/
+    tipo: secundaria
+  - id: plep
+    entidade: Plano Nacional de Leitura e CIES-Iscte
+    titulo: Práticas de Leitura dos Estudantes Portugueses, primeiros resultados
+    data: 30 de setembro de 2020
+    url: https://www.pnl2027.gov.pt/np4/file/1940/PLEP_Apresenta__o_p_blica_30_9_2020.pdf
+    tipo: primaria
+  - id: dn-pisa
+    entidade: Diário de Notícias
+    titulo: Relatório PISA, 20 números sobre os alunos portugueses
+    data: setembro de 2026
+    url: https://www.dn.pt/sociedade/relatrio-pisa-20-nmeros-que-ajudam-a-perceber-como-esto-os-alunos-portugueses
+    tipo: secundaria
+  - id: rtp-ranking
+    entidade: RTP
+    titulo: Privadas voltam a dominar ranking das escolas mas perdem na superação
+    data: 30 de outubro de 2026
+    url: https://www.rtp.pt/noticias/pais/privadas-voltam-a-dominar-ranking-das-escolas-mas-perdem-na-superacao_n1775450
+    tipo: secundaria
+  - id: observador-sindicatos
+    entidade: Observador
+    titulo: Sindicatos de professores saem sem respostas da reunião sobre a reforma
+    data: 14 de dezembro de 2026
+    url: https://observador.pt/2026/12/14/sindicatos-de-professores-saem-sem-respostas-da-reuniao-sobre-reforma-do-ensino-obrigatorio-e-pedem-garantias/
+    tipo: secundaria
+  - id: dn-partidos
+    entidade: Diário de Notícias
+    titulo: Notícia sobre a posição dos partidos acerca da reforma
+    data: 17 de dezembro de 2026
+    url: https://www.dn.pt/pol%C3%ADtica/educao-ps-duvida-da-fuso-de-1-e-2-ciclos-chega-abre-possibilidade-de-viabilizar
+    tipo: secundaria
+  - id: fenprof
+    entidade: Sindicato dos Professores do Norte
+    titulo: Fenprof rejeita alegada reforma
+    data: dezembro de 2026
+    url: https://www.spn.pt/Artigo/reforma-da-escolaridade-obrigatoria
+    tipo: primaria
+  - id: despacho-12412
+    entidade: Diário da República
+    titulo: Despacho n.º 12412/2026, sistemas de informação de gestão escolar
+    data: 13 de outubro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/despacho/12412-2026-1179418015
+    tipo: primaria
+  - id: cnn-sumarios
+    entidade: CNN Portugal
+    titulo: Ministério da Educação explica que orientação sobre sumários visa garantir «dados fiáveis»
+    data: 10 de janeiro de 2026
+    url: https://cnnportugal.iol.pt/ensino/educacao/ministerio-da-educacao-explica-que-orientacao-sobre-sumarios-visa-garantir-dados-fiaveis/20260110/69624a26d34e0ec52ec1ef65
+    tipo: secundaria
+  - id: ocde-2014
+    entidade: OCDE (cópia publicada pelo Governo Regional da Madeira)
+    titulo: 'Perspetivas das Políticas de Educação: Portugal'
+    data: outubro de 2014
+    url: https://madeira.gov.pt/Portals/10/Documentos/education%20policy%20outlook_portugal_prt.pdf
+    tipo: primaria
+  - id: cne-estado-2025
+    entidade: Conselho Nacional de Educação
+    titulo: Estado da Educação 2025, nota de divulgação
+    url: https://www.cnedu.pt/pt/noticias/cne/estado-da-educacao-2025-a-qualidade-das-aprendizagens-e-a-equidade-permanecem-como-desafios-da-educacao-em-portugal
+    tipo: primaria
+  - id: rtp-ranking-2023
+    entidade: RTP
+    titulo: Tabela de escolas. Públicas no top 50 aumentam mas continuam em desvantagem
+    data: 12 de julho de 2024
+    url: https://www.rtp.pt/noticias/pais/tabela-de-escolas-publicas-no-top-50-aumentam-mas-continuam-em-desvantagem_n1585577
+    tipo: secundaria
+  - id: rtp-exames-2024
+    entidade: RTP
+    titulo: Duplicaram escolas públicas com média negativa
+    data: 4 de abril de 2025
+    url: https://www.rtp.pt/noticias/pais/duplicaram-escolas-publicas-com-media-negativa_n1645586
+    tipo: secundaria
+  - id: cm-diretores
+    entidade: Correio da Manhã
+    titulo: Diretores escolares acreditam que reformas anunciadas são consensuais, mas vão exigir tempo
+    data: 15 de dezembro de 2026
+    url: https://www.cmjornal.pt/sociedade/detalhe/diretores-escolares-acreditam-que-reformas-anunciadas-sao-consensuais-mas-vao-exigir-tempo
+    tipo: secundaria
+  - id: pordata-bolseiros
+    entidade: PORDATA
+    titulo: Bolseiros do ensino superior, total e por subsistema de ensino
+    data: 1991 a 2025
+    url: https://www.pordata.pt/portugal/bolseiros+do+ensino+superior+total+e+por+subsistema+de+ensino-659
+    tipo: primaria
+  - id: pordata-bolseiros-pct
+    entidade: PORDATA
+    titulo: Bolseiros do ensino superior em percentagem dos alunos matriculados
+    data: 1991 a 2025
+    url: https://www.pordata.pt/portugal/bolseiros+do+ensino+superior+em+percentagem+de+alunos+matriculados+no+ensino+superior+total+e+por+subsistema+de+ensino-864
+    tipo: primaria
+  - id: pordata-ase
+    entidade: PORDATA
+    titulo: Despesas da ação social escolar no ensino não superior, Continente
+    data: 1993 a 2024
+    url: https://www.pordata.pt/portugal/despesas+da+acao+social+escolar+no+ensino+nao+superior+total+e+por+subsistema+de+ensino+++continente-1078
+    tipo: primaria
+correcoes: []

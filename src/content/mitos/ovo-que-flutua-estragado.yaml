@@ -1,0 +1,54 @@
+pergunta: Um ovo que flutua na água está estragado?
+ideia: Se um ovo flutuar num copo de água, está estragado e vai para o lixo. Se for ao fundo, está bom.
+tema: Ciência
+verificadoEm: 2027-01-02
+dadosAte: 2027-01-02
+modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+versaoMetodo: "1.4"
+classificacao: enganadora
+motivo: É enganadora e não incorreta porque o teste mede uma coisa real, a idade do ovo. A conclusão é que falha. Um ovo velho pode não estar estragado, e um ovo que vai ao fundo pode ter bactérias.
+resposta: Não necessariamente. Um ovo que flutua é velho, mas isso não prova que esteja estragado. Parta-o para uma taça à parte. Se cheirar mal ou tiver um aspeto estranho, deite fora. Se não, coma-o só bem cozinhado. O teste não deteta a salmonela, nem nos ovos que vão ao fundo.
+provas:
+  - texto: O ovo flutua porque envelhece. Perde água pela casca e a bolsa de ar que tem dentro cresce. Com o tempo, fica menos denso do que a água. Um ovo fresco fica deitado no fundo, um mais velho levanta uma ponta e um muito velho sobe.
+    fontes: [vz, bw, utah]
+  - texto: Flutuar não prova que está estragado. A autoridade regional alemã de Baden-Württemberg admite usar em bolos um ovo que flutua, se não tiver cheiro. A associação de consumidores alemã diz para o comer só bem cozinhado. A Universidade do Estado do Utah diz que flutuar, só por si, não prova que o ovo se estragou.
+    fontes: [bw, vz, utah]
+  - texto: Ir ao fundo não prova que é seguro. O teste não deteta bactérias como a salmonela, que pode já estar dentro do ovo quando a galinha o põe. Um ovo com bom aspeto e sem cheiro também pode tê-la. Cozinhar bem reduz o risco.
+    fontes: [utah, efsa]
+  - texto: O que estraga um ovo são bactérias ou bolores que atravessam a casca. O sinal é uma mudança no cheiro, na cor ou na consistência. O cheiro a podre é comum, mas não aparece sempre. Há um tipo de podridão, de cor vermelha, sem cheiro. Por isso, convém cheirar e também olhar.
+    fontes: [parecer]
+  - texto: O teste não dá uma idade certa. A página de Baden-Württemberg diz que um ovo com mais de 28 dias flutua. Mas num estudo polaco, com ovos guardados a 14 °C, a densidade média ao fim de 35 dias era ainda cerca de 1,04, pelas nossas contas com a fórmula dos autores. A da água é 1, por isso um ovo médio ainda ia ao fundo.
+    fontes: [bw, polonia]
+  - texto: O frio ajuda a conservar os ovos. Num estudo dos Estados Unidos, os ovos guardados no frigorífico mantinham, em média, a classe de qualidade A ao fim de 15 semanas. Os ovos por lavar deixados à temperatura ambiente desceram da classe mais alta para a B numa semana. O estudo mediu a qualidade, e não a segurança.
+    fontes: [ars]
+  - texto: O prazo também conta. Na União Europeia, a data na embalagem é, no máximo, 28 dias depois da postura. Não quer dizer que o ovo se estraga nesse dia. Mas, se houver salmonela dentro do ovo, ela multiplica-se mais depressa com o tempo e o calor. Depois da data, o conselho alemão é comer o ovo só bem cozinhado.
+    fontes: [ue28, efsa, vz]
+  - texto: Lavar os ovos antes de os guardar não ajuda. As regras europeias dizem que, em geral, não devem ser lavados, porque isso pode danificar a casca, que trava as bactérias. A ASAE, citada pelo Viral, admite lavá-los só mesmo antes de os usar.
+    fontes: [ue, virallavar]
+verdade:
+  texto: O teste mostra, de forma aproximada, se um ovo é fresco ou velho. Quanto mais velho, maior o risco, se o ovo tiver salmonela. Um ovo que flutua não serve para maionese, mousse ou outras receitas com ovo cru. Quem preferir deitá-lo fora faz uma escolha prudente.
+  fontes: [utah, efsa, bw, vz]
+origem:
+  texto: Não encontrámos a primeira vez. É um truque caseiro antigo, e continua a circular em Portugal. Em dezembro de 2026, a VortexMag aconselhava a deitar fora um ovo que flutua, mesmo que não esteja estragado. Em outubro, o Postal tinha escrito que muita gente os deita fora por engano.
+  fontes: [vortex, postal]
+limites:
+  - Esta página não é um conselho médico. Não trata dos cuidados próprios de crianças pequenas, idosos, grávidas e pessoas com as defesas em baixo.
+  - Não encontrámos uma recomendação oficial portuguesa sobre o teste do copo de água. Não conseguimos abrir o site da ASAE. O conselho sobre lavar vem do Viral, que a cita.
+  - Não conseguimos abrir a página do Departamento de Agricultura dos Estados Unidos sobre ovos. O Postal cita-a no mesmo sentido.
+  - Não encontrámos um estudo que tenha contado quantos dos ovos que flutuam estão mesmo estragados.
+  - No estudo polaco, calculámos a densidade com a fórmula dos autores. É uma média, e cada ovo pode ser diferente. Os ovos estavam a 14 °C. Com mais calor, envelhecem mais depressa.
+  - Sobre o estudo dos Estados Unidos, lemos o resumo publicado pelo serviço que o fez, e não o artigo científico.
+fontes:
+  - { id: bw, entidade: Regierungspräsidien Baden-Württemberg (Alemanha), titulo: "Eiertest", url: "https://rp.baden-wuerttemberg.de/themen/lebensmittel/seiten/eiertest", tipo: primaria }
+  - { id: efsa, entidade: EFSA, titulo: "Egg storage times: EFSA assesses public health risks", data: "2014-07-31", url: "https://www.efsa.europa.eu/en/press/news/140731", tipo: primaria }
+  - { id: parecer, entidade: EFSA, titulo: "Scientific Opinion on the public health risks of table eggs due to deterioration and development of pathogens", data: "2014-07", url: "https://backend.orbit.dtu.dk/ws/files/104276731/Egg_shelf_life_July_2014.pdf", tipo: primaria }
+  - { id: ue, entidade: União Europeia, titulo: "Regulamento Delegado (UE) 2023/2465, normas de comercialização dos ovos", data: "2023-08-17", url: "https://eur-lex.europa.eu/eli/reg_del/2023/2465/oj?locale=pt", tipo: primaria }
+  - { id: ue28, entidade: União Europeia, titulo: "Regulamento Delegado (UE) 2022/2258, requisitos de higiene dos ovos", data: "2022-09-09", url: "https://eur-lex.europa.eu/eli/reg_del/2022/2258/oj?locale=pt", tipo: primaria }
+  - { id: polonia, entidade: Animals, titulo: "The Use of the Dynamics of Changes in Table Eggs during Storage to Predict the Age of Eggs Based on Selected Quality Traits", data: "2021-11-09", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8614337/", tipo: primaria }
+  - { id: ars, entidade: Agricultural Research Service (Estados Unidos), titulo: "How We Store Our Eggs—and Why", url: "https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/how-we-store-our-eggs-and-why", tipo: primaria }
+  - { id: vz, entidade: Verbraucherzentrale (Alemanha), titulo: "Eier: Alles zu Lagerung und Haltbarkeit", url: "https://www.verbraucherzentrale.de/node/58925", tipo: secundaria }
+  - { id: utah, entidade: Universidade do Estado do Utah, titulo: "How Can I Tell if Eggs Have Gone Bad?", data: "2026-11-12", url: "https://extension.usu.edu/answers/articles/how-can-i-tell-if-eggs-have-gone-bad", tipo: secundaria }
+  - { id: virallavar, entidade: Viral, titulo: "Deve lavar os ovos antes de os guardar no frigorífico?", url: "https://viral.sapo.pt/factos/lavar-os-ovos-antes-de-os-guardar/", tipo: secundaria }
+  - { id: vortex, entidade: VortexMag, titulo: "Como saber se um ovo está fresco: o teste do copo de água e outros truques", data: "2026-12-26", url: "https://www.vortexmag.net/como-saber-se-um-ovo-esta-fresco-o-teste-do-copo-de-agua-e-outros-truques/", tipo: secundaria }
+  - { id: postal, entidade: Postal, titulo: "O ovo flutua no copo? Pode não estar estragado e muita gente deita-o fora por engano", data: "2026-10-10", url: "https://postal.pt/vida-lazer/gastronomia/o-ovo-flutua-no-copo-pode-nao-estar-estragado-e-muita-gente-deita-o-fora-por-engano/", tipo: secundaria }
+correcoes: []

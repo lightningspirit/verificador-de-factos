@@ -151,7 +151,7 @@ test('mito do 5G: a comparação e a escala mudam', async ({ page }) => {
 });
 
 test('temática com números: o ano, a base e o país mudam os valores', async ({ page }) => {
-  await page.goto(paginaCom('data-evolucao'));
+  await page.goto(paginaCom('data-comparar'));
   const grafico = page.locator('[data-evolucao]').filter({ has: page.locator('[data-base]') }).filter({ has: page.locator('[data-comparar]') }).first();
   const valor = grafico.locator('[data-valor="0"]');
   const fim = await valor.textContent();

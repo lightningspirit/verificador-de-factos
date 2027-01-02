@@ -1,4 +1,4 @@
-export type TipoGrafico = 'indice' | 'percentagem' | 'numero';
+export type TipoGrafico = 'indice' | 'percentagem' | 'numero' | 'taxa';
 
 /** O índice de um ano face a outro: 164% a mais escreve-se «+164%». */
 export function variacao(valor: number, base: number): string {
@@ -12,6 +12,7 @@ const decimal = (n: number) => n.toFixed(1).replace('.', ',');
 /** O valor como o leitor o vê ao lado do gráfico. */
 export function escrever(tipo: TipoGrafico, valor: number, base: number): string {
   if (tipo === 'indice') return variacao(valor, base);
+  if (tipo === 'taxa') return decimal(valor);
   return tipo === 'percentagem' ? `${decimal(valor)}%` : milhares(valor);
 }
 
@@ -46,9 +47,9 @@ export function desenhar(tipo: TipoGrafico, series: readonly (readonly number[])
   };
 }
 
-/** Anos a escrever por baixo do gráfico: o primeiro, o último e dois ou três entre eles. */
+/** Anos a escrever por baixo do gráfico: o primeiro, o último e até três entre eles. Com poucos anos, a distância é igual entre todos, para não ficarem colados. */
 export function anosDoEixo(primeiro: number, ultimo: number): number[] {
   const total = ultimo - primeiro;
-  const partes = total >= 4 ? 4 : total;
+  const partes = total >= 8 ? 4 : ([4, 3, 2].find((p) => total % p === 0) ?? 2);
   return Array.from({ length: partes + 1 }, (_, i) => primeiro + Math.round((total * i) / partes));
 }

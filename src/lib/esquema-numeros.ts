@@ -12,8 +12,8 @@ const esquemaGrafico = z
     titulo: texto.max(90),
     /** O que se vê no gráfico, sem dizer a causa. */
     leitura: texto.max(360),
-    /** `indice` compara a subida desde um ano à escolha. Os outros mostram o valor de cada ano. */
-    tipo: z.enum(['indice', 'percentagem', 'numero']),
+    /** `indice` compara a subida desde um ano à escolha. Os outros mostram o valor de cada ano; uma `taxa` tem uma casa decimal. */
+    tipo: z.enum(['indice', 'percentagem', 'numero', 'taxa']),
     unidade: texto.max(80),
     /** Primeiro ano das séries. */
     inicio: z.int().min(1900),

@@ -7,6 +7,7 @@ it('escreve as variações e os valores como no texto', () => {
   expect(escrever('indice', 213.83, 121.74)).toBe('+76%');
   expect(escrever('percentagem', 54.4, 1)).toBe('54,4%');
   expect(escrever('numero', 125708, 1)).toBe('125.708');
+  expect(escrever('taxa', 26.1, 1)).toBe('26,1');
 });
 it('começa o eixo em zero e passa o valor máximo', () => {
   for (const maximo of [1.4, 92.2, 263.85, 125708]) {
@@ -24,6 +25,8 @@ it('num índice, desenha desde o ano de base, com todas as séries no mesmo pont
 it('escreve sempre o primeiro e o último ano', () => {
   const anos = anosDoEixo(1995, 2025);
   expect([anos[0], anos.at(-1)]).toEqual([1995, 2025]);
+  expect(anosDoEixo(2019, 2025)).toEqual([2019, 2021, 2023, 2025]);
+  expect(anosDoEixo(2019, 2024)).toEqual([2019, 2022, 2024]);
 });
 
 const fonte = (id: string, tipo = 'primaria') => ({ id, entidade: 'INE', titulo: 'T', url: 'https://www.ine.pt/', tipo });

@@ -50,12 +50,12 @@ afirmacoes:
     classificacao: confirmada
     explicacao: >-
       Estrabão escreve que os povos das montanhas comiam bolota durante dois terços do ano, moída para fazer uma
-      espécie de pão. A arqueologia confirma o consumo frequente de bolota na Idade do Ferro no nordeste de Portugal.
+      espécie de pão. A arqueologia confirma o consumo frequente de bolota na Idade do Ferro no noroeste da Península Ibérica.
       Não era o único alimento: também se cultivavam trigo, cevada e milho-miúdo.
     fontes: [bolota, noroeste]
     destaque: true
   - texto: "Os romanos trouxeram o vinho"
-    classificacao: enganadora
+    classificacao: incorreta
     explicacao: >-
       O vinho chegou antes, com os fenícios, que o levaram às costas do sul e do oeste da península no século VIII a.C.
       Há grainhas de uva do período fenício em Castro Marim. No norte, o vinho era raro: Estrabão diz que havia pouco.
@@ -69,7 +69,7 @@ afirmacoes:
       bebia vinho.
     fontes: [bolota, vinho]
   - texto: "Os romanos trouxeram o azeite"
-    classificacao: enganadora
+    classificacao: incorreta
     explicacao: >-
       A oliveira cultivada e o azeite chegaram antes dos romanos, com os colonizadores mediterrânicos do primeiro
       milénio a.C., sobretudo os fenícios no sul. No noroeste é diferente: há caroços de azeitona muito anteriores aos

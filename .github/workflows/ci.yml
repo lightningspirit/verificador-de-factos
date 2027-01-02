@@ -21,6 +21,10 @@ jobs:
   browser:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    # Já traz os browsers e as dependências. A versão tem de ser igual à de @playwright/test no package.json.
+    container: mcr.microsoft.com/playwright:v1.63.0-noble
+    env:
+      HOME: /root # o Firefox não abre se a pasta for de outro utilizador
     strategy:
       fail-fast: false
       matrix:
@@ -32,8 +36,5 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # A transferência pode ficar presa: cada tentativa tem dois minutos.
-      - name: Instalar o browser
-        run: for i in 1 2 3; do timeout -k 5 120 npx playwright install --with-deps ${{ matrix.browser }} && exit 0; done; exit 1
       - run: npx astro build
       - run: npm run test:e2e -- --project ${{ matrix.browser }}

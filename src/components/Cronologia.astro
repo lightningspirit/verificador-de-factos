@@ -2,9 +2,12 @@
 import { dataMarco, GRUPOS, grupoDe, porDecada } from '../lib/cronologia';
 import type { Mito } from '../lib/mitos';
 const { dados, ordem } = Astro.props as { dados: NonNullable<Mito['cronologia']>; ordem: Map<string, number> };
+const total = dados.marcos.length;
+// Com marcos essenciais, a cronologia abre fechada: só esses, e um botão para ver todos.
+const temResumo = dados.marcos.some((m) => m.essencial);
 const conta = (id: string) => dados.marcos.filter((m) => m.paises.some((p) => grupoDe(p) === id)).length;
 ---
-<section class="seccao cronologia" data-cronologia>
+<section class="seccao cronologia" data-cronologia data-modo={temResumo ? 'resumo' : 'tudo'}>
   <h2>{dados.titulo}</h2>
   <p class="lead">{dados.intro}</p>
   <div class="cron-filtros" data-filtros hidden>
@@ -15,18 +18,18 @@ const conta = (id: string) => dados.marcos.filter((m) => m.paises.some((p) => gr
       <label><input type="checkbox" data-so-lua autocomplete="off" /> Só missões à Lua</label>
       <label><input type="checkbox" data-so-pessoas autocomplete="off" /> Só com pessoas a bordo</label>
     </div>
-    <p class="cron-total" aria-live="polite"><strong data-total>{dados.marcos.length}</strong> <span data-total-nome>marcos</span></p>
+    <p class="cron-total" aria-live="polite"><strong data-total>{total}</strong> <span data-total-nome>marcos</span></p>
     <button type="button" data-abrir="abrir">Abrir todos</button>
   </div>
   <p class="cron-legenda nota" aria-hidden="true"><span class="cron-marca lua"></span> Missão à Lua <span class="cron-marca"></span> Outro marco</p>
   <div class="cron-decadas">
     {porDecada(dados.marcos).map(([dec, marcos]) => (
-      <section class="decada" data-decada aria-labelledby={`decada-${dec}`}>
+      <section class:list={['decada', { 'tem-essencial': marcos.some((m) => m.essencial) }]} data-decada aria-labelledby={`decada-${dec}`}>
         <h3 id={`decada-${dec}`}><span class="so-leitor">Década de </span>{dec}</h3>
         <ol>
           {marcos.map((m) => (
-            <li class:list={['marco', { lua: m.lua, principal: m.destaque }]} data-marco={JSON.stringify({ paises: m.paises, lua: m.lua, pessoas: m.pessoas })}>
-              <details open={m.destaque}>
+            <li class:list={['marco', { lua: m.lua, principal: m.destaque, essencial: m.essencial }]} data-marco={JSON.stringify({ paises: m.paises, lua: m.lua, pessoas: m.pessoas, essencial: m.essencial })}>
+              <details open={m.destaque && !temResumo}>
                 <summary>
                   <time datetime={m.data}>{dataMarco(m.data)}</time>
                   <span class="cron-titulo">{m.titulo}</span>
@@ -49,6 +52,7 @@ const conta = (id: string) => dados.marcos.filter((m) => m.paises.some((p) => gr
     ))}
     <p class="nota" data-vazio hidden>Nenhum marco com estes filtros. Escolhe pelo menos um país.</p>
   </div>
-  <p class="nota">{dados.criterio}</p>
+  {temResumo && <p class="cron-mais" data-mais hidden><button type="button" data-modo-botao aria-expanded="false">Ver os {total} marcos</button></p>}
+  <p class="nota cron-criterio" data-criterio>{dados.criterio}</p>
 </section>
 <script>import '../scripts/cronologia';</script>

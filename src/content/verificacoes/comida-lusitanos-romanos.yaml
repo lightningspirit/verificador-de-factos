@@ -1,0 +1,124 @@
+titulo: "Os romanos não trouxeram toda a base da comida portuguesa"
+tema: Sociedade
+verificadoEm: 2027-01-02
+manchete: false
+resumo: >-
+  O autor avisa que exagera e inventa para provocar: verificámos só os factos. Nem tudo veio dos romanos: o trigo
+  cultivava-se na península milhares de anos antes, e o vinho e o azeite já tinham chegado com os fenícios, sobretudo
+  ao sul. Bolota, cerveja e manteiga confirmam-se em Estrabão, para os povos das montanhas do norte. Segundo o mesmo
+  autor, a carne principal era a de cabra, não a de vaca ou porco.
+artigo:
+  titulo: "Deixem-se de fitas, portugueses: nós somos um povo nórdico e o resto é conversa"
+  autor: Miguel Esteves Cardoso
+  orgao: Público
+  publicadoEm: 2027-01-02
+  url: https://www.publico.pt/2027/01/02/fugas/cronica/deixemse-fitas-portugueses-povo-nordico-resto-conversa-2199577
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: "Lemos uma cópia do texto completo da crónica. O Público não permite o acesso automático à página."
+dadosAte: 2027-01-02
+limites:
+  - "É uma crónica de opinião. O autor escreve que exagera, simplifica e inventa para provocar. Não classificámos o humor nem as opiniões, como a de que somos um povo nórdico, a das diferenças entre o Norte e o Sul ou o sabor do pão de bolota."
+  - "Estrabão escreveu em grego, há cerca de 2000 anos, já com Roma na península. Descreve os povos das montanhas do norte em conjunto, não apenas os lusitanos. Lemo-lo numa tradução inglesa antiga."
+  - "«Lusitânia» e «Portugal» não são o mesmo território. No sul houve contacto com os fenícios séculos antes dos romanos."
+  - "Não verificámos o alho e o louro, nem a referência às cerejas, que surge num diálogo imaginado."
+  - "Não classificámos a frase sobre as três culturas colonizadoras: a ideia de colonização profunda é uma leitura do autor."
+afirmacoes:
+  - texto: "Vinho, azeite, pão, presunto, figos e amêndoas: «foi tudo trazido pelos romanos»"
+    classificacao: incorreta
+    explicacao: >-
+      Vários destes alimentos já existiam na Península Ibérica. Os figos silvestres colhiam-se desde o Neolítico.
+      O trigo chegou com os primeiros agricultores, há mais de 7000 anos. A amendoeira, a vinha e a oliveira
+      cultivadas chegaram no primeiro milénio a.C., sobretudo com os fenícios. Sobre o presunto, Estrabão elogia os
+      dos cerretanos e dos cântabros, povos do norte da península. Os romanos alargaram muito a produção de vários
+      destes produtos.
+    fontes: [arqueo, castro, presunto]
+    central: true
+    destaque: true
+  - texto: "Os romanos trouxeram o pão de trigo"
+    classificacao: incorreta
+    explicacao: >-
+      O trigo não foi trazido pelos romanos. Cultiva-se na península desde o Neolítico. Na Idade do Ferro, antes dos
+      romanos, o trigo era uma das principais culturas no noroeste, e continuou a ser depois. Os romanos podem ter
+      mudado a forma de fazer pão, mas isso não mostra que o trigo ou o pão fossem novos.
+    fontes: [arqueo, noroeste]
+  - texto: "Antes dos romanos, os lusitanos comiam pão de bolota"
+    classificacao: confirmada
+    explicacao: >-
+      Estrabão escreve que os povos das montanhas comiam bolota durante dois terços do ano, moída para fazer uma
+      espécie de pão. A arqueologia confirma o consumo frequente de bolota na Idade do Ferro no nordeste de Portugal.
+      Não era o único alimento: também se cultivavam trigo, cevada e milho-miúdo.
+    fontes: [bolota, noroeste]
+    destaque: true
+  - texto: "Os romanos trouxeram o vinho"
+    classificacao: enganadora
+    explicacao: >-
+      O vinho chegou antes, com os fenícios, que o levaram às costas do sul e do oeste da península no século VIII a.C.
+      Há grainhas de uva do período fenício em Castro Marim. No norte, o vinho era raro: Estrabão diz que havia pouco.
+      Foram os romanos que alargaram a vinha a toda a península. Há autores que defendem que os lusitanos só passaram
+      a beber vinho depois da conquista.
+    fontes: [arqueo, castro, vinho, bolota]
+  - texto: "Os lusitanos bebiam cerveja"
+    classificacao: confirmada
+    explicacao: >-
+      Estrabão diz que os povos das montanhas bebiam cerveja e que o vinho era raro. Refere-se ao norte. No sul já se
+      bebia vinho.
+    fontes: [bolota, vinho]
+  - texto: "Os romanos trouxeram o azeite"
+    classificacao: enganadora
+    explicacao: >-
+      A oliveira cultivada e o azeite chegaram antes dos romanos, com os colonizadores mediterrânicos do primeiro
+      milénio a.C., sobretudo os fenícios no sul. No noroeste é diferente: há caroços de azeitona muito anteriores aos
+      romanos, mas não há sinais de cultivo da oliveira, e a gordura animal seria a preferida.
+    fontes: [arqueo, noroeste]
+  - texto: "Em vez de azeite, comíamos manteiga e banha"
+    classificacao: confirmada
+    explicacao: >-
+      Estrabão escreve que os povos das montanhas usavam manteiga em vez de azeite. Não fala de banha. Um estudo sobre o
+      noroeste indica que se preferia gordura animal, pelo menos na Idade do Ferro. Isto não vale para o sul.
+    fontes: [bolota, noroeste]
+  - texto: "Os lusitanos viviam das vacas e dos porcos"
+    classificacao: enganadora
+    explicacao: >-
+      Criavam-se vacas e porcos, mas Estrabão diz que os povos das montanhas se alimentavam principalmente de carne
+      de cabra. A frase deixa de fora o animal que o autor antigo indica como principal.
+    fontes: [bolota]
+fontes:
+  - id: bolota
+    titulo: "Geografia, livro III, capítulo 3, secção 7"
+    entidade: Estrabão (Perseus Digital Library)
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0239:book=3:chapter=3:section=7
+    tipo: primaria
+  - id: presunto
+    titulo: "Geografia, livro III, capítulo 4, secção 11"
+    entidade: Estrabão (Perseus Digital Library)
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0239:book=3:chapter=4:section=11
+    tipo: primaria
+  - id: arqueo
+    titulo: "Trends and evolution of the plant-based diet in prehistoric Iberia: a view from archaeobotany"
+    entidade: L. Peña-Chocarro e G. Pérez-Jordà, Cooking with Plants in Ancient Europe and Beyond
+    data: '2022'
+    url: https://digital.csic.es/bitstream/10261/336067/1/Trends_evolution_plant-based_diet%20_prehistoric_Iberia.pdf
+    tipo: primaria
+  - id: noroeste
+    titulo: "Roman agriculture in the conventus Bracaraugustanus (NW Iberia)"
+    entidade: J. P. Tereso e outros, Journal of Archaeological Science
+    data: '2013'
+    url: https://repositorio-aberto.up.pt/bitstream/10216/65373/2/49568.pdf
+    tipo: primaria
+  - id: castro
+    titulo: "Insights into agricultural practices at the Phoenician site of Castro Marim between 7th-5th century BCE"
+    entidade: R. Paladugu e outros, Frontiers in Environmental Archaeology
+    data: '2024'
+    url: https://www.frontiersin.org/journals/environmental-archaeology/articles/10.3389/fearc.2024.1461150/full
+    tipo: primaria
+  - id: vinho
+    titulo: "Wine and Portugal: A Brief History"
+    entidade: S. K. Estreicher, European Review
+    data: '2024'
+    url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1D8A780317C586A218C446F31FBCE780/S1062798724000346a.pdf/wine-and-portugal-a-brief-history.pdf
+    tipo: secundaria

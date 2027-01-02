@@ -1,0 +1,49 @@
+---
+import type { Paises } from '../lib/esquema-paises';
+import { contar, diferenca, milhares, ordenar, type Medida } from '../lib/paises';
+import Referencias from './Referencias.astro';
+const { dados, ordem } = Astro.props as { dados: Paises; ordem: Map<string, number> };
+const base = dados.lista.find((p) => p.nome === dados.base)!;
+const linhas = ordenar([...dados.lista.map((p) => ({ ...p, media: false })), { ...dados.media, media: true, essencial: true }], 'euros');
+const maximo = Math.max(...linhas.flatMap((l) => [l.euros, l.poder]));
+const pct = (v: number) => `${+((100 * v) / maximo).toFixed(2)}%`;
+const MEDIDAS: [Medida, string, string][] = [['euros', 'Em euros', ''], ['poder', 'Com o poder de compra', 'Com o poder de compra, ']];
+const frases = MEDIDAS.map(([medida, , inicio]) => {
+  const { acima, abaixo } = contar(linhas, base.nome, medida);
+  const frase = `${inicio}${acima} países têm um salário médio mais alto do que ${base.nome} e ${abaixo} têm um mais baixo.`;
+  return { medida, frase };
+});
+---
+<section class="seccao paises-barras" data-paises data-base={base.nome} data-maximo={maximo} data-modo="resumo">
+  <h2>{dados.titulo}</h2>
+  <p class="lead">{dados.intro}</p>
+  <div class="int-controlos" data-controlos hidden>
+    <fieldset>
+      <legend>Mostrar</legend>
+      {MEDIDAS.map(([id, nome], i) => <label><input type="radio" name="medida" value={id} checked={i === 0} autocomplete="off" /> {nome}</label>)}
+    </fieldset>
+  </div>
+  <div role="status">{frases.map((f, i) => <p class="pb-frase" data-frase={f.medida} hidden={i > 0}>{f.frase}</p>)}</div>
+  <div>
+    <p class="nota pb-cabeca" aria-hidden="true"><span>Salário médio por ano, em {dados.ano}<span data-frase="poder" hidden>, aos preços médios da União</span></span><span>Face a {base.nome}</span></p>
+    <ul class="pb-lista" data-lista>
+      {linhas.map((l) => (
+        <li class:list={{ base: l.nome === base.nome, media: l.media, essencial: l.essencial }} data-pais={l.nome} data-euros={l.euros} data-poder={l.poder} data-media={l.media || undefined}>
+          <span class="pb-lugar nota" data-lugar>{l.lugar && `${l.lugar}.º`}</span>
+          <span class="pb-nome">{l.nome}</span>
+          <svg class="pb-grafico" aria-hidden="true">
+            <rect class="pb-barra" x="0" y="0" height="100%" width={pct(l.euros)} data-barra />
+            <line class="pb-media" x1={pct(dados.media.euros)} x2={pct(dados.media.euros)} y1="-50%" y2="150%" data-linha-media />
+          </svg>
+          <b class="pb-valor"><span data-valor>{milhares(l.euros)}</span> €</b>
+          <span class="pb-face nota" data-face>{l.nome === base.nome ? '' : diferenca(l.euros, base.euros)}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <p class="nota int-legenda"><span class="pb-chave" aria-hidden="true"></span> Média da União Europeia</p>
+  <p class="cron-mais" data-mais hidden><button type="button" data-modo-botao aria-expanded="false">Ver os {dados.lista.length} países</button></p>
+  <p class="nota pb-nota">{dados.nota}</p>
+  <Referencias ids={dados.fontes} ordem={ordem} />
+</section>
+<script>import '../scripts/paises';</script>

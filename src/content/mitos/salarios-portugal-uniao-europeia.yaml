@@ -18,6 +18,41 @@ verdade:
   fontes: [eurostat, precos]
 origem:
   texto: Não encontrámos a origem da ideia. Os dados do Eurostat permitem fazer esta comparação todos os anos.
+paises:
+  titulo: Quanto se ganha em cada país da União?
+  intro: "O mesmo salário compra mais num país com preços baixos. Por isso, a infografia tem duas medidas: o salário em euros e o salário com o poder de compra."
+  ano: 2025
+  base: Portugal
+  media: { nome: Média da União, euros: 41464, poder: 41464 }
+  lista:
+    - { nome: Luxemburgo, euros: 85609, poder: 64033, essencial: true }
+    - { nome: Dinamarca, euros: 73500, poder: 51834 }
+    - { nome: Irlanda, euros: 64387, poder: 46690 }
+    - { nome: Bélgica, euros: 61984, poder: 53418 }
+    - { nome: Áustria, euros: 60727, poder: 53856 }
+    - { nome: Alemanha, euros: 56360, poder: 52704, essencial: true }
+    - { nome: Finlândia, euros: 50960, poder: 42443 }
+    - { nome: Suécia, euros: 49622, poder: 40550 }
+    - { nome: França, euros: 44734, poder: 40000, essencial: true }
+    - { nome: Eslovénia, euros: 37586, poder: 41647 }
+    - { nome: Espanha, euros: 35125, poder: 39459, essencial: true }
+    - { nome: Malta, euros: 35003, poder: 37679 }
+    - { nome: Itália, euros: 34213, poder: 34908, essencial: true }
+    - { nome: Lituânia, euros: 32170, poder: 38520 }
+    - { nome: Chipre, euros: 29547, poder: 32827 }
+    - { nome: Estónia, euros: 27821, poder: 28215 }
+    - { nome: Croácia, euros: 26933, poder: 34777 }
+    - { nome: Portugal, euros: 26202, poder: 30496, essencial: true }
+    - { nome: Chéquia, euros: 25755, poder: 28669 }
+    - { nome: Polónia, euros: 23853, poder: 32015, essencial: true }
+    - { nome: Letónia, euros: 22688, poder: 27164 }
+    - { nome: Eslováquia, euros: 21661, poder: 25411 }
+    - { nome: Roménia, euros: 20818, poder: 31658 }
+    - { nome: Hungria, euros: 20138, poder: 25658 }
+    - { nome: Grécia, euros: 18772, poder: 22145, essencial: true }
+    - { nome: Bulgária, euros: 16201, poder: 25644, essencial: true }
+  nota: "Com o poder de compra, os euros são convertidos aos preços médios da União: é uma conta nossa, com os preços do consumo das famílias. São salários brutos, ajustados a tempo inteiro. Ao abrir, vê-se Portugal, os cinco países com mais habitantes e o valor mais alto e o mais baixo de cada medida. Faltam os Países Baixos, sem dados em 2025."
+  fontes: [eurostat, precos]
 afirmacoes: ["salarios-europa-portugal-nono-mais-baixo#1", "salarios-europa-portugal-nono-mais-baixo#2", "salarios-europa-portugal-nono-mais-baixo#3"]
 limites:
   - São salários brutos. Quem trabalha a tempo parcial conta como se trabalhasse a tempo inteiro.
@@ -27,3 +62,5 @@ limites:
 fontes:
   - { id: eurostat, entidade: Eurostat, titulo: "Salário médio por trabalhador, ajustado a tempo inteiro (nama_10_fte)", data: "2026-11-06", url: "https://ec.europa.eu/eurostat/databrowser/view/nama_10_fte/default/table?lang=en", tipo: primaria }
   - { id: precos, entidade: Eurostat, titulo: "Paridades de poder de compra, consumo das famílias (prc_ppp_ind_1)", data: "2026-12-17", url: "https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table?lang=en", tipo: primaria }
+correcoes:
+  - { data: 2027-01-02, descricao: "Juntámos uma infografia com o salário médio de cada país, em euros e com o poder de compra. A classificação não muda." }

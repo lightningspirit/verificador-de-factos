@@ -5,6 +5,7 @@ import { esquemaVerificacao } from './esquema';
 import { esquemaIntensidade, fontesIntensidade } from './esquema-intensidade';
 import { esquemaNascimento } from './esquema-nascimento';
 import { esquemaGrafico } from './esquema-numeros';
+import { esquemaPaises } from './esquema-paises';
 import type { Item } from './verificacoes';
 
 const texto = z.string().trim().min(1);
@@ -35,6 +36,8 @@ export const esquemaMito = z
     intensidade: esquemaIntensidade.optional(),
     /** Gráfico interativo com valores por ano, no formato dos gráficos das temáticas. */
     grafico: esquemaGrafico.optional(),
+    /** Barras que comparam países num só ano, em euros e com o poder de compra. Só no mito dos salários. */
+    paises: esquemaPaises.optional(),
     /** Afirmações já verificadas sobre a mesma ideia, como `<id da verificação>#<número>`. */
     afirmacoes: z.array(z.string().regex(/^[a-z0-9-]+#[1-9]\d*$/, 'Use <id da verificação>#<número da afirmação>')).default([]),
     modelo,
@@ -45,7 +48,7 @@ export const esquemaMito = z
   })
   .superRefine((m, ctx) => {
     const ids = m.fontes.map((f) => f.id);
-    const usadas = [...m.provas.flatMap((p) => p.fontes), ...m.verdade.fontes, ...m.origem.fontes, ...(m.nascimento?.paises.flatMap((p) => p.fontes) ?? []), ...(m.cronologia?.marcos.flatMap((c) => c.fontes) ?? []), ...(m.intensidade ? fontesIntensidade(m.intensidade) : []), ...(m.grafico?.fontes ?? [])];
+    const usadas = [...m.provas.flatMap((p) => p.fontes), ...m.verdade.fontes, ...m.origem.fontes, ...(m.nascimento?.paises.flatMap((p) => p.fontes) ?? []), ...(m.cronologia?.marcos.flatMap((c) => c.fontes) ?? []), ...(m.intensidade ? fontesIntensidade(m.intensidade) : []), ...(m.grafico?.fontes ?? []), ...(m.paises?.fontes ?? [])];
     const erro = (message: string) => ctx.addIssue({ code: 'custom', path: ['fontes'], message });
     if (new Set(ids).size !== ids.length) erro('Há fontes com o mesmo id');
     for (const id of usadas) if (!ids.includes(id)) erro(`A fonte «${id}» não existe`);

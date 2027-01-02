@@ -36,21 +36,25 @@ numeros:
       series:
         - id: motociclos-mortes
           nome: Parte das mortes
+          rotulo: "% das mortes em motociclos"
           valores: [18.5, 21.6, 20.1, 22.7, 25.7, 26.7, 27.1]
           detalhe: { nome: mortes, valores: [127, 116, 113, 140, 165, 165, 159] }
         - id: motociclos-veiculos
           nome: Parte dos veículos
+          rotulo: "% dos veículos que são motociclos"
+          inicio: 2019
           valores: [5, 5.3, 5.6, 5.9, 6.4, 7]
-          ate: 2024
           detalhe: { nome: veículos, valores: [396934, 427951, 464915, 501274, 562199, 632429] }
         - id: ligeiros-mortes
           nome: Parte das mortes
+          rotulo: "% das mortes em automóveis ligeiros"
           valores: [42.6, 44.8, 43.7, 44, 43, 42.4, 45.6]
           detalhe: { nome: mortes, valores: [293, 240, 245, 272, 276, 262, 267] }
         - id: ligeiros-veiculos
           nome: Parte dos veículos
+          rotulo: "% dos veículos que são ligeiros"
+          inicio: 2019
           valores: [83, 82.9, 82.7, 82.5, 82.1, 81.5]
-          ate: 2024
           detalhe: { nome: veículos, valores: [6568716, 6682944, 6845912, 7012961, 7174342, 7335190] }
       nota: São mortes até 30 dias depois do acidente, no veículo em que a pessoa seguia. As restantes são de peões e de outros veículos. Os veículos com seguro são uma aproximação aos que circulam, e ainda não encontrámos os de 2025. A taxa não é o risco por quilómetro, porque o Eurostat não tem os quilómetros dos motociclos em Portugal. As percentagens e as taxas são contas nossas.
       fontes: [ansr-2020, ansr-2022, ansr-2024, ansr-2025, eurostat-quilometros]

@@ -727,7 +727,18 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 .evolucao circle.terceira { fill: var(--suave); }
 .evolucao circle.quarta { fill: var(--fundo); stroke: var(--suave); }
 .evolucao circle.resto { display: none; }
-.ev-quadro .ev-nome { fill: var(--tinta); font-weight: 600; paint-order: stroke; stroke: var(--fundo); stroke-width: 4px; }
+.ev-quadro .ev-rotulo { fill: var(--tinta); paint-order: stroke; stroke: var(--fundo); stroke-width: 4px; }
+.ev-plano [hidden] { display: none; }
+/* Datas assinaladas: o número no gráfico é o da lista por baixo. */
+.ev-quadro.com-marcos { row-gap: 26px; }
+.ev-data { stroke: var(--linha-media); }
+.ev-plano text { font-weight: 600; }
+.ev-marcos .nota { font-size: 13px; margin-bottom: 4px; }
+.ev-marcos ol { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); column-gap: 32px; list-style: none; padding: 0; }
+.ev-marcos button { display: flex; align-items: baseline; gap: 8px; width: 100%; min-height: 44px; padding: 10px 0; font: inherit; font-size: 15px; text-align: left; white-space: normal; color: inherit; background: none; border: 0; border-top: 1px solid var(--linha); cursor: pointer; }
+.ev-marcos button:disabled { cursor: auto; }
+.ev-marcos button:enabled:hover { color: var(--acento); }
+.ev-marcos button span { min-width: 1em; color: var(--suave); font-size: 13px; font-weight: 600; }
 .ev-legenda { display: grid; gap: 6px; }
 .ev-legenda .nota { font-size: 13px; }
 .ev-legenda ul { list-style: none; padding: 0; }
@@ -772,6 +783,7 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
   .ev-corpo, .grupos { grid-template-columns: minmax(0, 1fr); }
   .ev-valores, .ev-plano { height: 240px; }
 }
+@media (max-width: 480px) { .ev-quadro .ev-rotulo { font-size: 12px; } }
 @media (forced-colors: active) { .evolucao path, .ev-chave line { stroke: CanvasText; } }
 
 /* Cronologia: marcos por data, com filtros por país. O quadrado cheio é uma missão à Lua, e a etiqueta diz o mesmo por escrito. */

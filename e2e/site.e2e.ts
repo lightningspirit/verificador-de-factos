@@ -136,8 +136,8 @@ test('mito da Lua: a cronologia abre inteira e os filtros mudam os marcos à vis
   await expect(page.locator('[data-so-lua]')).toBeHidden();
 });
 
-test('temática: a cronologia abre fechada e os assuntos mudam os marcos à vista', async ({ page }) => {
-  await page.goto('/tematicas/cuba/');
+for (const [onde, link, prefixo] of [['temática', '/tematicas/cuba/', '#fonte-cronologia-'], ['mito das vacinas', '/mitos/vacinas-causam-autismo/', '#fonte-']]) test(`${onde}: a cronologia abre fechada e os assuntos mudam os marcos à vista`, async ({ page }) => {
+  await page.goto(link);
   const marcos = page.locator('[data-marco]:visible');
   await expect(page.locator('[data-filtros]')).toBeHidden();
   const principais = await marcos.count();
@@ -149,7 +149,7 @@ test('temática: a cronologia abre fechada e os assuntos mudam os marcos à vist
   await expect(assunto).toHaveAttribute('aria-pressed', 'false');
   await expect.poll(() => marcos.count()).toBeLessThan(todos);
   await expect(page.locator('[data-cronologia] [data-total]')).toHaveText(String(await marcos.count()));
-  const fonte = marcos.locator('a[href^="#fonte-cronologia-"]').first();
+  const fonte = marcos.locator(`a[href^="${prefixo}"]`).first();
   await expect(page.locator((await fonte.getAttribute('href'))!)).toHaveCount(1);
 });
 
@@ -176,7 +176,7 @@ test('mito do 5G: a comparação e a escala mudam', async ({ page }) => {
 });
 
 test('temática com números: o ano, a base e o país mudam os valores', async ({ page }) => {
-  await page.goto(paginaCom('data-comparar', '/tematicas/'));
+  await page.goto('/tematicas/preco-das-casas/');
   const grafico = page.locator('[data-evolucao]').filter({ has: page.locator('[data-base]') }).filter({ has: page.locator('[data-comparar]') }).first();
   const valor = grafico.locator('[data-valor="0"]');
   const fim = await valor.textContent();
@@ -197,6 +197,34 @@ test('temática com números: o ano, a base e o país mudam os valores', async (
   await expect(grafico.locator('path.segunda')).toHaveCount(1);
 });
 
+test('temática: um gráfico com séries de anos diferentes muda de início e vai às datas assinaladas', async ({ page }) => {
+  await page.goto('/tematicas/ciencia-e-esperanca-de-vida/');
+  const grafico = page.locator('#mortalidade-infantil');
+  const portugal = grafico.locator('[data-valor="0"]');
+  await grafico.getByRole('button', { name: /^1 ?1773/ }).click();
+  await expect(grafico.locator('[data-ano]')).toHaveText('1773');
+  await expect(portugal).toHaveText('Sem dados');
+  await expect(grafico.locator('[data-ponto="0"]')).toBeHidden();
+  await grafico.locator('[data-base]').selectOption('1910');
+  await expect(grafico.locator('[data-marco-ano="1773"]')).toBeHidden();
+  await expect(grafico.locator('[data-marco-ano="1965"]')).toHaveCount(1);
+  await grafico.locator('[data-cursor]').press('Home');
+  await grafico.locator('[data-cursor]').press('ArrowRight');
+  await expect(portugal).toHaveText('133,9 (1910)');
+});
+
+test('temática com dois grupos: cada linha tem a frase escrita e o ano muda os números', async ({ page }) => {
+  await page.goto('/tematicas/mortes-na-estrada/');
+  const grafico = page.locator('#mortes-e-veiculos');
+  await expect(grafico.locator('.ev-rotulo')).toHaveCount(4);
+  const mortes = grafico.locator('[data-detalhe="0"]');
+  const fim = await mortes.textContent();
+  await grafico.locator('[data-cursor]').press('Home');
+  await expect(mortes).not.toHaveText(fim!);
+  await expect(mortes).toHaveText(/^\d+ mortes$/);
+  await expect(grafico.locator('[data-taxa="0"]')).toHaveText(/^\d+,\d$/);
+});
+
 test('mito com gráfico: fica antes dos dados e o ano muda os valores', async ({ page }) => {
   await page.goto(paginaCom('data-evolucao', '/mitos/'));
   await expect(page.locator('.abertura + .seccao [data-evolucao]')).toHaveCount(1);
@@ -204,21 +232,6 @@ test('mito com gráfico: fica antes dos dados e o ano muda os valores', async ({
   const fim = await valor.textContent();
   await page.locator('[data-cursor]').press('Home');
   await expect(valor).not.toHaveText(fim!);
-});
-
-test('temática com dois grupos: o ano muda os números, e um ano sem dados fica escrito', async ({ page }) => {
-  await page.goto(paginaCom('data-taxa', '/tematicas/'));
-  const grafico = page.locator('[data-evolucao]').filter({ has: page.locator('[data-taxa]') }).first();
-  const cursor = grafico.locator('[data-cursor]');
-  const mortes = grafico.locator('[data-detalhe="0"]');
-  const abertura = await mortes.textContent();
-  await cursor.press('Home');
-  await expect(mortes).not.toHaveText(abertura!);
-  await expect(grafico.locator('[data-taxa="0"]')).toHaveText(/^\d+,\d$/);
-  await cursor.press('End');
-  await expect(grafico.locator('[data-valor="0"]')).toHaveText(/%$/);
-  await expect(grafico.locator('[data-valor="1"]')).toHaveText('sem dados');
-  await expect(grafico.locator('[data-ponto="1"]')).toHaveAttribute('visibility', 'hidden');
 });
 
 test('mapa do site: tem todas as páginas, menos as que não devem ser indexadas', () => {

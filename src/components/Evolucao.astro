@@ -1,37 +1,39 @@
 ---
 import type { Grafico } from '../lib/esquema-numeros';
-import { anosDoEixo, desenhar, escrever, escreverMarca } from '../lib/evolucao';
+import { anosDoEixo, desenhar, escrever, escreverMarca, lerAno, ultimoComDados } from '../lib/evolucao';
 import Referencias from './Referencias.astro';
 const { g, ordem } = Astro.props as { g: Grafico; ordem: Map<string, number> };
-const comprimentos = g.series.map((s) => s.valores.length);
-const anos = Math.max(...comprimentos);
+const anos = g.series[0].valores.length;
 const fim = g.inicio + anos - 1;
-// Abre no último ano com todos os dados.
-const aberto = g.inicio + Math.min(...comprimentos) - 1;
 const base = g.base ?? g.inicio;
 const d = desenhar(g.tipo, g.series.map((s) => s.valores), g.inicio, base);
-// Sem escolha, as linhas distinguem-se por si. Com escolha, só a principal e a escolhida se destacam.
-const traco = (id: string, i: number) => (i === 0 ? 'principal' : g.comparar ? (id === g.comparar ? 'segunda' : 'resto') : ['segunda', 'terceira', 'quarta'][i - 1]);
+// Sem escolha, as linhas distinguem-se por si. Com escolha, só a principal e a escolhida se destacam. Com dois grupos, o segundo é cinzento.
+const traco = (id: string, i: number) => (i === 0 ? 'principal' : g.comparar ? (id === g.comparar ? 'segunda' : 'resto') : i === 1 ? 'segunda' : i === 3 && g.grupos ? 'quarta' : 'terceira');
 // A principal desenha-se por último, para ficar por cima.
 const desenho = g.series.map((s, i) => ({ s, i })).reverse();
-const dados = JSON.stringify({ tipo: g.tipo, inicio: g.inicio, series: g.series.map((s) => s.valores), detalhes: g.series.map((s) => s.detalhe?.valores ?? null), taxas: g.grupos?.map((x) => x.taxa.valores) ?? [] });
-const bases = Array.from({ length: anos - 3 }, (_, i) => g.inicio + i);
-const a = aberto - g.inicio;
+const dados = JSON.stringify({
+  tipo: g.tipo, inicio: g.inicio, series: g.series.map((s) => s.valores),
+  ...(g.grupos && { detalhes: g.series.map((s) => s.detalhe ?? null), taxas: g.grupos.map((x) => x.taxa.valores) }),
+});
+const bases = g.tipo === 'indice' ? Array.from({ length: anos - 3 }, (_, i) => g.inicio + i) : g.vistas ? [g.inicio, ...g.vistas] : [];
+const fimDe = g.series.map((s, i) => d.pontos[i][ultimoComDados(s.valores.slice(base - g.inicio), fim - base)]!);
+const posicao = (ano: number) => `${(100 * (ano - base)) / (fim - base)}%`;
+// Com grupos, cada linha tem uma frase escrita por cima, sem tocar nos primeiros anos da linha.
+const rotulos = g.grupos ? g.series.map((s, i) => ({ texto: s.rotulo, y: Math.min(...d.pontos[i].filter((p) => p !== null).slice(0, 4).map((p) => p.y)) })) : [];
 // Sem grupos, a legenda é uma só lista.
-const listas = g.grupos ? g.grupos.map((x, i) => ({ ...x, series: [2 * i, 2 * i + 1] })) : [{ nome: '', taxa: null, series: g.series.map((_, i) => i) }];
-// Com grupos, cada linha tem o nome escrito por cima, sem tocar nos primeiros anos da linha.
-const nomes = g.grupos ? g.series.map((s, i) => ({ nome: `${g.grupos![Math.floor(i / 2)].nome}: ${s.detalhe?.nome ?? s.nome}`, y: Math.min(...d.pontos[i].slice(0, 4).map((p) => p.y)) })) : [];
-const colunas = [
-  ...g.series.flatMap((s, i) => {
-    const nome = g.grupos ? `${g.grupos[Math.floor(i / 2)].nome}: ${s.nome}` : s.nome;
-    const ver = (v?: number) => (g.tipo === 'indice' && v !== undefined ? v.toFixed(1).replace('.', ',') : escrever(g.tipo, v, 1));
+const listas = g.grupos ? g.grupos.map((x, k) => ({ nome: x.nome, taxa: x.taxa, indices: [2 * k, 2 * k + 1] })) : [{ nome: '', taxa: null, indices: g.series.map((_, i) => i) }];
+const minuscula = (t: string) => t[0].toLowerCase() + t.slice(1);
+const celula = (tipo: Grafico['tipo'], v: number | null) => (v === null ? '–' : escrever(tipo === 'indice' ? 'decimal' : tipo, v, 1));
+const colunas = listas.flatMap((l) => [
+  ...l.indices.flatMap((i) => {
+    const s = g.series[i];
     return [
-      { nome, celula: (n: number) => ver(s.valores[n]) },
-      ...(s.detalhe ? [{ nome: `${nome}, número`, celula: (n: number) => escrever('numero', s.detalhe!.valores[n], 1) }] : []),
+      { nome: s.rotulo ?? s.nome, valores: s.valores, tipo: g.tipo },
+      ...(s.detalhe ? [{ nome: `${l.nome}: número de ${s.detalhe.nome}`, valores: s.detalhe.valores, tipo: 'numero' as const }] : []),
     ];
   }),
-  ...(g.grupos ?? []).map((x) => ({ nome: `${x.nome}: ${x.taxa.nome}`, celula: (n: number) => escrever('taxa', x.taxa.valores[n], 1) })),
-];
+  ...(l.taxa ? [{ nome: `${l.nome}: ${minuscula(l.taxa.nome)}`, valores: l.taxa.valores, tipo: 'decimal' as const }] : []),
+]);
 ---
 <figure class="evolucao" id={g.id} data-evolucao={dados}>
   <figcaption>
@@ -39,37 +41,39 @@ const colunas = [
     <p>{g.leitura}</p>
   </figcaption>
   <div class="ev-controlos" data-controlos hidden>
-    {g.tipo === 'indice' && (
-      <label>Comparar desde
+    {bases.length > 0 && (
+      <label>{g.tipo === 'indice' ? 'Comparar desde' : 'Ver desde'}
         <select data-base autocomplete="off">{bases.map((a) => <option value={a} selected={a === base}>{a}</option>)}</select>
       </label>
     )}
-    <label class="ev-ano">Ver o ano de <output data-ano>{aberto}</output>
-      <input type="range" data-cursor min={base} max={fim} value={aberto} autocomplete="off" />
+    <label class="ev-ano">Ver o ano de <output data-ano>{fim}</output>
+      <input type="range" data-cursor min={base} max={fim} value={fim} autocomplete="off" />
     </label>
   </div>
   <div class="ev-corpo">
-    <div class="ev-quadro">
+    <div class:list={['ev-quadro', { 'com-marcos': g.marcos }]}>
       <p class="nota" data-unidade>{g.tipo === 'indice' ? `${base} = 100` : g.unidade}</p>
       <svg class="ev-valores" data-valores aria-hidden="true">{d.marcas.map((m) => <text x="100%" y={`${m.y}%`} dy="4" text-anchor="end">{escreverMarca(g.tipo, m.valor)}</text>)}</svg>
       <svg class="ev-plano" data-plano aria-hidden="true">
         <g data-marcas>{d.marcas.map((m) => <line class="ev-marca" x1="0" x2="100%" y1={`${m.y}%`} y2={`${m.y}%`} />)}</g>
-        <line class="ev-cursor" data-linha-cursor x1={`${d.pontos[0][aberto - base].x}%`} x2={`${d.pontos[0][aberto - base].x}%`} y1="0" y2="100%" />
+        <g data-marcos>{g.marcos?.map((m, i) => <g data-marco-ano={m.ano}><line class="ev-data" x1={posicao(m.ano)} x2={posicao(m.ano)} y1="0" y2="100%" /><text x={posicao(m.ano)} y="-6" text-anchor="middle">{i + 1}</text></g>)}</g>
+        <line class="ev-cursor" data-linha-cursor x1="100%" x2="100%" y1="0" y2="100%" />
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" width="100%" height="100%" overflow="visible">
           {desenho.map(({ s, i }) => <path data-serie={i} class={traco(s.id, i)} d={d.linhas[i]} vector-effect="non-scaling-stroke" />)}
         </svg>
-        {desenho.map(({ s, i }) => <circle data-ponto={i} class={traco(s.id, i)} cx={`${d.pontos[i][aberto - base].x}%`} cy={`${d.pontos[i][aberto - base].y}%`} r="5" />)}
-        {nomes.map((n) => <text class="ev-nome" x="0" y={`${n.y}%`} dy="-8">{n.nome}</text>)}
+        <g data-soltos>{d.soltos.map((l, i) => l.map((p) => <circle class={traco(g.series[i].id, i)} cx={`${p.x}%`} cy={`${p.y}%`} r="3" />))}</g>
+        {desenho.map(({ s, i }) => <circle data-ponto={i} class={traco(s.id, i)} cx={`${fimDe[i].x}%`} cy={`${fimDe[i].y}%`} r="5" />)}
+        {rotulos.map((r) => <text class="ev-rotulo" x="0" y={`${r.y}%`} dy="-8">{r.texto}</text>)}
       </svg>
       <svg class="ev-anos" data-anos aria-hidden="true">{anosDoEixo(base, fim).map((a, i, l) => <text x={`${(100 * (a - base)) / (fim - base)}%`} y="14" text-anchor={i === 0 ? 'start' : i === l.length - 1 ? 'end' : 'middle'}>{a}</text>)}</svg>
     </div>
     <div class="ev-legenda">
-      <p class="nota" data-periodo>{g.tipo === 'indice' ? `Variação de ${base} a ${aberto}` : `Em ${aberto}`}</p>
-      {listas.map((lista, k) => (
+      <p class="nota" data-periodo>{g.tipo === 'indice' ? `Variação de ${base} a ${fim}` : `Em ${fim}`}</p>
+      {listas.map((l, k) => (
         <>
-          {lista.nome && <h4>{lista.nome}</h4>}
+          {l.nome && <h4>{l.nome}</h4>}
           <ul>
-            {lista.series.map((i) => {
+            {l.indices.map((i) => {
               const s = g.series[i];
               const Linha = g.comparar && i > 0 ? 'label' : 'div';
               return (
@@ -77,25 +81,31 @@ const colunas = [
                   <Linha>
                     {g.comparar && i > 0 && <input type="radio" name={`comparar-${g.id}`} value={i} checked={s.id === g.comparar} data-comparar hidden autocomplete="off" />}
                     <svg class="ev-chave" aria-hidden="true"><line class={traco(s.id, i)} data-chave={i} x1="0" x2="100%" y1="50%" y2="50%" /></svg>
-                    <span>{s.nome}{s.detalhe && <small><span data-detalhe={i}>{escrever('numero', s.detalhe.valores[a], 1)}</span> {s.detalhe.nome}</small>}</span>
-                    <b data-valor={i}>{escrever(g.tipo, s.valores[a], s.valores[base - g.inicio])}</b>
+                    <span>{s.nome}{s.detalhe && <small data-detalhe={i}>{lerAno('numero', s.detalhe.valores, fim, g.inicio, base, s.detalhe.nome)}</small>}</span>
+                    <b data-valor={i}>{lerAno(g.tipo, s.valores, fim, g.inicio, base)}</b>
                   </Linha>
                 </li>
               );
             })}
-            {lista.taxa && <li class="ev-taxa"><div><span>{lista.taxa.nome}</span><b data-taxa={k}>{escrever('taxa', lista.taxa.valores[a], 1)}</b></div></li>}
+            {l.taxa && <li class="ev-taxa"><div><span>{l.taxa.nome}</span><b data-taxa={k}>{lerAno('decimal', l.taxa.valores, fim, g.inicio, base)}</b></div></li>}
           </ul>
         </>
       ))}
     </div>
   </div>
+  {g.marcos && (
+    <div class="ev-marcos">
+      <p class="nota">Datas assinaladas no gráfico</p>
+      <ol>{g.marcos.map((m, i) => <li><button type="button" data-ir={m.ano} disabled><span>{i + 1}</span><b>{m.ano}</b> {m.nome}</button></li>)}</ol>
+    </div>
+  )}
   <details class="ev-tabela">
     <summary>Ver todos os valores</summary>
     <div tabindex="0" role="region" aria-label={`Todos os valores: ${g.titulo}`}>
       <table>
         <caption class="nota">{g.unidade}</caption>
         <thead><tr><th scope="col">Ano</th>{colunas.map((c) => <th scope="col">{c.nome}</th>)}</tr></thead>
-        <tbody>{Array.from({ length: anos }, (_, n) => <tr><th scope="row">{g.inicio + n}</th>{colunas.map((c) => <td>{c.celula(n)}</td>)}</tr>)}</tbody>
+        <tbody>{g.series[0].valores.map((_, a) => g.series.some((s) => s.valores[a] !== null) && <tr><th scope="row">{g.inicio + a}</th>{colunas.map((c) => <td>{celula(c.tipo, c.valores[a])}</td>)}</tr>)}</tbody>
       </table>
     </div>
   </details>

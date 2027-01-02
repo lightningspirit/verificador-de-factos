@@ -4,8 +4,8 @@ verificadoEm: 2027-01-02
 manchete: true
 resumo: >-
   Há erros. Os testes internacionais caíram desde 2015, mas não mostram que a qualidade diminuiu mais do que a
-  quantidade aumentou. Há balanços publicados da Lei de Bases, os documentos da reforma indicam motivos e as
-  autarquias têm hoje mais competências. No PISA, a diferença entre público e privado não é significativa. Os
+  quantidade aumentou. Há balanços publicados da Lei de Bases, os documentos da reforma indicam motivos e a lei
+  dá hoje mais competências às escolas e às autarquias. No PISA, a diferença entre público e privado não é significativa. Os
   progressos no acesso à escola confirmam-se.
 artigo:
   titulo: A reforma da educação
@@ -59,6 +59,14 @@ afirmacoes:
       recrutamento do pessoal não docente. O Governo de então falou em mil escolas e 43 mil trabalhadores a transferir.
       As decisões pedagógicas continuam nas escolas e no ministério.
     fontes: [dl-21-2019, governo-2019]
+  - texto: 'Não há mais autonomia da escola'
+    classificacao: incorreta
+    explicacao: >-
+      A lei dá hoje mais autonomia às escolas. O regime de 2008 prevê contratos de autonomia e o de 2018 permite-lhes
+      gerir até 25% da carga horária. A autonomia pode ser pequena na prática: no balanço de 2017, um dos autores cita
+      dados da OCDE que põem Portugal abaixo do 50.º lugar na gestão dos recursos e na escolha dos professores. Mas esses
+      dados comparam países e não mostram uma descida.
+    fontes: [dl-75-2008, dl-55-2018, cne-balanco]
   - texto: 'Surpreende «a falta de considerandos e de reflexão sobre os motivos da reforma»'
     classificacao: incorreta
     explicacao: >-
@@ -83,19 +91,13 @@ afirmacoes:
       cerca de 40 pontos em matemática e ciências. Não há uma série de 40 anos.
     fontes: [pisa-2025, estudo-privado]
     destaque: true
-  - texto: 'Não há mais autonomia da escola'
-    classificacao: enganadora
-    explicacao: >-
-      Na lei, há mais. O regime de 2008 prevê contratos de autonomia e o de 2018 permite às escolas gerir até 25% da carga
-      horária. Na prática, a autonomia é limitada: no balanço de 2017, um dos autores cita dados da OCDE que
-      põem Portugal abaixo do 50.º lugar na gestão dos recursos e na escolha dos professores.
-    fontes: [dl-75-2008, dl-55-2018, cne-balanco]
   - texto: 'As primeiras reações à reforma «foram benevolentes»'
     classificacao: enganadora
     explicacao: >-
-      As reações foram diversas. Um sindicato, o SIPE, não se manifestou contra. A FNE pediu consenso e garantias. A
-      Fenprof rejeitou a reforma e acusou o ministério de querer reduzir o número de professores.
-    fontes: [observador-sindicatos, fenprof]
+      As reações dividiram-se. No Parlamento, um partido considerou a reforma positiva, outro admitiu apoiar partes dela e
+      outro criticou a falta de estudos. Nos sindicatos, o SIPE não se manifestou contra e a FNE pediu consenso e garantias.
+      A Fenprof rejeitou a reforma e acusou o ministério de querer reduzir o número de professores.
+    fontes: [observador-sindicatos, fenprof, dn-partidos]
   - texto: 'Os alunos do privado têm vantagens, como se vê nos «rankings»'
     classificacao: confirmada
     explicacao: >-
@@ -177,9 +179,10 @@ afirmacoes:
   - texto: 'A reforma usa ficheiros centrais para vigiar professores, aulas e alunos, um a um'
     classificacao: nao-verificavel
     explicacao: >-
-      O comunicado e a apresentação não falam de ficheiros deste tipo. O texto do novo regime de governação das escolas não
-      é público.
-    fontes: [comunicado, apresentacao]
+      O comunicado e a apresentação não falam de ficheiros deste tipo, e o texto do novo regime de governação das escolas
+      não é público. Já existe um repositório central para onde as escolas enviam os sumários das aulas. O ministério diz
+      que serve para ter dados fiáveis para a gestão. Os sindicatos criticam-no como controlo.
+    fontes: [comunicado, apresentacao, rtp-sumarios]
 fontes:
   - id: comunicado
     entidade: Governo de Portugal
@@ -317,6 +320,17 @@ fontes:
     titulo: Sindicatos de professores saem sem respostas da reunião sobre a reforma
     data: 14 de dezembro de 2026
     url: https://observador.pt/2026/12/14/sindicatos-de-professores-saem-sem-respostas-da-reuniao-sobre-reforma-do-ensino-obrigatorio-e-pedem-garantias/
+    tipo: secundaria
+  - id: dn-partidos
+    entidade: Diário de Notícias
+    titulo: Notícia sobre a posição dos partidos acerca da reforma
+    data: 17 de dezembro de 2026
+    url: https://www.dn.pt/pol%C3%ADtica/educao-ps-duvida-da-fuso-de-1-e-2-ciclos-chega-abre-possibilidade-de-viabilizar
+    tipo: secundaria
+  - id: rtp-sumarios
+    entidade: RTP
+    titulo: Notícia sobre o registo dos sumários e o repositório central
+    url: https://www.rtp.pt/noticias/pais/fenprof-ministerio-da-educacao-acrescenta-foco-de-perturbacao-das-escolas-com-sumarios_n1709155
     tipo: secundaria
   - id: fenprof
     entidade: Sindicato dos Professores do Norte

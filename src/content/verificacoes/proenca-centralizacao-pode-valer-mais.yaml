@@ -21,9 +21,9 @@ acesso:
 dadosAte: 2027-01-02
 limites:
   - A frase «pode valer muito mais do que as projeções atuais» é uma previsão. Não a classificámos. Classificámos os apoios que o autor indica.
-  - A Liga não divulga a sua estimativa atual. Os 220 a 225 milhões por época são valores noticiados.
+  - A Liga não divulga a sua estimativa atual. O intervalo de 225 a 290 milhões por época é noticiado pelo ECO e inclui direitos internacionais e apostas.
   - Não encontrar um estudo não prova que não exista.
-  - Não conseguimos abrir o texto no O Jogo. O site recusou o acesso.
+  - Não classificámos a informação de que o artigo saiu nos três diários desportivos. É um facto secundário sobre a publicação.
 pessoas:
   - nome: Pedro Proença
     cargo: presidente da FPF
@@ -59,8 +59,8 @@ afirmacoes:
     explicacao: >-
       O autor não identifica os estudos. Não encontrámos nenhum, independente, com essa conclusão. Um estudo do
       economista Pedro Brinca, de dezembro de 2026, considera mais provável um valor de 105 milhões de euros, abaixo
-      dos 225 milhões atribuídos à Liga.
-    fontes: [record-coluna, brinca]
+      do intervalo de 225 a 290 milhões para o qual a Liga aponta.
+    fontes: [record-coluna, brinca, eco-projecoes]
     destaque: true
   - texto: A direção da Liga Portugal reconhece que pode valer muito mais do que as projeções atuais
     citado: Pedro Proença
@@ -70,11 +70,6 @@ afirmacoes:
       estimativas. Em 15 de dezembro, o presidente da Liga disse querer um valor que surpreenda os clubes, sem o
       comparar com projeções.
     fontes: [record-coluna, liga-processo, abola-teixeira]
-  - texto: Proença publicou o artigo nos três diários desportivos com edição em papel
-    classificacao: nao-verificavel
-    explicacao: >-
-      O texto está no Record, e a notícia é de A Bola. Não conseguimos abrir o O Jogo e não vimos as edições em papel.
-    fontes: [record-coluna]
 fontes:
   - id: record-coluna
     entidade: Record
@@ -104,6 +99,12 @@ fontes:
     titulo: Autoridade da Concorrência dá «luz verde» à centralização dos direitos televisivos no futebol
     data: 19 de junho de 2026
     url: https://eco.sapo.pt/2026/06/19/autoridade-da-concorrencia-da-luz-verde-a-centralizacao-dos-direitos-televisivos-no-futebol/
+    tipo: secundaria
+  - id: eco-projecoes
+    entidade: ECO
+    titulo: Liga francesa de futebol vale 300 milhões ao ano. O que esperar por cá?
+    data: 10 de dezembro de 2026
+    url: https://eco.sapo.pt/2026/12/10/liga-francesa-de-futebol-vale-300-milhoes-ao-ano-o-que-esperar-por-ca/
     tipo: secundaria
   - id: brinca
     entidade: 24 Notícias

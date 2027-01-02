@@ -1,0 +1,115 @@
+titulo: O uso de IA cresceu em Portugal, mas vários números do estudo da BCG não se podem confirmar
+tema: Inteligência Artificial
+verificadoEm: 2027-01-02
+resumo: >-
+  O uso semanal de IA generativa passou de 23% para 54% em três anos, segundo as várias edições do inquérito da BCG. Os
+  dados do Eurostat também mostram que as pessoas usam mais IA do que as empresas. Não encontrámos o relatório de 2026
+  publicado pela BCG. Por isso, não pudemos confirmar os números sobre trabalho, escolaridade e formação.
+artigo:
+  titulo: Portugueses adotaram mais depressa IA do que as empresas
+  autor: Agência Lusa
+  orgao: Observador, via SAPO
+  publicadoEm: 2027-01-02
+  url: https://sapo.pt/artigo/portugueses-adotaram-mais-depressa-ia-do-que-as-empresas-6b38dbfa8a37cc8e250e78e1
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do SAPO em 2 de janeiro de 2027.
+dadosAte: 2027-01-02
+limites:
+  - Não encontrámos o relatório «Consumer Sentiment Portugal 2026» nem um comunicado da BCG. Usámos notícias sobre as várias edições do inquérito.
+  - As edições não medem exatamente o mesmo. A de 2024 conta quem usa IA mais do que uma vez por semana, e as de 2025 e 2026 pelo menos uma vez por semana. A de 2025 só ouviu residentes no continente.
+  - O Eurostat não mede o mesmo que a BCG. Nas pessoas, conta o uso de IA generativa nos últimos três meses, dos 16 aos 74 anos. Nas empresas, conta o uso de IA em empresas com 10 ou mais pessoas.
+  - As opiniões sobre a urgência, a formação e a resposta das empresas não foram avaliadas. A expectativa sobre os próximos cinco anos é uma previsão dos inquiridos.
+pessoas:
+  - nome: José Koch Ferreira
+    cargo: diretor-geral da BCG Lisboa
+afirmacoes:
+  - texto: Portugueses adotaram mais depressa IA do que as empresas
+    classificacao: confirmada
+    explicacao: >-
+      Os dados oficiais vão no mesmo sentido. Em 2025, 38,7% das pessoas dos 16 aos 74 anos usaram IA generativa. Só
+      11,5% das empresas com 10 ou mais pessoas usavam IA. Nas empresas, eram 7,9% em 2023. Em 2026, o valor das pessoas
+      subiu para 54,4%, e o das empresas ainda não saiu. As duas medidas não são iguais, e nenhuma mede se as empresas se
+      prepararam.
+    fontes: [eurostat-pessoas, eurostat-empresas]
+    central: true
+    destaque: true
+  - texto: O uso semanal de IA generativa passou de 23% para 54% em três anos
+    citado: José Koch Ferreira
+    classificacao: confirmada
+    explicacao: >-
+      A edição de 2024 do inquérito indica 31%, mais 8 pontos do que em 2023, ou seja, 23%. A de 2025 indica 43% e a de
+      2026 indica 54%. A pergunta de 2024 não é exatamente igual às seguintes.
+    fontes: [bcg-2024, bcg-2025, bcg-2026]
+    destaque: true
+  - texto: O uso semanal vai de 32% entre quem tem o 9.º ano a 67% entre quem tem formação superior
+    citado: José Koch Ferreira
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos estes valores numa publicação da BCG. O Eurostat mostra o mesmo tipo de diferença, mas mede outra
+      coisa: em 2026, 79,6% das pessoas com ensino superior usaram IA generativa nos últimos três meses, contra 24,3% das
+      pessoas com pouca escolaridade.
+    fontes: [eurostat-pessoas]
+  - texto: Entre quem usa IA todas as semanas, 52% escrevem textos e 40% analisam dados
+    citado: José Koch Ferreira
+    classificacao: nao-verificavel
+    explicacao: Não encontrámos estes valores numa publicação da BCG.
+  - texto: Entre quem trabalha em funções onde a IA se aplica, 36% poupam pelo menos uma hora por semana
+    citado: José Koch Ferreira
+    classificacao: nao-verificavel
+    explicacao: Não encontrámos este valor numa publicação da BCG.
+  - texto: 23% usam IA no trabalho por iniciativa própria e 15% usam com regularidade as ferramentas da empresa
+    citado: José Koch Ferreira
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos estes valores numa publicação da BCG. O artigo também não diz se são uma parte de todos os
+      inquiridos ou só de quem trabalha.
+    destaque: true
+  - texto: 70% nunca receberam formação para usar IA e 59% dizem precisar dela
+    citado: José Koch Ferreira
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos estes valores numa publicação da BCG. Referem-se a quem trabalha em funções onde a IA se aplica.
+    destaque: true
+  - texto: 46% contam que parte das suas tarefas venha a ser automatizada com IA
+    citado: José Koch Ferreira
+    classificacao: nao-verificavel
+    explicacao: Não encontrámos este valor numa publicação da BCG.
+  - texto: O inquérito ouviu 1.000 residentes em Portugal, pela Internet, em agosto de 2026
+    classificacao: confirmada
+    explicacao: Outras notícias sobre a edição de 2026 do inquérito indicam a mesma amostra e o mesmo mês.
+    fontes: [bcg-2026]
+fontes:
+  - id: eurostat-pessoas
+    entidade: Eurostat
+    titulo: Individuals - use of generative AI tools (isoc_ai_iaiu)
+    data: 17 de dezembro de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table?lang=en
+    tipo: primaria
+  - id: eurostat-empresas
+    entidade: Eurostat
+    titulo: Artificial intelligence by size class of enterprise (isoc_eb_ai)
+    data: 15 de junho de 2026
+    url: https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table?lang=en
+    tipo: primaria
+  - id: bcg-2026
+    entidade: Jornal Económico
+    titulo: Essencial pesa mais no orçamento, poupança vira proteção e IA já entra nas compras dos portugueses
+    url: https://jornaleconomico.sapo.pt/noticias/essencial-pesa-mais-no-orcamento-poupanca-vira-protecao-e-ia-ja-entra-nas-compras-dos-portugueses/
+    tipo: secundaria
+  - id: bcg-2025
+    entidade: Observador/Lusa
+    titulo: Dois em cada três portugueses usam ferramentas de IA
+    data: 5 de janeiro de 2026
+    url: https://observador.pt/2026/01/05/dois-em-cada-tres-portugueses-ja-utilizam-ferramentas-de-inteligencia-artificial-segundo-estudo/
+    tipo: secundaria
+  - id: bcg-2024
+    entidade: Creative News
+    titulo: Mais de metade dos portugueses usa Inteligência Artificial pelo menos uma vez por mês
+    data: 23 de dezembro de 2024
+    url: https://creativenews.pt/2024/12/23/mais-de-metade-dos-portugueses-usa-inteligencia-artificial-pelo-menos-uma-vez-por-mes/
+    tipo: secundaria

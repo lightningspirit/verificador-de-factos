@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { dataMarco, decada, grupoDe, mostra, porDecada } from '../src/lib/cronologia';
+import { dataMarco, decada, grupoDe, mostra, porDecada, visivel } from '../src/lib/cronologia';
 import { esquemaCronologia } from '../src/lib/esquema-cronologia';
 
 const marco = (muda = {}) => ({ data: '1969-07-20', paises: ['EUA'], titulo: 'T', texto: 'X', fontes: ['a'], ...muda });
@@ -38,4 +38,19 @@ it('recusa datas mal escritas, marcos fora de ordem e dois destaques', () => {
   expect(valida(oito({ data: '1959' }))).toBe(false);
   expect(valida(oito({ paises: ['Japão'] }))).toBe(false);
   expect(valida([...oito({ destaque: true }), marco({ destaque: true })])).toBe(false);
+});
+it('fechada, mostra só os marcos essenciais, sem contar com os filtros', () => {
+  const m = { paises: ['China' as const], lua: true, pessoas: false };
+  expect(visivel({ ...m, essencial: true }, filtro([]), false)).toBe(true);
+  expect(visivel({ ...m, essencial: false }, filtro(['china']), false)).toBe(false);
+  expect(visivel({ ...m, essencial: false }, filtro(['china']), true)).toBe(true);
+  expect(visivel({ ...m, essencial: true }, filtro(['eua']), true)).toBe(false);
+});
+it('os marcos essenciais são entre 4 e 12 e incluem o destaque', () => {
+  const com = (n: number, muda = {}) => [...Array.from({ length: n }, () => marco({ data: '1960', essencial: true })), ...Array.from({ length: 13 - n }, () => marco({ data: '1960' })), marco(muda)];
+  expect(valida(com(4))).toBe(true);
+  expect(valida(com(3))).toBe(false);
+  expect(valida(com(13))).toBe(false);
+  expect(valida(com(4, { destaque: true }))).toBe(false);
+  expect(valida(com(4, { destaque: true, essencial: true }))).toBe(true);
 });

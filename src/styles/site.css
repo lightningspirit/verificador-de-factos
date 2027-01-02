@@ -821,6 +821,8 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 @media (scripting: enabled) {
   [data-modo='resumo'] :is(.marco:not(.essencial), .decada:not(.tem-essencial), .cron-criterio) { display: none; }
   [data-modo='resumo'] .cron-mais[hidden] { display: block; }
+  [data-modo='resumo'] :is(.emissores > li:not(.essencial), .int-notas) { display: none; }
+  @media (max-width: 760px) { [data-modo='resumo'] .int-controlos { display: none; } }
 }
 @media (max-width: 760px) {
   .cron-filtros { grid-template-columns: minmax(0, 1fr) auto; }

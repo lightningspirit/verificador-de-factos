@@ -21,6 +21,26 @@ if (raiz) {
       e.toggleAttribute('hidden', (d.escala ?? d.eixo ?? d.legenda) !== escala);
     }
   };
+  // Fechada, a infografia cabe antes dos dados da página. O botão abre as outras linhas e as notas.
+  const modo = raiz.querySelector<HTMLButtonElement>('[data-modo-botao]');
+  const essencial = () => linhas.find((l) => l.id === escolha.value)!.li.classList.contains('essencial');
+  const inicial = escolha.value;
+  const mudarModo = (abre: boolean) => {
+    if (!modo) return;
+    raiz.dataset.modo = abre ? 'tudo' : 'resumo';
+    modo.setAttribute('aria-expanded', String(abre));
+    modo.textContent = abre ? 'Ver só as fontes principais' : `Ver as ${linhas.length} fontes de radiação`;
+  };
+  modo?.addEventListener('click', () => {
+    const abre = raiz.dataset.modo === 'resumo';
+    mudarModo(abre);
+    // A linha da comparação nunca fica escondida.
+    if (!abre && !essencial()) { escolha.value = inicial; mostrar(); }
+    if (raiz.getBoundingClientRect().top < 0) raiz.scrollIntoView({ block: 'start' });
+  });
+  escolha.addEventListener('input', () => { if (!essencial()) mudarModo(true); });
+  const mais = raiz.querySelector<HTMLElement>('[data-mais]');
+  if (mais) mais.hidden = false;
   for (const campo of [escolha, ...escalas]) campo.addEventListener('input', mostrar);
   raiz.querySelector<HTMLElement>('[data-controlos]')!.hidden = false;
   mostrar();

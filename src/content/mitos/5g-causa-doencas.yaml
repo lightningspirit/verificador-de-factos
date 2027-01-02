@@ -44,7 +44,7 @@ origem:
   texto: O medo é anterior ao 5G. Segundo o Full Fact, vem dos receios com gerações anteriores de telemóveis e redes sem fios, na viragem do milénio. Em janeiro de 2020, surgiram mensagens que ligavam o 5G ao novo coronavírus. Em fevereiro, o Observador desmentiu um texto desses, partilhado no Facebook. Em abril, houve antenas incendiadas no Reino Unido.
   fontes: [fullfact, observador, observador2]
 intensidade:
-  intro: O Sol, uma lâmpada, o micro-ondas e uma antena 5G emitem todos radiação. Aqui comparamos a energia que chega por segundo a um metro quadrado. Toque numa linha para ver como se chegou ao valor.
+  intro: "O Sol, uma lâmpada, o micro-ondas e uma antena 5G emitem todos radiação. Aqui comparamos a energia que chega por segundo a um metro quadrado. Mais intenso nem sempre é mais perigoso: conta também o tipo de radiação."
   base: antena-5g
   limite:
     valor: 10
@@ -52,6 +52,7 @@ intensidade:
     fontes: [recomendacao, portaria]
   emissores:
     - id: sol
+      essencial: true
       nome: Sol
       tipo: luz
       onde: no solo, a pique, com céu limpo
@@ -68,6 +69,7 @@ intensidade:
       texto: É a conta para um aquecedor com refletor, que envia todo o calor para a frente. A radiação é sobretudo infravermelha, que sentimos como calor.
       fontes: [comparacao]
     - id: lampada
+      essencial: true
       nome: Lâmpada de 100 watts
       tipo: luz
       onde: a 1 metro
@@ -76,6 +78,7 @@ intensidade:
       texto: É a conta para uma lâmpada que espalha 100 watts por igual em todas as direções, em luz visível e calor. Uma lâmpada LED gasta menos energia e dá um valor menor.
       fontes: [comparacao]
     - id: micro-ondas
+      essencial: true
       nome: Micro-ondas
       tipo: radio
       onde: fuga, a 5 centímetros da porta
@@ -85,6 +88,7 @@ intensidade:
       outros: [{ onde: O valor mais alto a 50 centímetros, valor: 0.12 }]
       fontes: [microondas]
     - id: antena-5g
+      essencial: true
       nome: Antena 5G
       tipo: radio
       onde: na rua, entre 21 e 360 metros
@@ -103,6 +107,7 @@ intensidade:
       texto: É o máximo típico indicado pela OMS, que não diz a distância. A linha do limite está em 2, o valor para o rádio FM. Na televisão, o limite é um pouco mais alto. A OMS diz que a exposição de cada pessoa deve ser muito menor.
       fontes: [oms]
     - id: router
+      essencial: true
       nome: Router Wi-Fi
       tipo: radio
       onde: a 50 centímetros

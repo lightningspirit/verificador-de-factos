@@ -44,6 +44,7 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
     </div>
 
     {d.cronologia && <Cronologia dados={d.cronologia} ordem={ordem} />}
+    {d.intensidade && <Intensidade dados={d.intensidade} ordem={ordem} />}
 
     <section class="seccao">
       <h2>O que mostram os dados</h2>
@@ -58,7 +59,6 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
     </section>
 
     {d.nascimento && <Nascimento dados={d.nascimento} ordem={ordem} />}
-    {d.intensidade && <Intensidade dados={d.intensidade} ordem={ordem} />}
 
     <div class="colunas">
       {blocos.map((b) => (

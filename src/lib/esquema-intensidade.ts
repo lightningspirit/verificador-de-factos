@@ -22,6 +22,8 @@ const esquemaEmissor = z.strictObject({
   texto: texto.max(420),
   /** Outros valores da mesma fonte. */
   outros: z.array(z.strictObject({ onde: texto.max(60), valor })).default([]),
+  /** Aparece antes de o leitor abrir a lista inteira. */
+  essencial: z.boolean().default(false),
   fontes,
 });
 
@@ -40,6 +42,9 @@ export const esquemaIntensidade = z
     const ids = d.emissores.map((e) => e.id);
     if (new Set(ids).size !== ids.length) ctx.addIssue({ code: 'custom', path: ['emissores'], message: 'Há emissores com o mesmo id' });
     if (!ids.includes(d.base)) ctx.addIssue({ code: 'custom', path: ['base'], message: `O emissor «${d.base}» não existe` });
+    const essenciais = d.emissores.filter((e) => e.essencial);
+    if (essenciais.length > 0 && (essenciais.length < 3 || essenciais.length > 6)) ctx.addIssue({ code: 'custom', path: ['emissores'], message: 'Os emissores essenciais são entre 3 e 6' });
+    if (essenciais.length > 0 && !essenciais.some((e) => e.id === d.base)) ctx.addIssue({ code: 'custom', path: ['base'], message: 'O emissor da comparação também é essencial' });
   });
 export type Intensidade = z.infer<typeof esquemaIntensidade>;
 

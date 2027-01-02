@@ -74,9 +74,9 @@ afirmacoes:
       Até 27 de dezembro: 478 mortos contra 440, 2.932 feridos graves contra 2.829 e 150.834 acidentes contra 145.299.
     fontes: [ansr-diario]
   - texto: "Estes dados contam apenas as vítimas cujo óbito foi declarado no local do acidente"
-    classificacao: incorreta
+    classificacao: enganadora
     explicacao: >-
-      A contagem a 24 horas da ANSR inclui quem morre no local ou durante o transporte para o hospital. Por isso, morrer a caminho do hospital não explica que uma vítima da A1 fique fora. A GNR só indica um morto nesse acidente, e não diz porquê.
+      As mortes posteriores no hospital ficam de fora. Mas a contagem a 24 horas da ANSR não conta só quem morre no local: inclui quem morre durante o transporte para o hospital. No choque em cadeia na A1, o jornal diz que a segunda vítima morreu a caminho do hospital. O SAPO diz que morreu no Hospital de Leiria, o que explicaria a exclusão.
     fontes: [ansr-2025, a1-dois-mortos]
   - texto: "O objetivo era reduzir para metade o número de vítimas e de acidentes"
     classificacao: enganadora

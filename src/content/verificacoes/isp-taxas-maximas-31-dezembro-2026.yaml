@@ -3,8 +3,8 @@ tema: Energia
 verificadoEm: 2026-12-31
 resumo: >-
   O título está certo: o imposto sobe a 31 de dezembro de 2026 e desce a 1 de janeiro de 2027. Mas só o gasóleo fica no máximo
-  do Código, 40 cêntimos por litro. A gasolina fica em 61,4 cêntimos e o máximo é 65. As outras
-  afirmações verificadas estão confirmadas, com pequenas diferenças nas contas da gasolina.
+  do Código, 40 cêntimos por litro. A gasolina fica em 61,4 cêntimos e o máximo é 65. O artigo também
+  erra por pouco as contas da gasolina: a subida é de 14,2 cêntimos, e não 13,8. As outras afirmações verificadas estão confirmadas.
 artigo:
   titulo: Governo sobe imposto sobre gasolina e gasóleo a 31 de dezembro e baixa-o a 1 de janeiro
   autor: Sem assinatura visível
@@ -14,7 +14,7 @@ artigo:
 modelo:
   nome: Claude Opus 5.6
   id: claude-opus-5-6
-versaoMetodo: '1.3'
+versaoMetodo: '1.4'
 acesso:
   tipo: integral
   nota: Lemos o texto completo publicado no 24 Notícias.
@@ -38,11 +38,18 @@ afirmacoes:
       consignação de serviço rodoviário. São 613,64 euros. O máximo é 650, ou seja, mais 3,6 cêntimos por litro.
     fontes: [portaria-611-a, portaria-2018, codigo, observador]
     destaque: true
-  - texto: Na gasolina, a taxa passa de 47,156 para mais de 61 cêntimos por litro, um agravamento de 13,8 cêntimos
+  - texto: Na gasolina, o agravamento é de 13,8 cêntimos por litro, e a descida a 1 de janeiro é de 15,5 cêntimos
+    classificacao: incorreta
+    explicacao: >-
+      Com as taxas das portarias, a subida é de 14,2 cêntimos e a descida é de 15,9. As contas do artigo dão uma taxa abaixo de 61 cêntimos,
+      mas o próprio artigo diz «mais de 61». São diferenças pequenas, mas entre taxas fixadas por lei. Por isso, a tolerância de 10% não se
+      aplica.
+    fontes: [portaria-583-a, portaria-611-a, portaria-611-b, portaria-2018]
+  - texto: Na gasolina, a taxa passa de 47,156 para mais de 61 cêntimos por litro
     classificacao: confirmada
     explicacao: >-
-      A taxa anterior está certa. A nova é de 61,364 cêntimos, pelas nossas contas com as duas portarias. O aumento exato é de 14,2 cêntimos,
-      um pouco acima do valor do artigo.
+      A portaria de 23 de dezembro fixou 471,56 euros por mil litros. A nova taxa é de 613,64 euros, ou 61,364 cêntimos por litro, pelas
+      nossas contas com as duas portarias.
     fontes: [portaria-583-a, portaria-611-a, portaria-2018]
   - texto: No gasóleo, o imposto sobe de 30,568 para 40 cêntimos por litro, mais 9,4 cêntimos
     classificacao: confirmada
@@ -59,9 +66,8 @@ afirmacoes:
   - texto: A 1 de janeiro, o imposto desce para 45,452 cêntimos por litro na gasolina e 29,226 no gasóleo
     classificacao: confirmada
     explicacao: >-
-      São os valores da portaria. Ficam 1,7 e 1,3 cêntimos abaixo das taxas em vigor até 30 de dezembro, como diz o artigo. Face a 31 de
-      dezembro, a gasolina desce 15,9 cêntimos, e não 15,5.
-    fontes: [portaria-611-b, portaria-583-a, portaria-611-a, portaria-2018]
+      São os valores da portaria. Ficam 1,7 e 1,3 cêntimos abaixo das taxas em vigor até 30 de dezembro, como diz o artigo.
+    fontes: [portaria-611-b, portaria-583-a]
   - texto: Em 2027, qualquer aumento acima das taxas em vigor a 31 de dezembro de 2026 tem de ser aprovado pelo Parlamento
     classificacao: confirmada
     explicacao: >-
@@ -152,4 +158,6 @@ correcoes:
   - data: 2027-01-02
     descricao: >-
       A Lei do Orçamento do Estado para 2027 foi publicada a 31 de dezembro de 2026. Acrescentámos o texto da lei como fonte da regra
-      sobre o limite do imposto. As classificações e o índice não mudaram.
+      sobre o limite do imposto. Passámos também a página para o método 1.4, que não dá margem de erro a valores
+      fixados por lei. A conta da subida e da descida do imposto da gasolina, antes junta a outras afirmações confirmadas, passou a afirmação
+      própria, incorreta. O índice desceu de 8,5 para 7,5.

@@ -14,6 +14,161 @@ perguntas:
     resposta: Uma vacina de mRNA contra o melanoma, dada com outro medicamento, reduziu em 42% o risco de o cancro voltar ou de morte. Ainda não está aprovada. A rapamicina prolongou a vida de ratinhos, mas esse resultado não é em pessoas.
     afirmacoes: [vacina-mrna-melanoma-ensaio-fase-3#1, vacina-mrna-melanoma-ensaio-fase-3#2, vacina-mrna-melanoma-ensaio-fase-3#6, viver-mais-esperanca-vida-rapamicina#4, viver-mais-esperanca-vida-rapamicina#1]
 porSaber:
-  - A evolução antes de 1900 e em Portugal. Ainda não verificámos afirmações sobre estes dados.
-  - Quanto se deve a cada causa, como o saneamento, a alimentação, os antibióticos e as vacinas.
+  - O que dizem os jornais sobre a evolução antes de 1900 e em Portugal. Os gráficos mostram esses dados, mas ainda não verificámos afirmações sobre eles.
+  - Quanto se deve a cada causa, como o saneamento, a alimentação, os antibióticos e as vacinas. Os estudos que encontrámos medem países e épocas diferentes, e não se somam.
   - Se a vacina contra o melanoma faz os doentes viver mais tempo. Ainda não há resultados finais.
+cronologia:
+  titulo: "Cronologia: dos primeiros registos à Covid-19"
+  intro: "Marcos da vacinação, da higiene, dos medicamentos e dos cuidados de saúde, com epidemias e uma fome. Os gráficos desta página mostram alguns destes anos."
+  criterio: "Escolhemos marcos que os estudos ligam à mortalidade, e as datas em que os registos começaram ou a mortalidade subiu muito. Não é uma lista completa. A ordem é a das datas e não indica uma causa. Os efeitos medidos estão em «O que se sabe sobre as causas»."
+  periodo: decada
+  assuntos:
+    - { id: vacinas, nome: Vacinas }
+    - { id: higiene, nome: Água e higiene }
+    - { id: medicamentos, nome: Medicamentos }
+    - { id: cuidados, nome: Cuidados de saúde }
+    - { id: crises, nome: Epidemias e fomes }
+    - { id: registos, nome: Registos }
+  marcos:
+    - { data: "1749", assuntos: [registos], titulo: "A Suécia começa a contar nascimentos e mortes", texto: "É a estatística nacional regular da população mais antiga do mundo. Por isso, os gráficos desta página começam na Suécia.", essencial: true, fontes: [scb-historia] }
+    - { data: "1773", assuntos: [crises], titulo: "Fome e disenteria na Suécia", texto: "É o pior ano da série sueca. A esperança de vida desce para 18 anos. Em cada mil bebés, 286 morrem antes de fazer um ano.", fontes: [fomes, owid-vida, suecia-mortes] }
+    - { data: "1796-05", assuntos: [vacinas], titulo: "Edward Jenner testa a primeira vacina", texto: "O médico inglês usa a varíola das vacas para proteger da varíola humana. Em 1801 já havia muitos testes que mostravam a proteção.", essencial: true, fontes: [oms-variola] }
+    - { data: "1812", assuntos: [vacinas, cuidados], titulo: "Lisboa cria a Instituição Vacínica", texto: "A Academia Real das Ciências organiza oito sessões de vacinação por mês contra a varíola e envia vacinas para as províncias que as pedem.", fontes: [vacinica] }
+    - { data: "1816-03", assuntos: [vacinas], titulo: "A Suécia obriga a vacinar contra a varíola", texto: "A lei abrange todas as crianças com menos de dois anos. A vacinação tinha começado no fim de 1801.", fontes: [ager] }
+    - { data: "1854", assuntos: [higiene, crises], titulo: "John Snow liga a cólera à água em Londres", texto: "O surto no Soho mata mais de 600 pessoas. Snow recomenda retirar o manípulo da bomba de água. A sua teoria só é aceite depois da sua morte.", essencial: true, fontes: [snow] }
+    - { data: "1908", assuntos: [higiene], titulo: "Jersey City passa a desinfetar a água", texto: "É a primeira cidade dos Estados Unidos a desinfetar por rotina a água da rede pública. Milhares de cidades fazem o mesmo na década seguinte.", essencial: true, fontes: [cdc] }
+    - { data: "1911-04-01", assuntos: [registos], titulo: "O registo de nascimentos é obrigatório em Portugal", texto: "Até essa data, a estatística dos nascimentos usava os registos de batismo. Os valores mais antigos são menos seguros.", essencial: true, fontes: [registo] }
+    - { data: "1918", assuntos: [crises], titulo: "A gripe pneumónica", texto: "Em Portugal, as estimativas vão de 59 mil a cerca de 135 mil mortes. Na Suécia, a esperança de vida desce de 58,8 para 49,7 anos num só ano.", essencial: true, fontes: [pneumonica, owid-vida] }
+    - { data: "1928", assuntos: [medicamentos], titulo: "Alexander Fleming descobre a penicilina", texto: "Fleming nota que um bolor trava o crescimento de bactérias. Recebe o Prémio Nobel da Medicina em 1945.", essencial: true, fontes: [nobel-fleming] }
+    - { data: "1932", assuntos: [medicamentos], titulo: "As sulfamidas travam infeções em ratinhos", texto: "A equipa de Gerhard Domagk mostra que estas substâncias combatem bactérias que infetam o sangue. Dão origem a vários medicamentos.", fontes: [nobel-domagk] }
+    - { data: "1955", assuntos: [vacinas], titulo: "Há uma vacina eficaz contra a poliomielite", texto: "Jonas Salk desenvolve-a entre 1952 e 1955. Os ensaios de 1954 envolvem mais de 1,3 milhões de crianças.", fontes: [oms-historia] }
+    - { data: "1965", assuntos: [vacinas, cuidados], titulo: "Portugal cria o Programa Nacional de Vacinação", texto: "Nesse ano são dadas mais de três milhões de doses contra a poliomielite a crianças até aos nove anos.", essencial: true, fontes: [pnv, rtp-pnv] }
+    - { data: "1974", assuntos: [vacinas], titulo: "A OMS lança um programa mundial de vacinação", texto: "Começa com seis doenças: difteria, sarampo, poliomielite, tétano, tuberculose e tosse convulsa.", fontes: [oms-historia] }
+    - { data: "1979-09-15", assuntos: [cuidados], titulo: "É criado o Serviço Nacional de Saúde", texto: "A Lei n.º 56/79 é publicada a 15 de setembro.", essencial: true, fontes: [sns] }
+    - { data: "1980", assuntos: [vacinas], titulo: "A OMS declara o fim da varíola", texto: "O último caso natural conhecido foi na Somália, em 1977. A varíola é dada como erradicada em todo o mundo.", essencial: true, fontes: [oms-historia, oms-variola-tema] }
+    - { data: "1990", assuntos: [cuidados], titulo: "Portugal reorganiza as maternidades", texto: "As novas regras propõem fechar maternidades com menos de 1.500 partos por ano e criam uma rede de hospitais para grávidas e recém-nascidos.", fontes: [perinatal] }
+    - { data: "2020-03-11", assuntos: [crises, vacinas], titulo: "A Covid-19 é declarada pandemia", texto: "No mundo, a esperança de vida desce de 72,6 anos em 2019 para 70,9 em 2021. Em 2023 está em 73,2. As primeiras vacinas são dadas em dezembro de 2020.", essencial: true, fontes: [oms-historia, onu] }
+  verificadoEm: 2027-01-02
+  dadosAte: 2023-12-31
+  modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+  fontes:
+    - { id: scb-historia, entidade: Instituto de estatística da Suécia (SCB), titulo: "History of Statistics Sweden", url: "https://www.scb.se/en/About-us/main-activity/history-of-statistics-sweden/", tipo: primaria }
+    - { id: fomes, entidade: Universidade de Lund, titulo: "Famines in the Nordic countries, AD 536 - 1875", data: "2015", url: "https://lup.lub.lu.se/record/8001054", tipo: primaria }
+    - { id: owid-vida, entidade: Our World in Data, titulo: "Esperança de vida, com dados da Human Mortality Database, de Riley e da ONU", data: "2025", url: "https://ourworldindata.org/grapher/life-expectancy", tipo: secundaria }
+    - { id: suecia-mortes, entidade: Instituto de estatística da Suécia (SCB), titulo: "Mortes no primeiro ano de vida por mil nascimentos, 1749 a 2025", data: março de 2026, url: "https://www.statistikdatabasen.scb.se/goto/en/ssd/LevandeFodda", tipo: primaria }
+    - { id: oms-variola, entidade: OMS, titulo: "History of smallpox vaccination", url: "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination", tipo: primaria }
+    - { id: vacinica, entidade: Revista de História da Sociedade e da Cultura, titulo: "A prevenção da varíola em Portugal nos meados do século XIX (1834-1851)", data: "2025", url: "https://impactum-journals.uc.pt/rhsc/article/download/14342/11041/72637", tipo: secundaria }
+    - { id: ager, entidade: "Ager, Hansen e Jensen", titulo: "Fertility and early-life mortality: Evidence from smallpox vaccination in Sweden", data: julho de 2014, url: "https://mpra.ub.uni-muenchen.de/57650/1/MPRA_paper_57650.pdf", tipo: primaria }
+    - { id: snow, entidade: PubMed Central, titulo: "Memorials to John Snow - Pioneer in anaesthesia and epidemiology", data: "2023", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9925902/", tipo: secundaria }
+    - { id: cdc, entidade: CDC, titulo: "History of Drinking Water Treatment", url: "https://archive.cdc.gov/www_cdc_gov/healthywater/drinking/history.html", tipo: primaria }
+    - { id: registo, entidade: Human Mortality Database, titulo: "Notas sobre os dados de Portugal", url: "https://www.mortality.org/File/GetDocument/hmd.v6/PRT/Public/InputDB/PRTcom.pdf", tipo: secundaria }
+    - { id: pneumonica, entidade: Imprensa de Ciências Sociais, titulo: "A pandemia esquecida: olhares comparados sobre a pneumónica, 1918-1919", data: "2009", url: "https://www.ics.ulisboa.pt/sites/ics.ulisboa.pt/files/Imprensa/PDF/pandemia.pdf", tipo: secundaria }
+    - { id: nobel-fleming, entidade: Prémio Nobel, titulo: "Alexander Fleming, factos", url: "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/", tipo: primaria }
+    - { id: nobel-domagk, entidade: Prémio Nobel, titulo: "Gerhard Domagk, factos", url: "https://www.nobelprize.org/prizes/medicine/1939/domagk/facts/", tipo: primaria }
+    - { id: oms-historia, entidade: OMS, titulo: "A brief history of vaccination", url: "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination", tipo: primaria }
+    - { id: pnv, entidade: Direção-Geral da Saúde, titulo: "Programa Nacional de Vacinação", url: "https://www.dgs.pt/paginas-de-sistema/saude-de-a-a-z/programa-nacional-de-vacinacao.aspx", tipo: primaria }
+    - { id: rtp-pnv, entidade: RTP e Lusa, titulo: "As vidas que as vacinas prolongam há 60 anos", data: "2025", url: "https://www.rtp.pt/noticias/pais/as-vidas-que-as-vacinas-prolongam-ha-60-anos_n1688107", tipo: secundaria }
+    - { id: sns, entidade: Imprensa Nacional, titulo: "O essencial sobre o Serviço Nacional de Saúde", data: "2024", url: "https://imprensanacional.pt/wp-content/uploads/2024/09/O-essencial-sobre-o-Servico-Nacional-de-Saude_IN.pdf", tipo: secundaria }
+    - { id: oms-variola-tema, entidade: OMS, titulo: "Smallpox", url: "https://www.who.int/health-topics/smallpox", tipo: primaria }
+    - { id: perinatal, entidade: Italian Journal of Pediatrics, titulo: "The Portuguese experience on regionalisation of perinatal care", data: "2014", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4205787/", tipo: primaria }
+    - { id: onu, entidade: ONU, titulo: "World Population Prospects 2024, indicadores demográficos", data: "2024", url: "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz", tipo: primaria }
+numeros:
+  intro: Dois gráficos com as séries mais longas que encontrámos para Portugal, a Suécia e o mundo. A Suécia tem os registos nacionais mais antigos. Pode mudar o ano e o início de cada gráfico.
+  verificadoEm: 2027-01-02
+  dadosAte: 2025-12-31
+  modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+  graficos:
+    - id: esperanca-de-vida
+      titulo: Esperança de vida à nascença desde 1751
+      leitura: Na Suécia, a esperança de vida andou muitos anos entre 30 e 45 anos e chegou a 83,3 em 2023. Em Portugal, subiu de 51,4 anos em 1940 para 82,4 em 2023. No mundo, passou de cerca de 32 anos em 1900 para 73,2. As descidas bruscas são anos de fome ou de epidemia.
+      tipo: decimal
+      unidade: Anos de vida
+      inicio: 1751
+      vistas: [1850, 1900, 1940]
+      marcos:
+        - { ano: 1773, nome: Fome e disenteria na Suécia }
+        - { ano: 1809, nome: Epidemias na Suécia }
+        - { ano: 1918, nome: Gripe pneumónica }
+        - { ano: 1960, nome: "Grande fome na China, visível na linha do mundo" }
+        - { ano: 2020, nome: Pandemia de Covid-19 }
+      series:
+        - { id: portugal, nome: Portugal, inicio: 1940, valores: [51.4, 48, 49.8, 51.1, 52.4, 53.8, 53.8, 55.9, 56.7, 55.4, 58.5, 58.7, 59.8, 61.1, 62.2, 61.4, 61.2, 61.4, 63.7, 62.9, 64.1, 62.8, 64.3, 64.9, 65.1, 66.1, 65.6, 66.5, 66.8, 66.4, 67.1, 66.8, 69.2, 68.6, 69.1, 68.8, 69.1, 70.3, 70.8, 71.6, 71.7, 71.9, 72.7, 72.7, 72.9, 73.2, 73.6, 74.1, 74.1, 74.7, 74.3, 74.2, 74.9, 74.8, 75.7, 75.5, 75.5, 75.9, 76.1, 76.3, 76.8, 77.2, 77.4, 77.6, 78.4, 78.3, 79.1, 79.3, 79.6, 79.8, 80.1, 80.6, 80.6, 80.9, 81.3, 81.3, 81.4, 81.7, 81.6, 82, 81.4, 81.4, 81.2, 82.4] }
+        - { id: suecia, nome: Suécia, inicio: 1751, valores: [38.4, 35.4, 39.7, 37.5, 36.6, 36.2, 33.8, 32.9, 38.2, 39.7, 37.8, 32.5, 30.5, 36.3, 36, 38.1, 38.2, 35, 34.7, 36.7, 35.4, 27.7, 18, 40.6, 38.1, 41.5, 38.1, 35.6, 32.8, 42.7, 37.8, 36.7, 33.7, 31.4, 33.5, 37.9, 40.3, 36.8, 31.2, 33.6, 38.5, 39.8, 39.6, 40.4, 36.5, 38.9, 40.4, 41.3, 39.3, 32.2, 36.9, 40.2, 40.2, 39.7, 41, 36.2, 38.8, 30.2, 26.9, 32, 34.6, 35.1, 36.5, 38.6, 40.5, 41.8, 40.3, 40, 37, 40.2, 38.2, 42.8, 45.2, 45, 45.3, 43.1, 42.7, 37.8, 36.2, 41, 39, 40.9, 42.5, 38.5, 47.1, 45.1, 39.6, 40, 39.9, 44, 45.1, 42.8, 42.8, 44, 46, 42, 40.1, 45.1, 44.5, 44.7, 43.6, 41.4, 40, 44.5, 43.1, 42.1, 34.6, 42, 44.3, 48.5, 47.2, 42.7, 45.5, 44.8, 45.5, 44.8, 46.3, 43.3, 41, 45, 48.9, 49.9, 48.6, 44.1, 44.5, 44.8, 46.1, 46.8, 49, 47.7, 48.4, 48.4, 48.8, 49, 48.8, 50.5, 51.4, 52.2, 52.2, 50.4, 51, 50.5, 51.2, 51.9, 54, 53.3, 54, 54.6, 50.9, 52.2, 52.9, 54.7, 55, 55.3, 54.4, 56.6, 56.9, 56.3, 58.3, 57.7, 58, 57.7, 58.6, 58.1, 57.1, 58.1, 58.8, 49.7, 56.4, 58.9, 61, 61.1, 62.9, 61.9, 62.5, 62.7, 61.6, 62.2, 62.3, 63.2, 62.7, 63.9, 64.8, 65, 64.9, 64.6, 64.6, 65.5, 66.4, 66.7, 67, 69, 68.7, 67.7, 68.3, 69.5, 69.5, 70.7, 70.8, 71.1, 71.4, 71.8, 71.9, 72.4, 72.6, 72.7, 72.5, 73.2, 73.4, 73, 73.5, 73.4, 73.5, 73.7, 73.9, 74.1, 74.1, 74, 74.1, 74.7, 74.6, 74.7, 74.9, 75, 75, 75, 75.4, 75.5, 75.5, 75.7, 76, 76.3, 76.6, 76.8, 76.7, 77, 77.1, 77, 77.7, 77.6, 77.7, 78.1, 78.1, 78.7, 78.8, 79, 79.3, 79.4, 79.5, 79.7, 79.8, 79.9, 80.2, 80.5, 80.6, 80.8, 81, 81.1, 81.4, 81.5, 81.8, 81.7, 81.9, 82.2, 82.2, 82.3, 82.4, 82.5, 83.1, 82.4, 83, 83, 83.3] }
+        - { id: mundo, nome: Mundo, inicio: 1950, antes: [[1770, 28.5], [1800, 28.5], [1820, 29], [1850, 29.3], [1870, 29.7], [1900, 32], [1913, 34.1]], valores: [46.4, 47.1, 48.2, 48.8, 49.7, 50.2, 50.7, 51.1, 51.6, 49.6, 47.8, 50.3, 53.2, 53.7, 54.3, 54, 54.6, 55.1, 55.6, 56, 56.3, 56, 57.2, 57.7, 58.1, 58.3, 58.6, 59.2, 59.5, 60.2, 60.5, 60.9, 61.3, 61.5, 61.9, 62.2, 62.7, 63.2, 63.4, 63.8, 64, 64.1, 64.3, 64.4, 64.3, 64.9, 65.2, 65.5, 65.7, 66, 66.4, 66.8, 67.1, 67.4, 67.7, 68.1, 68.6, 69, 69.3, 69.7, 70.1, 70.4, 70.8, 71.1, 71.4, 71.6, 71.9, 72.1, 72.4, 72.6, 71.9, 70.9, 72.6, 73.2] }
+      nota: "Diz quantos anos viveria um bebé se, em cada idade, o risco de morrer fosse sempre o desse ano. Não é a idade a que as pessoas morriam: muitas mortes eram de crianças. Antes de 1950, os valores do mundo são estimativas para sete anos soltos. Para Portugal, a série anual começa em 1940."
+      fontes: [owid-vida, onu, fomes]
+    - id: mortalidade-infantil
+      titulo: Mortalidade infantil desde 1751
+      leitura: Na Suécia, em 1751, morriam 186 em cada mil bebés antes de fazerem um ano. Em 2025 foram 1,8. Em Portugal, eram 164,1 em 1920, 77,5 em 1960 e 3,0 em 2024. No mundo, a taxa desceu de 138,1 em 1950 para 27,3 em 2023.
+      tipo: decimal
+      unidade: Mortes antes de 1 ano, por mil nascimentos
+      inicio: 1751
+      vistas: [1850, 1910, 1960]
+      marcos:
+        - { ano: 1773, nome: Fome e disenteria na Suécia }
+        - { ano: 1801, nome: A Suécia começa a vacinar contra a varíola }
+        - { ano: 1911, nome: Registo de nascimentos obrigatório em Portugal }
+        - { ano: 1965, nome: Programa Nacional de Vacinação em Portugal }
+        - { ano: 1979, nome: Serviço Nacional de Saúde em Portugal }
+      series:
+        - { id: portugal, nome: Portugal, inicio: 1960, antes: [[1910, 133.9], [1915, 148.2], [1920, 164.1], [1925, 132.1], [1930, 143.6], [1935, 148.7], [1940, 126.1], [1945, 114.9], [1950, 94.1], [1955, 90.1]], valores: [77.5, 88.8, 78.6, 73.1, 69, 64.9, 64.7, 59.2, 61.1, 55.8, 55.5, 51.9, 41.4, 44.8, 37.9, 38.9, 33.4, 30.3, 29.1, 26, 24.3, 21.8, 19.8, 19.2, 16.7, 17.8, 15.8, 14.2, 13, 12.1, 10.9, 10.8, 9.2, 8.6, 7.9, 7.4, 6.8, 6.4, 6, 5.6, 5.5, 5, 5, 4.1, 3.8, 3.5, 3.3, 3.4, 3.3, 3.6, 2.5, 3.1, 3.4, 2.9, 2.9, 2.9, 3.2, 2.7, 3.3, 2.8, 2.4, 2.4, 2.6, 2.5, 3] }
+        - { id: suecia, nome: Suécia, inicio: 1751, valores: [186, 222.3, 189.5, 205.6, 225.4, 219.9, 220.9, 208.7, 189.7, 179.2, 208.9, 239.2, 240.3, 207.3, 212.3, 208.7, 198.7, 219.5, 216.7, 208.9, 210.9, 239.3, 285.9, 166.4, 184.7, 173.8, 195.1, 211.3, 214.7, 164, 192.4, 187.7, 202.4, 195.3, 192.6, 202, 186.7, 207.2, 223.6, 208.6, 187.3, 192.8, 199.9, 180.6, 202.4, 193.2, 195.8, 183.7, 190.7, 239.7, 204.2, 182.3, 184.3, 185.4, 175.5, 229.5, 187.8, 219.8, 232, 192.8, 193.9, 203.6, 198.4, 195.1, 169.8, 183.5, 178.8, 168.7, 183.1, 163.4, 178, 164.2, 147.5, 155.8, 154, 171.6, 160.6, 170.3, 194, 180.5, 198.3, 166, 159.4, 173.5, 142.5, 152.6, 194.9, 175.9, 164.2, 145.6, 159.2, 161.8, 159.4, 140.8, 148.6, 163.1, 173.2, 141, 141.7, 146.2, 152.1, 162.5, 161, 126.2, 144.9, 144.8, 165.4, 142.7, 143.1, 123.8, 137.3, 139.3, 132.6, 136.7, 135.1, 126.9, 140.1, 168.3, 145.8, 131.9, 113.7, 128.3, 128.8, 146.7, 148.9, 140.2, 125.5, 134.2, 111.2, 120.7, 112.8, 124.6, 115.7, 113.2, 114.3, 111.2, 103.1, 100.3, 107.2, 103.1, 107.9, 109.2, 101.2, 100.9, 94.7, 103.3, 98.6, 90.8, 111.7, 98.5, 103, 86.3, 92.8, 84.4, 88.3, 81, 76.8, 85.4, 72.2, 75.2, 72, 70.9, 69.7, 72.9, 75.8, 69.7, 64.5, 64.6, 69.6, 63.3, 64, 62.5, 56.2, 60.3, 55.7, 56, 59.8, 58.8, 58.5, 54.7, 56.6, 50.7, 49.5, 47.2, 45.9, 43.4, 45.2, 42.5, 39.5, 39.2, 37, 29.3, 28.9, 31.1, 29.9, 26.5, 25.4, 23.2, 23.3, 21, 21.6, 20, 18.7, 18.7, 17.4, 17.3, 17.8, 15.9, 16.6, 16.6, 15.8, 15.4, 15.4, 14.2, 13.3, 12.6, 12.8, 13.1, 11.7, 11, 11.1, 10.8, 9.9, 9.6, 8.6, 8.3, 8.1, 7.8, 7.5, 6.9, 6.9, 6.8, 7, 6.4, 6.8, 5.9, 6.1, 5.8, 5.8, 6, 6.2, 5.3, 4.8, 4.5, 4.2, 4, 3.6, 3.5, 3.4, 3.4, 3.6, 3.3, 3.1, 3.1, 2.4, 2.8, 2.5, 2.5, 2.5, 2.5, 2.1, 2.6, 2.7, 2.2, 2.5, 2.5, 2.4, 2, 2.1, 2.4, 1.9, 2.2, 2.1, 2, 1.8] }
+        - { id: mundo, nome: Mundo, inicio: 1950, valores: [138.1, 136, 132.7, 130.1, 127.7, 124.8, 121.9, 120, 117.7, 125.7, 131.8, 121.5, 110.2, 107.7, 106.1, 106.4, 104.9, 103.1, 100.2, 98.3, 96.9, 96.1, 93.6, 92.1, 90.9, 89.6, 88.1, 86.4, 84.7, 82.5, 80.6, 78.7, 76.6, 76.1, 74.6, 72.9, 70.8, 68.6, 68, 66.2, 64.9, 64.9, 64.1, 62.9, 62, 60.8, 59.6, 58.3, 57.1, 55.5, 53.7, 52.2, 50.6, 48.8, 47.2, 45.4, 43.7, 42, 40.4, 39.1, 37.7, 36.8, 35, 33.9, 32.9, 32.1, 31.1, 30.3, 29.7, 29.2, 28.7, 28.4, 28.2, 27.3] }
+      nota: "Em Portugal, há um valor de cinco em cinco anos até 1955 e um por ano desde 1960. Todos vêm do INE. O de 1910 é menos seguro, porque o registo de nascimentos só foi obrigatório em 1911. A mortalidade antes dos 5 anos é outra medida: no mundo, era de cerca de 43% em 1800 e de 3,7% em 2024."
+      fontes: [suecia-mortes, historia-populacao, eurostat-infantil, onu, owid-criancas, registo, fomes, ager, pnv, sns]
+  fatores:
+    titulo: O que se sabe sobre as causas
+    intro: Duas coisas que acontecem ao mesmo tempo podem não ser causa uma da outra. Juntamos estudos que mediram o efeito de uma medida, e dizemos onde e quando. Os resultados não se somam, porque tratam de países, épocas e idades diferentes.
+    grupos:
+      - titulo: Menos mortes de crianças
+        pontos:
+          - texto: Os dois gráficos estão ligados por um cálculo. Em Portugal, de 1940 a 1980, a descida das mortes antes dos 15 anos explica 68% do aumento da esperança de vida dos homens e 63% do das mulheres. Só o primeiro ano de vida explica 38% e 35%. As percentagens são contas nossas com os valores do estudo.
+            fontes: [analise-social]
+          - texto: Nos anos 90, foi a descida das mortes a partir dos 60 anos que mais contou. Explica 46% do aumento nos homens e 60% nas mulheres.
+            fontes: [analise-social]
+      - titulo: Vacinas
+        pontos:
+          - texto: Na Suécia, a mortalidade infantil desceu mais, depois da vacina, nos condados onde a varíola matava mais. Segundo o estudo, uma diferença típica entre condados corresponde a menos 20 mortes por mil nascimentos, e a lei de 1816 a menos 5.
+            fontes: [ager]
+          - texto: No mundo, desde 1974, as vacinas explicam 40% da descida da mortalidade infantil e evitaram 154 milhões de mortes. É um cálculo com modelos, que compara com um mundo sem vacinas.
+            fontes: [lancet-vacinas]
+      - titulo: Água tratada
+        pontos:
+          - texto: Os estudos não concordam. Um, de 2005, atribui à água filtrada e com cloro três quartos da descida da mortalidade infantil nas grandes cidades dos Estados Unidos, no início do século XX.
+            fontes: [cutler-miller]
+          - texto: Outro, de 2022, com 25 cidades e dados de 1900 a 1940, associa a filtração a uma descida de 11% a 12% da mortalidade infantil. Não encontra efeito no cloro, no tratamento dos esgotos ou nas regras para o leite.
+            fontes: [anderson]
+      - titulo: Medicamentos
+        pontos:
+          - texto: Nos Estados Unidos, de 1937 a 1943, as sulfamidas reduziram as mortes de mães entre 24% e 36% e as mortes por pneumonia entre 17% e 32%. A esperança de vida subiu entre 0,4 e 0,7 anos por causa delas.
+            fontes: [sulfamidas]
+      - titulo: Partos e cuidados de saúde
+        pontos:
+          - texto: Em Portugal, 18,4% dos partos eram em hospitais em 1960 e 92,3% em 1988. Nesses anos, a mortalidade infantil desceu de 77,5 para 13,0 por mil. É uma associação, e não mede o efeito dos partos no hospital.
+            fontes: [ffms, eurostat-infantil]
+          - texto: As mortes no primeiro mês de vida desceram de 7,0 por mil em 1990, ano da reforma das maternidades, para 3,4 em 2000. Já tinham descido antes, de 15,5 em 1980.
+            fontes: [perinatal]
+      - titulo: Instrução das mulheres
+        pontos:
+          - texto: Um estudo de 175 países atribui à maior instrução das mulheres 51% da descida das mortes antes dos 5 anos, entre 1970 e 2009. Tem em conta o rendimento por pessoa e o VIH.
+            fontes: [gakidou]
+  fontes:
+    - { id: owid-vida, entidade: Our World in Data, titulo: "Esperança de vida, com dados da Human Mortality Database, de Riley e da ONU", data: "2025", url: "https://ourworldindata.org/grapher/life-expectancy", tipo: secundaria }
+    - { id: onu, entidade: ONU, titulo: "World Population Prospects 2024, indicadores demográficos", data: "2024", url: "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz", tipo: primaria }
+    - { id: fomes, entidade: Universidade de Lund, titulo: "Famines in the Nordic countries, AD 536 - 1875", data: "2015", url: "https://lup.lub.lu.se/record/8001054", tipo: primaria }
+    - { id: suecia-mortes, entidade: Instituto de estatística da Suécia (SCB), titulo: "Mortes no primeiro ano de vida por mil nascimentos, 1749 a 2025", data: março de 2026, url: "https://www.statistikdatabasen.scb.se/goto/en/ssd/LevandeFodda", tipo: primaria }
+    - { id: historia-populacao, entidade: CEPESE e Edições Afrontamento, titulo: "História da População Portuguesa, página 426, com dados do INE", data: "2008", url: "https://cepese.pt/portal/pt/publicacoes/obras/historia-da-populacao-portuguesa", tipo: secundaria }
+    - { id: eurostat-infantil, entidade: Eurostat, titulo: "Mortalidade infantil (demo_minfind)", data: novembro de 2026, url: "https://ec.europa.eu/eurostat/databrowser/view/demo_minfind/default/table?lang=en", tipo: primaria }
+    - { id: owid-criancas, entidade: Our World in Data, titulo: "Mortalidade antes dos 5 anos, com dados da Gapminder e da ONU", data: "2025", url: "https://ourworldindata.org/grapher/child-mortality", tipo: secundaria }
+    - { id: registo, entidade: Human Mortality Database, titulo: "Notas sobre os dados de Portugal", url: "https://www.mortality.org/File/GetDocument/hmd.v6/PRT/Public/InputDB/PRTcom.pdf", tipo: secundaria }
+    - { id: ager, entidade: "Ager, Hansen e Jensen", titulo: "Fertility and early-life mortality: Evidence from smallpox vaccination in Sweden", data: julho de 2014, url: "https://mpra.ub.uni-muenchen.de/57650/1/MPRA_paper_57650.pdf", tipo: primaria }
+    - { id: pnv, entidade: Direção-Geral da Saúde, titulo: "Programa Nacional de Vacinação", url: "https://www.dgs.pt/paginas-de-sistema/saude-de-a-a-z/programa-nacional-de-vacinacao.aspx", tipo: primaria }
+    - { id: sns, entidade: Imprensa Nacional, titulo: "O essencial sobre o Serviço Nacional de Saúde", data: "2024", url: "https://imprensanacional.pt/wp-content/uploads/2024/09/O-essencial-sobre-o-Servico-Nacional-de-Saude_IN.pdf", tipo: secundaria }
+    - { id: analise-social, entidade: Análise Social, titulo: "A diferença de esperança de vida entre homens e mulheres: Portugal de 1940 a 2007, quadro 4", data: "2010", url: "https://revistas.rcaap.pt/analisesocial/article/download/23665/17640/90497", tipo: primaria }
+    - { id: lancet-vacinas, entidade: The Lancet, titulo: "Contribution of vaccination to improved survival and health: modelling 50 years of the Expanded Programme on Immunization", data: "2024", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11140691/", tipo: primaria }
+    - { id: cutler-miller, entidade: Demography, titulo: "The role of public health improvements in health advances: the twentieth-century United States, resumo", data: "2005", url: "https://europepmc.org/article/MED/15782893", tipo: primaria }
+    - { id: anderson, entidade: American Economic Journal, titulo: "Reexamining the Contribution of Public Health Efforts to the Decline in Urban Mortality, resumo", data: "2022", url: "https://www.aeaweb.org/articles?id=10.1257/app.20190034", tipo: primaria }
+    - { id: sulfamidas, entidade: American Economic Journal, titulo: "Modern Medicine and the Twentieth Century Decline in Mortality: Evidence on the Impact of Sulfa Drugs, resumo", data: "2010", url: "https://www.aeaweb.org/articles?id=10.1257/app.2.2.118", tipo: primaria }
+    - { id: ffms, entidade: Fundação Francisco Manuel dos Santos, titulo: "Mortalidade infantil em Portugal, 1988 a 2008", url: "https://ffms.pt/sites/default/files/2022-08/mortalidade-infantil-em-portugal_0.pdf", tipo: secundaria }
+    - { id: perinatal, entidade: Italian Journal of Pediatrics, titulo: "The Portuguese experience on regionalisation of perinatal care", data: "2014", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4205787/", tipo: primaria }
+    - { id: gakidou, entidade: The Lancet, titulo: "Increased educational attainment and its effect on child mortality in 175 countries between 1970 and 2009, resumo", data: "2010", url: "https://europepmc.org/article/MED/20851260", tipo: primaria }

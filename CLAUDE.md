@@ -67,6 +67,8 @@ Uma categoria diz de que área é o artigo. Uma temática responde a perguntas s
 - Uma temática não tem índice, nem contagem por pessoa.
 - `numeros` (opcional) junta dados que não vêm de artigos verificados: gráficos interativos (`graficos`), explicações em debate (`explicacoes`) e factos por fator (`fatores`). O formato está em `src/lib/esquema-numeros.ts`. Fica em secções próprias, sem classificação. As `respostas` continuam a usar só as verificações ligadas.
   - Cada gráfico e cada ponto têm fonte, e um gráfico precisa de uma primária. Abre todas as fontes. Não uses valores lidos num gráfico ou num excerto de pesquisa.
+  - Uma série pode ter o seu `inicio` e anos soltos antes dele (`antes`, como `[1910, 133.9]`), se não há um valor por ano. Não inventes os anos em falta: o gráfico mostra o último valor com o ano escrito. `vistas` são outros anos para começar o gráfico.
+  - `marcos` assinala até seis datas no gráfico, com número. Não dizem a causa. O efeito medido por um estudo vai para `fatores`, com o país, a época e os estudos que discordam.
   - Usa a mesma série em todos os anos. A `leitura` descreve o que se vê, sem dizer a causa.
   - Em `explicacoes`, todas têm a mesma estrutura: o que se diz, o que mostram os dados e o que falta saber. Não escolhas uma. Separa o domicílio fiscal da nacionalidade, e «empresas» de «fundos».
   - As linhas distinguem-se pelo traço e pelo nome, sem cor. O gráfico está em `src/scripts/evolucao.ts` e as contas em `src/lib/evolucao.ts`.

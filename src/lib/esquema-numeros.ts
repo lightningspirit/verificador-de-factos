@@ -6,6 +6,9 @@ const texto = z.string().trim().min(1);
 const fontes = z.array(texto).min(1);
 const { verificadoEm, dadosAte, modelo, fontes: listaFontes } = esquemaVerificacao.shape;
 
+const ultimoAno = (g: { inicio: number; series: { inicio?: number; valores: number[] }[] }) =>
+  Math.max(...g.series.map((s) => (s.inicio ?? g.inicio) + s.valores.length - 1));
+
 export const esquemaGrafico = z
   .strictObject({
     id: z.string().regex(/^[a-z0-9-]+$/),
@@ -13,14 +16,30 @@ export const esquemaGrafico = z
     /** O que se vê no gráfico, sem dizer a causa. */
     leitura: texto.max(360),
     /** `indice` compara a subida desde um ano à escolha. Os outros mostram o valor de cada ano. */
-    tipo: z.enum(['indice', 'percentagem', 'numero']),
+    tipo: z.enum(['indice', 'percentagem', 'numero', 'decimal']),
     unidade: texto.max(80),
-    /** Primeiro ano das séries. */
-    inicio: z.int().min(1900),
+    /** Primeiro ano do gráfico. */
+    inicio: z.int().min(1700),
     /** Só num índice: o ano que vale 100 ao abrir a página. */
     base: z.int().optional(),
+    /** Outros anos em que o gráfico pode começar. Não se usa num índice, que já tem a escolha da base. */
+    vistas: z.array(z.int()).min(1).max(4).optional(),
+    /** Datas assinaladas no gráfico, com número. Não dizem que uma coisa causou a outra. */
+    marcos: z.array(z.strictObject({ ano: z.int(), nome: texto.max(70) })).min(1).max(6).optional(),
     /** A primeira série é a principal. */
-    series: z.array(z.strictObject({ id: z.string().regex(/^[a-z0-9-]+$/), nome: texto.max(50), valores: z.array(z.number().positive()).min(5) })).min(1),
+    series: z
+      .array(
+        z.strictObject({
+          id: z.string().regex(/^[a-z0-9-]+$/),
+          nome: texto.max(50),
+          /** Primeiro ano de `valores`, se a série não começa com o gráfico ou não acaba com as outras. */
+          inicio: z.int().optional(),
+          /** Anos soltos antes de `inicio`, como `[ano, valor]`, quando não há um valor por ano. */
+          antes: z.array(z.tuple([z.int(), z.number().positive()])).min(1).optional(),
+          valores: z.array(z.number().positive()).min(5),
+        }),
+      )
+      .min(1),
     /** Com muitas séries, o leitor escolhe uma para comparar com a principal. É a que vem escolhida ao abrir. */
     comparar: texto.optional(),
     nota: texto.max(420),
@@ -29,14 +48,35 @@ export const esquemaGrafico = z
   .superRefine((g, ctx) => {
     const erro = (message: string) => ctx.addIssue({ code: 'custom', message: `Gráfico «${g.id}»: ${message}` });
     const ids = g.series.map((s) => s.id);
-    const anos = g.series[0].valores.length;
+    const proprias = g.series.filter((s) => s.inicio !== undefined);
+    const comuns = g.series.filter((s) => s.inicio === undefined);
+    const fim = ultimoAno(g);
+    const anos = fim - g.inicio + 1;
     if (new Set(ids).size !== ids.length) erro('há séries com o mesmo id');
-    if (g.series.some((s) => s.valores.length !== anos)) erro('as séries não têm todas o mesmo número de anos');
+    if (comuns.some((s) => s.valores.length !== comuns[0].valores.length)) erro('as séries não têm todas o mesmo número de anos');
     if ((g.tipo === 'indice') !== (g.base !== undefined)) erro('só um índice tem ano de base, e precisa dele');
     if (g.base !== undefined && (g.base < g.inicio || g.base > g.inicio + anos - 4)) erro('o ano de base não está nos dados');
+    if (g.tipo === 'indice' && (proprias.length > 0 || g.vistas)) erro('num índice, todas as séries têm os mesmos anos');
+    if (Math.min(...g.series.map((s) => s.antes?.[0][0] ?? s.inicio ?? g.inicio)) !== g.inicio) erro('nenhuma série começa no primeiro ano do gráfico');
+    for (const s of g.series) {
+      const soltos = (s.antes ?? []).map(([ano]) => ano);
+      if (soltos.some((ano, i) => ano >= (s.inicio ?? g.inicio) || ano <= (soltos[i - 1] ?? g.inicio - 1))) erro(`os anos soltos da série «${s.id}» não estão por ordem, antes do início dela`);
+    }
+    if (g.vistas?.some((a) => a <= g.inicio || a > fim - 4)) erro('há uma vista fora dos dados');
+    if (g.marcos?.some((m, i, l) => m.ano < g.inicio || m.ano > fim || m.ano <= (l[i - 1]?.ano ?? 0))) erro('os marcos não estão por ordem, dentro dos dados');
     if (g.comparar !== undefined && !ids.slice(1).includes(g.comparar)) erro(`a série «${g.comparar}» não existe`);
     if (g.comparar === undefined && g.series.length > 3) erro('com mais de três séries, indique qual se compara');
-  });
+  })
+  // A partir daqui, todas as séries têm uma casa por ano. Um ano sem dados fica a null.
+  .transform((g) => ({
+    ...g,
+    series: g.series.map(({ inicio = g.inicio, antes = [], ...s }) => {
+      const valores: (number | null)[] = Array(ultimoAno(g) - g.inicio + 1).fill(null);
+      for (const [ano, valor] of antes) valores[ano - g.inicio] = valor;
+      s.valores.forEach((valor, i) => (valores[inicio - g.inicio + i] = valor));
+      return { ...s, valores };
+    }),
+  }));
 export type Grafico = z.infer<typeof esquemaGrafico>;
 
 const pontos = z.array(z.strictObject({ texto: texto.max(420), fontes })).min(1);

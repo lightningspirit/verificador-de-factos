@@ -1,0 +1,119 @@
+titulo: Proença diz que estudos apontam para muito mais nos direitos TV, mas não os identifica
+tema: Desporto
+verificadoEm: 2027-01-02
+resumo: >-
+  A citação e o calendário da centralização estão certos. Pedro Proença escreve que o produto «pode valer muito mais
+  do que as projeções atuais», com base em estudos independentes e na direção da Liga, mas não identifica estudo
+  nem valor. Não encontrámos nenhum dos dois apoios, e um estudo publicado em dezembro aponta para menos.
+artigo:
+  titulo: Presidente da FPF acha que a centralização TV «pode valer mais que as projeções atuais»
+  autor: A Bola
+  orgao: SAPO
+  publicadoEm: 2027-01-02
+  url: https://sapo.pt/artigo/presidente-da-fpf-acha-que-a-centralizacao-tv-pode-valer-mais-que-as-projecoes-atuais-6b38c3e0a27590ca0e8e6bdb
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: Notícia lida no SAPO e artigo de opinião original lido no Record em 2 de janeiro de 2027.
+dadosAte: 2027-01-02
+limites:
+  - A frase «pode valer muito mais do que as projeções atuais» é uma previsão. Não a classificámos. Classificámos os apoios que o autor indica.
+  - A Liga não divulga a sua estimativa atual. Os 220 a 225 milhões por época são valores noticiados.
+  - Não encontrar um estudo não prova que não exista.
+  - Não conseguimos abrir o texto no O Jogo. O site recusou o acesso.
+pessoas:
+  - nome: Pedro Proença
+    cargo: presidente da FPF
+    data: 2027-01-02
+afirmacoes:
+  - texto: O presidente da FPF acha que a centralização TV «pode valer mais que as projeções atuais»
+    citado: Pedro Proença
+    classificacao: confirmada
+    explicacao: >-
+      A posição está bem atribuída. A frase original é mais forte: «pode valer muito mais do que as projeções atuais».
+      O título omite a palavra «muito».
+    fontes: [record-coluna]
+    central: true
+  - texto: A centralização entra na reta final antes da aplicação do decreto-lei
+    citado: Pedro Proença
+    classificacao: confirmada
+    explicacao: >-
+      O decreto-lei de 2021 impõe a venda conjunta para as épocas depois de 2027/28. A Autoridade da Concorrência deu
+      parecer favorável ao modelo em junho de 2026 e o concurso para a produção audiovisual abriu em 2 de dezembro.
+      O Benfica contesta o processo em tribunal.
+    fontes: [dre, eco-adc, liga-processo, liga-clubes]
+    destaque: true
+  - texto: A FPF não está envolvida na condução do processo
+    citado: Pedro Proença
+    classificacao: confirmada
+    explicacao: >-
+      A Liga conduz o processo. A FPF não está fora dele: por lei, a proposta é conjunta, e a FPF aprovou o modelo
+      por unanimidade.
+    fontes: [liga-clubes, dre, record-coluna]
+  - texto: Estudos independentes dizem que a centralização pode valer muito mais do que as projeções atuais
+    citado: Pedro Proença
+    classificacao: nao-verificavel
+    explicacao: >-
+      O autor não identifica os estudos. Não encontrámos nenhum, independente, com essa conclusão. Um estudo do
+      economista Pedro Brinca, de dezembro de 2026, considera mais provável um valor de 105 milhões de euros, abaixo
+      dos 225 milhões atribuídos à Liga.
+    fontes: [record-coluna, brinca]
+    destaque: true
+  - texto: A direção da Liga Portugal reconhece que pode valer muito mais do que as projeções atuais
+    citado: Pedro Proença
+    classificacao: nao-verificavel
+    explicacao: >-
+      Não encontrámos essa posição. Em 4 de dezembro, a Liga referiu interesse de operadores, mas recusou divulgar
+      estimativas. Em 15 de dezembro, o presidente da Liga disse querer um valor que surpreenda os clubes, sem o
+      comparar com projeções.
+    fontes: [record-coluna, liga-processo, abola-teixeira]
+  - texto: Proença publicou o artigo nos três diários desportivos com edição em papel
+    classificacao: nao-verificavel
+    explicacao: >-
+      O texto está no Record, e a notícia é de A Bola. Não conseguimos abrir o O Jogo e não vimos as edições em papel.
+    fontes: [record-coluna]
+fontes:
+  - id: record-coluna
+    entidade: Record
+    titulo: Margem para crescer em conjunto, artigo de opinião de Pedro Proença
+    data: 2 de janeiro de 2027
+    url: https://www.record.pt/opiniao/detalhe/margem-para-crescer-em-conjunto
+    tipo: primaria
+  - id: dre
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 22-B/2021, comercialização dos direitos de transmissão
+    data: 22 de março de 2021
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-b-2021-159869156
+    tipo: primaria
+  - id: liga-processo
+    entidade: Liga Portugal
+    titulo: 'Centralização dos direitos audiovisuais: um processo rigoroso, profissional e apoiado pela esmagadora maioria dos clubes'
+    data: 4 de dezembro de 2026
+    url: https://www.ligaportugal.pt/news/29250/centralizacao-dos-direitos-audiovisuais:-um-processo-rigoroso-profissional-e-apoiado-pela-esmagadora-maioria-dos-clubes
+    tipo: primaria
+  - id: liga-clubes
+    entidade: Liga Portugal
+    titulo: Liga Portugal e Sociedades Desportivas reafirmam compromisso total com a centralização dos direitos audiovisuais
+    url: https://www.ligaportugal.pt/news/29353/liga-portugal-e-sociedades-desportivas-reafirmam-compromisso-total-com-a-centralizacao-dos-direitos-audiovisuais
+    tipo: primaria
+  - id: eco-adc
+    entidade: ECO
+    titulo: Autoridade da Concorrência dá «luz verde» à centralização dos direitos televisivos no futebol
+    data: 19 de junho de 2026
+    url: https://eco.sapo.pt/2026/06/19/autoridade-da-concorrencia-da-luz-verde-a-centralizacao-dos-direitos-televisivos-no-futebol/
+    tipo: secundaria
+  - id: brinca
+    entidade: 24 Notícias
+    titulo: Benfica, FC Porto e Sporting podem perder 35 a 46 milhões por ano com a centralização
+    data: 22 de dezembro de 2026
+    url: https://24noticias.sapo.pt/desporto/artigos/benfica-fc-porto-e-sporting-podem-perder-35-a-46-milhoes-por-ano-com-a-centralizacao-dos-direitos-televisivos
+    tipo: secundaria
+  - id: abola-teixeira
+    entidade: A Bola
+    titulo: 'Reinaldo Teixeira e a centralização: «Posição do Benfica não me agrada nada»'
+    data: 15 de dezembro de 2026
+    url: https://www.abola.pt/noticias/reinaldo-teixeira-e-a-centralizacao-posicao-do-benfica-nao-me-agrada-nada-2026121513351589146
+    tipo: secundaria

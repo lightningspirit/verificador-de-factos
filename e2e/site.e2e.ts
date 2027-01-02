@@ -270,3 +270,12 @@ test('partilha: cada página indica uma imagem que existe e dados estruturados v
     if (dados) expect(JSON.parse(dados)['@graph'].length, link).toBeGreaterThan(0);
   }
 });
+
+test('o menu cabe numa linha no telemóvel, com a etiqueta «novo»', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 700 });
+  await page.goto('/');
+  const menu = page.getByRole('navigation', { name: 'Principal' });
+  await expect(menu.getByRole('link', { name: 'Mitos novo' })).toBeVisible();
+  const topos = await menu.getByRole('link').evaluateAll((links) => links.map((a) => (a as HTMLElement).offsetTop));
+  expect(new Set(topos).size).toBe(1);
+});

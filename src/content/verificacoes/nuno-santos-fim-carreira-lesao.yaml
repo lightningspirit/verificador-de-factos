@@ -1,9 +1,9 @@
-titulo: 'Fim de carreira de Nuno Santos: lesão, datas, jogos e títulos batem certo'
+titulo: 'Fim de carreira de Nuno Santos: os «26 meses parado» incluem jogos em 2026'
 tema: Desporto
 verificadoEm: 2027-01-02
 resumo: >-
-  Não encontrámos erros. A lesão, os oito jogos seguintes e os quatro títulos de campeão estão certos. Os 26 meses
-  contam o tempo desde a lesão: nesse período, o jogador ainda competiu entre fevereiro e maio de 2026.
+  Um erro de contexto: o jogador não esteve parado 26 meses. Esse é o tempo desde a lesão, e nele ainda competiu
+  entre fevereiro e maio de 2026. A lesão, os oito jogos seguintes e os quatro títulos de campeão estão certos.
 artigo:
   titulo: 'A brutal honestidade de Nuno Santos depois do adeus ao futebol: “Estou sem rumo em termos psicológicos”'
   autor: Expresso
@@ -44,12 +44,13 @@ afirmacoes:
       São oito jogos na equipa principal, em 2026. Fez ainda um jogo pela equipa B, em 1 de fevereiro.
     fontes: [sapo-adeus, rtp-regresso]
   - texto: Esteve parado durante 26 meses
-    classificacao: confirmada
+    classificacao: enganadora
     explicacao: >-
-      Da lesão ao anúncio passaram quase 26 meses, mas não esteve sempre parado. Voltou em 1 de fevereiro de 2026,
-      parou de novo em março com uma lesão muscular e o último jogo foi em 4 de maio. Sem competir, foram cerca de 24
-      meses, pela nossa conta. A diferença é de cerca de 8%, dentro da margem de 10%, e a conclusão não muda.
-    fontes: [rtp-regresso, abola-marco, abola-recaida, nm-perfil]
+      Da lesão ao anúncio passaram quase 26 meses, mas não esteve sempre parado. A primeira paragem foi de cerca de
+      15 meses. Voltou em 1 de fevereiro de 2026 e jogou oito vezes pela equipa principal, até 4 de maio. Os 26 meses
+      medem o tempo desde a lesão, e não o tempo sem jogar.
+    fontes: [rtp-regresso, sapo-adeus, abola-marco, abola-recaida, nm-perfil]
+    destaque: true
   - texto: Chegou ao Sporting em 2020, vindo do Rio Ave
     classificacao: confirmada
     explicacao: O Rio Ave anunciou a transferência em 21 de agosto de 2020.

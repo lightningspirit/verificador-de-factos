@@ -1,8 +1,8 @@
 pergunta: As vacinas causam autismo?
 ideia: As vacinas que se dão às crianças podem causar autismo.
 tema: Ciência
-verificadoEm: 2027-01-01
-dadosAte: 2027-01-01
+verificadoEm: 2027-01-02
+dadosAte: 2027-01-02
 modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
 versaoMetodo: "1.3"
 classificacao: incorreta
@@ -21,10 +21,59 @@ verdade:
 origem:
   texto: Em 1998, um estudo com 12 crianças, na revista The Lancet, sugeriu que a vacina MMR podia causar autismo. Causou alarme em vários países, e alguns pais deixaram de vacinar os filhos. A revista retirou-o em 2010.
   fontes: [lancet, retirado, pbs]
+cronologia:
+  titulo: "Cronologia: estudos, afirmações e artigos retirados"
+  intro: "Em 1998, um estudo com 12 crianças lançou a dúvida. Desde então, houve estudos com milhões de crianças, revisões, decisões de tribunais e artigos retirados, alguns já em 2026."
+  criterio: "Escolhemos os estudos mais citados ou maiores, as principais revisões e decisões, e também estudos e afirmações a favor da ligação. Não é uma lista completa: a OMS analisou 11 estudos que sugerem uma ligação, e aqui estão só alguns. Dos estudos, lemos o resumo. A data é a da publicação ou da decisão."
+  assuntos:
+    - { id: estudos, nome: Estudos }
+    - { id: revisoes, nome: Revisões de estudos }
+    - { id: afirmacoes, nome: Afirmações }
+    - { id: retiradas, nome: Retirados e investigados }
+    - { id: autoridades, nome: Autoridades e tribunais }
+  marcos:
+    - { data: "1988", assuntos: [autoridades], titulo: "O Reino Unido começa a usar a vacina MMR", texto: "Uma só vacina passa a proteger contra o sarampo, a papeira e a rubéola.", fontes: [cronsmc] }
+    - { data: "1998-02-28", assuntos: [estudos, afirmacoes], titulo: "Um estudo com 12 crianças lança o alarme", texto: "A Lancet publica o estudo de Andrew Wakefield. Os pais de oito das 12 crianças associavam os sintomas à vacina MMR. Na apresentação à imprensa, Wakefield sugere uma ligação ao autismo.", essencial: true, fontes: [lancet, retparcial, cronsmc] }
+    - { data: "1999-06", assuntos: [estudos], titulo: "Londres: 498 casos de autismo, sem ligação à vacina MMR", texto: "Os investigadores analisam os casos de oito zonas de saúde. Não houve um salto nos casos depois de a vacina MMR chegar ao Reino Unido, nem mais casos logo a seguir à vacinação.", fontes: [taylor] }
+    - { data: "1999-07", assuntos: [autoridades], titulo: "Os EUA avaliam o mercúrio de um conservante", texto: "Autoridades e pediatras publicam uma declaração sobre o tiomersal, um conservante com mercúrio. Em 2001, deixou de estar nas vacinas de rotina das crianças. Os pediatras dizem que foi para manter a confiança.", fontes: [mmwr1999, aaptiomersal] }
+    - { data: "2001-04", assuntos: [afirmacoes], titulo: "Um artigo atribui o autismo ao mercúrio das vacinas", texto: "Os autores comparam sintomas e defendem que muitos casos de autismo são causados pelo tiomersal. É uma hipótese, feita a partir de literatura já publicada.", fontes: [mercurio] }
+    - { data: "2002-11", assuntos: [estudos], titulo: "Dinamarca: 537 303 crianças, sem mais autismo nas vacinadas", texto: "O estudo inclui todas as crianças nascidas no país entre 1991 e 1998. O risco de autismo não foi maior nas que receberam a vacina MMR.", essencial: true, fontes: [madsen] }
+    - { data: "2003-06", assuntos: [estudos], titulo: "Um estudo nos EUA associa o tiomersal ao autismo", texto: "Usa notificações de reações adversas às vacinas. Os próprios autores pedem mais estudos para confirmar o resultado.", fontes: [geier] }
+    - { data: "2003-10", assuntos: [estudos], titulo: "Dinamarca: vacinas com e sem tiomersal dão o mesmo resultado", texto: "Entre 467 450 crianças, o risco de autismo não foi diferente nas que receberam vacinas com o conservante. Também não aumentou com a dose.", fontes: [hviid2003] }
+    - { data: "2004", assuntos: [revisoes], titulo: "O Instituto de Medicina dos EUA rejeita a ligação", texto: "Um comité analisa os estudos existentes. Conclui que as provas vão contra uma relação de causa, tanto para a vacina MMR como para o tiomersal.", fontes: [iom2004] }
+    - { data: "2004-02", assuntos: [estudos], titulo: "Atlanta: a idade da vacina é parecida nos dois grupos", texto: "Compara 624 crianças com autismo e 1824 sem. Até aos 3 anos, havia mais vacinadas entre as que têm autismo. Os autores dizem que se deve provavelmente às regras de entrada em programas de apoio.", fontes: [destefano2004] }
+    - { data: "2004-03", assuntos: [retiradas], titulo: "Dez coautores retiram a conclusão do estudo de 1998", texto: "Dez dos autores retiram a interpretação do artigo. O diretor da Lancet diz que, sabendo o que sabe hoje, a revista não o devia ter publicado.", essencial: true, fontes: [retparcial, cronsmc] }
+    - { data: "2005-06", assuntos: [estudos], titulo: "Japão: o autismo aumenta sem a vacina MMR", texto: "Numa zona de Yokohama, deixou de se dar a vacina MMR em 1993. Os casos de autismo continuaram a subir nas crianças nascidas depois.", fontes: [honda] }
+    - { data: "2005-06-16", assuntos: [afirmacoes, retiradas], titulo: "Um artigo de imprensa acusa o tiomersal, e é apagado em 2011", texto: "A Salon e a Rolling Stone publicam um texto de Robert F. Kennedy Jr. A Salon faz cinco correções nos dias seguintes. Em janeiro de 2011, apaga-o por já não confiar nele.", fontes: [salon] }
+    - { data: "2008-03-06", assuntos: [autoridades, afirmacoes], titulo: "Os EUA aceitam indemnizar uma família", texto: "As autoridades aceitam que as vacinas agravaram uma doença que a criança já tinha, com sintomas parecidos com os do autismo. Não aceitam que as vacinas causem autismo.", fontes: [indemnizacao] }
+    - { data: "2008-07-03", assuntos: [autoridades], titulo: "O sarampo volta a ser endémico no Reino Unido", texto: "A transmissão local tinha parado 14 anos antes. A vacinação com a MMR desceu de 95%, em 1995, para 81%, em 2004-2005.", essencial: true, fontes: [endemico, cronsmc] }
+    - { data: "2008-09-04", assuntos: [estudos], titulo: "Novo teste ao intestino não confirma a hipótese de 1998", texto: "Três laboratórios procuram o vírus do sarampo no intestino de 25 crianças com autismo e 13 sem. Não encontram diferenças entre os grupos.", fontes: [hornig] }
+    - { data: "2009-02-12", assuntos: [autoridades], titulo: "O tribunal das vacinas dos EUA rejeita três casos-modelo", texto: "As famílias diziam que a vacina MMR, com o tiomersal, causou o autismo. Perdem também nos recursos. Em março de 2010, o tribunal rejeita outros três casos, só sobre o tiomersal.", fontes: [tribunal] }
+    - { data: "2010-02-02", assuntos: [retiradas], titulo: "A Lancet retira o estudo de 1998", texto: "Dias antes, o Conselho Médico britânico concluiu que as crianças foram escolhidas e que advogados de pais em processos contra fabricantes pagaram parte do trabalho.", essencial: true, fontes: [retirado, cmaj] }
+    - { data: "2010-05-24", assuntos: [retiradas, autoridades], titulo: "Wakefield perde a licença de médico", texto: "O Conselho Médico britânico considera-o culpado de falta profissional grave e retira-o do registo dos médicos.", fontes: [licenca, cronsmc] }
+    - { data: "2011-01-05", assuntos: [retiradas], titulo: "A revista BMJ diz que o estudo de 1998 foi uma fraude", texto: "Um jornalista comparou o artigo com os registos médicos. Cinco das 12 crianças já tinham sinais de problemas antes da vacina. Wakefield negou e defendeu o trabalho.", fontes: [bmj, pbs] }
+    - { data: "2013-03", assuntos: [estudos], titulo: "Receber mais vacinas não aumenta o risco", texto: "Nos EUA, comparam-se 256 crianças com autismo e 752 sem. A quantidade de substâncias das vacinas que estimulam as defesas, até aos 2 anos, não muda o risco.", fontes: [antigenios] }
+    - { data: "2014", assuntos: [afirmacoes], titulo: "Donald Trump liga as vacinas ao autismo", texto: "Escreve numa rede social que não permitiria dar várias vacinas de uma só vez a crianças pequenas e associa-as ao autismo. Repete a ideia num debate em 2015.", fontes: [trump] }
+    - { data: "2014-05", assuntos: [revisoes], titulo: "Uma análise junta dez estudos e não encontra relação", texto: "São cinco estudos com 1 256 407 crianças e outros cinco com 9920. Não há relação com as vacinas, com a MMR nem com o tiomersal.", essencial: true, fontes: [meta] }
+    - { data: "2014-10-03", assuntos: [estudos, retiradas], titulo: "Retirado um estudo que apontava risco em rapazes negros", texto: "Usava dados do CDC e saiu em agosto. A revista retirou-o: o autor não declarou interesses, o que afetou a revisão por pares, e havia dúvidas sobre os métodos.", fontes: [hooker, hookerret] }
+    - { data: "2015-04", assuntos: [estudos], titulo: "Irmãos de crianças com autismo: a vacina não aumenta o risco", texto: "Nos EUA, foram seguidas 95 727 crianças com irmãos mais velhos. A vacina MMR não aumentou o risco, mesmo quando o irmão tinha autismo.", fontes: [jain] }
+    - { data: "2016-03", assuntos: [afirmacoes], titulo: "Festival de Tribeca retira o filme de Wakefield", texto: "O documentário «Vaxxed» defende que as vacinas causam autismo. Depois das críticas, o festival de Nova Iorque tira-o do programa.", fontes: [vaxxed] }
+    - { data: "2019-03-05", assuntos: [estudos], titulo: "Dinamarca: novo estudo com 657 461 crianças", texto: "O risco de autismo não foi maior nas que receberam a vacina MMR. O resultado é igual nas crianças com irmãos com autismo.", essencial: true, fontes: [dinamarca] }
+    - { data: "2021-11-22", assuntos: [revisoes], titulo: "A revisão Cochrane não encontra ligação à vacina MMR", texto: "Junta dois estudos com 1 194 764 crianças. Os autores dão a esta conclusão um grau de certeza moderado.", fontes: [cochrane] }
+    - { data: "2025-07-15", assuntos: [estudos], titulo: "Dinamarca: o alumínio das vacinas não aumenta o risco", texto: "Foram seguidas 1 224 176 crianças. O alumínio das vacinas, recebido até aos 2 anos, não aumentou nenhuma das 50 doenças estudadas, incluindo o autismo.", fontes: [aluminio] }
+    - { data: "2025-11-19", assuntos: [afirmacoes, autoridades], titulo: "O site do CDC deixa de excluir uma ligação", texto: "A agência de saúde pública dos EUA passa a dizer que «as vacinas não causam autismo» não é uma afirmação baseada em provas. A página não cita estudos novos. Médicos e cientistas contestam.", essencial: true, fontes: [cdc] }
+    - { data: "2025-12-11", assuntos: [revisoes, autoridades], titulo: "A OMS volta a concluir que não há relação de causa", texto: "O comité analisa 31 estudos: 20 não encontram ligação. Os outros 11 sugerem uma, mas têm falhas graves de método. Nove deles são do mesmo grupo.", essencial: true, fontes: [oms, omsdeclaracao] }
+    - { data: "2026-05-21", assuntos: [retiradas], titulo: "Retirado um estudo de 2010 sobre a vacina da hepatite B", texto: "Dizia que os rapazes vacinados ao nascer tinham o triplo do risco de autismo. Uma nova revisão estatística encontrou falhas graves. O estudo tinha só 31 casos de autismo.", fontes: [hepatite, hepatiteret, hepatitenot] }
+    - { data: "2026-07-28", assuntos: [estudos], titulo: "EUA: 2,5 milhões de crianças, sem ligação à vacina MMR", texto: "Usa registos de saúde de 2 560 035 crianças, seguidas até aos 8 anos. O risco de autismo não foi maior nas vacinadas antes dos 2 anos.", essencial: true, fontes: [eua2026] }
+    - { data: "2026-12-22", assuntos: [estudos, retiradas], titulo: "Retirado, em três semanas, um estudo sobre 12 países", texto: "Dizia que há mais autismo nos países com mais vacinas. Comparava países, e não crianças. A revista Autism retirou-o porque a revisão por pares não teve controlo suficiente.", essencial: true, fontes: [coccia, transmitter] }
 afirmacoes: ["autismo-vacinas-cdc-o-que-saber#1", "autismo-vacinas-cdc-o-que-saber#8", "autismo-vacinas-cdc-o-que-saber#9"]
 limites:
-  - Lemos os resumos dos dois estudos e a nota da OMS, não os artigos completos.
+  - Lemos os resumos dos estudos e das revisões, e a declaração da OMS, não os artigos completos.
+  - Da retirada de 2004, da decisão do Conselho Médico britânico e do artigo da BMJ de 2011 não abrimos o texto original. Usámos notícias e a cronologia do Science Media Centre.
+  - Dos dois estudos retirados em 2026, não abrimos as notas que os retiram. Usámos notícias da The Transmitter e da Drug Topics.
   - Esta página não avalia outros efeitos das vacinas. Não substitui o conselho de um médico.
+correcoes:
+  - { data: 2027-01-02, descricao: "Juntámos uma cronologia com estudos, afirmações, revisões e artigos retirados, de 1988 a 2026. A classificação não muda." }
 fontes:
   - { id: dinamarca, entidade: Annals of Internal Medicine, titulo: "Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study", data: "2019", url: "https://europepmc.org/article/MED/30831578", tipo: primaria }
   - { id: meta, entidade: Vaccine, titulo: "Vaccines are not associated with autism (meta-análise)", data: "2014", url: "https://europepmc.org/article/MED/24814559", tipo: primaria }
@@ -32,3 +81,39 @@ fontes:
   - { id: lancet, entidade: The Lancet, titulo: "Ileal-lymphoid-nodular hyperplasia (estudo de 1998, retirado)", data: "1998", url: "https://europepmc.org/article/MED/9500320", tipo: primaria }
   - { id: retirado, entidade: The Lancet, titulo: "Retraction: Ileal-lymphoid-nodular hyperplasia", data: "2010", url: "https://europepmc.org/article/MED/20137807", tipo: primaria }
   - { id: pbs, entidade: PBS, titulo: "Journal: Study That Linked Vaccine and Autism Was 'Fraudulent'", data: "2011", url: "https://www.pbs.org/newshour/health/journal-study-that-linked-vaccines-and-autism-was-fraudulent", tipo: secundaria }
+  - { id: cronsmc, entidade: "Science Media Centre", titulo: "The MMR controversy: timeline", url: "https://www.sciencemediacentre.org/uploads/2013/04/MMR-timeline.pdf", tipo: secundaria }
+  - { id: retparcial, entidade: "The Lancet", titulo: "Retraction of an interpretation", data: "2004-03-06", url: "https://europepmc.org/article/MED/15016483", tipo: primaria }
+  - { id: taylor, entidade: "The Lancet", titulo: "Autism and measles, mumps, and rubella vaccine: no epidemiological evidence for a causal association", data: "1999", url: "https://europepmc.org/article/MED/10376617", tipo: primaria }
+  - { id: mmwr1999, entidade: "CDC (MMWR)", titulo: "Thimerosal in vaccines: a joint statement of the American Academy of Pediatrics and the Public Health Service", data: "1999-07", url: "https://europepmc.org/article/MED/10418806", tipo: primaria }
+  - { id: aaptiomersal, entidade: "American Academy of Pediatrics", titulo: "Fact Checked: Extensive Research Shows Thimerosal is Safe", url: "https://www.aap.org/en/news-room/fact-checked/fact-checked-extensive-research-shows-thimerosal-is-safe/", tipo: primaria }
+  - { id: mercurio, entidade: "Medical Hypotheses", titulo: "Autism: a novel form of mercury poisoning", data: "2001", url: "https://europepmc.org/article/MED/11339848", tipo: primaria }
+  - { id: madsen, entidade: "New England Journal of Medicine", titulo: "A population-based study of measles, mumps, and rubella vaccination and autism", data: "2002", url: "https://europepmc.org/article/MED/12421889", tipo: primaria }
+  - { id: geier, entidade: "Experimental Biology and Medicine", titulo: "Neurodevelopmental disorders after thimerosal-containing vaccines", data: "2003", url: "https://europepmc.org/article/MED/12773696", tipo: primaria }
+  - { id: hviid2003, entidade: "JAMA", titulo: "Association between thimerosal-containing vaccine and autism", data: "2003", url: "https://europepmc.org/article/MED/14519711", tipo: primaria }
+  - { id: iom2004, entidade: "Institute of Medicine", titulo: "Immunization Safety Review: Vaccines and Autism", data: "2004", url: "https://europepmc.org/article/MED/20669467", tipo: primaria }
+  - { id: destefano2004, entidade: "Pediatrics", titulo: "Age at first MMR vaccination in children with autism and school-matched control subjects", data: "2004", url: "https://europepmc.org/article/MED/14754936", tipo: primaria }
+  - { id: honda, entidade: "Journal of Child Psychology and Psychiatry", titulo: "No effect of MMR withdrawal on the incidence of autism: a total population study", data: "2005", url: "https://europepmc.org/article/MED/15877763", tipo: primaria }
+  - { id: salon, entidade: "Salon", titulo: "Correcting our record (remoção do artigo «Deadly Immunity»)", data: "2011-01-16", url: "https://www.salon.com/2011/01/16/dangerous_immunity/", tipo: primaria }
+  - { id: indemnizacao, entidade: "Associated Press (NBC News)", titulo: "Family at center of vaccine-autism case speaks", data: "2008-03-06", url: "https://www.nbcnews.com/health/health-news/family-center-vaccine-autism-case-speaks-flna1C9461288", tipo: secundaria }
+  - { id: endemico, entidade: "Eurosurveillance", titulo: "Measles once again endemic in the United Kingdom", data: "2008-07-03", url: "https://www.eurosurveillance.org/content/10.2807/ese.13.27.18919-en", tipo: primaria }
+  - { id: hornig, entidade: "PLoS ONE", titulo: "Lack of association between measles virus vaccine and autism with enteropathy", data: "2008", url: "https://europepmc.org/article/MED/18769550", tipo: primaria }
+  - { id: tribunal, entidade: "Tribunal Federal de Reclamações dos EUA", titulo: "King v. Secretary of HHS, n.º 03-584V (resumo dos casos-modelo, páginas 2 e 3)", data: "2010-12-13", url: "https://ecf.cofc.uscourts.gov/cofc/opinions/HASTINGS.KING121310.pdf", tipo: primaria }
+  - { id: cmaj, entidade: "Canadian Medical Association Journal", titulo: "Lancet retracts 12-year-old article linking autism to MMR vaccines", data: "2010", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2831678/", tipo: secundaria }
+  - { id: licenca, entidade: "BMJ", titulo: "Wakefield is struck off for the «serious and wide-ranging findings against him»", data: "2010-05-24", url: "https://europepmc.org/article/MED/20498165", tipo: secundaria }
+  - { id: bmj, entidade: "BMJ", titulo: "Wakefield's article linking MMR vaccine and autism was fraudulent", data: "2011-01-05", url: "https://europepmc.org/article/MED/21209060", tipo: primaria }
+  - { id: antigenios, entidade: "The Journal of Pediatrics", titulo: "Increasing exposure to antibody-stimulating proteins and polysaccharides in vaccines is not associated with risk of autism", data: "2013", url: "https://europepmc.org/article/MED/23545349", tipo: primaria }
+  - { id: trump, entidade: "Associated Press (PBS)", titulo: "AP fact check: Trump's iffy grasp of autism research", data: "2017-02-16", url: "https://www.pbs.org/newshour/politics/ap-fact-check-trumps-iffy-grasp-autism-research", tipo: secundaria }
+  - { id: hooker, entidade: "Translational Neurodegeneration", titulo: "MMR vaccination timing and autism among young African American boys (retirado)", data: "2014", url: "https://europepmc.org/article/MED/25114790", tipo: primaria }
+  - { id: hookerret, entidade: "Translational Neurodegeneration", titulo: "Retraction: MMR vaccination timing and autism among young African American boys", data: "2014-10-03", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4183946/", tipo: primaria }
+  - { id: jain, entidade: "JAMA", titulo: "Autism occurrence by MMR vaccine status among US children with older siblings with and without autism", data: "2015", url: "https://europepmc.org/article/MED/25898051", tipo: primaria }
+  - { id: vaxxed, entidade: "Education Week", titulo: "De Niro, Tribeca Film Festival Pull Anti-Vaccine Film From Slate After Outcry", data: "2016-03-28", url: "https://www.edweek.org/education/de-niro-tribeca-film-festival-pull-anti-vaccine-film-from-slate-after-outcry/2016/03", tipo: secundaria }
+  - { id: cochrane, entidade: "Cochrane", titulo: "Vaccines for measles, mumps, rubella, and varicella in children", data: "2021", url: "https://europepmc.org/article/MED/34806766", tipo: primaria }
+  - { id: aluminio, entidade: "Annals of Internal Medicine", titulo: "Aluminum-Adsorbed Vaccines and Chronic Diseases in Childhood", data: "2025", url: "https://europepmc.org/article/MED/40658954", tipo: primaria }
+  - { id: cdc, entidade: "Associated Press (PBS)", titulo: "CDC 'vaccine safety' webpage changed to contradict scientific conclusion that vaccines don't cause autism", data: "2025-11-20", url: "https://www.pbs.org/newshour/health/cdc-vaccine-safety-webpage-changed-to-contradict-scientific-conclusion-that-vaccines-dont-cause-autism", tipo: secundaria }
+  - { id: omsdeclaracao, entidade: "Organização Mundial da Saúde", titulo: "Statement of the GACVS on vaccines and autism", data: "2025-12-11", url: "https://www.who.int/philippines/news/detail-global/11-12-2025-statement-gacvs-vaccines-autism", tipo: primaria }
+  - { id: hepatite, entidade: "Journal of Toxicology and Environmental Health", titulo: "Hepatitis B vaccination of male neonates and autism diagnosis (retirado)", data: "2010", url: "https://europepmc.org/article/MED/21058170", tipo: primaria }
+  - { id: hepatiteret, entidade: "Journal of Toxicology and Environmental Health", titulo: "Statement of Retraction: Hepatitis B Vaccination of Male Neonates and Autism Diagnosis", data: "2026-05-21", url: "https://europepmc.org/article/MED/42166532", tipo: primaria }
+  - { id: hepatitenot, entidade: "Drug Topics", titulo: "Paper Claiming Hepatitis Vaccine Increases Autism Risk Gets Retracted", data: "2026", url: "https://www.drugtopics.com/view/paper-claiming-hepatitis-vaccine-increases-autism-risk-gets-retracted", tipo: secundaria }
+  - { id: eua2026, entidade: "The Pediatric Infectious Disease Journal", titulo: "First MMR Vaccination Before Age 2 Years and Childhood Autism in a U.S. EHR Cohort of 2.5 Million Children", data: "2026-07-28", url: "https://europepmc.org/article/MED/42520244", tipo: primaria }
+  - { id: coccia, entidade: "Autism", titulo: "Retraction Notice: Autism Prevalence associated with Higher-Intensity Childhood Vaccination Schedules", data: "2026-12-22", url: "https://europepmc.org/article/MED/43226579", tipo: primaria }
+  - { id: transmitter, entidade: "The Transmitter", titulo: "Journal pulls paper on vaccine schedules and autism", data: "2026-12-23", url: "https://www.thetransmitter.org/publishing/journal-pulls-paper-on-vaccination-schedules-and-autism/", tipo: secundaria }

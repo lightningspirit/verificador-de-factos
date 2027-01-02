@@ -1,4 +1,4 @@
-import type { Cronologia, CronologiaTematica, Marco } from './esquema-cronologia';
+import type { Cronologia, CronologiaAssuntos, Marco } from './esquema-cronologia';
 
 export const PAISES = ['URSS', 'Rússia', 'EUA', 'Europa', 'China', 'Índia'] as const;
 export type Pais = (typeof PAISES)[number];
@@ -65,7 +65,7 @@ export const vistaPaises = (c: Cronologia): Vista => ({
   marcos: c.marcos.map((m) => ({ ...m, grupos: [...new Set(m.paises.map(grupoDe))], etiquetas: m.paises })),
 });
 
-export const vistaAssuntos = (c: CronologiaTematica): Vista => ({
+export const vistaAssuntos = (c: CronologiaAssuntos): Vista => ({
   ...c,
   filtro: ['assunto', 'Assuntos'],
   grupos: c.assuntos,

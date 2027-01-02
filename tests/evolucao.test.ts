@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import { esquemaNumeros } from '../src/lib/esquema-numeros';
-import { anosDoEixo, desenhar, escrever, marcas, variacao } from '../src/lib/evolucao';
+import { anosDoEixo, desenhar, escrever, lerAno, marcas, variacao } from '../src/lib/evolucao';
 
 it('escreve as variações e os valores como no texto', () => {
   expect([variacao(263.85, 100), variacao(50, 100), variacao(100, 100)]).toEqual(['+164%', '−50%', '0%']);
@@ -19,7 +19,7 @@ it('num índice, desenha desde o ano de base, com todas as séries no mesmo pont
   const d = desenhar('indice', [[50, 100, 200], [10, 40, 20]], 2000, 2001);
   expect(d.pontos.map((p) => p.length)).toEqual([2, 2]);
   expect(d.pontos[0][0]).toEqual(d.pontos[1][0]);
-  expect(d.pontos[0][1].y).toBeLessThan(d.pontos[1][1].y);
+  expect(d.pontos[0][1]!.y).toBeLessThan(d.pontos[1][1]!.y);
 });
 it('escreve sempre o primeiro e o último ano', () => {
   const anos = anosDoEixo(1995, 2025);
@@ -44,4 +44,27 @@ it('exige fontes que existem, usadas, e uma primária em cada gráfico', () => {
 it('recusa séries com anos a menos e uma base fora dos dados', () => {
   expect(erros(numeros({ graficos: [{ ...grafico, series: [...grafico.series, { id: 't', nome: 'T', valores: [1, 2, 3, 4, 5, 6] }] }] }))).toContain('mesmo número de anos');
   expect(erros(numeros({ graficos: [{ ...grafico, base: 1999 }] }))).toContain('ano de base');
+});
+
+const longo = (muda: object = {}, serie: object = {}) => numeros({
+  graficos: [{ ...grafico, tipo: 'decimal', base: undefined, inicio: 1900, vistas: [1950], marcos: [{ ano: 1918, nome: 'M' }],
+    series: [{ id: 's', nome: 'S', inicio: 1950, antes: [[1900, 30], [1920, 40]], valores: [50, 51, 52, 53, 54], ...serie }, { id: 't', nome: 'T', inicio: 1952, valores: [1, 2, 3, 4, 5] }], ...muda }],
+});
+it('dá uma casa a cada ano, sem inventar os que faltam', () => {
+  const [s, t] = esquemaNumeros.parse(longo()).graficos[0].series.map((x) => x.valores);
+  expect([s.length, t.length]).toEqual([57, 57]);
+  expect([s[0], s[1], s[20], s[50], s[56], t[51], t[56]]).toEqual([30, null, 40, 50, null, null, 5]);
+  const d = desenhar('decimal', [s, t], 1900, 1900);
+  expect(d.linhas[0].split('L')).toHaveLength(7);
+  expect(d.soltos.map((l) => l.length)).toEqual([2, 0]);
+  expect([1899, 1900, 1919, 1950, 1956].map((a) => lerAno('decimal', s, a, 1900, 1900))).toEqual(['Sem dados', '30,0', '30,0 (1900)', '50,0', '54,0 (1954)']);
+  expect(lerAno('decimal', s, 1949, 1900, 1940)).toBe('Sem dados');
+});
+it('recusa anos soltos, vistas e marcos fora dos dados', () => {
+  expect(erros(longo())).toBe('');
+  expect(erros(longo({}, { antes: [[1920, 40], [1900, 30]] }))).not.toBe('');
+  expect(erros(longo({}, { antes: [[1900, 30], [1950, 40]] }))).toContain('não estão por ordem');
+  expect(erros(longo({ inicio: 1890 }))).toContain('primeiro ano do gráfico');
+  expect(erros(longo({ vistas: [1955] }))).toContain('vista');
+  expect(erros(longo({ marcos: [{ ano: 1990, nome: 'M' }] }))).toContain('marcos');
 });

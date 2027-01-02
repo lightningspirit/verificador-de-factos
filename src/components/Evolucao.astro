@@ -1,6 +1,6 @@
 ---
 import type { Grafico } from '../lib/esquema-numeros';
-import { anosDoEixo, desenhar, escrever, escreverMarca } from '../lib/evolucao';
+import { anosDoEixo, desenhar, escrever, escreverMarca, lerAno, ultimoComDados } from '../lib/evolucao';
 import Referencias from './Referencias.astro';
 const { g, ordem } = Astro.props as { g: Grafico; ordem: Map<string, number> };
 const anos = g.series[0].valores.length;
@@ -12,7 +12,9 @@ const traco = (id: string, i: number) => (i === 0 ? 'principal' : g.comparar ? (
 // A principal desenha-se por último, para ficar por cima.
 const desenho = g.series.map((s, i) => ({ s, i })).reverse();
 const dados = JSON.stringify({ tipo: g.tipo, inicio: g.inicio, series: g.series.map((s) => s.valores) });
-const bases = Array.from({ length: anos - 3 }, (_, i) => g.inicio + i);
+const bases = g.tipo === 'indice' ? Array.from({ length: anos - 3 }, (_, i) => g.inicio + i) : g.vistas ? [g.inicio, ...g.vistas] : [];
+const fimDe = g.series.map((s, i) => d.pontos[i][ultimoComDados(s.valores.slice(base - g.inicio), fim - base)]!);
+const posicao = (ano: number) => `${(100 * (ano - base)) / (fim - base)}%`;
 ---
 <figure class="evolucao" id={g.id} data-evolucao={dados}>
   <figcaption>
@@ -20,8 +22,8 @@ const bases = Array.from({ length: anos - 3 }, (_, i) => g.inicio + i);
     <p>{g.leitura}</p>
   </figcaption>
   <div class="ev-controlos" data-controlos hidden>
-    {g.tipo === 'indice' && (
-      <label>Comparar desde
+    {bases.length > 0 && (
+      <label>{g.tipo === 'indice' ? 'Comparar desde' : 'Ver desde'}
         <select data-base autocomplete="off">{bases.map((a) => <option value={a} selected={a === base}>{a}</option>)}</select>
       </label>
     )}
@@ -30,16 +32,18 @@ const bases = Array.from({ length: anos - 3 }, (_, i) => g.inicio + i);
     </label>
   </div>
   <div class="ev-corpo">
-    <div class="ev-quadro">
+    <div class:list={['ev-quadro', { 'com-marcos': g.marcos }]}>
       <p class="nota" data-unidade>{g.tipo === 'indice' ? `${base} = 100` : g.unidade}</p>
       <svg class="ev-valores" data-valores aria-hidden="true">{d.marcas.map((m) => <text x="100%" y={`${m.y}%`} dy="4" text-anchor="end">{escreverMarca(g.tipo, m.valor)}</text>)}</svg>
       <svg class="ev-plano" data-plano aria-hidden="true">
         <g data-marcas>{d.marcas.map((m) => <line class="ev-marca" x1="0" x2="100%" y1={`${m.y}%`} y2={`${m.y}%`} />)}</g>
+        <g data-marcos>{g.marcos?.map((m, i) => <g data-marco-ano={m.ano}><line class="ev-data" x1={posicao(m.ano)} x2={posicao(m.ano)} y1="0" y2="100%" /><text x={posicao(m.ano)} y="-6" text-anchor="middle">{i + 1}</text></g>)}</g>
         <line class="ev-cursor" data-linha-cursor x1="100%" x2="100%" y1="0" y2="100%" />
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" width="100%" height="100%" overflow="visible">
           {desenho.map(({ s, i }) => <path data-serie={i} class={traco(s.id, i)} d={d.linhas[i]} vector-effect="non-scaling-stroke" />)}
         </svg>
-        {desenho.map(({ s, i }) => <circle data-ponto={i} class={traco(s.id, i)} cx={`${d.pontos[i].at(-1)!.x}%`} cy={`${d.pontos[i].at(-1)!.y}%`} r="5" />)}
+        <g data-soltos>{d.soltos.map((l, i) => l.map((p) => <circle class={traco(g.series[i].id, i)} cx={`${p.x}%`} cy={`${p.y}%`} r="3" />))}</g>
+        {desenho.map(({ s, i }) => <circle data-ponto={i} class={traco(s.id, i)} cx={`${fimDe[i].x}%`} cy={`${fimDe[i].y}%`} r="5" />)}
       </svg>
       <svg class="ev-anos" data-anos aria-hidden="true">{anosDoEixo(base, fim).map((a, i, l) => <text x={`${(100 * (a - base)) / (fim - base)}%`} y="14" text-anchor={i === 0 ? 'start' : i === l.length - 1 ? 'end' : 'middle'}>{a}</text>)}</svg>
     </div>
@@ -54,7 +58,7 @@ const bases = Array.from({ length: anos - 3 }, (_, i) => g.inicio + i);
                 {g.comparar && i > 0 && <input type="radio" name={`comparar-${g.id}`} value={i} checked={s.id === g.comparar} data-comparar hidden autocomplete="off" />}
                 <svg class="ev-chave" aria-hidden="true"><line class={traco(s.id, i)} data-chave={i} x1="0" x2="100%" y1="50%" y2="50%" /></svg>
                 <span>{s.nome}</span>
-                <b data-valor={i}>{escrever(g.tipo, s.valores.at(-1)!, s.valores[base - g.inicio])}</b>
+                <b data-valor={i}>{lerAno(g.tipo, s.valores, fim, g.inicio, base)}</b>
               </Linha>
             </li>
           );
@@ -62,13 +66,19 @@ const bases = Array.from({ length: anos - 3 }, (_, i) => g.inicio + i);
       </ul>
     </div>
   </div>
+  {g.marcos && (
+    <div class="ev-marcos">
+      <p class="nota">Datas assinaladas no gráfico</p>
+      <ol>{g.marcos.map((m, i) => <li><button type="button" data-ir={m.ano} disabled><span>{i + 1}</span><b>{m.ano}</b> {m.nome}</button></li>)}</ol>
+    </div>
+  )}
   <details class="ev-tabela">
     <summary>Ver todos os valores</summary>
     <div tabindex="0" role="region" aria-label={`Todos os valores: ${g.titulo}`}>
       <table>
         <caption class="nota">{g.unidade}</caption>
         <thead><tr><th scope="col">Ano</th>{g.series.map((s) => <th scope="col">{s.nome}</th>)}</tr></thead>
-        <tbody>{g.series[0].valores.map((_, a) => <tr><th scope="row">{g.inicio + a}</th>{g.series.map((s) => <td>{g.tipo === 'indice' ? s.valores[a].toFixed(1).replace('.', ',') : escrever(g.tipo, s.valores[a], 1)}</td>)}</tr>)}</tbody>
+        <tbody>{g.series[0].valores.map((_, a) => g.series.some((s) => s.valores[a] !== null) && <tr><th scope="row">{g.inicio + a}</th>{g.series.map((s) => <td>{s.valores[a] === null ? '–' : escrever(g.tipo === 'indice' ? 'decimal' : g.tipo, s.valores[a], 1)}</td>)}</tr>)}</tbody>
       </table>
     </div>
   </details>

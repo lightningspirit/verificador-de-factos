@@ -1,4 +1,4 @@
-import { anosDoEixo, desenhar, escrever, escreverMarca, type TipoGrafico } from '../lib/evolucao';
+import { anosDoEixo, desenhar, escreverMarca, lerAno, ultimoComDados, type Serie, type TipoGrafico } from '../lib/evolucao';
 
 const novo = (nome: string, atributos: Record<string, string>, texto = '') => {
   const e = document.createElementNS('http://www.w3.org/2000/svg', nome);
@@ -8,7 +8,7 @@ const novo = (nome: string, atributos: Record<string, string>, texto = '') => {
 };
 
 for (const raiz of document.querySelectorAll<HTMLElement>('[data-evolucao]')) {
-  const { tipo, inicio, series } = JSON.parse(raiz.dataset.evolucao!) as { tipo: TipoGrafico; inicio: number; series: number[][] };
+  const { tipo, inicio, series } = JSON.parse(raiz.dataset.evolucao!) as { tipo: TipoGrafico; inicio: number; series: Serie[] };
   const um = <T extends Element>(s: string) => raiz.querySelector<T>(s)!;
   const todos = <T extends Element>(s: string) => [...raiz.querySelectorAll<T>(s)];
   const fim = inicio + series[0].length - 1;
@@ -23,13 +23,18 @@ for (const raiz of document.querySelectorAll<HTMLElement>('[data-evolucao]')) {
     const i = ano - base();
     um('[data-ano]').textContent = String(ano);
     um('[data-periodo]').textContent = tipo === 'indice' ? `Variação de ${base()} a ${ano}` : `Em ${ano}`;
-    const x = `${d.pontos[0][i].x}%`;
+    const x = `${(100 * i) / (fim - base())}%`;
     for (const a of ['x1', 'x2']) um('[data-linha-cursor]').setAttribute(a, x);
     series.forEach((s, n) => {
       const ponto = um(`[data-ponto="${n}"]`);
-      ponto.setAttribute('cx', x);
-      ponto.setAttribute('cy', `${d.pontos[n][i].y}%`);
-      um(`[data-valor="${n}"]`).textContent = escrever(tipo, s[ano - inicio], s[base() - inicio]);
+      // Num ano sem dados, o ponto fica no último ano que os tem.
+      const lido = d.pontos[n][ultimoComDados(s, ano - inicio, base() - inicio) - (base() - inicio)];
+      ponto.toggleAttribute('hidden', !lido);
+      if (lido) {
+        ponto.setAttribute('cx', `${lido.x}%`);
+        ponto.setAttribute('cy', `${lido.y}%`);
+      }
+      um(`[data-valor="${n}"]`).textContent = lerAno(tipo, s, ano, inicio, base());
     });
   };
   const mostrarBase = () => {
@@ -43,6 +48,14 @@ for (const raiz of document.querySelectorAll<HTMLElement>('[data-evolucao]')) {
         novo('text', { x: `${(100 * (a - base())) / (fim - base())}%`, y: '14', 'text-anchor': i === 0 ? 'start' : i === l.length - 1 ? 'end' : 'middle' }, String(a)),
       ),
     );
+    um('[data-soltos]').replaceChildren(
+      ...d.soltos.flatMap((l, n) => l.map((p) => novo('circle', { class: um(`[data-serie="${n}"]`).getAttribute('class')!, cx: `${p.x}%`, cy: `${p.y}%`, r: '3' }))),
+    );
+    for (const m of todos<SVGElement>('[data-marco-ano]')) {
+      const ano = Number(m.dataset.marcoAno);
+      m.toggleAttribute('hidden', ano < base());
+      for (const e of m.children) for (const a of e.tagName === 'text' ? ['x'] : ['x1', 'x2']) e.setAttribute(a, `${(100 * (ano - base())) / (fim - base())}%`);
+    }
     d.linhas.forEach((l, n) => um(`[data-serie="${n}"]`).setAttribute('d', l));
     mostrarAno();
   };
@@ -64,6 +77,18 @@ for (const raiz of document.querySelectorAll<HTMLElement>('[data-evolucao]')) {
   plano.addEventListener('pointermove', (e) => (e.pointerType === 'mouse' || e.buttons) && apontar(e));
   cursor.addEventListener('input', mostrarAno);
   escolhaBase?.addEventListener('input', mostrarBase);
+  // Uma data assinalada leva o cursor ao seu ano. Se não está à vista, o gráfico volta ao início.
+  for (const b of todos<HTMLButtonElement>('[data-ir]')) {
+    b.disabled = false;
+    b.addEventListener('click', () => {
+      if (Number(b.dataset.ir) < base() && escolhaBase) {
+        escolhaBase.value = String(inicio);
+        mostrarBase();
+      }
+      cursor.value = b.dataset.ir!;
+      mostrarAno();
+    });
+  }
   for (const e of todos<HTMLInputElement>('[data-comparar]')) {
     e.hidden = false;
     e.addEventListener('input', mostrarEscolha);

@@ -176,7 +176,7 @@ test('mito do 5G: a comparação e a escala mudam', async ({ page }) => {
 });
 
 test('temática com números: o ano, a base e o país mudam os valores', async ({ page }) => {
-  await page.goto(paginaCom('data-evolucao', '/tematicas/'));
+  await page.goto('/tematicas/preco-das-casas/');
   const grafico = page.locator('[data-evolucao]').filter({ has: page.locator('[data-base]') }).filter({ has: page.locator('[data-comparar]') }).first();
   const valor = grafico.locator('[data-valor="0"]');
   const fim = await valor.textContent();
@@ -195,6 +195,22 @@ test('temática com números: o ano, a base e o país mudam os valores', async (
   await outro.check();
   await expect(grafico.locator(`[data-serie="${n}"]`)).toHaveClass('segunda');
   await expect(grafico.locator('path.segunda')).toHaveCount(1);
+});
+
+test('temática: um gráfico com séries de anos diferentes muda de início e vai às datas assinaladas', async ({ page }) => {
+  await page.goto('/tematicas/ciencia-e-esperanca-de-vida/');
+  const grafico = page.locator('#mortalidade-infantil');
+  const portugal = grafico.locator('[data-valor="0"]');
+  await grafico.getByRole('button', { name: /^1 ?1773/ }).click();
+  await expect(grafico.locator('[data-ano]')).toHaveText('1773');
+  await expect(portugal).toHaveText('Sem dados');
+  await expect(grafico.locator('[data-ponto="0"]')).toBeHidden();
+  await grafico.locator('[data-base]').selectOption('1910');
+  await expect(grafico.locator('[data-marco-ano="1773"]')).toBeHidden();
+  await expect(grafico.locator('[data-marco-ano="1965"]')).toHaveCount(1);
+  await grafico.locator('[data-cursor]').press('Home');
+  await grafico.locator('[data-cursor]').press('ArrowRight');
+  await expect(portugal).toHaveText('133,9 (1910)');
 });
 
 test('mito com gráfico: fica antes dos dados e o ano muda os valores', async ({ page }) => {

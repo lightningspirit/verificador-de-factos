@@ -6,6 +6,7 @@ import Classe from '../../components/Classe.astro';
 import Cronologia from '../../components/Cronologia.astro';
 import ComTermos from '../../components/ComTermos.astro';
 import Definicoes from '../../components/Definicoes.astro';
+import Evolucao from '../../components/Evolucao.astro';
 import Intensidade from '../../components/Intensidade.astro';
 import Nascimento from '../../components/Nascimento.astro';
 import { vistaPaises } from '../../lib/cronologia';
@@ -46,6 +47,7 @@ const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
 
     {d.cronologia && <Cronologia dados={vistaPaises(d.cronologia)} ordem={ordem} />}
     {d.intensidade && <Intensidade dados={d.intensidade} ordem={ordem} />}
+    {d.grafico && <section class="seccao numeros"><h2>Os números, ano a ano</h2><Evolucao g={d.grafico} ordem={ordem} /></section>}
 
     <section class="seccao">
       <h2>O que mostram os dados</h2>

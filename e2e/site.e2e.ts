@@ -176,7 +176,7 @@ test('mito do 5G: a comparação e a escala mudam', async ({ page }) => {
 });
 
 test('temática com números: o ano, a base e o país mudam os valores', async ({ page }) => {
-  await page.goto(paginaCom('data-evolucao'));
+  await page.goto(paginaCom('data-evolucao', '/tematicas/'));
   const grafico = page.locator('[data-evolucao]').filter({ has: page.locator('[data-base]') }).filter({ has: page.locator('[data-comparar]') }).first();
   const valor = grafico.locator('[data-valor="0"]');
   const fim = await valor.textContent();
@@ -195,6 +195,15 @@ test('temática com números: o ano, a base e o país mudam os valores', async (
   await outro.check();
   await expect(grafico.locator(`[data-serie="${n}"]`)).toHaveClass('segunda');
   await expect(grafico.locator('path.segunda')).toHaveCount(1);
+});
+
+test('mito com gráfico: fica antes dos dados e o ano muda os valores', async ({ page }) => {
+  await page.goto(paginaCom('data-evolucao', '/mitos/'));
+  await expect(page.locator('.abertura + .seccao [data-evolucao]')).toHaveCount(1);
+  const valor = page.locator('[data-valor="0"]');
+  const fim = await valor.textContent();
+  await page.locator('[data-cursor]').press('Home');
+  await expect(valor).not.toHaveText(fim!);
 });
 
 test('mapa do site: tem todas as páginas, menos as que não devem ser indexadas', () => {

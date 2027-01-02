@@ -26,6 +26,13 @@ it('exige uma fonte primária e que todas as fontes existam e sejam usadas', () 
   expect(valido({ fontes: [fonte('a'), fonte('b')], origem: { texto: 'O', fontes: ['b'] } })).toBe(true);
   expect(valido({ verdade: { texto: 'V', fontes: ['z'] } })).toBe(false);
 });
+it('exige uma fonte primária no gráfico', () => {
+  const grafico = { id: 'g', titulo: 'T', leitura: 'L', tipo: 'numero', unidade: 'U', inicio: 2015, series: [{ id: 's', nome: 'S', valores: [1, 2, 3, 4, 5] }], nota: 'N' };
+  const fontes = [fonte('a'), fonte('b', 'secundaria')];
+  expect(valido({ fontes, grafico: { ...grafico, fontes: ['a', 'b'] } })).toBe(true);
+  expect(valido({ fontes, grafico: { ...grafico, fontes: ['b'] } })).toBe(false);
+  expect(valido({ grafico: { ...grafico, fontes: ['z'] } })).toBe(false);
+});
 it('ordena as afirmações pela data do artigo e recusa as que não existem', () => {
   const dados = (afirmacoes: string[]) => esquemaMito.parse(mito({ afirmacoes }));
   const m = montarMito('m', dados(['b#1', 'a#2', 'a#1']), [v('a'), v('b')]);

@@ -4,6 +4,7 @@ import { esquemaCronologia } from './esquema-cronologia';
 import { esquemaVerificacao } from './esquema';
 import { esquemaIntensidade, fontesIntensidade } from './esquema-intensidade';
 import { esquemaNascimento } from './esquema-nascimento';
+import { esquemaGrafico } from './esquema-numeros';
 import type { Item } from './verificacoes';
 
 const texto = z.string().trim().min(1);
@@ -32,6 +33,8 @@ export const esquemaMito = z
     cronologia: esquemaCronologia.optional(),
     /** Infografia interativa: a intensidade de cada fonte de radiação. Só no mito do 5G. */
     intensidade: esquemaIntensidade.optional(),
+    /** Gráfico interativo com valores por ano, no formato dos gráficos das temáticas. */
+    grafico: esquemaGrafico.optional(),
     /** Afirmações já verificadas sobre a mesma ideia, como `<id da verificação>#<número>`. */
     afirmacoes: z.array(z.string().regex(/^[a-z0-9-]+#[1-9]\d*$/, 'Use <id da verificação>#<número da afirmação>')).default([]),
     modelo,
@@ -42,12 +45,13 @@ export const esquemaMito = z
   })
   .superRefine((m, ctx) => {
     const ids = m.fontes.map((f) => f.id);
-    const usadas = [...m.provas.flatMap((p) => p.fontes), ...m.verdade.fontes, ...m.origem.fontes, ...(m.nascimento?.paises.flatMap((p) => p.fontes) ?? []), ...(m.cronologia?.marcos.flatMap((c) => c.fontes) ?? []), ...(m.intensidade ? fontesIntensidade(m.intensidade) : [])];
+    const usadas = [...m.provas.flatMap((p) => p.fontes), ...m.verdade.fontes, ...m.origem.fontes, ...(m.nascimento?.paises.flatMap((p) => p.fontes) ?? []), ...(m.cronologia?.marcos.flatMap((c) => c.fontes) ?? []), ...(m.intensidade ? fontesIntensidade(m.intensidade) : []), ...(m.grafico?.fontes ?? [])];
     const erro = (message: string) => ctx.addIssue({ code: 'custom', path: ['fontes'], message });
     if (new Set(ids).size !== ids.length) erro('Há fontes com o mesmo id');
     for (const id of usadas) if (!ids.includes(id)) erro(`A fonte «${id}» não existe`);
     for (const id of ids) if (!usadas.includes(id)) erro(`A fonte «${id}» não é usada`);
     if (!m.fontes.some((f) => f.tipo === 'primaria')) erro('Um mito precisa de pelo menos uma fonte primária');
+    if (m.grafico && !m.fontes.some((f) => f.tipo === 'primaria' && m.grafico!.fontes.includes(f.id))) erro('O gráfico precisa de uma fonte primária');
   });
 export type Mito = z.infer<typeof esquemaMito>;
 

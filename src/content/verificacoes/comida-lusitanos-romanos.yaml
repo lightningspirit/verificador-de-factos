@@ -36,7 +36,7 @@ afirmacoes:
       cultivadas chegaram no primeiro milénio a.C., sobretudo com os fenícios. Sobre o presunto, Estrabão elogia os
       dos cerretanos e dos cântabros, povos do norte da península. Os romanos alargaram muito a produção de vários
       destes produtos.
-    fontes: [arqueo, castro, presunto]
+    fontes: [arqueo, frutos, castro, presunto]
     central: true
     destaque: true
   - texto: "Os romanos trouxeram o pão de trigo"
@@ -45,14 +45,17 @@ afirmacoes:
       O trigo não foi trazido pelos romanos. Cultiva-se na península desde o Neolítico. Na Idade do Ferro, antes dos
       romanos, o trigo era uma das principais culturas no noroeste, e continuou a ser depois. Os romanos podem ter
       mudado a forma de fazer pão, mas isso não mostra que o trigo ou o pão fossem novos.
-    fontes: [arqueo, noroeste]
+      Num povoado da Idade do Ferro em Mondim de Basto, a espelta, um tipo de trigo, era o cereal principal das fossas
+      estudadas.
+    fontes: [arqueo, noroeste, crastoeiro]
   - texto: "Antes dos romanos, os lusitanos comiam pão de bolota"
     classificacao: confirmada
     explicacao: >-
       Estrabão escreve que os povos das montanhas comiam bolota durante dois terços do ano, moída para fazer uma
       espécie de pão. A arqueologia confirma o consumo frequente de bolota na Idade do Ferro no noroeste da Península Ibérica.
       Não era o único alimento: também se cultivavam trigo, cevada e milho-miúdo.
-    fontes: [bolota, noroeste]
+      Plínio, no século I, também escreve que, quando faltava cereal, se fazia pão de bolota.
+    fontes: [bolota, noroeste, plinio]
     destaque: true
   - texto: "Os romanos trouxeram o vinho"
     classificacao: incorreta
@@ -61,7 +64,9 @@ afirmacoes:
       Há grainhas de uva do período fenício em Castro Marim. No norte, o vinho era raro: Estrabão diz que havia pouco.
       Foram os romanos que alargaram a vinha a toda a península. Há autores que defendem que os lusitanos só passaram
       a beber vinho depois da conquista.
-    fontes: [arqueo, castro, vinho, bolota]
+      No sul da península, há vinha cultivada desde os séculos X a IX a.C. Estrabão, já em época romana, refere boas
+      vinhas numa ilha do Tejo.
+    fontes: [arqueo, frutos, castro, vinho, bolota, tejo]
   - texto: "Os lusitanos bebiam cerveja"
     classificacao: confirmada
     explicacao: >-
@@ -74,7 +79,8 @@ afirmacoes:
       A oliveira cultivada e o azeite chegaram antes dos romanos, com os colonizadores mediterrânicos do primeiro
       milénio a.C., sobretudo os fenícios no sul. No noroeste é diferente: há caroços de azeitona muito anteriores aos
       romanos, mas não há sinais de cultivo da oliveira, e a gordura animal seria a preferida.
-    fontes: [arqueo, noroeste]
+      No sul da península, há oliveira cultivada desde o início do primeiro milénio a.C.
+    fontes: [arqueo, frutos, noroeste]
   - texto: "Em vez de azeite, comíamos manteiga e banha"
     classificacao: confirmada
     explicacao: >-
@@ -86,7 +92,9 @@ afirmacoes:
     explicacao: >-
       Criavam-se vacas e porcos, mas Estrabão diz que os povos das montanhas se alimentavam principalmente de carne
       de cabra. A frase deixa de fora o animal que o autor antigo indica como principal.
-    fontes: [bolota]
+      Em Lisboa, na Idade do Ferro, o gado bovino dava mais carne do que as cabras e ovelhas. Não era igual em todo o
+      território.
+    fontes: [bolota, lisboa]
 fontes:
   - id: bolota
     titulo: "Geografia, livro III, capítulo 3, secção 7"
@@ -116,9 +124,40 @@ fontes:
     data: '2024'
     url: https://www.frontiersin.org/journals/environmental-archaeology/articles/10.3389/fearc.2024.1461150/full
     tipo: primaria
+  - id: frutos
+    titulo: "Fruits arriving to the west. Introduction of cultivated fruits in the Iberian Peninsula"
+    entidade: G. Pérez-Jordà e outros, Journal of Archaeological Science Reports
+    data: '2021'
+    url: https://roderic.uv.es/bitstreams/3bd6a7e6-804d-4cc0-accb-cbba2088f61f/download
+    tipo: primaria
+  - id: crastoeiro
+    titulo: "Crop diversity and storage structures in the settlement of Crastoeiro (Northwest Iberia): new approaches"
+    entidade: L. Seabra e outros, Trabajos de Prehistoria
+    data: '2018'
+    url: https://repositorium.uminho.pt/server/api/core/bitstreams/0c056be9-f48f-4182-892b-7493e354aab6/content
+    tipo: primaria
+  - id: plinio
+    titulo: "História Natural, livro XVI, capítulo 6"
+    entidade: Plínio, o Velho (Perseus Digital Library)
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=16:chapter=6
+    tipo: primaria
+  - id: tejo
+    titulo: "Geografia, livro III, capítulo 3, secção 1"
+    entidade: Estrabão (Perseus Digital Library)
+    url: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0239:book=3:chapter=3:section=1
+    tipo: primaria
+  - id: lisboa
+    titulo: "A alimentação em Lisboa no decurso da Idade do Ferro: Rua dos Correeiros"
+    entidade: C. Detry, J. L. Cardoso e J. Bugalhão, Spal
+    data: '2016'
+    url: https://institucional.us.es/revistas/spal/25/Art_03_SPAL_25.pdf
+    tipo: primaria
   - id: vinho
     titulo: "Wine and Portugal: A Brief History"
     entidade: S. K. Estreicher, European Review
     data: '2024'
     url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1D8A780317C586A218C446F31FBCE780/S1062798724000346a.pdf/wine-and-portugal-a-brief-history.pdf
     tipo: secundaria
+correcoes:
+  - data: 2027-01-02
+    descricao: "Juntámos cinco fontes, sobre trigo, bolota, vinho, azeite e carne. As classificações não mudaram."

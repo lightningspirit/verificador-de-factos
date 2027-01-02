@@ -15,3 +15,74 @@ perguntas:
     afirmacoes: [motociclos-quarto-mortes-autoestradas-brisa#2, motociclos-quarto-mortes-autoestradas-brisa#3, motociclos-quarto-mortes-autoestradas-brisa#4]
 porSaber:
   - O total final de 2026. As mortes até 30 dias só são publicadas mais tarde.
+  - Quantos quilómetros fazem as motas em Portugal. Sem esse número, não se sabe o risco por quilómetro.
+numeros:
+  intro: Um gráfico com dados oficiais, que compara a parte das mortes e a parte dos veículos de cada tipo. Mude o ano para ver os números.
+  verificadoEm: 2027-01-02
+  dadosAte: 2025-12-31
+  modelo: { nome: Claude Opus 5.6, id: claude-opus-5-6 }
+  graficos:
+    - id: mortes-e-veiculos
+      titulo: "Motociclos e automóveis ligeiros: mortes e veículos"
+      leitura: Em 2024, os motociclos eram 7% dos veículos com seguro e tiveram 26,7% das mortes. Os automóveis ligeiros eram 81,5% dos veículos e tiveram 42,4% das mortes. De 2019 a 2025, as mortes em motociclos passaram de 127 para 159 e nos ligeiros de 293 para 267.
+      tipo: percentagem
+      unidade: Percentagem de todas as mortes na estrada e de todos os veículos com seguro
+      inicio: 2019
+      grupos:
+        - nome: Motociclos
+          taxa: { nome: Mortes por 100 mil veículos, valores: [32, 27.1, 24.3, 27.9, 29.3, 26.1] }
+        - nome: Automóveis ligeiros
+          taxa: { nome: Mortes por 100 mil veículos, valores: [4.5, 3.6, 3.6, 3.9, 3.8, 3.6] }
+      series:
+        - id: motociclos-mortes
+          nome: Parte das mortes
+          rotulo: "% das mortes em motociclos"
+          valores: [18.5, 21.6, 20.1, 22.7, 25.7, 26.7, 27.1]
+          detalhe: { nome: mortes, valores: [127, 116, 113, 140, 165, 165, 159] }
+        - id: motociclos-veiculos
+          nome: Parte dos veículos
+          rotulo: "% dos veículos que são motociclos"
+          inicio: 2019
+          valores: [5, 5.3, 5.6, 5.9, 6.4, 7]
+          detalhe: { nome: veículos, valores: [396934, 427951, 464915, 501274, 562199, 632429] }
+        - id: ligeiros-mortes
+          nome: Parte das mortes
+          rotulo: "% das mortes em automóveis ligeiros"
+          valores: [42.6, 44.8, 43.7, 44, 43, 42.4, 45.6]
+          detalhe: { nome: mortes, valores: [293, 240, 245, 272, 276, 262, 267] }
+        - id: ligeiros-veiculos
+          nome: Parte dos veículos
+          rotulo: "% dos veículos que são ligeiros"
+          inicio: 2019
+          valores: [83, 82.9, 82.7, 82.5, 82.1, 81.5]
+          detalhe: { nome: veículos, valores: [6568716, 6682944, 6845912, 7012961, 7174342, 7335190] }
+      nota: São mortes até 30 dias depois do acidente, no veículo em que a pessoa seguia. As restantes são de peões e de outros veículos. Os veículos com seguro são uma aproximação aos que circulam, e ainda não encontrámos os de 2025. A taxa não é o risco por quilómetro, porque o Eurostat não tem os quilómetros dos motociclos em Portugal. As percentagens e as taxas são contas nossas.
+      fontes: [ansr-2020, ansr-2022, ansr-2024, ansr-2025, eurostat-quilometros]
+  fontes:
+    - id: ansr-2020
+      entidade: ANSR
+      titulo: "Relatório anual 2020: sinistralidade a 30 dias, quadros III.20 e VI.8"
+      url: https://observatorioansr.pt/wp-content/uploads/2025/08/Relatorio-Anual-de-Sinistralidade-a-30-dias-fiscalizacao-e-contraordenacoes-rodoviarias-2020.pdf
+      tipo: primaria
+    - id: ansr-2022
+      entidade: ANSR
+      titulo: "Relatório anual 2022: sinistralidade a 30 dias, quadro III.19"
+      url: https://observatorioansr.pt/wp-content/uploads/2026/03/Relatorio-Anual-de-Sinistralidade-a-30-dias-fiscalizacao-e-contraordenacoes-rodoviarias-2022.pdf
+      tipo: primaria
+    - id: ansr-2024
+      entidade: ANSR
+      titulo: "Relatório anual 2024: sinistralidade a 30 dias, quadros III.20 e VI.7 (veículos com seguro, dados da ASF)"
+      url: https://observatorioansr.pt/wp-content/uploads/2026/04/Relatorio-Anual-de-Sinistralidade-a-30-dias-fiscalizacao-e-contraordenacoes-rodoviarias-2024.pdf
+      tipo: primaria
+    - id: ansr-2025
+      entidade: ANSR
+      titulo: "Relatório anual 2025: sinistralidade a 30 dias, edição síntese, quadro 10"
+      data: dezembro de 2026
+      url: https://observatorioansr.pt/wp-content/uploads/2026/12/Relatorio-Anual-de-Sinistralidade-a-30-dias-e-fiscalizacao-rodoviaria-de-2025-Edicao-Sintese-1.pdf
+      tipo: primaria
+    - id: eurostat-quilometros
+      entidade: Eurostat
+      titulo: Quilómetros percorridos por tipo de veículo (road_tf_vehmov), Portugal
+      data: 11 de dezembro de 2026
+      url: https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_tf_vehmov?geo=PT
+      tipo: primaria

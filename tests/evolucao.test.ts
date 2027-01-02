@@ -24,6 +24,8 @@ it('num índice, desenha desde o ano de base, com todas as séries no mesmo pont
 it('escreve sempre o primeiro e o último ano', () => {
   const anos = anosDoEixo(1995, 2025);
   expect([anos[0], anos.at(-1)]).toEqual([1995, 2025]);
+  expect(anosDoEixo(2019, 2025)).toEqual([2019, 2021, 2023, 2025]);
+  expect(anosDoEixo(2019, 2024)).toEqual([2019, 2022, 2024]);
 });
 
 const fonte = (id: string, tipo = 'primaria') => ({ id, entidade: 'INE', titulo: 'T', url: 'https://www.ine.pt/', tipo });
@@ -67,4 +69,22 @@ it('recusa anos soltos, vistas e marcos fora dos dados', () => {
   expect(erros(longo({ inicio: 1890 }))).toContain('primeiro ano do gráfico');
   expect(erros(longo({ vistas: [1955] }))).toContain('vista');
   expect(erros(longo({ marcos: [{ ano: 1990, nome: 'M' }] }))).toContain('marcos');
+});
+
+it('aceita dois grupos de duas séries, com rótulo, detalhe e taxa nos anos comuns', () => {
+  const serie = (id: string, muda: object = {}) => ({ id, nome: 'N', rotulo: 'R', valores: [1, 2, 3, 4, 5, 6], ...muda });
+  const curta = { inicio: 2000, valores: [1, 2, 3, 4, 5] };
+  const taxa = { nome: 'Taxa', valores: [1, 2, 3, 4, 5] };
+  const detalhe = { nome: 'mortes', valores: [10, 20, 30, 40, 50, 60] };
+  const par = { ...grafico, tipo: 'percentagem', base: undefined, grupos: [{ nome: 'A', taxa }, { nome: 'B', taxa }], series: [serie('a', { detalhe }), serie('b', curta), serie('c'), serie('d', curta)] };
+  const g = esquemaNumeros.parse(numeros({ graficos: [par] })).graficos[0];
+  expect(g.grupos![0].taxa.valores).toEqual([1, 2, 3, 4, 5, null]);
+  expect(g.series[0].detalhe!.valores.at(-1)).toBe(60);
+  expect(lerAno('numero', g.series[1].valores, 2005, 2000, 2000, 'veículos')).toBe('5 veículos (2004)');
+  const com = (muda: object) => erros(numeros({ graficos: [{ ...par, ...muda }] }));
+  expect(com({ series: par.series.slice(0, 3) })).toContain('quatro séries');
+  expect(com({ series: [serie('a', { rotulo: undefined }), ...par.series.slice(1)] })).toContain('rótulo');
+  expect(com({ grupos: [{ nome: 'A', taxa }, { nome: 'B', taxa: { ...taxa, valores: [1, 2, 3, 4, 5, 6] } }] })).toContain('taxa');
+  expect(com({ series: [serie('a', { detalhe: { ...detalhe, valores: [1, 2, 3, 4, 5] } }), ...par.series.slice(1)] })).toContain('detalhe');
+  expect(com({ grupos: undefined, comparar: 'b' })).toContain('só um gráfico com grupos');
 });

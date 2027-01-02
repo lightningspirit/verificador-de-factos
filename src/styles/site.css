@@ -744,11 +744,14 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 .evolucao path, .ev-chave line { fill: none; stroke: var(--tinta); stroke-width: 3; }
 .evolucao path.segunda, .ev-chave .segunda { stroke-width: 2; stroke-dasharray: 7 4; }
 .evolucao path.terceira, .ev-chave .terceira { stroke: var(--suave); stroke-width: 1.5; }
+.evolucao path.quarta, .ev-chave .quarta { stroke: var(--suave); stroke-width: 1.5; stroke-dasharray: 7 4; }
 .evolucao path.resto, .ev-chave .resto { stroke: var(--linha-media); stroke-width: 1; opacity: 0.6; }
 .evolucao circle { fill: var(--tinta); stroke: var(--fundo); stroke-width: 2; }
 .evolucao circle.segunda { fill: var(--fundo); stroke: var(--tinta); }
 .evolucao circle.terceira { fill: var(--suave); }
+.evolucao circle.quarta { fill: var(--fundo); stroke: var(--suave); }
 .evolucao circle.resto { display: none; }
+.ev-quadro .ev-rotulo { fill: var(--tinta); paint-order: stroke; stroke: var(--fundo); stroke-width: 4px; }
 .ev-plano [hidden] { display: none; }
 /* Datas assinaladas: o número no gráfico é o da lista por baixo. */
 .ev-quadro.com-marcos { row-gap: 26px; }
@@ -769,6 +772,9 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
 .ev-legenda input { flex: none; width: 18px; height: 18px; margin: 0; accent-color: var(--acento); }
 .ev-legenda b { margin-left: auto; font-variant-numeric: tabular-nums; }
 .ev-legenda .principal, .ev-legenda .segunda { font-weight: 600; }
+.ev-legenda h4 { margin: 10px 0 0; font-size: 16px; font-weight: 700; }
+.ev-legenda small { display: block; font-size: 13px; font-weight: 400; color: var(--suave); font-variant-numeric: tabular-nums; }
+.ev-legenda li:has(small) > * { min-height: 52px; }
 .ev-chave { flex: none; width: 28px; height: 12px; }
 .ev-tabela summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--acento); font-size: 15px; font-weight: 600; cursor: pointer; }
 .ev-tabela summary::before { content: '+'; width: 16px; }
@@ -801,6 +807,7 @@ th, td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; borde
   .ev-corpo, .grupos { grid-template-columns: minmax(0, 1fr); }
   .ev-valores, .ev-plano { height: 240px; }
 }
+@media (max-width: 480px) { .ev-quadro .ev-rotulo { font-size: 12px; } }
 @media (forced-colors: active) { .evolucao path, .ev-chave line { stroke: CanvasText; } }
 
 /* Cronologia: marcos por data, com filtros por país. O quadrado cheio é uma missão à Lua, e a etiqueta diz o mesmo por escrito. */

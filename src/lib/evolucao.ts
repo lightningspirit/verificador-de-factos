@@ -24,11 +24,11 @@ export function ultimoComDados(serie: Serie, i: number, desde = 0): number {
   return i >= desde ? i : -1;
 }
 
-/** O valor de um ano. Se esse ano não tem dados, o último que os tem, com o ano escrito. */
-export function lerAno(tipo: TipoGrafico, serie: Serie, ano: number, inicio: number, base: number): string {
+/** O valor de um ano. Se esse ano não tem dados, o último que os tem, com o ano escrito. `nome` diz o que se conta, como «mortes». */
+export function lerAno(tipo: TipoGrafico, serie: Serie, ano: number, inicio: number, base: number, nome = ''): string {
   const i = ultimoComDados(serie, ano - inicio, base - inicio);
   if (i < 0) return 'Sem dados';
-  const valor = escrever(tipo, serie[i]!, serie[base - inicio] ?? 1);
+  const valor = escrever(tipo, serie[i]!, serie[base - inicio] ?? 1) + (nome && ` ${nome}`);
   return i === ano - inicio ? valor : `${valor} (${inicio + i})`;
 }
 
@@ -65,9 +65,9 @@ export function desenhar(tipo: TipoGrafico, series: readonly Serie[], inicio: nu
   };
 }
 
-/** Anos a escrever por baixo do gráfico: o primeiro, o último e dois ou três entre eles. */
+/** Anos a escrever por baixo do gráfico: o primeiro, o último e até três entre eles. Com poucos anos, a distância é igual entre todos, para não ficarem colados. */
 export function anosDoEixo(primeiro: number, ultimo: number): number[] {
   const total = ultimo - primeiro;
-  const partes = total >= 4 ? 4 : total;
+  const partes = total >= 8 ? 4 : ([4, 3, 2].find((p) => total % p === 0) ?? 2);
   return Array.from({ length: partes + 1 }, (_, i) => primeiro + Math.round((total * i) / partes));
 }

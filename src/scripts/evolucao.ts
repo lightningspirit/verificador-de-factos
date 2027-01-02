@@ -8,7 +8,9 @@ const novo = (nome: string, atributos: Record<string, string>, texto = '') => {
 };
 
 for (const raiz of document.querySelectorAll<HTMLElement>('[data-evolucao]')) {
-  const { tipo, inicio, series } = JSON.parse(raiz.dataset.evolucao!) as { tipo: TipoGrafico; inicio: number; series: Serie[] };
+  const { tipo, inicio, series, detalhes, taxas } = JSON.parse(raiz.dataset.evolucao!) as {
+    tipo: TipoGrafico; inicio: number; series: Serie[]; detalhes?: ({ nome: string; valores: Serie } | null)[]; taxas?: Serie[];
+  };
   const um = <T extends Element>(s: string) => raiz.querySelector<T>(s)!;
   const todos = <T extends Element>(s: string) => [...raiz.querySelectorAll<T>(s)];
   const fim = inicio + series[0].length - 1;
@@ -35,7 +37,10 @@ for (const raiz of document.querySelectorAll<HTMLElement>('[data-evolucao]')) {
         ponto.setAttribute('cy', `${lido.y}%`);
       }
       um(`[data-valor="${n}"]`).textContent = lerAno(tipo, s, ano, inicio, base());
+      const detalhe = detalhes?.[n];
+      if (detalhe) um(`[data-detalhe="${n}"]`).textContent = lerAno('numero', detalhe.valores, ano, inicio, base(), detalhe.nome);
     });
+    taxas?.forEach((t, k) => (um(`[data-taxa="${k}"]`).textContent = lerAno('decimal', t, ano, inicio, base())));
   };
   const mostrarBase = () => {
     d = desenhar(tipo, series, inicio, base());

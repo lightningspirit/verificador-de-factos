@@ -4,8 +4,16 @@ import { esquemaVerificacao } from './esquema';
 
 const texto = z.string().trim().min(1);
 const fontes = z.array(texto).min(1);
+const valores = z.array(z.number().positive()).min(5);
 const { verificadoEm, dadosAte, modelo, fontes: listaFontes } = esquemaVerificacao.shape;
 
+type Anos = { inicio?: number; valores: number[] };
+/** Os anos em que as duas séries de um grupo têm dados: o primeiro e quantos são. */
+const anosComuns = (g: { inicio: number; series: Anos[] }, grupo: number) => {
+  const [a, b] = g.series.slice(2 * grupo, 2 * grupo + 2).map((s) => ({ de: s.inicio ?? g.inicio, ate: (s.inicio ?? g.inicio) + s.valores.length - 1 }));
+  const de = Math.max(a.de, b.de);
+  return { de, quantos: Math.min(a.ate, b.ate) - de + 1 };
+};
 const ultimoAno = (g: { inicio: number; series: { inicio?: number; valores: number[] }[] }) =>
   Math.max(...g.series.map((s) => (s.inicio ?? g.inicio) + s.valores.length - 1));
 
@@ -36,10 +44,19 @@ export const esquemaGrafico = z
           inicio: z.int().optional(),
           /** Anos soltos antes de `inicio`, como `[ano, valor]`, quando não há um valor por ano. */
           antes: z.array(z.tuple([z.int(), z.number().positive()])).min(1).optional(),
-          valores: z.array(z.number().positive()).min(5),
+          valores,
+          /** Num gráfico com `grupos`: a frase escrita por cima da linha. Diz o que a linha mede, sem precisar da legenda. */
+          rotulo: texto.max(45).optional(),
+          /** O número absoluto por trás de uma percentagem, como «165 mortes». Um valor por cada ano de `valores`. */
+          detalhe: z.strictObject({ nome: texto.max(30), valores }).optional(),
         }),
       )
       .min(1),
+    /**
+     * Compara dois grupos nas mesmas duas medidas, com quatro linhas: as duas primeiras séries são do primeiro grupo.
+     * A `taxa` não se desenha. Tem um valor por cada ano em que as duas séries do grupo têm dados.
+     */
+    grupos: z.array(z.strictObject({ nome: texto.max(40), taxa: z.strictObject({ nome: texto.max(50), valores }) })).length(2).optional(),
     /** Com muitas séries, o leitor escolhe uma para comparar com a principal. É a que vem escolhida ao abrir. */
     comparar: texto.optional(),
     nota: texto.max(420),
@@ -65,18 +82,33 @@ export const esquemaGrafico = z
     if (g.vistas?.some((a) => a <= g.inicio || a > fim - 4)) erro('há uma vista fora dos dados');
     if (g.marcos?.some((m, i, l) => m.ano < g.inicio || m.ano > fim || m.ano <= (l[i - 1]?.ano ?? 0))) erro('os marcos não estão por ordem, dentro dos dados');
     if (g.comparar !== undefined && !ids.slice(1).includes(g.comparar)) erro(`a série «${g.comparar}» não existe`);
-    if (g.comparar === undefined && g.series.length > 3) erro('com mais de três séries, indique qual se compara');
+    if (g.comparar === undefined && !g.grupos && g.series.length > 3) erro('com mais de três séries, indique qual se compara');
+    if (g.series.some((s) => s.detalhe && s.detalhe.valores.length !== s.valores.length)) erro('um detalhe não tem um valor por cada ano da série');
+    if (g.series.some((s) => s.rotulo) && !g.grupos) erro('só um gráfico com grupos tem rótulos nas linhas');
+    if (g.grupos) {
+      if (g.series.length !== 4 || g.tipo === 'indice' || g.comparar !== undefined || g.vistas || g.series.some((s) => s.antes)) erro('dois grupos precisam de quatro séries, sem índice, comparação, vistas nem anos soltos');
+      else if (g.series.some((s) => !s.rotulo)) erro('com grupos, cada série precisa de um rótulo');
+      else if (g.grupos.some((x, i) => x.taxa.valores.length !== anosComuns(g, i).quantos)) erro('a taxa de um grupo tem um valor por cada ano comum às duas séries');
+    }
   })
   // A partir daqui, todas as séries têm uma casa por ano. Um ano sem dados fica a null.
-  .transform((g) => ({
-    ...g,
-    series: g.series.map(({ inicio = g.inicio, antes = [], ...s }) => {
+  .transform((g) => {
+    const casas = (inicio: number, lista: number[], antes: [number, number][] = []) => {
       const valores: (number | null)[] = Array(ultimoAno(g) - g.inicio + 1).fill(null);
       for (const [ano, valor] of antes) valores[ano - g.inicio] = valor;
-      s.valores.forEach((valor, i) => (valores[inicio - g.inicio + i] = valor));
-      return { ...s, valores };
-    }),
-  }));
+      lista.forEach((valor, i) => (valores[inicio - g.inicio + i] = valor));
+      return valores;
+    };
+    return {
+      ...g,
+      series: g.series.map(({ inicio = g.inicio, antes = [], ...s }) => ({
+        ...s,
+        valores: casas(inicio, s.valores, antes),
+        detalhe: s.detalhe && { ...s.detalhe, valores: casas(inicio, s.detalhe.valores) },
+      })),
+      grupos: g.grupos?.map((x, i) => ({ ...x, taxa: { ...x.taxa, valores: casas(anosComuns(g, i).de, x.taxa.valores) } })),
+    };
+  });
 export type Grafico = z.infer<typeof esquemaGrafico>;
 
 const pontos = z.array(z.strictObject({ texto: texto.max(420), fontes })).min(1);

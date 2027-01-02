@@ -234,6 +234,18 @@ test('temática: um gráfico com séries de anos diferentes muda de início e va
   await expect(portugal).toHaveText('133,9 (1910)');
 });
 
+test('temática com dois grupos: cada linha tem a frase escrita e o ano muda os números', async ({ page }) => {
+  await page.goto('/tematicas/mortes-na-estrada/');
+  const grafico = page.locator('#mortes-e-veiculos');
+  await expect(grafico.locator('.ev-rotulo')).toHaveCount(4);
+  const mortes = grafico.locator('[data-detalhe="0"]');
+  const fim = await mortes.textContent();
+  await grafico.locator('[data-cursor]').press('Home');
+  await expect(mortes).not.toHaveText(fim!);
+  await expect(mortes).toHaveText(/^\d+ mortes$/);
+  await expect(grafico.locator('[data-taxa="0"]')).toHaveText(/^\d+,\d$/);
+});
+
 test('mito com gráfico: fica antes dos dados e o ano muda os valores', async ({ page }) => {
   await page.goto(paginaCom('data-evolucao', '/mitos/'));
   await expect(page.locator('.abertura + .seccao [data-evolucao]')).toHaveCount(1);

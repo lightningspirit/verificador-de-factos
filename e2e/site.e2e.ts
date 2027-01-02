@@ -138,6 +138,14 @@ test('mito da Lua: a cronologia abre inteira e os filtros mudam os marcos à vis
 
 test('mito do 5G: a comparação e a escala mudam', async ({ page }) => {
   await page.goto(paginaCom('data-intensidade'));
+  // Abre fechada, com as fontes principais. O botão mostra todas e os controlos.
+  const linhas = page.locator('[data-emissor]:visible');
+  const principais = await linhas.count();
+  await page.getByRole('button', { name: /^Ver as \d+ fontes de radiação$/ }).click();
+  await expect(linhas).toHaveCount(await page.locator('[data-emissor]').count());
+  await page.getByRole('button', { name: 'Ver só as fontes principais' }).click();
+  await expect(linhas).toHaveCount(principais);
+  await page.getByRole('button', { name: /^Ver as \d+ fontes de radiação$/ }).click();
   const base = page.locator('[data-base]');
   const nova = (await base.locator('option:not(:checked)').first().getAttribute('value'))!;
   const vezes = page.locator(`[data-emissor="${nova}"] [data-vezes]`);
@@ -151,7 +159,7 @@ test('mito do 5G: a comparação e a escala mudam', async ({ page }) => {
 });
 
 test('temática com números: o ano, a base e o país mudam os valores', async ({ page }) => {
-  await page.goto(paginaCom('data-comparar'));
+  await page.goto(paginaCom('data-comparar', '/tematicas/'));
   const grafico = page.locator('[data-evolucao]').filter({ has: page.locator('[data-base]') }).filter({ has: page.locator('[data-comparar]') }).first();
   const valor = grafico.locator('[data-valor="0"]');
   const fim = await valor.textContent();
@@ -170,6 +178,15 @@ test('temática com números: o ano, a base e o país mudam os valores', async (
   await outro.check();
   await expect(grafico.locator(`[data-serie="${n}"]`)).toHaveClass('segunda');
   await expect(grafico.locator('path.segunda')).toHaveCount(1);
+});
+
+test('mito com gráfico: fica antes dos dados e o ano muda os valores', async ({ page }) => {
+  await page.goto(paginaCom('data-evolucao', '/mitos/'));
+  await expect(page.locator('.abertura + .seccao [data-evolucao]')).toHaveCount(1);
+  const valor = page.locator('[data-valor="0"]');
+  const fim = await valor.textContent();
+  await page.locator('[data-cursor]').press('Home');
+  await expect(valor).not.toHaveText(fim!);
 });
 
 test('mapa do site: tem todas as páginas, menos as que não devem ser indexadas', () => {

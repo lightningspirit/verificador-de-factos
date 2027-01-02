@@ -12,13 +12,15 @@ const OBTIDO = {
   referencia: 'Valor de referência.',
   indicado: 'Valor indicado pela fonte, que não explica como o obteve.',
 };
+// Com emissores essenciais, a infografia abre fechada: só esses, e um botão para ver todos.
+const temResumo = emissores.some((e) => e.essencial);
 const MARCAS = [0.001, 0.01, 0.1, 1, 10, 100, 1000];
 const REAIS = [0, 250, 500, 750, 1000];
 const pct = (v: number) => `${posicao(v, 'passos')}%`;
 const real = (v: number) => `${posicao(v, 'real')}%`;
 const fontes = (ids: string[]) => ids.map((id) => ordem.get(id)!);
 ---
-<section class="seccao intensidade" data-intensidade>
+<section class="seccao intensidade" data-intensidade data-modo={temResumo ? 'resumo' : 'tudo'}>
   <h2>Que intensidade tem cada fonte de radiação?</h2>
   <p class="lead">{dados.intro}</p>
 
@@ -42,7 +44,7 @@ const fontes = (ids: string[]) => ids.map((id) => ordem.get(id)!);
   </div>
   <ol class="emissores">
     {emissores.map((e) => (
-      <li class={e.id === base.id ? 'base' : undefined} data-emissor={e.id} data-valor={e.valor}>
+      <li class:list={{ base: e.id === base.id, essencial: e.essencial }} data-emissor={e.id} data-valor={e.valor}>
         <details>
           <summary>
             <span class="int-nome"><b>{e.nome}</b><span class="nota">{TIPOS[e.tipo]} · {e.onde}</span></span>
@@ -71,6 +73,7 @@ const fontes = (ids: string[]) => ids.map((id) => ordem.get(id)!);
   </ol>
   <p class="nota int-legenda" data-legenda="passos"><span class="int-chave maior"></span> valor principal <span class="int-chave outro"></span> outros valores <span class="int-chave limite"></span> limite legal para as ondas de rádio, que depende da frequência</p>
   <p class="nota int-legenda" data-legenda="real" hidden>Em tamanho real, quase todas as barras das ondas de rádio são finas de mais para se verem.</p>
+  {temResumo && <p class="cron-mais" data-mais hidden><button type="button" data-modo-botao aria-expanded="false">Ver as {emissores.length} fontes de radiação</button></p>}
   <div class="int-notas">
     {[{ titulo: 'O limite legal', ...dados.limite }, ...dados.notas].map((n) => (
       <div><h3>{n.titulo}</h3><p>{n.texto}</p><p class="nota">{n.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {fontes(n.fontes).map((f, j) => <>{j > 0 && ', '}<a href={`#fonte-${f}`} aria-label={`Fonte ${f}`}>{f}</a></>)}</p></div>

@@ -6,7 +6,7 @@ const texto = z.string().trim().min(1);
 const fontes = z.array(texto).min(1);
 const { verificadoEm, dadosAte, modelo, fontes: listaFontes } = esquemaVerificacao.shape;
 
-const esquemaGrafico = z
+export const esquemaGrafico = z
   .strictObject({
     id: z.string().regex(/^[a-z0-9-]+$/),
     titulo: texto.max(90),

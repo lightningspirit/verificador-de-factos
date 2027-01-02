@@ -1,0 +1,262 @@
+titulo: 'Bombardeamentos no Irão: balanço principal certo, mas há números já ultrapassados'
+tema: Internacional
+verificadoEm: 2027-01-02
+manchete: true
+resumo: >-
+  O título está certo: às 12:45 de 2 de janeiro, o Ministério da Saúde do Irão contava 97 mortos e 389 feridos, e Fordow foi atingida.
+  Mais abaixo, o artigo mantém balanços ultrapassados no Iraque, no Dubai e na Arábia Saudita.
+  Há um subtítulo que dá como admitida a morte de Khamenei: Trump só falou em probabilidade.
+  A guerra de 2026 em grande escala parou em abril, não em maio.
+artigo:
+  titulo: Pelo menos 97 mortos e 389 feridos nos bombardeamentos contra o Irão. Central nuclear de Fordow atingida
+  autor: David Pereira
+  orgao: Diário de Notícias
+  publicadoEm: 2027-01-02
+  url: https://sapo.pt/artigo/guerra-no-medio-oriente-pelo-menos-58-mortos-nos-bombardeamentos-contra-o-irao-6b38dd4ca27590ca0e906c6a
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: Texto lido na versão atualizada às 12:10 (hora de Lisboa) de 2 de janeiro. O artigo é atualizado ao longo do dia e pode ter mudado.
+dadosAte: 2027-01-02
+limites:
+  - O acontecimento está em curso. Os balanços de mortos e feridos são provisórios e mudam.
+  - Os números do Irão vêm das autoridades iranianas e não há confirmação independente.
+  - Lemos as declarações oficiais através de agências e jornais, e não nas publicações originais.
+  - Nas declarações, «confirmada» significa que a pessoa ou a entidade disse a frase. Não significa que o conteúdo é verdadeiro.
+  - Não verificámos todas as frases. Ficaram de fora, entre outras, as alegações militares do Irão, os voos de outras companhias, os ataques no Catar e em Omã e o relatório sobre planos contra Trump.
+  - Não confirmámos que a embaixada dos EUA em Riade foi atingida três vezes.
+pessoas:
+  - nome: Donald Trump
+    cargo: presidente dos Estados Unidos
+    data: 2027-01-01
+afirmacoes:
+  - texto: Pelo menos 97 pessoas morreram e 389 ficaram feridas no Irão
+    classificacao: confirmada
+    explicacao: >-
+      É o balanço do Ministério da Saúde do Irão, com dados até às 12:45 locais (09:15 em Lisboa) de 2 de janeiro.
+      É provisório.
+    fontes: [apa, adaderana, ap-saude]
+    central: true
+    destaque: true
+  - texto: A central nuclear de Fordow foi atingida
+    classificacao: confirmada
+    explicacao: >-
+      A organização de energia atómica do Irão comunicou o ataque e a agência atómica da ONU (AIEA) registou-o.
+      A extensão dos danos não é conhecida.
+    fontes: [turkiye-today, political]
+    central: true
+  - texto: A AIEA pediu informações ao Irão sobre a segurança das instalações e não recebeu resposta
+    classificacao: desatualizada
+    explicacao: >-
+      Era assim cerca das 07:00 de Lisboa. Pouco depois, a AIEA disse que o regulador nuclear do Irão a informou do ataque a Fordow,
+      sem aumento de radiação fora do local.
+    fontes: [turkiye-today, political]
+  - texto: 215 pessoas continuavam internadas; entre os feridos há 91 mulheres e 25 menores
+    classificacao: confirmada
+    explicacao: O porta-voz do Ministério da Saúde deu estes números. A vítima mortal mais nova tinha 18 meses.
+    fontes: [ap-saude]
+  - texto: No Iraque, 28 pessoas morreram e 120 ficaram feridas
+    classificacao: desatualizada
+    explicacao: >-
+      Foi o primeiro balanço oficial. Pelas 12:00 de Lisboa, o comando das Forças Armadas do Iraque já contava 42 mortos e 165 feridos.
+    fontes: [iraqinews, shafaq]
+  - texto: Três cidadãos egípcios morreram no Kuwait devido à queda de destroços
+    classificacao: confirmada
+    explicacao: O Exército do Kuwait comunicou as três mortes e mais três feridos.
+    fontes: [ap-kuwait]
+  - texto: Trump deu uma probabilidade de 50%, talvez 70%, de Khamenei e o chefe da Guarda Revolucionária terem morrido
+    citado: Donald Trump
+    classificacao: confirmada
+    explicacao: Disse-o ao New York Times na noite de 1 de janeiro (hora dos EUA). As mortes não estão confirmadas.
+    fontes: [tribune]
+    destaque: true
+  - texto: Trump admite ter matado Khamenei
+    classificacao: enganadora
+    explicacao: >-
+      É um subtítulo do artigo. Trump disse apenas que Khamenei pode ter morrido. O próprio texto, logo abaixo, diz isso.
+    fontes: [tribune]
+    destaque: true
+  - texto: Mais de 200 aviões israelitas atacaram centenas de alvos, numa das maiores operações aéreas de Israel
+    classificacao: confirmada
+    explicacao: É o que o Exército de Israel anunciou. A dimensão não tem confirmação independente.
+    fontes: [ians, ynet]
+  - texto: Lufthansa e Air France suspenderam voos até 4 de janeiro; a Air France não volta a Riade antes de 28 de fevereiro
+    classificacao: confirmada
+    explicacao: Os voos para Riade já estavam suspensos antes deste ataque.
+    fontes: [the-local]
+  - texto: O MNE diz que nenhum português no Irão pediu apoio
+    classificacao: confirmada
+    explicacao: O Ministério dos Negócios Estrangeiros disse-o à Lusa na manhã de 2 de janeiro.
+    fontes: [lusa]
+  - texto: Trump disse que a ofensiva «está longe de terminar», «vai durar muito tempo» e teve o dobro da força da de fevereiro
+    citado: Donald Trump
+    classificacao: confirmada
+    explicacao: Disse-o à Fox News na noite de 1 de janeiro. A operação de fevereiro de 2026 chamou-se «Epic Fury».
+    fontes: [cbs, rt]
+  - texto: A guerra em grande escala de 2026 prolongou-se até ao início de maio
+    classificacao: enganadora
+    explicacao: >-
+      O cessar-fogo começou a 8 de abril, 40 dias depois do início. Em 5 de maio, os EUA declararam a operação concluída.
+      Outra parte do artigo diz o cessar-fogo em abril.
+    fontes: [aljazeera-maio, efe]
+  - texto: São os primeiros bombardeamentos conjuntos de Israel e dos EUA contra o Irão desde abril
+    classificacao: confirmada
+    explicacao: A CBS escreve que os EUA não faziam ataques de grande escala desde abril. A EFE afirma o mesmo sobre os ataques conjuntos.
+    fontes: [efe, cbs]
+  - texto: O Irão proibiu petroleiros nos terminais do Golfo a partir das 17:00 de Teerão (13:30 TMG)
+    classificacao: confirmada
+    explicacao: A Guarda Revolucionária anunciou-o na televisão estatal. A conversão de hora está certa.
+    fontes: [ibtimes]
+  - texto: Pelo menos 58 mortos no Irão, segundo a contagem da agência EFE
+    classificacao: desatualizada
+    explicacao: >-
+      Foi a contagem da manhã. O mesmo artigo já dá 97 mortos. As parcelas por província que a EFE indica somam 56, e não 58.
+    fontes: [efe, independiente]
+  - texto: Uma pessoa morreu e duas ficaram feridas no Dubai
+    classificacao: desatualizada
+    explicacao: Foi o primeiro balanço. Balanços posteriores das autoridades contam 12 ou 13 feridos.
+    fontes: [ibtimes, aljazeera-golfo]
+  - texto: A Arábia Saudita intercetou cinco mísseis balísticos contra a região de Al-Kharj
+    classificacao: desatualizada
+    explicacao: Foi o primeiro comunicado. Mais tarde, o número subiu para sete.
+    fontes: [ibtimes]
+  - texto: Saeed Jalili, antigo chefe negociador nuclear do Irão, morreu nos ataques, aos 61 anos
+    classificacao: confirmada
+    explicacao: A televisão estatal iraniana anunciou a morte. Foi negociador de 2007 a 2013 e candidato à presidência três vezes.
+    fontes: [aljazeera-jalili, arabnews]
+fontes:
+  - id: apa
+    entidade: APA
+    titulo: 'Iranian Health Ministry: Death toll from strikes on Iran rises to 97'
+    data: 2 de janeiro de 2027
+    url: https://en.apa.az/asia/iranian-health-ministry-death-toll-from-strikes-on-iran-rises-to-97-545843
+    tipo: secundaria
+  - id: adaderana
+    entidade: Ada Derana
+    titulo: At least 97 killed, 389 injured in US-Israeli strikes, Iran's health ministry says
+    data: 2 de janeiro de 2027
+    url: https://adaderana.lk/news/254274
+    tipo: secundaria
+  - id: ap-saude
+    entidade: AP, via KY3
+    titulo: Nearly 100 people killed in US and Israeli strikes in Iran Saturday, health ministry says
+    data: 2 de janeiro de 2027
+    url: https://www.ky3.com/2027/01/02/iran-war-reignited-with-overnight-strikes-us-israel/
+    tipo: secundaria
+  - id: turkiye-today
+    entidade: Türkiye Today
+    titulo: Iran says Fordow nuclear site hit again, IAEA gets no safety response
+    data: 2 de janeiro de 2027
+    url: https://www.turkiyetoday.com/region/iran-says-fordow-nuclear-site-hit-again-iaea-gets-no-safety-response-3235721
+    tipo: secundaria
+  - id: political
+    entidade: Political.org
+    titulo: IAEA says Iran confirms aerial and missile attacks on Fordow nuclear site
+    data: 2 de janeiro de 2027
+    url: https://political.org/2027/01/01/iaea-says-iran-confirms-aerial-and-missile-attacks-on-fordow-nuclear-site/
+    tipo: secundaria
+  - id: iraqinews
+    entidade: Iraqi News
+    titulo: Attacks across Iraq kill 28
+    data: 2 de janeiro de 2027
+    url: https://www.iraqinews.com/iraq/attacks-across-iraq-kill-28/
+    tipo: secundaria
+  - id: shafaq
+    entidade: Shafaq News
+    titulo: 'Iraq airstrike toll: 42 dead, 165 wounded'
+    data: 2 de janeiro de 2027
+    url: https://shafaq.com/en/Security/Iraq-airstrike-toll-42-dead-165-wounded
+    tipo: secundaria
+  - id: ap-kuwait
+    entidade: AP, via News4Jax
+    titulo: 'The Latest: Iran war reignited with new strikes from US and Israel'
+    data: 2 de janeiro de 2027
+    url: https://www.news4jax.com/news/world/2027/01/02/the-latest-iran-war-reignited-with-new-strikes-from-us-and-israel/
+    tipo: secundaria
+  - id: tribune
+    entidade: ANI, via The Tribune
+    titulo: Trump tells NYT "70-30 chance" that Mojtaba Khamenei has been killed in US-Israel strikes
+    data: 2 de janeiro de 2027
+    url: https://www.tribuneindia.com/news/world/trump-tells-nyt-70-30-chance-that-mojtaba-khamenei-has-been-killed-in-us-israel-strikes
+    tipo: secundaria
+  - id: ians
+    entidade: IANS
+    titulo: More than 200 fighter jets dropped hundreds of munitions on targets in Iran, says IDF
+    data: 2 de janeiro de 2027
+    url: https://ianslive.in/more-than-200-fighter-jets-dropped-hundreds-of-munitions-on-targets-in-iran-says-idf--20270102151118
+    tipo: secundaria
+  - id: ynet
+    entidade: Ynetnews
+    titulo: IDF confirms Khamenei targeted as Iranian missile debris injures two in Jerusalem
+    data: 2 de janeiro de 2027
+    url: https://www.ynetnews.com/article/bjfjfgif7e
+    tipo: secundaria
+  - id: the-local
+    entidade: The Local
+    titulo: European airlines suspend flights to Middle East amid Iran attacks
+    data: 2 de janeiro de 2027
+    url: https://www.thelocal.com/20270102/european-airlines-suspend-flights-to-middle-east-amid-iran-attacks
+    tipo: secundaria
+  - id: lusa
+    entidade: Lusa, via Observador
+    titulo: MNE diz que portugueses no Irão estão bem e nenhum pediu ajuda
+    data: 2 de janeiro de 2027
+    url: https://observador.pt/2027/01/02/mne-diz-que-portugueses-no-irao-estao-bem-e-nenhum-pediu-ajuda/
+    tipo: secundaria
+  - id: cbs
+    entidade: CBS News
+    titulo: U.S. and Israel launch renewed strikes on Iran
+    data: 1 de janeiro de 2027
+    url: https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+    tipo: secundaria
+  - id: rt
+    entidade: RT
+    titulo: "'Double Epic Fury': Trump vows to keep bombing Iran"
+    data: 2 de janeiro de 2027
+    url: https://rt-english.com/news/650940-trump-double-epic-fury/
+    tipo: secundaria
+  - id: aljazeera-maio
+    entidade: Al Jazeera
+    titulo: 'Operation Epic Fury has ended: Is the Iran war over?'
+    data: 6 de maio de 2026
+    url: https://www.aljazeera.com/news/2026/5/6/operation-epic-fury-has-ended-is-the-iran-war-over
+    tipo: secundaria
+  - id: efe
+    entidade: EFE, via Hoy
+    titulo: Al menos 58 muertos, incluidos nueve menores, en bombardeos de EE. UU. e Israel contra Irán
+    data: 2 de janeiro de 2027
+    url: https://hoy.com.do/el-mundo/58-muertos-incluidos-nueve-menores-bombardeos-ee-uu-e-israel-iran_1113295.html
+    tipo: secundaria
+  - id: independiente
+    entidade: El Independiente
+    titulo: Muertos en los nuevos bombardeos de EE. UU. e Israel contra Irán
+    data: 2 de janeiro de 2027
+    url: https://www.elindependiente.com/internacional/2027/01/02/58-muertos-nueve-menore-tres-altos-cargos-contra-iran/
+    tipo: secundaria
+  - id: ibtimes
+    entidade: IBTimes Australia
+    titulo: Iran Retaliates Across Middle East as US Embassy in Riyadh Is Hit and Tehran Threatens Gulf Oil Ports
+    data: 2 de janeiro de 2027
+    url: https://www.ibtimes.com.au/iran-strikes-middle-east-threatens-gulf-oil-ports-1882762
+    tipo: secundaria
+  - id: aljazeera-golfo
+    entidade: Al Jazeera
+    titulo: Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes
+    data: 2 de janeiro de 2027
+    url: https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes
+    tipo: secundaria
+  - id: aljazeera-jalili
+    entidade: Al Jazeera
+    titulo: Who was Saeed Jalili, top Iranian official confirmed dead in strikes?
+    data: 2 de janeiro de 2027
+    url: https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes
+    tipo: secundaria
+  - id: arabnews
+    entidade: AFP, via Arab News
+    titulo: Iran ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes, state media
+    data: 2 de janeiro de 2027
+    url: https://www.arabnews.com/middle-east/iran-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-3018547
+    tipo: secundaria

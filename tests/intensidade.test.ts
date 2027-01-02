@@ -21,6 +21,9 @@ it('diz quantas vezes mais ou menos, com dois algarismos', () => {
 it('recusa valores fora da escala, ids repetidos e uma comparação que não existe', () => {
   expect(valido()).toBe(true);
   expect(valido({ base: 'w' })).toBe(false);
+  const essenciais = [...'abc'].map((id) => emissor(id, { essencial: true }));
+  expect(valido({ base: 'a', emissores: [...essenciais, emissor('x')] })).toBe(true);
+  expect(valido({ base: 'x', emissores: [...essenciais, emissor('x')] })).toBe(false);
   expect(valido({ emissores: [emissor('x'), emissor('x'), emissor('z')] })).toBe(false);
   expect(valido({ emissores: [emissor('x', { valor: 5000 }), emissor('y'), emissor('z')] })).toBe(false);
 });

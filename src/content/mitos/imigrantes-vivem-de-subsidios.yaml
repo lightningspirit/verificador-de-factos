@@ -21,6 +21,18 @@ provas:
     fontes: [emprego]
   - texto: Ninguém recebe um subsídio só por chegar ao país. Na Prestação Social Única, que substitui o RSI, quem vem de fora da União Europeia precisa, em regra, de um ano de residência com título válido. Há exceções, como os refugiados reconhecidos.
     fontes: [psu, boato2025]
+grafico:
+  id: contribuicoes-e-prestacoes
+  titulo: Contribuições e prestações de estrangeiros na Segurança Social
+  leitura: De 2015 a 2025, as contribuições sobre o trabalho de estrangeiros passaram de 481 para 4149 milhões de euros. As prestações, sem contar pensões, passaram de 132 para 822 milhões. As duas subiram, e as contribuições foram sempre mais altas.
+  tipo: numero
+  unidade: Milhões de euros por ano
+  inicio: 2015
+  series:
+    - { id: contribuicoes, nome: Contribuições, valores: [480.70, 530.92, 620.25, 769.51, 1017.09, 1113.54, 1324.62, 1899.71, 2723.00, 3535.50, 4148.96] }
+    - { id: prestacoes, nome: "Prestações, sem pensões", valores: [131.76, 121.63, 119.39, 129.50, 154.28, 277.66, 334.40, 389.30, 567.01, 720.97, 822.02] }
+  nota: As prestações não incluem pensões, e não encontrámos esse valor. As contribuições também pagam pensões e incluem a parte das empresas. Sem pensões, as contribuições também são mais altas no total da população, cerca de quatro vezes em 2025, segundo as nossas contas. Não descontámos a inflação. Os dados são de 7 de fevereiro de 2026 e podem ser revistos.
+  fontes: [om, cfp, observador]
 verdade:
   texto: Há apoios que não dependem de descontos, para portugueses e estrangeiros. Em 2025, os estrangeiros receberam 392 milhões de euros desse tipo, sobretudo prestações familiares. Quem pede asilo e não tem meios recebe alojamento e alimentação enquanto espera. Em 2025, 980 pessoas estavam nesta situação.
   fontes: [cfp, aima]
@@ -46,3 +58,5 @@ fontes:
   - { id: rtp, entidade: RTP, titulo: "Contribuições de estrangeiros para Segurança Social sobem oito vezes em dez anos", data: "fevereiro de 2026", url: "https://www.rtp.pt/noticias/economia/14-do-total-contribuicoes-de-estrangeiros-para-seguranca-social-sobem-oito-vezes-em-dez-anos_n1720398", tipo: secundaria }
   - { id: boato2020, entidade: Observador, titulo: "Migrantes têm direito a 900 euros e hotel e quem desconta 42 anos tem direito a 500 euros?", data: "2020-05-13", url: "https://observador.pt/factchecks/fact-check-migrantes-tem-direito-a-900-euros-e-hotel-e-quem-desconta-42-anos-tem-direito-a-500-euros/", tipo: secundaria }
   - { id: boato2025, entidade: Euronews, titulo: "Do immigrants receive more benefits than firefighters' wages in Portugal?", data: "2025-09-04", url: "https://www.euronews.com/2025/09/04/do-immigrants-receive-more-benefits-than-firefighters-wages-in-portugal", tipo: secundaria }
+correcoes:
+  - { data: 2027-01-02, descricao: "Juntámos um gráfico com as contribuições e as prestações de 2015 a 2025. A classificação não muda." }

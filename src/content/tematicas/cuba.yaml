@@ -16,3 +16,238 @@ perguntas:
 porSaber:
   - A origem das armas que Trump referiu.
   - O efeito das sanções de 2026 na saúde. Ainda não há dados publicados.
+cronologia:
+  titulo: "Cronologia: Cuba, de 1903 ao ataque de 2026"
+  intro: "A crise atual tem uma história longa. Estes são marcos da política cubana, da relação com os Estados Unidos e da economia."
+  criterio: "Escolhemos mudanças de poder, decisões dos Estados Unidos sobre Cuba, momentos de repressão ou protesto e choques na economia. Não é uma lista completa. A ordem é a das datas e não indica uma causa. Quando a fonte não dá o dia, indicamos o mês ou o ano."
+  periodo: decada
+  assuntos:
+    - { id: politica, nome: "Política e direitos" }
+    - { id: eua, nome: "Relação com os EUA" }
+    - { id: economia, nome: "Economia e energia" }
+  marcos:
+    - { data: "1903-05-22", assuntos: [eua], titulo: "A Emenda Platt limita a independência de Cuba", texto: "Um tratado fixa as condições em que os Estados Unidos podem intervir em Cuba e prevê bases navais, como Guantánamo. A emenda foi revogada em 1934. A base continua.", fontes: [platt] }
+    - { data: "1952-03-10", assuntos: [politica], titulo: "Fulgencio Batista toma o poder num golpe", texto: "Batista ia em terceiro lugar na corrida às presidenciais. Toma o poder antes da votação e cancela as eleições.", fontes: [batista, aj-cronologia] }
+    - { data: "1953-07-26", assuntos: [politica], titulo: "Fidel Castro ataca o quartel de Moncada", texto: "O ataque falha. Castro é condenado a 15 anos de prisão e sai em 1955, com uma amnistia.", fontes: [moncada, aj-cronologia] }
+    - { data: "1959-01", assuntos: [politica], titulo: "A revolução derruba Batista", texto: "Batista foge a 1 de janeiro. Fidel Castro entra em Havana a 7. Na década seguinte, o novo governo cria um Estado de partido único.", essencial: true, fontes: [aj-cronologia, aj-perfil] }
+    - { data: "1960", assuntos: [economia, eua], titulo: "Cuba nacionaliza as empresas estrangeiras", texto: "O governo cubano nacionaliza os bens norte-americanos e aproxima-se da União Soviética. Os Estados Unidos cortam a compra de açúcar e quase todo o comércio.", fontes: [cfr, aj-cronologia] }
+    - { data: "1961-01", assuntos: [eua], titulo: "Os Estados Unidos cortam relações diplomáticas", texto: "O presidente Eisenhower anuncia o fim das relações e a embaixada em Havana fecha. Só reabre em 2015.", fontes: [obama-2015, cfr] }
+    - { data: "1961-04-17", assuntos: [eua], titulo: "A invasão da Baía dos Porcos falha", texto: "Cubanos exilados, treinados pela CIA, desembarcam em Cuba. As forças de Castro derrotam-nos em dois dias.", fontes: [baia-dos-porcos] }
+    - { data: "1962-02-03", assuntos: [eua, economia], titulo: "Kennedy decreta o embargo ao comércio com Cuba", texto: "A proclamação 3447 proíbe a importação de produtos cubanos a partir de 7 de fevereiro. O embargo mantém-se até hoje.", essencial: true, fontes: [embargo, aj-dezembro] }
+    - { data: "1962-10", assuntos: [eua], titulo: "A crise dos mísseis", texto: "Os Estados Unidos descobrem mísseis nucleares soviéticos em Cuba e cercam a ilha por mar. A 28 de outubro, a União Soviética aceita retirá-los. Washington promete não invadir Cuba.", essencial: true, fontes: [misseis] }
+    - { data: "1965-11", assuntos: [politica], titulo: "Abrem os campos de trabalhos forçados UMAP", texto: "Homossexuais, religiosos e outras pessoas são internados em campos agrícolas na província de Camagüey. Funcionam até julho de 1968.", fontes: [umap] }
+    - { data: "1980-04", assuntos: [politica, eua], titulo: "O êxodo de Mariel", texto: "Até outubro, cerca de 125 mil cubanos saem de barco para os Estados Unidos.", fontes: [cfr] }
+    - { data: "1991", assuntos: [economia], titulo: "O fim da União Soviética abre uma crise", texto: "Cuba perde os subsídios e o seu principal mercado. A produção cai cerca de um terço e há falta de bens e de alimentos.", essencial: true, fontes: [aj-perfil] }
+    - { data: "1996-03-12", assuntos: [eua, economia], titulo: "A lei Helms-Burton reforça o embargo", texto: "O embargo fica fixado em lei. Só pode acabar se Cuba cumprir condições políticas, como eleições livres.", fontes: [helms, cfr] }
+    - { data: "2000-10-30", assuntos: [economia], titulo: "A Venezuela passa a vender petróleo barato a Cuba", texto: "Hugo Chávez e Fidel Castro assinam o acordo. Cuba paga com apoio na saúde, na educação e noutras áreas.", fontes: [cfr] }
+    - { data: "2003", assuntos: [politica], titulo: "O governo prende 75 críticos", texto: "São defensores de direitos humanos, jornalistas e sindicalistas, entre outros. O governo acusa-os de servirem os Estados Unidos. Os julgamentos são sumários e à porta fechada.", fontes: [hrw-fidel] }
+    - { data: "2006-07", assuntos: [politica], titulo: "Fidel entrega o poder ao irmão Raúl Castro", texto: "Fidel Castro deixa oficialmente a presidência em fevereiro de 2008, por razões de saúde.", fontes: [hrw-fidel, cfr] }
+    - { data: "2014-12-17", assuntos: [eua], titulo: "Obama e Raúl Castro anunciam a reaproximação", texto: "Os dois países decidem retomar as relações diplomáticas. As embaixadas reabrem a 20 de julho de 2015. O embargo continua.", essencial: true, fontes: [obama-2014, cfr] }
+    - { data: "2017-06-16", assuntos: [eua, economia], titulo: "Trump volta a limitar viagens e negócios", texto: "O presidente recua em parte das medidas de Obama. Proíbe negócios com um grupo empresarial dos militares cubanos. Não corta relações.", fontes: [cfr] }
+    - { data: "2018-04-19", assuntos: [politica], titulo: "Díaz-Canel substitui Raúl Castro na presidência", texto: "É o primeiro presidente em mais de quarenta anos que não é da família Castro. Em abril de 2021, passa também a liderar o Partido Comunista.", fontes: [cfr, aj-diaz-canel] }
+    - { data: "2019-02-24", assuntos: [politica], titulo: "Um referendo aprova a nova Constituição", texto: "O texto mantém o Partido Comunista como força dirigente do Estado e declara o socialismo irrevogável.", fontes: [constituicao] }
+    - { data: "2021-01-11", assuntos: [eua, economia], titulo: "Cuba volta à lista de patrocinadores do terrorismo", texto: "A decisão é do governo de Trump. Em janeiro de 2025, Biden retira Cuba da lista. Trump volta a incluí-la seis dias depois.", fontes: [cfr, hrw-2026] }
+    - { data: "2021-07-11", assuntos: [politica], titulo: "Milhares de pessoas protestam em todo o país", texto: "São os maiores desde a revolução, segundo a Human Rights Watch. Um ano depois, organizações cubanas contam mais de 1.400 detidos.", essencial: true, fontes: [hrw-2022] }
+    - { data: "2024-10-18", assuntos: [economia], titulo: "Um apagão deixa toda a ilha sem eletricidade", texto: "A avaria de uma central afeta toda a rede. As autoridades indicam centrais antigas, falta de combustível e mais consumo. Seguem-se mais apagões gerais em 2025.", fontes: [apagao, hrw-2026] }
+    - { data: "2025", assuntos: [politica, economia], titulo: "Cuba perde 245 mil pessoas pela emigração num ano", texto: "É o saldo migratório oficial de 2025. A população fica em 9,4 milhões.", fontes: [emigracao] }
+    - { data: "2026-01", assuntos: [eua, economia], titulo: "Cuba perde o petróleo da Venezuela", texto: "Forças dos Estados Unidos capturam Nicolás Maduro a 3 de janeiro. Washington bloqueia o petróleo venezuelano e, a 29, ameaça com tarifas quem fornecer petróleo a Cuba.", essencial: true, fontes: [cfr, ordem, aj-dezembro] }
+    - { data: "2026-02-20", assuntos: [eua, economia], titulo: "Trump acaba com as tarifas ligadas ao petróleo", texto: "A ordem termina essas tarifas, mas mantém as outras medidas. Em abril, a ONU descreve a entrada de petróleo como bloqueada.", fontes: [fim-tarifas, onu-abril] }
+    - { data: "2026-03-31", assuntos: [economia], titulo: "Chega o primeiro petroleiro em três meses", texto: "O navio russo traz 730 mil barris de petróleo. Os Estados Unidos deixam-no passar.", fontes: [aj-russia] }
+    - { data: "2026-05-01", assuntos: [eua, economia], titulo: "Os Estados Unidos alargam as sanções", texto: "A ordem permite bloquear bens de quem atua em certos setores da economia cubana ou apoia o governo.", fontes: [sancoes-maio] }
+    - { data: "2026-05-20", assuntos: [eua, politica], titulo: "A justiça dos Estados Unidos acusa Raúl Castro", texto: "O caso é o abate de dois aviões civis de um grupo de exilados, em 1996, com quatro mortos. Díaz-Canel diz que a acusação não tem base legal.", fontes: [cfr] }
+    - { data: "2026-07-18", assuntos: [politica], titulo: "O opositor Otero Alcántara sai da prisão", texto: "O artista fundou o Movimento San Isidro. Cumpriu uma pena de cinco anos e seguiu para os Estados Unidos.", fontes: [otero] }
+    - { data: "2026-12-18", assuntos: [economia, eua], titulo: "O governo cubano prevê uma queda do PIB de 12%", texto: "É a estimativa oficial para 2026. No mesmo dia, os Estados Unidos anunciam sanções a cinco pessoas e 11 entidades.", fontes: [pib, aj-dezembro] }
+    - { data: "2026-12-28", assuntos: [eua], titulo: "Os Estados Unidos atacam instalações em Havana", texto: "O alvo é um programa de drones e mísseis, diz Trump. Cuba nega ter armas ofensivas, indica um ferido e corta relações diplomáticas.", essencial: true, fontes: [aj-ataque, aj-relacoes] }
+    - { data: "2026-12-29", assuntos: [eua], titulo: "O Conselho de Segurança da ONU reúne-se de emergência", texto: "Cuba pediu a reunião. Na véspera, o secretário-geral da ONU disse que o ataque viola o direito internacional.", fontes: [conselho, onu-ataque] }
+  verificadoEm: 2027-01-02
+  dadosAte: 2027-01-02
+  modelo:
+    nome: Claude Opus 5.6
+    id: claude-opus-5-6
+  fontes:
+    - id: platt
+      entidade: "National Archives, Estados Unidos"
+      titulo: "Platt Amendment (1903)"
+      url: https://www.archives.gov/milestone-documents/platt-amendment
+      tipo: primaria
+    - id: batista
+      entidade: "PBS"
+      titulo: "Fulgencio Batista (1901-1973)"
+      url: https://www.pbs.org/wgbh/americanexperience/features/castro-fulgencio-batista-1901-1973/
+      tipo: secundaria
+    - id: moncada
+      entidade: "PBS"
+      titulo: "Castro's Failed Coup"
+      url: https://www.pbs.org/wgbh/americanexperience/features/castro-failed-coup-moncada-barracks/
+      tipo: secundaria
+    - id: aj-cronologia
+      entidade: "Al Jazeera"
+      titulo: "Cuba: Timeline of a revolution"
+      data: "26 de julho de 2009"
+      url: https://www.aljazeera.com/focus/2009/07/2009726104942190404.html
+      tipo: secundaria
+    - id: aj-perfil
+      entidade: "Al Jazeera"
+      titulo: "Country profile: Cuba"
+      data: "19 de março de 2014"
+      url: https://www.aljazeera.com/features/2014/3/19/country-profile-cuba
+      tipo: secundaria
+    - id: cfr
+      entidade: "Council on Foreign Relations"
+      titulo: "Timeline: U.S.-Cuba Relations"
+      data: "28 de dezembro de 2026"
+      url: https://www.cfr.org/timeline/us-cuba-relations
+      tipo: secundaria
+    - id: baia-dos-porcos
+      entidade: "Departamento de Estado dos Estados Unidos"
+      titulo: "The Bay of Pigs Invasion and its Aftermath"
+      url: https://history.state.gov/milestones/1961-1968/bay-of-pigs
+      tipo: primaria
+    - id: embargo
+      entidade: "Governo dos Estados Unidos"
+      titulo: "Proclamation 3447, Embargo on All Trade with Cuba"
+      data: "3 de fevereiro de 1962"
+      url: https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg1446.pdf
+      tipo: primaria
+    - id: misseis
+      entidade: "Departamento de Estado dos Estados Unidos"
+      titulo: "The Cuban Missile Crisis, October 1962"
+      url: https://history.state.gov/milestones/1961-1968/cuban-missile-crisis
+      tipo: primaria
+    - id: umap
+      entidade: "Delaware Review of Latin American Studies"
+      titulo: "Estudo académico sobre os campos UMAP em Cuba, de Joseph Tahbaz"
+      url: https://www1.udel.edu/LAS/Vol14-2Tahbaz.html
+      tipo: secundaria
+    - id: helms
+      entidade: "Congresso dos Estados Unidos"
+      titulo: "Cuban Liberty and Democratic Solidarity Act, lei 104-114"
+      data: "12 de março de 1996"
+      url: https://www.govinfo.gov/content/pkg/PLAW-104publ114/html/PLAW-104publ114.htm
+      tipo: primaria
+    - id: hrw-fidel
+      entidade: "Human Rights Watch"
+      titulo: "Cuba: Fidel Castro's Record of Repression"
+      data: "26 de novembro de 2016"
+      url: https://www.hrw.org/news/2016/11/26/cuba-fidel-castros-record-repression
+      tipo: secundaria
+    - id: obama-2014
+      entidade: "Casa Branca"
+      titulo: "Statement by the President on Cuba Policy Changes"
+      data: "17 de dezembro de 2014"
+      url: https://obamawhitehouse.archives.gov/the-press-office/2014/12/17/statement-president-cuba-policy-changes
+      tipo: primaria
+    - id: obama-2015
+      entidade: "Casa Branca"
+      titulo: "Statement by the President on the Re-Establishment of Diplomatic Relations with Cuba"
+      data: "1 de julho de 2015"
+      url: https://obamawhitehouse.archives.gov/the-press-office/2015/07/01/statement-president-re-establishment-diplomatic-relations-cuba
+      tipo: primaria
+    - id: aj-diaz-canel
+      entidade: "Al Jazeera"
+      titulo: "Cuba has a new leader and it’s not a Castro"
+      data: "19 de abril de 2021"
+      url: https://www.aljazeera.com/news/2021/4/19/cuba-has-a-new-leader-and-its-not-a-castro
+      tipo: secundaria
+    - id: constituicao
+      entidade: "Constitute Project"
+      titulo: "Constituição da República de Cuba de 2019, texto em espanhol"
+      data: "2019"
+      url: https://www.constituteproject.org/constitution/Cuba_2019.html?lang=es
+      tipo: primaria
+    - id: hrw-2022
+      entidade: "Human Rights Watch"
+      titulo: "Prison or Exile, relatório sobre a repressão dos protestos de julho de 2021"
+      data: "11 de julho de 2022"
+      url: https://www.hrw.org/report/2022/07/11/prison-or-exile/cubas-systematic-repression-july-2021-demonstrators
+      tipo: primaria
+    - id: apagao
+      entidade: "Associated Press, via PBS"
+      titulo: "Parts of Cuba get electricity back after nationwide power outage left millions in the dark"
+      data: "19 de outubro de 2024"
+      url: https://www.pbs.org/newshour/amp/world/parts-of-cuba-get-electricity-back-after-nationwide-power-outage-left-millions-in-the-dark
+      tipo: secundaria
+    - id: hrw-2026
+      entidade: "Human Rights Watch"
+      titulo: "World Report 2026, capítulo sobre Cuba"
+      data: "2026"
+      url: https://www.hrw.org/world-report/2026/country-chapters/cuba
+      tipo: primaria
+    - id: emigracao
+      entidade: "EFE, via Infobae"
+      titulo: "Cerca de 250.000 personas emigraron de Cuba en 2025, según cifras oficiales"
+      data: "21 de julho de 2026"
+      url: https://www.infobae.com/america/agencias/2026/07/21/cerca-de-250000-personas-emigraron-de-cuba-en-2025-segun-cifras-oficiales/
+      tipo: secundaria
+    - id: ordem
+      entidade: "Casa Branca"
+      titulo: "Addressing Threats to the United States by the Government of Cuba"
+      data: "29 de janeiro de 2026"
+      url: https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/
+      tipo: primaria
+    - id: fim-tarifas
+      entidade: "Casa Branca"
+      titulo: "Ending Certain Tariff Actions"
+      data: "20 de fevereiro de 2026"
+      url: https://www.whitehouse.gov/presidential-actions/2026/02/ending-certain-tariff-actions/
+      tipo: primaria
+    - id: aj-russia
+      entidade: "Al Jazeera"
+      titulo: "Russia says will continue helping Cuba after first oil shipment arrives"
+      data: "1 de abril de 2026"
+      url: https://www.aljazeera.com/news/2026/4/1/russia-to-continue-helping-cuba-after-first-oil-shipment-arrives-diplomat
+      tipo: secundaria
+    - id: onu-abril
+      entidade: "ONU"
+      titulo: "Crisis energética en Cuba: las necesidades humanitarias persisten"
+      data: "6 de abril de 2026"
+      url: https://news.un.org/es/story/2026/04/1541319
+      tipo: primaria
+    - id: sancoes-maio
+      entidade: "Casa Branca"
+      titulo: "Imposing Sanctions on Those Responsible for Repression in Cuba"
+      data: "1 de maio de 2026"
+      url: https://www.whitehouse.gov/presidential-actions/2026/05/imposing-sanctions-on-those-responsible-for-repression-in-cuba-and-for-threats-to-united-states-national-security-and-foreign-policy/
+      tipo: primaria
+    - id: otero
+      entidade: "OnCuba News"
+      titulo: "Luis Manuel Otero Alcántara fue liberado y salió de Cuba rumbo a Estados Unidos"
+      data: "18 de julho de 2026"
+      url: https://oncubanews.com/cuba/luis-manuel-otero-alcantara-fue-liberado-y-salio-de-cuba-rumbo-a-estados-unidos/
+      tipo: secundaria
+    - id: pib
+      entidade: "14ymedio"
+      titulo: "El régimen cubano admite una caída del PIB del 12% en 2026"
+      data: "18 de dezembro de 2026"
+      url: https://www.14ymedio.com/cuba/regimen-cubano-admite-caida-pib_1_1134685.html
+      tipo: secundaria
+    - id: aj-dezembro
+      entidade: "Al Jazeera"
+      titulo: "Cuba warns against US invasion: Will Trump topple its communist government?"
+      data: "20 de dezembro de 2026"
+      url: https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government
+      tipo: secundaria
+    - id: aj-ataque
+      entidade: "Al Jazeera"
+      titulo: "US launches military strike against Cuba"
+      data: "28 de dezembro de 2026"
+      url: https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba
+      tipo: secundaria
+    - id: aj-relacoes
+      entidade: "Al Jazeera"
+      titulo: "Cuba cuts diplomatic ties with US after attack, vows to respond forcefully"
+      data: "28 de dezembro de 2026"
+      url: https://aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks
+      tipo: secundaria
+    - id: onu-ataque
+      entidade: "ONU"
+      titulo: "US military attack on Cuba violates international law says UN chief"
+      data: "28 de dezembro de 2026"
+      url: https://news.un.org/en/story/2026/12/1169081
+      tipo: primaria
+    - id: conselho
+      entidade: "Kaieteur News"
+      titulo: "Fiery debate at UN Security Council over U.S. strikes on Cuba"
+      data: "29 de dezembro de 2026"
+      url: https://kaieteurnewsonline.com/2026/12/29/fiery-debate-at-un-security-council-over-u-s-strikes-on-cuba/
+      tipo: secundaria

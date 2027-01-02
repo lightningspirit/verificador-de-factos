@@ -28,3 +28,12 @@ export function numeros(atual: number, total: number): (number | null)[] {
     return salto === 1 ? [n] : salto === 2 ? [n - 1, n] : [null, n];
   });
 }
+
+/**
+ * As `n` verificações que vêm a seguir a `v` na lista, e volta ao início no fim. A escolha é só pela ordem das datas.
+ * Assim, cada página recebe ligações de outras, mesmo as mais antigas.
+ */
+export function seguintes<T extends { id: string }>(lista: readonly T[], v: T, n = 3): T[] {
+  const i = lista.findIndex((o) => o.id === v.id);
+  return [...lista.slice(i + 1), ...lista.slice(0, i)].slice(0, n);
+}

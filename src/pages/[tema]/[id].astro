@@ -9,17 +9,20 @@ import ComTermos from '../../components/ComTermos.astro';
 import Definicoes from '../../components/Definicoes.astro';
 import Contagem from '../../components/Contagem.astro';
 import { SITE } from '../../config';
+import { alteradoEm, dadosVerificacao } from '../../lib/dados';
 import { favicon } from '../../lib/favicons';
 import { ligador } from '../../lib/glossario';
 import { todosTermos } from '../../lib/glossario-site';
 import { mitosDe } from '../../lib/mitos-site';
+import { seguintes } from '../../lib/paginas';
 import { slugTema } from '../../lib/temas';
 import { tematicasDe } from '../../lib/tematicas-site';
 import { dataISO, dataLonga, quemDisse, todas } from '../../lib/verificacoes';
 export async function getStaticPaths() {
-  return (await todas()).map((v) => ({ params: { tema: slugTema(v.data.tema), id: v.id }, props: { v } }));
+  const lista = await todas();
+  return lista.map((v) => ({ params: { tema: slugTema(v.data.tema), id: v.id }, props: { v, seguintes: seguintes(lista.filter((o) => o.data.tema === v.data.tema), v) } }));
 }
-const { v } = Astro.props;
+const { v, seguintes: mais } = Astro.props;
 const { data: d, resultado: r } = v;
 const mitos = await mitosDe(v.id);
 const tematicas = await tematicasDe(v.id);
@@ -34,7 +37,7 @@ const item = JSON.stringify({ id: v.id, titulo: d.titulo, indice: r.indice, data
 const icone = favicon(d.artigo.url);
 const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Modelo: ${d.modelo.nome} (${d.modelo.id}).`;
 ---
-<Base titulo={d.titulo} descricao={d.resumo} tipo="article">
+<Base titulo={d.titulo} descricao={d.resumo} tipo="article" imagemPropria dados={dadosVerificacao(v)} publicado={d.verificadoEm} alterado={alteradoEm(d)}>
   <div class="pagina">
     <div class="abertura">
       <div>
@@ -120,6 +123,12 @@ const citacao = `${SITE.nome}. «${d.titulo}». ${dataLonga(d.verificadoEm)}. Mo
       <h2>Correções</h2>
       {d.correcoes.length === 0 ? <p class="nota">Sem correções.</p> : <ul class="lista">{d.correcoes.map((c) => <li><span class="nota">{dataLonga(c.data)}</span><span>{c.descricao}</span></li>)}</ul>}
     </section>
+    {mais.length > 0 && (
+      <section class="seccao">
+        <h2>Mais sobre {d.tema}</h2>
+        <ul class="lista">{mais.map((o) => <li><span class="nota">{o.data.artigo.orgao}, {dataLonga(o.data.artigo.publicadoEm)}</span><a class="serif" href={o.href}>{o.data.titulo}</a></li>)}</ul>
+      </section>
+    )}
     <Definicoes termos={usados} />
   </div>
 </Base>

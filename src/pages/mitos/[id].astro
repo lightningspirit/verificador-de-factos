@@ -8,6 +8,7 @@ import ComTermos from '../../components/ComTermos.astro';
 import Definicoes from '../../components/Definicoes.astro';
 import Intensidade from '../../components/Intensidade.astro';
 import Nascimento from '../../components/Nascimento.astro';
+import { alteradoEm, dadosMito } from '../../lib/dados';
 import { ligador } from '../../lib/glossario';
 import { todosTermos } from '../../lib/glossario-site';
 import { todosMitos } from '../../lib/mitos-site';
@@ -25,7 +26,7 @@ const blocos = contexto.map(([titulo, c]) => ({ titulo, fontes: c.fontes, pedaco
 const limites = d.limites.map(cortar);
 const ordem = new Map(d.fontes.map((f, i) => [f.id, i + 1]));
 ---
-<Base seccao="/mitos/" titulo={d.pergunta} descricao={d.resposta} tipo="article">
+<Base seccao="/mitos/" titulo={d.pergunta} descricao={d.resposta} tipo="article" imagemPropria dados={dadosMito(m)} alterado={alteradoEm(d)}>
   <div class="pagina">
     <div class="abertura">
       <div>

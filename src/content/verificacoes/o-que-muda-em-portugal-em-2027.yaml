@@ -1,0 +1,338 @@
+titulo: O Orçamento de 2027 acaba com o IRS de 10% nas rendas moderadas, ao contrário do que diz o artigo
+tema: Custo de vida
+verificadoEm: 2027-01-02
+manchete: true
+resumo: >-
+  O artigo acerta em quase todos os valores: salário mínimo, pensões, IRC e portagens. Mas erra nas rendas. A taxa de 10% para
+  os senhorios já existia em 2026, e o Orçamento acaba com ela. O limite de mil euros na dedução das rendas também não vem do
+  Orçamento. As taxas do IRS são iguais às de 2026: só mudam os limites dos escalões.
+artigo:
+  titulo: 'O que muda em Portugal em 2027: novo salário mínimo, IRS baixa e há novas regras para famílias, habitação e empresas'
+  autor: Goncalo Lopes
+  orgao: 24 Notícias
+  publicadoEm: 2027-01-02
+  url: https://24noticias.sapo.pt/economia/artigos/o-que-muda-em-portugal-em-2027-novo-salario-minimo-irs-baixa-e-ha-novas-regras-para-familias-habitacao-e-empresas
+modelo:
+  nome: Claude Opus 5.6
+  id: claude-opus-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: Texto completo lido na página do 24 Notícias em 2 de janeiro de 2027.
+dadosAte: 2027-01-02
+limites:
+  - Não encontrámos no Diário da República, até 31 de dezembro, a portaria que fixa o subsídio de refeição de 2027. Usámos o valor que o Governo anunciou.
+  - Os valores são para o continente. As regiões autónomas têm salários mínimos próprios.
+  - Não classificámos o que o Tribunal Constitucional pode decidir, nem o efeito do IVA zero nos preços.
+  - Não verificámos se a atualização dos escalões do IRS compensa os aumentos salariais de cada pessoa.
+afirmacoes:
+  - texto: No Orçamento, «estava igualmente prevista uma taxa de 10% de IRS para senhorios com rendas moderadas, em substituição da taxa autónoma de 25%»
+    classificacao: incorreta
+    explicacao: >-
+      É o contrário. A taxa de 10% foi criada em maio de 2026, noutro diploma, e aplicava-se às rendas desde janeiro desse ano, até
+      2.300 euros por mês. O artigo 106.º do Orçamento revoga-a. Estas rendas voltam à taxa geral de 25%, ou a outra mais baixa
+      nos contratos longos. É essa revogação, junta com o IVA zero, que o Presidente enviou ao Tribunal Constitucional.
+    fontes: [lei-oe2027, dl-97, pr-orcamento, eco-senhorios]
+    destaque: true
+  - texto: Na função pública, as remunerações até 2.679,17 euros sobem 60,52 euros e, acima desse valor, 2,3%
+    classificacao: incorreta
+    explicacao: >-
+      As subidas estão certas, mas o limite não. O decreto-lei publicado a 31 de dezembro fixa-o em 2.631,30 euros. É um valor fixado
+      por lei, e por isso tem de estar exato. O efeito é pequeno: quem ganha entre os dois valores recebe mais do que os 60,52 euros,
+      mas a diferença não passa de 1,10 euros por mês. A Lusa tinha noticiado o valor do artigo em dezembro.
+    fontes: [dl-236a, nam-salarios]
+  - texto: O Orçamento prevê aumentar para mil euros a dedução máxima das rendas no IRS
+    classificacao: enganadora
+    explicacao: >-
+      O limite está certo, mas não vem do Orçamento. Foi aprovado em maio, no Decreto-Lei n.º 97/2026: 900 euros em 2026 e mil a
+      partir de 2027.
+    fontes: [dl-97, cirs-78e]
+  - texto: As taxas marginais dos nove escalões do IRS «passam a variar entre 12,2% e 48%»
+    classificacao: enganadora
+    explicacao: >-
+      As taxas estão certas, mas não mudam em 2027. São as que já se aplicavam aos rendimentos de 2026, depois da descida publicada
+      em novembro. O Orçamento só muda os limites dos escalões: o primeiro passa de 8.342 para 8.666 euros, e o último começa nos
+      89.995.
+    fontes: [lei-oe2027, cirs-68, nam-salarios]
+  - texto: O salário mínimo passa de 920 para 970 euros brutos, mais 50 por mês ou 700 por ano
+    classificacao: confirmada
+    explicacao: >-
+      O decreto-lei fixa os 970 euros desde 1 de janeiro de 2027. A subida é de 5,4%. Em 14 meses, são mais 700 euros.
+    fontes: [dl-236b]
+    central: true
+    destaque: true
+  - texto: A subida segue o acordo de Concertação Social e mantém o objetivo de 1.100 euros em 2029
+    classificacao: confirmada
+    explicacao: >-
+      O acordo prevê 970 euros em 2027 e 1.020 em 2028. Os 1.100 euros até 2029 não estão nesse acordo: são uma meta do Programa do
+      Governo.
+    fontes: [dl-236b, relatorio-oe]
+  - texto: O Governo estima em cerca de 500 milhões de euros a redução do IRS
+    classificacao: confirmada
+    explicacao: >-
+      O valor que o Governo indicou para a proposta é de cerca de 550 milhões. Resulta da subida dos escalões, da dedução
+      específica e do mínimo de existência. O desvio é inferior a 10%.
+    fontes: [gov-irs]
+    central: true
+  - texto: O mínimo de existência sobe para 13.580 euros por ano, e quem ganha o salário mínimo continua sem pagar IRS
+    classificacao: confirmada
+    explicacao: O valor é igual a 14 salários mínimos de 970 euros. Está no artigo 70.º do Código do IRS, alterado pelo Orçamento.
+    fontes: [lei-oe2027]
+  - texto: Na função pública, a remuneração base sobe de 934,99 para 995,51 euros, e os suplementos abrangidos sobem 2,3%
+    classificacao: confirmada
+    explicacao: A subida da base é de 60,52 euros, ou 6,5%. Os valores estão no Decreto-Lei n.º 236-A/2026.
+    fontes: [dl-236a]
+  - texto: O IRS Jovem continua disponível até aos 35 anos
+    classificacao: confirmada
+    explicacao: >-
+      A isenção dura até dez anos e desce de 100% no primeiro para 25% nos últimos três. Tem um limite anual de 55 vezes o
+      indexante dos apoios sociais: 30.546 euros, com o valor de 2027.
+    fontes: [cirs-12b, portaria-ias]
+  - texto: O subsídio de refeição isento de IRS sobe para 10,97 euros por dia em cartão e 6,45 em dinheiro
+    classificacao: confirmada
+    explicacao: >-
+      O limite segue o subsídio da função pública, que o Governo se comprometeu a subir de 6,15 para 6,45 euros. Em cartão, a lei
+      soma 70%: são 10,965 euros. Falta a portaria que fixa o valor. A de 2026 só saiu a 30 de janeiro, com efeitos desde o início do ano.
+    fontes: [cirs-2, nam-salarios, postal-refeicao]
+  - texto: As pensões até 1.110,78 euros sobem 3,4%
+    classificacao: confirmada
+    explicacao: >-
+      É o valor da portaria publicada a 31 de dezembro. Entre 1.110,78 e 3.332,34 euros, a subida é de 2,89%.
+    fontes: [portaria-pensoes]
+    destaque: true
+  - texto: O valor de referência do Complemento Solidário para Idosos sobe de 670 para 720 euros por mês
+    classificacao: confirmada
+    explicacao: >-
+      A portaria fixa 8.640 euros por ano, ou 720 por mês. São mais 7,46%. É um valor de referência, não o que cada pessoa recebe.
+    fontes: [portaria-csi]
+  - texto: A eletricidade regulada sobe em média 1,9% em janeiro, mais 0,73 a 1,50 euros por mês
+    classificacao: confirmada
+    explicacao: >-
+      São os valores da ERSE, com taxas e impostos, para um casal sem filhos e para um casal com dois filhos. Comparam janeiro de
+      2027 com dezembro de 2026.
+    fontes: [erse-eletricidade]
+  - texto: As portagens sobem em média 3,83% em 2027
+    classificacao: confirmada
+    explicacao: >-
+      É a taxa de referência: a inflação de outubro sem habitação, de 3,73%, mais 0,1 pontos. Com a inflação do continente, são
+      3,84%. A média real pode ser mais baixa: na Brisa, é de 3,62% para os ligeiros, e mais de um terço das taxas não muda.
+    fontes: [je-portagens, 24-portagens]
+  - texto: Nas pontes sobre o Tejo, a atualização das portagens usa a inflação de setembro
+    classificacao: confirmada
+    explicacao: >-
+      É a regra do contrato da Lusoponte. Na Classe 1, a Ponte 25 de Abril passou de 2,25 para 2,35 euros, e a Vasco da Gama de 3,40
+      para 3,55. São subidas de 4,4%.
+    fontes: [ra-setembro, ra-pontes]
+  - texto: Em 2027, subir os impostos dos combustíveis acima das taxas do fim de 2026 exige autorização do Parlamento
+    classificacao: confirmada
+    explicacao: >-
+      É o que resulta do artigo 126.º do Orçamento. Mas o limite ficou mais alto do que parece: o Governo subiu as taxas só no dia 31 de
+      dezembro e baixou-as a 1 de janeiro. Até às taxas desse dia, pode aumentar o imposto sem ir ao Parlamento.
+    fontes: [lei-oe2027, portaria-611-a, portaria-611-b]
+  - texto: O Orçamento prevê IVA a 0% em alimentos essenciais de 1 de janeiro a 31 de março, renovável por três meses
+    classificacao: confirmada
+    explicacao: Está no artigo 106.º. A lei não indica os produtos e deixa a lista ao Governo. Sem a lista, a taxa não se aplica.
+    fontes: [lei-oe2027]
+    destaque: true
+  - texto: O Governo não quer aplicar o IVA zero, e o Presidente pediu ao Tribunal Constitucional que avalie a norma
+    classificacao: confirmada
+    explicacao: >-
+      O primeiro-ministro disse a 25 de novembro que não vai criar a lista. O Presidente promulgou o Orçamento a 23 de dezembro e
+      anunciou o pedido de fiscalização dessa norma e de outras duas.
+    fontes: [je-iva, pr-orcamento]
+  - texto: Os jovens até aos 35 anos mantêm a isenção de IMT e de Imposto do Selo na compra da primeira casa
+    classificacao: confirmada
+    explicacao: >-
+      A isenção é total até 338.141 euros em 2027. Acima desse valor, é parcial, até 676.185 euros. O artigo não indica estes limites.
+    fontes: [cimt-9, selo-7a, lei-oe2027]
+  - texto: Os escalões do IMT sobem 2,3%
+    classificacao: confirmada
+    explicacao: Na habitação própria, o primeiro escalão passa de 106.346 para 108.792 euros. Os outros limites sobem na mesma proporção.
+    fontes: [lei-oe2027, cimt-17]
+  - texto: A taxa geral do IRC desce de 19% para 18% em 2027 e para 17% em 2028
+    classificacao: confirmada
+    explicacao: A descida está na lei desde novembro de 2025. Não é uma medida nova do Orçamento de 2027.
+    fontes: [circ-87]
+  - texto: As pequenas e médias empresas e as «Small Mid Cap» mantêm a taxa de 15% nos primeiros 50 mil euros
+    classificacao: confirmada
+    explicacao: Está no artigo 87.º do Código do IRC. O resto do lucro tributável paga a taxa geral.
+    fontes: [circ-87]
+  - texto: O máximo das propinas nas licenciaturas é de 697 euros em 2026/2027, e o Parlamento travou a subida em 2027/2028
+    classificacao: confirmada
+    explicacao: >-
+      O artigo 217.º do Orçamento impede que as propinas passem os valores de 2026/2027. Abrange também os mestrados, os doutoramentos
+      e os cursos técnicos superiores. O Governo queria atualizá-las pela inflação.
+    fontes: [lei-oe2027, ed-propinas]
+fontes:
+  - id: lei-oe2027
+    entidade: Diário da República
+    titulo: Lei n.º 71-D/2026, Orçamento do Estado para 2027 (artigos 92.º, 106.º, 126.º e 217.º)
+    data: 31 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/lei/71-d-2026-1208661855
+    tipo: primaria
+  - id: dl-97
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 97/2026, medidas fiscais para a habitação (artigo 45.º-C do Estatuto dos Benefícios Fiscais e artigo 15.º)
+    data: 20 de maio de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227
+    tipo: primaria
+  - id: dl-236a
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 236-A/2026, remunerações da Administração Pública para 2027
+    data: 31 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-a-2026-1208661858
+    tipo: primaria
+  - id: dl-236b
+    entidade: Diário da República
+    titulo: Decreto-Lei n.º 236-B/2026, salário mínimo para 2027
+    data: 31 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-b-2026-1208661859
+    tipo: primaria
+  - id: portaria-pensoes
+    entidade: Diário da República
+    titulo: Portaria n.º 620-C/2026/1, atualização das pensões para 2027
+    data: 31 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/portaria/620-c-2026-1208661862
+    tipo: primaria
+  - id: portaria-csi
+    entidade: Diário da República
+    titulo: Portaria n.º 620-B/2026/1, valor de referência do Complemento Solidário para Idosos
+    data: 31 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/portaria/620-b-2026-1208661861
+    tipo: primaria
+  - id: portaria-ias
+    entidade: Diário da República
+    titulo: Portaria n.º 620-E/2026/1, indexante dos apoios sociais para 2027
+    data: 31 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/portaria/620-e-2026-1208661864
+    tipo: primaria
+  - id: portaria-611-a
+    entidade: Diário da República
+    titulo: Portaria n.º 611-A/2026/1, taxas do ISP em vigor a 31 de dezembro de 2026
+    data: 30 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/portaria/611-a-2026-1208661816
+    tipo: primaria
+  - id: portaria-611-b
+    entidade: Diário da República
+    titulo: Portaria n.º 611-B/2026/1, taxas do ISP em vigor desde 1 de janeiro de 2027
+    data: 30 de dezembro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/portaria/611-b-2026-1208728601
+    tipo: primaria
+  - id: pr-orcamento
+    entidade: Presidência da República
+    titulo: Presidente da República promulga Lei do Orçamento do Estado para 2027 e requer a fiscalização sucessiva de normas
+    data: 23 de dezembro de 2026
+    url: https://www.presidencia.pt/atualidade/toda-a-atualidade/2026/12/presidente-da-republica-promulga-lei-do-orcamento-do-estado-para-2027-e-requer-a-fiscalizacao-sucessiva-de-normas-ao-tribunal-constitucional/
+    tipo: primaria
+  - id: gov-irs
+    entidade: Governo de Portugal
+    titulo: OE2027 prevê alívio no IRS e investimento para enfrentar fenómenos climáticos extremos
+    data: 6 de novembro de 2026
+    url: https://portugal.gov.pt/gc25/comunicacao/noticias/oe2027-preve-alivio-no-irs-e-investimento-para-enfrentar-fenomenos-climaticos-extremos
+    tipo: primaria
+  - id: relatorio-oe
+    entidade: Ministério das Finanças
+    titulo: Relatório do Orçamento do Estado para 2027 (página 291)
+    data: outubro de 2026
+    url: https://www.eo.gov.pt/politicaorcamental/OrcamentodeEstado/OE2027_doc19_Relatorio.pdf
+    tipo: primaria
+  - id: cirs-2
+    entidade: Autoridade Tributária
+    titulo: Código do IRS, artigo 2.º, subsídio de refeição
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs2.aspx
+    tipo: primaria
+  - id: cirs-12b
+    entidade: Autoridade Tributária
+    titulo: Código do IRS, artigo 12.º-B, IRS Jovem
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs12b.aspx
+    tipo: primaria
+  - id: cirs-68
+    entidade: Autoridade Tributária
+    titulo: Código do IRS, artigo 68.º, escalões e taxas de 2026
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs68.aspx
+    tipo: primaria
+  - id: cirs-78e
+    entidade: Autoridade Tributária
+    titulo: Código do IRS, artigo 78.º-E, dedução de encargos com imóveis
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs78e.aspx
+    tipo: primaria
+  - id: circ-87
+    entidade: Autoridade Tributária
+    titulo: Código do IRC, artigo 87.º, taxas e norma transitória da Lei n.º 64/2025
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/CIRC_2R/Pages/irc87.aspx
+    tipo: primaria
+  - id: cimt-9
+    entidade: Autoridade Tributária
+    titulo: Código do IMT, artigo 9.º, isenções na compra de habitação
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt9.aspx
+    tipo: primaria
+  - id: cimt-17
+    entidade: Autoridade Tributária
+    titulo: Código do IMT, artigo 17.º, taxas de 2026
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cimt/Pages/cimt17.aspx
+    tipo: primaria
+  - id: selo-7a
+    entidade: Autoridade Tributária
+    titulo: Código do Imposto do Selo, artigo 7.º-A, isenção para jovens
+    url: https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/selo/Pages/selo7a.aspx
+    tipo: primaria
+  - id: erse-eletricidade
+    entidade: ERSE
+    titulo: Tarifas e preços para a energia elétrica em 2027 (comunicado)
+    data: 15 de dezembro de 2026
+    url: https://www.erse.pt/media/wmymmsmy/comunicado_tse_2027_vfinal.pdf
+    tipo: primaria
+  - id: eco-senhorios
+    entidade: ECO
+    titulo: Senhorios sofrem corte no rendimento com acordo entre PS e Chega
+    data: 20 de novembro de 2026
+    url: https://eco.sapo.pt/2026/11/20/senhorios-sofrem-corte-no-rendimento-com-entendimento-entre-ps-e-chega-e-um-atentado-ao-estado-de-direito/
+    tipo: secundaria
+  - id: nam-salarios
+    entidade: Notícias ao Minuto e Lusa
+    titulo: Salários e pensões sobem, IRS desce. O que muda em 2027?
+    data: dezembro de 2026
+    url: https://www.noticiasaominuto.com/economia/3107108/novo-ano-traz-aumento-de-salarios-e-pensoes-e-descida-no-irs-sem-novas-taxas
+    tipo: secundaria
+  - id: postal-refeicao
+    entidade: Postal do Algarve
+    titulo: Subsídio de refeição em 2027. Quanto pode receber por 18 ou 20 dias na Função Pública?
+    data: dezembro de 2026
+    url: https://postal.pt/economia/subsidio-de-refeicao-2027-funcao-publica-18-20-dias/
+    tipo: secundaria
+  - id: je-iva
+    entidade: Jornal Económico
+    titulo: «Governo não vai criar nenhuma lista de alimentos à qual se vai aplicar uma taxa de zero IVA», diz Montenegro
+    data: 25 de novembro de 2026
+    url: https://jornaleconomico.sapo.pt/noticias/governo-nao-vai-criar-nenhuma-lista-de-alimentos-a-qual-se-vai-aplicar-uma-taxa-de-zero-iva-diz-montenegro/
+    tipo: secundaria
+  - id: je-portagens
+    entidade: Jornal Económico
+    titulo: Portagens das autoestradas vão aumentar 3,83% em 2027
+    data: 11 de novembro de 2026
+    url: https://jornaleconomico.sapo.pt/noticias/portagens-das-autoestradas-vao-aumentar-383-em-2027/
+    tipo: secundaria
+  - id: 24-portagens
+    entidade: 24 Notícias
+    titulo: 'Portagens sobem em 2027: viajar de Lisboa ao Porto vai custar 26 euros'
+    data: 31 de dezembro de 2026
+    url: https://24noticias.sapo.pt/atualidade/artigos/portagens-sobem-em-2027-viajar-de-lisboa-ao-porto-vai-custar-26-euros
+    tipo: secundaria
+  - id: ra-setembro
+    entidade: Razão Automóvel
+    titulo: Portagens em 2027 vão ter maior aumento desde 2023
+    data: 28 de dezembro de 2026
+    url: https://www.razaoautomovel.com/noticias/portagens-vao-ter-maior-aumento-desde-2023/
+    tipo: secundaria
+  - id: ra-pontes
+    entidade: Razão Automóvel
+    titulo: Pontes 25 de Abril e Vasco da Gama estão mais caras em 2027
+    data: janeiro de 2027
+    url: https://www.razaoautomovel.com/noticias/precos-portagens-ponte-25-de-abril-ponte-vasco-da-gama-tejo-2027/
+    tipo: secundaria
+  - id: ed-propinas
+    entidade: Executive Digest
+    titulo: 'Propinas congeladas em 2027: estudantes não vão pagar mais no próximo ano letivo'
+    data: 8 de dezembro de 2026
+    url: https://executivedigest.sapo.pt/propinas-congeladas-em-2027-estudantes-nao-vao-pagar-mais-no-proximo-ano-letivo-e-ha-diplomas-e-certidoes-que-passam-a-ser-gratuitos-veja-as-mudancas/
+    tipo: secundaria

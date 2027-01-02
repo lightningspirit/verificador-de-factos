@@ -1,0 +1,260 @@
+titulo: 'Argumentos de Trump para atacar o Irão: bem relatados, mas as acusações ficam por provar'
+tema: Internacional
+verificadoEm: 2027-01-02
+manchete: true
+resumo: >-
+  Não encontrámos erros no artigo. Isso não confirma as acusações de Trump: a declaração não traz provas e os
+  documentos desclassificados estão muito rasurados, não falam de fentanil no que é visível e não apresentam um
+  ataque iminente. O número de 75 mil manifestantes mortos, que Trump usa, fica muito acima das contagens que encontrámos.
+artigo:
+  titulo: 'Planos de assassinato, pulverização de fentanil em cidades, armas nucleares: os argumentos de Trump para o ataque'
+  autor: Inês Schreck
+  orgao: Público
+  publicadoEm: 2027-01-02
+  url: https://www.publico.pt/2027/01/02/mundo/noticia/planos-assassinato-pulverizacao-fentanil-cidades-armas-nucleares-argumentos-trump-ataque-2199994
+modelo:
+  nome: Claude Sonnet 5.6
+  id: claude-sonnet-5-6
+versaoMetodo: '1.4'
+acesso:
+  tipo: integral
+  nota: O site do Público recusa o acesso automático. Lemos o texto do artigo, fornecido ao projeto a 2 de janeiro de 2027.
+dadosAte: 2027-01-02
+limites:
+  - Nas declarações, «confirmada» significa que a pessoa disse a frase. Não significa que a acusação é verdadeira.
+  - Os documentos estão muito rasurados e a Casa Branca prometeu divulgar mais. Pode haver informação que não é pública.
+  - A conferência de imprensa de Trump de 2 de janeiro e o que nela se disse não estão nesta verificação.
+  - Não há um número independente e final de mortos nos protestos. A contagem da HRANA é anterior à guerra e tinha casos por analisar.
+pessoas:
+  - nome: Donald Trump
+    cargo: presidente dos Estados Unidos
+    data: 2027-01-01
+  - nome: Pete Hegseth
+    cargo: secretário da Defesa dos Estados Unidos
+    data: 2027-01-01
+  - nome: David Albright
+    cargo: antigo inspetor nuclear da ONU
+afirmacoes:
+  - texto: 'Planos de assassinato, fentanil em aerossol e armas nucleares são argumentos de Trump para o ataque'
+    classificacao: confirmada
+    explicacao: 'Os três estão na declaração que Trump publicou às 23:17 de 1 de janeiro, hora de Lisboa. Confirmamos que os invocou, não que as acusações são verdadeiras.'
+    fontes: [truth]
+    central: true
+    destaque: true
+  - texto: 'Os documentos dos serviços de informações não identificam um ataque específico iminente contra os EUA'
+    classificacao: confirmada
+    explicacao: 'O relatório de dezembro não aponta nenhum plano futuro concreto contra os EUA. O documento de setembro lista planos contra o presidente, alguns parados e um baseado num contacto que mentiu, mas não os apresenta como iminentes. Um refere a cimeira do G7 de 2027. O texto está muito rasurado: só avaliámos o que é público.'
+    fontes: [nctc, plot, cbs-docs, cnn]
+    central: true
+    destaque: true
+  - texto: 'Trump acusou o Irão de planear assassinatos de altos dirigentes dos EUA, incluindo ele próprio, membros do Governo, congressistas, familiares e militares'
+    citado: Donald Trump
+    classificacao: confirmada
+    explicacao: 'A declaração refere o presidente, o Governo, os congressistas, as suas famílias e os militares.'
+    fontes: [truth]
+  - texto: 'A acusação é sustentada num relatório do Centro Nacional de Contraterrorismo datado de dezembro'
+    classificacao: confirmada
+    explicacao: 'O relatório, de 1 de dezembro, diz que o Irão alargou os esforços para visar responsáveis dos EUA. Não fala de Trump, do Governo nem de congressistas: o detalhe sobre o presidente e a família está no documento de setembro, que o artigo cita a seguir. Nas partes visíveis, nenhum dos dois refere congressistas. Classificamos como confirmada porque o relatório sustenta a ideia central.'
+    fontes: [nctc, plot]
+  - texto: 'Segundo a documentação, o Irão intensificou nos últimos dois anos as operações contra responsáveis e interesses dos EUA'
+    classificacao: confirmada
+    explicacao: 'O relatório diz que o Irão aumentou a escala e o alcance dos planos nos últimos dois anos.'
+    fontes: [nctc]
+  - texto: 'Um documento de setembro refere que o líder supremo Mojtaba Khamenei declarou que matar o presidente dos EUA é um objetivo permanente do regime'
+    classificacao: confirmada
+    explicacao: 'O documento diz que foram dirigentes iranianos a afirmar que Khamenei o declarou. É uma informação em segunda mão.'
+    fontes: [plot]
+  - texto: 'Segundo a CBS News, o relatório não identifica um ataque futuro específico contra os EUA e baseia-se sobretudo em fontes abertas'
+    classificacao: confirmada
+    explicacao: 'A CBS escreve isso, e o próprio relatório diz que assenta sobretudo em informação de fontes abertas. Não se sabe que outra informação existe.'
+    fontes: [cbs-docs, nctc]
+  - texto: 'Trump acusou o Irão de acelerar o desenvolvimento de armas químicas, com planos para dispersar fentanil em aerossol sobre grandes populações'
+    citado: Donald Trump
+    classificacao: confirmada
+    explicacao: 'A frase está na declaração. Trump não apresentou provas nela e as partes visíveis dos documentos não falam de fentanil.'
+    fontes: [truth, ap]
+    destaque: true
+  - texto: 'Hegseth afirmou que os serviços de informações identificaram planos iranianos para usar armas químicas em cidades dos EUA'
+    citado: Pete Hegseth
+    classificacao: confirmada
+    explicacao: 'O secretário da Defesa escreveu-o na rede X. Lemos a publicação através de agências e jornais.'
+    fontes: [apa, jpost]
+  - texto: 'Um documento desclassificado diz que o Irão continua a aperfeiçoar opções de guerra química e biológica e terá material para pelo menos um míssil nas próximas semanas'
+    classificacao: confirmada
+    explicacao: 'O documento diz que o Irão «provavelmente» terá material suficiente. O artigo omite essa reserva. A data e o autor da análise não são visíveis.'
+    fontes: [nctc, cbs-docs]
+  - texto: 'As partes divulgadas não identificam a substância química nem mencionam o fentanil'
+    classificacao: confirmada
+    explicacao: 'Não dizem que agente o Irão terá no míssil. O documento simula ataques a Telavive com sarin, VX e antraz, como cenários. Não há fentanil no texto visível.'
+    fontes: [nctc, ap]
+  - texto: 'Segundo a Reuters, o Irão começou a trabalhar no fentanil como arma depois do início da guerra e ainda não o conseguiu'
+    classificacao: confirmada
+    explicacao: 'A Reuters atribui o início a duas pessoas e a falta de sucesso a uma delas, sem nomes. A CNN diz que o interesse é no carfentanil, uma substância da mesma família e mais potente.'
+    fontes: [reuters, cnn]
+  - texto: 'O fentanil é um opioide que causa dezenas de milhares de mortes por overdose por ano nos EUA'
+    classificacao: confirmada
+    explicacao: 'Em 2025 houve 36.406 mortes por overdose não intencional com opioides sintéticos, categoria que é sobretudo fentanil. Em 2024 foram 45.917.'
+    fontes: [aspe]
+  - texto: 'Trump já invocou o tráfico de fentanil para impor tarifas ao México, ao Canadá e à China'
+    classificacao: confirmada
+    explicacao: 'A Casa Branca anunciou essas tarifas a 1 de fevereiro de 2025, com o fentanil entre as razões.'
+    fontes: [tarifas]
+  - texto: 'Trump acusou o Irão de ter uma renovada determinação em desenvolver uma arma nuclear e terminou a dizer que o Irão nunca a terá'
+    citado: Donald Trump
+    classificacao: confirmada
+    explicacao: 'As duas frases estão na declaração. A tradução está certa.'
+    fontes: [truth]
+  - texto: 'Os documentos divulgados não indicam que o Irão esteja prestes a ter uma arma nuclear'
+    classificacao: confirmada
+    explicacao: 'Os documentos publicados pela Casa Branca a 1 e 2 de janeiro não tratam, nas partes visíveis, do programa nuclear.'
+    fontes: [nctc, plot]
+  - texto: 'O Irão nega querer uma arma nuclear e diz que o programa é civil'
+    classificacao: confirmada
+    explicacao: 'É a posição de Teerão, que a Reuters repete nas notícias sobre este ataque.'
+    fontes: [reuters]
+  - texto: 'David Albright, antigo inspetor nuclear da ONU, disse que a situação nuclear no Irão é pouco clara'
+    citado: David Albright
+    classificacao: confirmada
+    explicacao: 'Disse à Reuters que é difícil perceber a acusação dos EUA e que a situação é «foggy».'
+    fontes: [reuters]
+  - texto: 'O relatório diz que os serviços iranianos continuam a planear operações contra alvos judaicos, israelitas, dissidentes e críticos do regime'
+    classificacao: confirmada
+    explicacao: 'O texto original diz que o fazem de forma persistente em todo o mundo.'
+    fontes: [nctc]
+  - texto: 'O relatório identifica alegadas operações contra instalações militares e comunidades judaicas na Europa, incluindo no Reino Unido'
+    classificacao: confirmada
+    explicacao: 'Refere a base aérea britânica de Fairford, uma sinagoga em Manchester e quase 20 ataques reivindicados por um grupo apoiado pelo Irão.'
+    fontes: [nctc]
+  - texto: 'Trump refere células jihadistas no Ocidente e drones que podem ser introduzidos junto de terroristas'
+    citado: Donald Trump
+    classificacao: confirmada
+    explicacao: 'As duas acusações estão na declaração.'
+    fontes: [truth]
+  - texto: 'O relatório diz que desmantelar planos pode adiar ataques, mas dificilmente dissuade o Irão das operações clandestinas'
+    classificacao: confirmada
+    explicacao: 'A citação traduz bem o original. «Futuras operações de desmantelamento» são futuras intervenções que travem os planos.'
+    fontes: [nctc]
+  - texto: 'Trump acusa o Irão de intensificar ataques à navegação e de procurar uma crise energética com minas e o bloqueio de Ormuz'
+    citado: Donald Trump
+    classificacao: confirmada
+    explicacao: 'A acusação está na declaração.'
+    fontes: [truth]
+  - texto: 'Pelo estreito de Ormuz passa habitualmente cerca de um quinto do petróleo mundial'
+    classificacao: confirmada
+    explicacao: 'Em 2024, antes da guerra, o fluxo equivalia a cerca de 20% do consumo mundial de líquidos petrolíferos.'
+    fontes: [eia]
+  - texto: 'Desde o início da guerra, o estreito sofre ataques iranianos a navios e o bloqueio dos EUA aos portos do Irão, e o petróleo disparou'
+    classificacao: confirmada
+    explicacao: 'A maioria dos ataques é atribuída ao Irão ou a grupos aliados. O Brent chegou a 114 dólares em maio e a 107 em setembro. O bloqueio foi reposto depois de uma interrupção.'
+    fontes: [aj-maio, aj-set, cbs-live]
+  - texto: 'Trump avisou que, se o Irão atacar energia dos países vizinhos, os EUA vão aniquilar infraestruturas energéticas e económicas iranianas'
+    citado: Donald Trump
+    classificacao: confirmada
+    explicacao: 'O original fala em energia «regional».'
+    fontes: [truth]
+  - texto: 'Trump acusou o regime iraniano de ter matado 75 mil manifestantes e de manter muitos presos'
+    citado: Donald Trump
+    classificacao: confirmada
+    explicacao: 'Trump disse-o. O número não é confirmado: a organização de direitos humanos HRANA contava 7.010 mortos confirmados a 14 de fevereiro de 2026, com 11.744 casos em análise. Mesmo somados, ficam muito abaixo de 75 mil.'
+    fontes: [truth, hrana]
+    destaque: true
+  - texto: 'O número de 75 mil mortos não consta da informação desclassificada pela Casa Branca'
+    classificacao: confirmada
+    explicacao: 'Não aparece nas partes visíveis de nenhum dos documentos.'
+    fontes: [nctc, plot]
+fontes:
+  - id: truth
+    entidade: 'Donald Trump (Truth Social, arquivo Trump''s Truth)'
+    titulo: 'Declaração sobre o ataque ao Irão'
+    data: 1 de janeiro de 2027
+    url: https://trumpstruth.org/statuses/44142
+    tipo: primaria
+  - id: nctc
+    entidade: 'Casa Branca (NCTC)'
+    titulo: 'Iran Pursuing Terrorist Operations Worldwide Despite Disruptions (inclui a análise química e biológica)'
+    data: 1 de janeiro de 2027
+    url: https://www.whitehouse.gov/wp-content/uploads/2027/01/Iran-Pursuing-Terrorist-Operations-Worldwide-Despite-Disruptions.pdf
+    tipo: primaria
+  - id: plot
+    entidade: 'Casa Branca'
+    titulo: 'Iran: Status of Plotting Against Senior US Officials, as of September 2026'
+    data: 2 de janeiro de 2027
+    url: https://www.whitehouse.gov/wp-content/uploads/2027/01/Iran_Status-of-Plotting-Against-Senior-US-Officials-as-of-Sept-2026.pdf_STAMPED.pdf
+    tipo: primaria
+  - id: cbs-docs
+    entidade: 'CBS News'
+    titulo: 'Amid new Iran strikes, White House releases report'
+    data: 2 de janeiro de 2027
+    url: https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/
+    tipo: secundaria
+  - id: cnn
+    entidade: 'CNN'
+    titulo: 'Iran is developing chemical weapons, but intel shows no imminent threat, sources say'
+    data: 1 de janeiro de 2027
+    url: https://www.cnn.com/2027/01/01/politics/us-intel-iran-chemical-weapons
+    tipo: secundaria
+  - id: ap
+    entidade: 'AP, via The Manila Times'
+    titulo: 'Trump cites chemical weapons and aerosolized fentanyl threats'
+    data: 2 de janeiro de 2027
+    url: https://www.manilatimes.net/2027/01/02/world/trump-cites-chemical-weapons-and-aerosolized-fentanyl-threats-to-justify-new-iran-strikes/2500047
+    tipo: secundaria
+  - id: apa
+    entidade: 'APA'
+    titulo: 'Hegseth: Any threats to Americans will be met with overwhelming force'
+    data: 2 de janeiro de 2027
+    url: https://en.apa.az/america/hegseth-any-threats-to-americans-will-be-met-with-overwhelming-force-545719
+    tipo: secundaria
+  - id: jpost
+    entidade: 'The Jerusalem Post'
+    titulo: 'Trump, Hegseth claim Iran planned chemical attacks on US soil using fentanyl'
+    data: 2 de janeiro de 2027
+    url: https://www.jpost.com/middle-east/iran-news/article-920087
+    tipo: secundaria
+  - id: reuters
+    entidade: 'Reuters, via WTBX'
+    titulo: 'Iran''s effort to weaponize fentanyl started after February US-Israeli attacks, sources say'
+    data: 1 de janeiro de 2027
+    url: https://wtbx.com/2027/01/01/irans-effort-to-weaponize-fentanyl-started-after-february-us-israeli-attacks-sources-say/
+    tipo: secundaria
+  - id: aspe
+    entidade: 'Departamento de Saúde dos EUA (ASPE)'
+    titulo: 'Death rate record low'
+    url: https://aspe.hhs.gov/reports/death-rate-record-low
+    tipo: primaria
+  - id: tarifas
+    entidade: 'Casa Branca'
+    titulo: 'Fact sheet: tariffs on imports from Canada, Mexico and China'
+    data: 1 de fevereiro de 2025
+    url: https://www.whitehouse.gov/fact-sheets/2025/02/fact-sheet-president-donald-j-trump-imposes-tariffs-on-imports-from-canada-mexico-and-china/
+    tipo: primaria
+  - id: eia
+    entidade: 'Agência de Informação de Energia dos EUA (EIA)'
+    titulo: 'Strait of Hormuz, oil flows in 2024'
+    data: 16 de junho de 2025
+    url: https://www.eia.gov/todayinenergy/detail.php?id=65504
+    tipo: primaria
+  - id: aj-maio
+    entidade: 'Al Jazeera'
+    titulo: 'Oil prices surge as violence flares in Strait of Hormuz'
+    data: 5 de maio de 2026
+    url: https://www.aljazeera.com/economy/2026/5/5/oil-prices-surge-as-violence-flares-in-strait-of-hormuz
+    tipo: secundaria
+  - id: aj-set
+    entidade: 'Al Jazeera'
+    titulo: 'Oil prices surge after Trump rejects Iran''s plan to reopen Strait of Hormuz'
+    data: 28 de setembro de 2026
+    url: https://www.aljazeera.com/economy/2026/9/28/oil-prices-surge-after-trump-rejects-irans-plan-to-reopen-strait-of-hormuz
+    tipo: secundaria
+  - id: cbs-live
+    entidade: 'CBS News'
+    titulo: 'Cobertura ao minuto: ataques ao Irão'
+    data: 2 de janeiro de 2027
+    url: https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/
+    tipo: secundaria
+  - id: hrana
+    entidade: 'HRANA, via Hands Off Cain'
+    titulo: '49th day of protests: 7,010 confirmed fatalities, 11,744 under review'
+    data: 14 de fevereiro de 2026
+    url: https://handsoffcain.info/news/iran-hrana-report-on-the-49th-day-of-protests-7010-confirmed-fatalities-11744-under-review-60494801
+    tipo: secundaria

@@ -4,6 +4,7 @@ import { esquemaVerificacao } from './esquema';
 
 const texto = z.string().trim().min(1);
 const fontes = z.array(texto).min(1);
+const valores = z.array(z.number().positive()).min(5);
 const { verificadoEm, dadosAte, modelo, fontes: listaFontes } = esquemaVerificacao.shape;
 
 export const esquemaGrafico = z
@@ -12,15 +13,29 @@ export const esquemaGrafico = z
     titulo: texto.max(90),
     /** O que se vê no gráfico, sem dizer a causa. */
     leitura: texto.max(360),
-    /** `indice` compara a subida desde um ano à escolha. Os outros mostram o valor de cada ano; uma `taxa` tem uma casa decimal. */
-    tipo: z.enum(['indice', 'percentagem', 'numero', 'taxa']),
+    /** `indice` compara a subida desde um ano à escolha. Os outros mostram o valor de cada ano. */
+    tipo: z.enum(['indice', 'percentagem', 'numero']),
     unidade: texto.max(80),
     /** Primeiro ano das séries. */
     inicio: z.int().min(1900),
     /** Só num índice: o ano que vale 100 ao abrir a página. */
     base: z.int().optional(),
     /** A primeira série é a principal. */
-    series: z.array(z.strictObject({ id: z.string().regex(/^[a-z0-9-]+$/), nome: texto.max(50), valores: z.array(z.number().positive()).min(5) })).min(1),
+    series: z
+      .array(
+        z.strictObject({
+          id: z.string().regex(/^[a-z0-9-]+$/),
+          nome: texto.max(50),
+          valores,
+          /** Só se a série acaba antes das outras: o último ano com dados. */
+          ate: z.int().optional(),
+          /** O número absoluto por trás de uma percentagem, como «165 mortes». */
+          detalhe: z.strictObject({ nome: texto.max(30), valores }).optional(),
+        }),
+      )
+      .min(1),
+    /** Compara dois grupos nas mesmas duas medidas, com quatro linhas: as duas primeiras séries são do primeiro grupo. */
+    grupos: z.array(z.strictObject({ nome: texto.max(40), /** Um valor por ano que não se desenha. */ taxa: z.strictObject({ nome: texto.max(50), valores }) })).length(2).optional(),
     /** Com muitas séries, o leitor escolhe uma para comparar com a principal. É a que vem escolhida ao abrir. */
     comparar: texto.optional(),
     nota: texto.max(420),
@@ -29,13 +44,16 @@ export const esquemaGrafico = z
   .superRefine((g, ctx) => {
     const erro = (message: string) => ctx.addIssue({ code: 'custom', message: `Gráfico «${g.id}»: ${message}` });
     const ids = g.series.map((s) => s.id);
-    const anos = g.series[0].valores.length;
+    const anos = Math.max(...g.series.map((s) => s.valores.length));
     if (new Set(ids).size !== ids.length) erro('há séries com o mesmo id');
-    if (g.series.some((s) => s.valores.length !== anos)) erro('as séries não têm todas o mesmo número de anos');
+    if (g.series.some((s) => s.valores.length !== (s.ate === undefined ? anos : s.ate - g.inicio + 1))) erro('as séries não têm todas o mesmo número de anos');
+    if (g.series.some((s) => s.detalhe && s.detalhe.valores.length !== s.valores.length)) erro('um detalhe não tem um valor por cada ano da série');
+    if (g.grupos && (g.series.length !== 4 || g.tipo === 'indice' || g.comparar !== undefined)) erro('dois grupos precisam de quatro séries, sem índice nem comparação');
+    if (g.grupos?.some((x, i) => x.taxa.valores.length !== Math.min(...g.series.slice(2 * i, 2 * i + 2).map((s) => s.valores.length)))) erro('a taxa de um grupo não tem os mesmos anos que as séries');
     if ((g.tipo === 'indice') !== (g.base !== undefined)) erro('só um índice tem ano de base, e precisa dele');
     if (g.base !== undefined && (g.base < g.inicio || g.base > g.inicio + anos - 4)) erro('o ano de base não está nos dados');
     if (g.comparar !== undefined && !ids.slice(1).includes(g.comparar)) erro(`a série «${g.comparar}» não existe`);
-    if (g.comparar === undefined && g.series.length > 3) erro('com mais de três séries, indique qual se compara');
+    if (g.comparar === undefined && !g.grupos && g.series.length > 3) erro('com mais de três séries, indique qual se compara');
   });
 export type Grafico = z.infer<typeof esquemaGrafico>;
 

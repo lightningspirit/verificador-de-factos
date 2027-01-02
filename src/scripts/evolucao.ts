@@ -8,10 +8,10 @@ const novo = (nome: string, atributos: Record<string, string>, texto = '') => {
 };
 
 for (const raiz of document.querySelectorAll<HTMLElement>('[data-evolucao]')) {
-  const { tipo, inicio, series } = JSON.parse(raiz.dataset.evolucao!) as { tipo: TipoGrafico; inicio: number; series: number[][] };
+  const { tipo, inicio, series, detalhes, taxas } = JSON.parse(raiz.dataset.evolucao!) as { tipo: TipoGrafico; inicio: number; series: number[][]; detalhes: (number[] | null)[]; taxas: number[][] };
   const um = <T extends Element>(s: string) => raiz.querySelector<T>(s)!;
   const todos = <T extends Element>(s: string) => [...raiz.querySelectorAll<T>(s)];
-  const fim = inicio + series[0].length - 1;
+  const fim = inicio + Math.max(...series.map((s) => s.length)) - 1;
   const escolhaBase = raiz.querySelector<HTMLSelectElement>('[data-base]');
   const cursor = um<HTMLInputElement>('[data-cursor]');
   const plano = um<SVGSVGElement>('[data-plano]');
@@ -23,14 +23,18 @@ for (const raiz of document.querySelectorAll<HTMLElement>('[data-evolucao]')) {
     const i = ano - base();
     um('[data-ano]').textContent = String(ano);
     um('[data-periodo]').textContent = tipo === 'indice' ? `Variação de ${base()} a ${ano}` : `Em ${ano}`;
-    const x = `${d.pontos[0][i].x}%`;
+    const x = `${(100 * i) / (fim - base())}%`;
     for (const a of ['x1', 'x2']) um('[data-linha-cursor]').setAttribute(a, x);
     series.forEach((s, n) => {
       const ponto = um(`[data-ponto="${n}"]`);
+      const p = d.pontos[n][i];
+      ponto.setAttribute('visibility', p ? 'visible' : 'hidden');
       ponto.setAttribute('cx', x);
-      ponto.setAttribute('cy', `${d.pontos[n][i].y}%`);
+      if (p) ponto.setAttribute('cy', `${p.y}%`);
       um(`[data-valor="${n}"]`).textContent = escrever(tipo, s[ano - inicio], s[base() - inicio]);
+      if (detalhes[n]) um(`[data-detalhe="${n}"]`).textContent = escrever('numero', detalhes[n][ano - inicio], 1);
     });
+    taxas.forEach((t, n) => (um(`[data-taxa="${n}"]`).textContent = escrever('taxa', t[ano - inicio], 1)));
   };
   const mostrarBase = () => {
     d = desenhar(tipo, series, inicio, base());

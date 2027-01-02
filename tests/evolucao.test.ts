@@ -8,6 +8,7 @@ it('escreve as variações e os valores como no texto', () => {
   expect(escrever('percentagem', 54.4, 1)).toBe('54,4%');
   expect(escrever('numero', 125708, 1)).toBe('125.708');
   expect(escrever('taxa', 26.1, 1)).toBe('26,1');
+  expect(escrever('percentagem', undefined, 1)).toBe('sem dados');
 });
 it('começa o eixo em zero e passa o valor máximo', () => {
   for (const maximo of [1.4, 92.2, 263.85, 125708]) {
@@ -21,6 +22,10 @@ it('num índice, desenha desde o ano de base, com todas as séries no mesmo pont
   expect(d.pontos.map((p) => p.length)).toEqual([2, 2]);
   expect(d.pontos[0][0]).toEqual(d.pontos[1][0]);
   expect(d.pontos[0][1].y).toBeLessThan(d.pontos[1][1].y);
+});
+it('uma série mais curta acaba antes do fim do quadro', () => {
+  const { pontos } = desenhar('percentagem', [[10, 20, 30], [10, 20]], 2000, 2000);
+  expect(pontos.map((p) => p.at(-1)!.x)).toEqual([100, 50]);
 });
 it('escreve sempre o primeiro e o último ano', () => {
   const anos = anosDoEixo(1995, 2025);
@@ -47,4 +52,15 @@ it('exige fontes que existem, usadas, e uma primária em cada gráfico', () => {
 it('recusa séries com anos a menos e uma base fora dos dados', () => {
   expect(erros(numeros({ graficos: [{ ...grafico, series: [...grafico.series, { id: 't', nome: 'T', valores: [1, 2, 3, 4, 5, 6] }] }] }))).toContain('mesmo número de anos');
   expect(erros(numeros({ graficos: [{ ...grafico, base: 1999 }] }))).toContain('ano de base');
+});
+it('aceita dois grupos de duas séries, e uma série que acaba antes só com o ano indicado', () => {
+  const serie = (id: string, muda: object = {}) => ({ id, nome: 'N', valores: [1, 2, 3, 4, 5, 6], ...muda });
+  const curta = { valores: [1, 2, 3, 4, 5], ate: 2004 };
+  const taxa = { nome: 'Taxa', valores: [1, 2, 3, 4, 5] };
+  const par = { ...grafico, tipo: 'percentagem', base: undefined, grupos: [{ nome: 'A', taxa }, { nome: 'B', taxa }], series: [serie('a'), serie('b', curta), serie('c'), serie('d', curta)] };
+  expect(erros(numeros({ graficos: [par] }))).toBe('');
+  expect(erros(numeros({ graficos: [{ ...par, series: [...par.series.slice(0, 3), serie('d', { valores: curta.valores })] }] }))).toContain('mesmo número de anos');
+  expect(erros(numeros({ graficos: [{ ...par, series: par.series.slice(0, 3) }] }))).toContain('quatro séries');
+  expect(erros(numeros({ graficos: [{ ...par, grupos: [{ nome: 'A', taxa }, { nome: 'B', taxa: { ...taxa, valores: [1, 2, 3, 4, 5, 6] } }] }] }))).toContain('taxa de um grupo');
+  expect(erros(numeros({ graficos: [{ ...par, series: [serie('a', { detalhe: { nome: 'mortes', valores: curta.valores } }), ...par.series.slice(1)] }] }))).toContain('detalhe');
 });

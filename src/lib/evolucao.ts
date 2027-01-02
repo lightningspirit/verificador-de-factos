@@ -9,8 +9,9 @@ export function variacao(valor: number, base: number): string {
 const milhares = (n: number) => String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g, '.');
 const decimal = (n: number) => n.toFixed(1).replace('.', ',');
 
-/** O valor como o leitor o vê ao lado do gráfico. */
-export function escrever(tipo: TipoGrafico, valor: number, base: number): string {
+/** O valor como o leitor o vê ao lado do gráfico. Uma série pode acabar antes das outras. */
+export function escrever(tipo: TipoGrafico, valor: number | undefined, base: number): string {
+  if (valor === undefined) return 'sem dados';
   if (tipo === 'indice') return variacao(valor, base);
   if (tipo === 'taxa') return decimal(valor);
   return tipo === 'percentagem' ? `${decimal(valor)}%` : milhares(valor);
@@ -31,14 +32,14 @@ const arredondar = (n: number) => +n.toFixed(2);
 
 /**
  * Desenha as séries num quadro de 100 por 100. Cada série tem um valor por ano, a partir de `inicio`.
- * Num índice, `base` é o ano que vale 100 e onde o gráfico começa.
+ * Num índice, `base` é o ano que vale 100 e onde o gráfico começa. Uma série mais curta acaba antes do fim do quadro.
  */
 export function desenhar(tipo: TipoGrafico, series: readonly (readonly number[])[], inicio: number, base: number) {
   const salto = base - inicio;
   const vistas = series.map((s) => s.slice(salto).map((v) => (tipo === 'indice' ? (100 * v) / s[salto] : v)));
   const eixo = marcas(Math.max(...vistas.flat()));
   const topo = eixo.at(-1)!;
-  const n = vistas[0].length - 1;
+  const n = Math.max(...vistas.map((s) => s.length)) - 1;
   const pontos = vistas.map((s) => s.map((v, i) => ({ x: arredondar((100 * i) / n), y: arredondar(100 - (100 * v) / topo) })));
   return {
     marcas: eixo.map((valor) => ({ valor, y: arredondar(100 - (100 * valor) / topo) })),

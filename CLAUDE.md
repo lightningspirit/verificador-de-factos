@@ -69,6 +69,7 @@ Uma categoria diz de que área é o artigo. Uma temática responde a perguntas s
   - Cada gráfico e cada ponto têm fonte, e um gráfico precisa de uma primária. Abre todas as fontes. Não uses valores lidos num gráfico ou num excerto de pesquisa.
   - Usa a mesma série em todos os anos. A `leitura` descreve o que se vê, sem dizer a causa.
   - Em `explicacoes`, todas têm a mesma estrutura: o que se diz, o que mostram os dados e o que falta saber. Não escolhas uma. Separa o domicílio fiscal da nacionalidade, e «empresas» de «fundos».
+  - `grupos` (opcional) compara dois grupos nas mesmas duas medidas, num só gráfico: linha cheia e tracejada, com o nome escrito. Usa um só eixo, em percentagem. Os números absolutos (`detalhe`) e a `taxa` ficam na legenda. `ate` marca uma série que acaba antes.
   - As linhas distinguem-se pelo traço e pelo nome, sem cor. O gráfico está em `src/scripts/evolucao.ts` e as contas em `src/lib/evolucao.ts`.
 - `cronologia` (opcional) é a cronologia interativa de uma temática, com o mesmo componente do mito da ida à Lua. O formato está em `src/lib/esquema-cronologia.ts`.
   - Os filtros são assuntos (`assuntos`), escritos no ficheiro. `periodo` junta os marcos por `decada` ou por `ano`.

@@ -206,6 +206,21 @@ test('mito com gráfico: fica antes dos dados e o ano muda os valores', async ({
   await expect(valor).not.toHaveText(fim!);
 });
 
+test('temática com dois grupos: o ano muda os números, e um ano sem dados fica escrito', async ({ page }) => {
+  await page.goto(paginaCom('data-taxa', '/tematicas/'));
+  const grafico = page.locator('[data-evolucao]').filter({ has: page.locator('[data-taxa]') }).first();
+  const cursor = grafico.locator('[data-cursor]');
+  const mortes = grafico.locator('[data-detalhe="0"]');
+  const abertura = await mortes.textContent();
+  await cursor.press('Home');
+  await expect(mortes).not.toHaveText(abertura!);
+  await expect(grafico.locator('[data-taxa="0"]')).toHaveText(/^\d+,\d$/);
+  await cursor.press('End');
+  await expect(grafico.locator('[data-valor="0"]')).toHaveText(/%$/);
+  await expect(grafico.locator('[data-valor="1"]')).toHaveText('sem dados');
+  await expect(grafico.locator('[data-ponto="1"]')).toHaveAttribute('visibility', 'hidden');
+});
+
 test('mapa do site: tem todas as páginas, menos as que não devem ser indexadas', () => {
   const mapa = [...readFileSync(new URL('sitemap.xml', dist), 'utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
   const esperadas = paginas.map((p) => p.link).filter((l) => !/\/pagina\/\d+\/$/.test(l) && !['/guardados/', '/pesquisa/'].includes(l));

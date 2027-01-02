@@ -117,7 +117,7 @@ test('mito da nacionalidade: a situação dos pais muda o total de países', asy
 });
 
 test('mito da Lua: a cronologia abre inteira e os filtros mudam os marcos à vista', async ({ page }) => {
-  await page.goto(paginaCom('data-cronologia'));
+  await page.goto('/mitos/ida-a-lua-encenada/');
   const marcos = page.locator('[data-marco]:visible');
   const abrir = page.getByRole('button', { name: /^Ver os \d+ marcos$/ });
   await expect(abrir).toBeVisible();
@@ -134,6 +134,23 @@ test('mito da Lua: a cronologia abre inteira e os filtros mudam os marcos à vis
   await page.getByRole('button', { name: 'Ver só os marcos principais' }).click();
   await expect(marcos).toHaveCount(principais);
   await expect(page.locator('[data-so-lua]')).toBeHidden();
+});
+
+test('temática: a cronologia abre fechada e os assuntos mudam os marcos à vista', async ({ page }) => {
+  await page.goto('/tematicas/cuba/');
+  const marcos = page.locator('[data-marco]:visible');
+  await expect(page.locator('[data-filtros]')).toBeHidden();
+  const principais = await marcos.count();
+  await page.getByRole('button', { name: /^Ver os \d+ marcos$/ }).click();
+  await expect.poll(() => marcos.count()).toBeGreaterThan(principais);
+  const todos = await marcos.count();
+  const assunto = page.locator('[data-grupo]').first();
+  await assunto.click();
+  await expect(assunto).toHaveAttribute('aria-pressed', 'false');
+  await expect.poll(() => marcos.count()).toBeLessThan(todos);
+  await expect(page.locator('[data-cronologia] [data-total]')).toHaveText(String(await marcos.count()));
+  const fonte = marcos.locator('a[href^="#fonte-cronologia-"]').first();
+  await expect(page.locator((await fonte.getAttribute('href'))!)).toHaveCount(1);
 });
 
 test('mito do 5G: a comparação e a escala mudam', async ({ page }) => {

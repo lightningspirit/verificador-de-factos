@@ -1,40 +1,44 @@
 ---
-import { dataMarco, GRUPOS, grupoDe, porDecada } from '../lib/cronologia';
-import type { Mito } from '../lib/mitos';
-const { dados, ordem } = Astro.props as { dados: NonNullable<Mito['cronologia']>; ordem: Map<string, number> };
+import { dataMarco, porPeriodo, type Vista } from '../lib/cronologia';
+// `prefixo` é o início do id de cada fonte na página. Uma temática pode ter duas listas de fontes.
+const { dados, ordem, prefixo = 'fonte-' } = Astro.props as { dados: Vista; ordem: Map<string, number>; prefixo?: string };
 const total = dados.marcos.length;
 // Com marcos essenciais, a cronologia abre fechada: só esses, e um botão para ver todos.
 const temResumo = dados.marcos.some((m) => m.essencial);
-const conta = (id: string) => dados.marcos.filter((m) => m.paises.some((p) => grupoDe(p) === id)).length;
+const conta = (id: string) => dados.marcos.filter((m) => m.grupos.includes(id)).length;
+const temLua = dados.marcos.some((m) => m.lua);
+const temPessoas = dados.marcos.some((m) => m.pessoas);
 ---
-<section class="seccao cronologia" data-cronologia data-modo={temResumo ? 'resumo' : 'tudo'}>
+<section class="seccao cronologia" id="cronologia" data-cronologia data-modo={temResumo ? 'resumo' : 'tudo'}>
   <h2>{dados.titulo}</h2>
   <p class="lead">{dados.intro}</p>
   <div class="cron-filtros" data-filtros hidden>
-    <div class="cron-paises" role="group" aria-label="Países a mostrar">
-      {GRUPOS.map((g) => <button type="button" aria-pressed="true" data-grupo={g.id}>{g.nome} <span class="nota">{conta(g.id)}</span></button>)}
+    <div class="cron-paises" role="group" aria-label={`${dados.filtro[1]} a mostrar`}>
+      {dados.grupos.map((g) => <button type="button" aria-pressed="true" data-grupo={g.id}>{g.nome} <span class="nota">{conta(g.id)}</span></button>)}
     </div>
-    <div class="opcoes">
-      <label><input type="checkbox" data-so-lua autocomplete="off" /> Só missões à Lua</label>
-      <label><input type="checkbox" data-so-pessoas autocomplete="off" /> Só com pessoas a bordo</label>
-    </div>
+    {(temLua || temPessoas) && (
+      <div class="opcoes">
+        {temLua && <label><input type="checkbox" data-so-lua autocomplete="off" /> Só missões à Lua</label>}
+        {temPessoas && <label><input type="checkbox" data-so-pessoas autocomplete="off" /> Só com pessoas a bordo</label>}
+      </div>
+    )}
     <p class="cron-total" aria-live="polite"><strong data-total>{total}</strong> <span data-total-nome>marcos</span></p>
     <button type="button" data-abrir="abrir">Abrir todos</button>
   </div>
-  <p class="cron-legenda nota" aria-hidden="true"><span class="cron-marca lua"></span> Missão à Lua <span class="cron-marca"></span> Outro marco</p>
+  {temLua && <p class="cron-legenda nota" aria-hidden="true"><span class="cron-marca lua"></span> Missão à Lua <span class="cron-marca"></span> Outro marco</p>}
   <div class="cron-decadas">
-    {porDecada(dados.marcos).map(([dec, marcos]) => (
+    {porPeriodo(dados.marcos, dados.periodo).map(([dec, marcos]) => (
       <section class:list={['decada', { 'tem-essencial': marcos.some((m) => m.essencial) }]} data-decada aria-labelledby={`decada-${dec}`}>
-        <h3 id={`decada-${dec}`}><span class="so-leitor">Década de </span>{dec}</h3>
+        <h3 id={`decada-${dec}`}>{dados.periodo === 'decada' && <span class="so-leitor">Década de </span>}{dec}</h3>
         <ol>
           {marcos.map((m) => (
-            <li class:list={['marco', { lua: m.lua, principal: m.destaque, essencial: m.essencial }]} data-marco={JSON.stringify({ paises: m.paises, lua: m.lua, pessoas: m.pessoas, essencial: m.essencial })}>
+            <li class:list={['marco', { lua: m.lua, principal: m.destaque, essencial: m.essencial }]} data-marco={JSON.stringify({ grupos: m.grupos, lua: m.lua, pessoas: m.pessoas, essencial: m.essencial })}>
               <details open={m.destaque && !temResumo}>
                 <summary>
                   <time datetime={m.data}>{dataMarco(m.data)}</time>
                   <span class="cron-titulo">{m.titulo}</span>
                   <span class="cron-etiquetas">
-                    {m.paises.map((p) => <span class="etiqueta pais">{p}</span>)}
+                    {m.etiquetas.map((p) => <span class="etiqueta pais">{p}</span>)}
                     {m.lua && <span class="etiqueta">Lua</span>}
                     {m.pessoas && <span class="etiqueta">Com pessoas</span>}
                     {m.destaque && <span class="etiqueta">Esta página</span>}
@@ -42,7 +46,7 @@ const conta = (id: string) => dados.marcos.filter((m) => m.paises.some((p) => gr
                 </summary>
                 <div class="cron-texto">
                   <p>{m.texto}</p>
-                  <p class="nota">{m.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {m.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#fonte-${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>
+                  <p class="nota">{m.fontes.length === 1 ? 'Fonte' : 'Fontes'}: {m.fontes.map((id, j) => <>{j > 0 && ', '}<a href={`#${prefixo}${ordem.get(id)}`} aria-label={`Fonte ${ordem.get(id)}`}>{ordem.get(id)}</a></>)}</p>
                 </div>
               </details>
             </li>
@@ -50,7 +54,7 @@ const conta = (id: string) => dados.marcos.filter((m) => m.paises.some((p) => gr
         </ol>
       </section>
     ))}
-    <p class="nota" data-vazio hidden>Nenhum marco com estes filtros. Escolhe pelo menos um país.</p>
+    <p class="nota" data-vazio hidden>Nenhum marco com estes filtros. Escolhe pelo menos um {dados.filtro[0]}.</p>
   </div>
   {temResumo && <p class="cron-mais" data-mais hidden><button type="button" data-modo-botao aria-expanded="false">Ver os {total} marcos</button></p>}
   <p class="nota cron-criterio" data-criterio>{dados.criterio}</p>

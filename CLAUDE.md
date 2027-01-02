@@ -70,6 +70,12 @@ Uma categoria diz de que área é o artigo. Uma temática responde a perguntas s
   - Usa a mesma série em todos os anos. A `leitura` descreve o que se vê, sem dizer a causa.
   - Em `explicacoes`, todas têm a mesma estrutura: o que se diz, o que mostram os dados e o que falta saber. Não escolhas uma. Separa o domicílio fiscal da nacionalidade, e «empresas» de «fundos».
   - As linhas distinguem-se pelo traço e pelo nome, sem cor. O gráfico está em `src/scripts/evolucao.ts` e as contas em `src/lib/evolucao.ts`.
+- `cronologia` (opcional) é a cronologia interativa de uma temática, com o mesmo componente do mito da ida à Lua. O formato está em `src/lib/esquema-cronologia.ts`.
+  - Os filtros são assuntos (`assuntos`), escritos no ficheiro. `periodo` junta os marcos por `decada` ou por `ano`.
+  - Fica logo a seguir à abertura e abre fechada: `essencial: true` marca entre 4 e 12 marcos que se veem logo.
+  - Os marcos não têm classificação e as fontes são próprias. Abre todas. Cada marco tem fonte e a lista precisa de uma primária.
+  - Escreve só o que aconteceu, sem dizer que um marco causou outro. Inclui marcos de todos os lados, também nos essenciais. Uma suspeita ou um parecer dizem-se como tal.
+  - Se uma verificação nova traz um marco importante, a cronologia segue a secção «Manter temáticas e mitos atualizados».
 - Se corrigires uma verificação e mudares a ordem, o número ou a classificação das afirmações, procura o `<id>` em `src/content/tematicas/` e revê os números e as respostas.
 - Criar ou mudar uma temática espera pelo responsável. Não a juntes ao pull request de uma verificação nova: esse deixa de poder ter merge automático.
 

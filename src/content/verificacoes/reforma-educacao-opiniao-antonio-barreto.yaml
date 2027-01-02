@@ -3,10 +3,11 @@ tema: Educação
 verificadoEm: 2027-01-02
 manchete: true
 resumo: >-
-  Há erros. Os testes internacionais caíram desde 2015, mas não mostram que a qualidade diminuiu mais do que a
-  quantidade aumentou. Há balanços publicados da Lei de Bases, os documentos da reforma indicam motivos e a lei
-  dá hoje mais competências às escolas e às autarquias. No PISA, a diferença entre público e privado não é significativa. Os
-  progressos no acesso à escola confirmam-se.
+  Há erros e há partes certas. Os testes internacionais caíram desde 2015, mas não mostram que a qualidade diminuiu
+  mais do que a quantidade aumentou. Há balanços publicados da Lei de Bases, os documentos da reforma indicam motivos
+  e a lei deu mais competências às escolas e às autarquias. A diferença entre público e privado cresceu nos exames,
+  mas não no PISA. Confirmam-se os progressos no acesso à escola e os ficheiros centrais com dados de cada aluno,
+  professor e aula.
 artigo:
   titulo: A reforma da educação
   autor: António Barreto
@@ -14,8 +15,8 @@ artigo:
   publicadoEm: 2027-01-02
   url: https://www.publico.pt/2027/01/02/opiniao/opiniao/reforma-educacao-2199965
 modelo:
-  nome: Claude Opus 5.6
-  id: claude-opus-5-6
+  nome: Claude Fable 5.2
+  id: claude-fable-5-2
 versaoMetodo: '1.4'
 acesso:
   tipo: integral
@@ -28,11 +29,19 @@ limites:
     atribuída. A lei restringe o uso de telemóveis com internet nas escolas até ao 9.º ano (Decreto-Lei n.º 95/2025,
     alterado pelo Decreto-Lei n.º 176/2026).
   - >-
+    As perguntas do artigo partem da ideia de que a reforma valoriza o desporto e desvaloriza a História, a Geografia e
+    as ciências. Não as classificamos. Hoje, a formação geral do secundário já tem Português, Filosofia, uma língua
+    estrangeira e Educação Física. A proposta junta-lhes a Matemática. As outras disciplinas passam a ser de opção, em
+    vez de dependerem do curso escolhido.
+  - >-
     «Qualidade» não tem uma medida única. Usámos os testes com séries comparáveis, que começam em 1995 (TIMSS) e em 2000
     (PISA). Não medem a cultura geral, a arte nem o ambiente nas aulas, e não há resultados comparáveis de 1986.
   - Os testes não mostram a causa das subidas e das descidas.
   - Não encontrámos o texto legal da reforma nem o diagnóstico completo que a apresentação cita. Usámos o comunicado e a apresentação do Governo.
-  - Não verificámos as frases sobre os apoios às famílias, a formação cultural e artística e os «exames de cruzinhas».
+  - >-
+    Não verificámos as frases sobre a formação cultural e artística e os «exames de cruzinhas». O artigo admite «talvez»
+    classificações por inteligência artificial. Os documentos que lemos referem a inteligência artificial como matéria a
+    aprender, não como forma de classificar provas.
   - Não avaliámos se o ensino privado cresceu por ter melhores resultados. Os dados mostram o crescimento, não a causa.
 afirmacoes:
   - texto: 'Na educação, «a quantidade aumentou muito, a qualidade diminuiu muito mais»'
@@ -40,33 +49,36 @@ afirmacoes:
     explicacao: >-
       A quantidade aumentou, mas os testes comparáveis não mostram uma descida maior. No PISA, entre 2000 e 2025, a
       matemática passou de 454 para 460 pontos, as ciências de 459 para 482 e a leitura de 470 para 462. Houve uma subida
-      até 2015 e uma queda acentuada depois. No TIMSS, a matemática do 4.º ano passou de 442 pontos em 1995 para 517 em
-      2023. A queda recente é real, mas não apaga a subida anterior em todas as áreas.
+      até 2015 e uma queda acentuada depois: menos 32 pontos em matemática, 36 em leitura e 19 em ciências. No TIMSS, a
+      matemática do 4.º ano passou de 442 pontos em 1995 para 517 em 2023. A queda recente é real, mas não apaga a subida
+      anterior em todas as áreas.
     fontes: [pisa-2025, timss]
     destaque: true
   - texto: '«Não foram feitos ou divulgados balanços dos últimos quarenta anos»'
     classificacao: incorreta
     explicacao: >-
       O Conselho Nacional de Educação publicou em 2017 um balanço dos 30 anos da Lei de Bases. O volume I tem 494 páginas.
-      Em 2026, a Revista Lusófona de Educação dedicou um número aos 40 anos da lei. O artigo escreve «que se saiba». Não
-      encontrámos um balanço dos 40 anos feito pelo ministério.
-    fontes: [cne-balanco, lusofona]
+      Publica também, todos os anos, o relatório «Estado da Educação». Em 2026, a Revista Lusófona de Educação dedicou um
+      número aos 40 anos da lei. O artigo escreve «que se saiba». Não encontrámos um balanço dos 40 anos feito pelo
+      ministério.
+    fontes: [cne-balanco, cne-estado-2025, lusofona]
     destaque: true
   - texto: 'Não há mais participação das autarquias na educação'
     classificacao: incorreta
     explicacao: >-
-      Desde 2019, a lei dá às câmaras municipais a construção e a manutenção das escolas do básico e do secundário e o
-      recrutamento do pessoal não docente. O Governo de então falou em mil escolas e 43 mil trabalhadores a transferir.
-      As decisões pedagógicas continuam nas escolas e no ministério.
-    fontes: [dl-21-2019, governo-2019]
+      Em 2014, a OCDE escreveu que os municípios tinham mais responsabilidades desde 2008, como a ação social escolar, os
+      edifícios e o pessoal não docente até ao 3.º ciclo. Desde 2019, a lei dá às câmaras municipais a construção e a
+      manutenção das escolas do básico e do secundário e o recrutamento do pessoal não docente. O Governo de então falou
+      em mil escolas e 43 mil trabalhadores a transferir. As decisões pedagógicas continuam nas escolas e no ministério.
+    fontes: [ocde-2014, dl-21-2019, governo-2019]
   - texto: 'Não há mais autonomia da escola'
     classificacao: incorreta
     explicacao: >-
       A lei dá hoje mais autonomia às escolas. O regime de 2008 prevê contratos de autonomia e o de 2018 permite-lhes
-      gerir até 25% da carga horária. A autonomia pode ser pequena na prática: no balanço de 2017, um dos autores cita
-      dados da OCDE que põem Portugal abaixo do 50.º lugar na gestão dos recursos e na escolha dos professores. Mas esses
-      dados comparam países e não mostram uma descida.
-    fontes: [dl-75-2008, dl-55-2018, cne-balanco]
+      gerir até 25% da carga horária. Em 2014, a OCDE escreveu que as escolas portuguesas tinham ganho autonomia no
+      currículo e na gestão interna. Mas essa autonomia continua a ser pequena: em 2011, as escolas tomavam 22% das
+      decisões no 3.º ciclo, contra 41% na média da OCDE.
+    fontes: [dl-75-2008, dl-55-2018, ocde-2014]
   - texto: 'Surpreende «a falta de considerandos e de reflexão sobre os motivos da reforma»'
     classificacao: incorreta
     explicacao: >-
@@ -80,24 +92,40 @@ afirmacoes:
     explicacao: >-
       É verdade para a lei de 1986: os documentos só a referem como lei a alterar. Mas aludem a reformas posteriores. A
       apresentação usa a avaliação externa do regime curricular de 2018. O comunicado diz que a estrutura dos ciclos nunca
-      foi adaptada à escolaridade obrigatória de 12 anos, aprovada em 2009.
+      foi adaptada à escolaridade obrigatória de 12 anos, aprovada em 2009, e que o Conselho Nacional de Educação alerta
+      desde 2008 para a passagem brusca do 4.º para o 5.º ano.
     fontes: [apresentacao, comunicado]
   - texto: 'Entre o público e o privado há «mais diferenças, mais desigualdade e sempre a favor do privado»'
     classificacao: enganadora
     explicacao: >-
-      O privado tem médias mais altas, mas o aumento da diferença não se confirma no PISA. Em 2025, o privado teve mais 7
-      pontos em ciências, 6 em leitura e 13 em matemática, e nenhuma destas diferenças é estatisticamente significativa. Um
-      estudo que corrige a amostra conclui que a diferença diminuiu entre 2009 e 2018. Nos cursos gerais manteve-se, em
-      cerca de 40 pontos em matemática e ciências. Não há uma série de 40 anos.
-    fontes: [pisa-2025, estudo-privado]
+      As duas medidas não dizem o mesmo. Nos exames do secundário, a diferença cresceu: entre as 50 escolas com melhor
+      média, as públicas eram 23 em 2005, 12 em 2015 e 6 em 2023. A diferença entre as médias passou de 1,6 valores em
+      2023 para 1,9 em 2024. No PISA, que testa uma amostra dos alunos de 15 anos, não se confirma: em 2025, o privado
+      teve mais 7 pontos em ciências, 6 em leitura e 13 em matemática, sem significado estatístico. Um estudo conclui que
+      a diferença diminuiu entre 2009 e 2018. «Sempre» também não se confirma: na tabela de 2025 que desconta o
+      contexto social, 38 das primeiras 50 escolas são públicas.
+    fontes: [rtp-ranking-2023, rtp-exames-2024, pisa-2025, estudo-privado, rtp-ranking]
+    destaque: true
+  - texto: 'A reforma inclui um esforço para, «através de ficheiros centrais», vigiar e controlar professores, aulas e alunos, «um a um»'
+    classificacao: confirmada
+    explicacao: >-
+      Os ficheiros existem. Um despacho de outubro de 2026 obriga as escolas a enviar para os sistemas centrais do
+      ministério os registos de cada aluno, a assiduidade de cada docente e o sumário de cada aula, com o nome de quem a
+      deu. O ministério diz que serve para ter dados fiáveis, contar as aulas dadas, encontrar alunos sem aulas e validar
+      o serviço e as remunerações dos professores. Os sindicatos veem nisto um instrumento de controlo. «Vigiar» é a
+      leitura do autor. A apresentação de 11 de dezembro não fala destes sistemas: o despacho chama-lhes «reforma dos
+      sistemas de informação» do ministério.
+    fontes: [despacho-12412, cnn-sumarios, apresentacao]
     destaque: true
   - texto: 'As primeiras reações à reforma «foram benevolentes»'
-    classificacao: enganadora
+    classificacao: confirmada
     explicacao: >-
-      As reações dividiram-se. No Parlamento, um partido considerou a reforma positiva, outro admitiu apoiar partes dela e
-      outro criticou a falta de estudos. Nos sindicatos, o SIPE não se manifestou contra e a FNE pediu consenso e garantias.
-      A Fenprof rejeitou a reforma e acusou o ministério de querer reduzir o número de professores.
-    fontes: [observador-sindicatos, fenprof, dn-partidos]
+      A maior parte das reações conhecidas foi favorável ou cautelosa. O presidente do Conselho das Escolas disse que «a
+      primeira impressão é positiva» e uma associação de diretores chamou «consensuais» às reformas. O SIPE não se
+      manifestou contra e a FNE pediu consenso e garantias. No Parlamento, um partido considerou a reforma positiva,
+      outro admitiu apoiar partes dela e outro criticou a falta de estudos. A exceção foi a Fenprof, que rejeitou a
+      reforma e acusou o ministério de querer reduzir o número de professores.
+    fontes: [cm-diretores, observador-sindicatos, dn-partidos, fenprof]
   - texto: 'Os alunos do privado têm vantagens, como se vê nos «rankings»'
     classificacao: confirmada
     explicacao: >-
@@ -121,6 +149,13 @@ afirmacoes:
     explicacao: >-
       A taxa de analfabetismo desceu de 11,0% em 1991 para 5,2% em 2011 e para 3,1% em 2021, segundo os Censos.
     fontes: [censos-2011, observador-censos]
+  - texto: 'Há mais apoios para as famílias necessitadas'
+    classificacao: confirmada
+    explicacao: >-
+      No ensino superior, os estudantes com bolsa passaram de 10.943 em 1991 para 78.870 em 2025, de 5,9% para 17,3% dos
+      alunos. Até ao secundário, a despesa da ação social escolar no Continente passou de 47 milhões de euros em 1993
+      para 250 milhões em 2019, a preços de cada ano. A série muda em 2023. Não avaliámos se os apoios são suficientes.
+    fontes: [pordata-bolseiros, pordata-bolseiros-pct, pordata-ase]
   - texto: 'Há mais formação técnica e ensino profissional'
     classificacao: confirmada
     explicacao: >-
@@ -156,7 +191,8 @@ afirmacoes:
     classificacao: confirmada
     explicacao: >-
       A proposta cria o ensino primário, do 1.º ao 6.º ano, e o ensino secundário, do 7.º ao 12.º. Acaba com os quatro
-      cursos científico-humanísticos e cria cinco disciplinas comuns e duas de opção.
+      cursos científico-humanísticos e cria cinco disciplinas comuns e duas de opção. A apresentação diz que a nova
+      estrutura fica alinhada com a referência internacional dos níveis de ensino.
     fontes: [comunicado, apresentacao]
   - texto: 'A reforma arranca já este ano com um piloto, e com outro no ano seguinte'
     classificacao: confirmada
@@ -166,8 +202,9 @@ afirmacoes:
   - texto: 'Está previsto um período de dois meses para debate'
     classificacao: nao-verificavel
     explicacao: >-
-      O Governo prevê a consulta pública no primeiro trimestre de 2027, mas não encontrámos a duração. A consulta que os
-      documentos marcam para janeiro e fevereiro é a das Aprendizagens Essenciais, que é outro processo.
+      O Governo prevê a consulta pública no primeiro trimestre de 2027, mas não encontrámos a duração. Os documentos
+      indicam dois períodos de dois meses, para outras coisas: as reuniões com entidades, em dezembro e janeiro, e a
+      consulta das Aprendizagens Essenciais, em janeiro e fevereiro.
     fontes: [comunicado, apresentacao]
   - texto: 'No ensino público há «mais indisciplina, mais faltas, mais atrasos»'
     classificacao: nao-verificavel
@@ -176,13 +213,6 @@ afirmacoes:
       duas semanas anteriores, contra 22% na média da OCDE. Chegaram atrasados 56%, contra 50%. Estes valores incluem o
       privado e não mostram a evolução.
     fontes: [dn-pisa]
-  - texto: 'A reforma usa ficheiros centrais para vigiar professores, aulas e alunos, um a um'
-    classificacao: nao-verificavel
-    explicacao: >-
-      O comunicado e a apresentação não falam de ficheiros deste tipo, e o texto do novo regime de governação das escolas
-      não é público. Já existe um repositório central para onde as escolas enviam os sumários das aulas. O ministério diz
-      que serve para ter dados fiáveis para a gestão. Os sindicatos criticam-no como controlo.
-    fontes: [comunicado, apresentacao, rtp-sumarios]
 fontes:
   - id: comunicado
     entidade: Governo de Portugal
@@ -327,15 +357,69 @@ fontes:
     data: 17 de dezembro de 2026
     url: https://www.dn.pt/pol%C3%ADtica/educao-ps-duvida-da-fuso-de-1-e-2-ciclos-chega-abre-possibilidade-de-viabilizar
     tipo: secundaria
-  - id: rtp-sumarios
-    entidade: RTP
-    titulo: Notícia sobre o registo dos sumários e o repositório central
-    url: https://www.rtp.pt/noticias/pais/fenprof-ministerio-da-educacao-acrescenta-foco-de-perturbacao-das-escolas-com-sumarios_n1709155
-    tipo: secundaria
   - id: fenprof
     entidade: Sindicato dos Professores do Norte
     titulo: Fenprof rejeita alegada reforma
     data: dezembro de 2026
     url: https://www.spn.pt/Artigo/reforma-da-escolaridade-obrigatoria
+    tipo: primaria
+  - id: despacho-12412
+    entidade: Diário da República
+    titulo: Despacho n.º 12412/2026, sistemas de informação de gestão escolar
+    data: 13 de outubro de 2026
+    url: https://diariodarepublica.pt/dr/detalhe/despacho/12412-2026-1179418015
+    tipo: primaria
+  - id: cnn-sumarios
+    entidade: CNN Portugal
+    titulo: Ministério da Educação explica que orientação sobre sumários visa garantir «dados fiáveis»
+    data: 10 de janeiro de 2026
+    url: https://cnnportugal.iol.pt/ensino/educacao/ministerio-da-educacao-explica-que-orientacao-sobre-sumarios-visa-garantir-dados-fiaveis/20260110/69624a26d34e0ec52ec1ef65
+    tipo: secundaria
+  - id: ocde-2014
+    entidade: OCDE (cópia publicada pelo Governo Regional da Madeira)
+    titulo: 'Perspetivas das Políticas de Educação: Portugal'
+    data: outubro de 2014
+    url: https://madeira.gov.pt/Portals/10/Documentos/education%20policy%20outlook_portugal_prt.pdf
+    tipo: primaria
+  - id: cne-estado-2025
+    entidade: Conselho Nacional de Educação
+    titulo: Estado da Educação 2025, nota de divulgação
+    url: https://www.cnedu.pt/pt/noticias/cne/estado-da-educacao-2025-a-qualidade-das-aprendizagens-e-a-equidade-permanecem-como-desafios-da-educacao-em-portugal
+    tipo: primaria
+  - id: rtp-ranking-2023
+    entidade: RTP
+    titulo: Tabela de escolas. Públicas no top 50 aumentam mas continuam em desvantagem
+    data: 12 de julho de 2024
+    url: https://www.rtp.pt/noticias/pais/tabela-de-escolas-publicas-no-top-50-aumentam-mas-continuam-em-desvantagem_n1585577
+    tipo: secundaria
+  - id: rtp-exames-2024
+    entidade: RTP
+    titulo: Duplicaram escolas públicas com média negativa
+    data: 4 de abril de 2025
+    url: https://www.rtp.pt/noticias/pais/duplicaram-escolas-publicas-com-media-negativa_n1645586
+    tipo: secundaria
+  - id: cm-diretores
+    entidade: Correio da Manhã
+    titulo: Diretores escolares acreditam que reformas anunciadas são consensuais, mas vão exigir tempo
+    data: 15 de dezembro de 2026
+    url: https://www.cmjornal.pt/sociedade/detalhe/diretores-escolares-acreditam-que-reformas-anunciadas-sao-consensuais-mas-vao-exigir-tempo
+    tipo: secundaria
+  - id: pordata-bolseiros
+    entidade: PORDATA
+    titulo: Bolseiros do ensino superior, total e por subsistema de ensino
+    data: 1991 a 2025
+    url: https://www.pordata.pt/portugal/bolseiros+do+ensino+superior+total+e+por+subsistema+de+ensino-659
+    tipo: primaria
+  - id: pordata-bolseiros-pct
+    entidade: PORDATA
+    titulo: Bolseiros do ensino superior em percentagem dos alunos matriculados
+    data: 1991 a 2025
+    url: https://www.pordata.pt/portugal/bolseiros+do+ensino+superior+em+percentagem+de+alunos+matriculados+no+ensino+superior+total+e+por+subsistema+de+ensino-864
+    tipo: primaria
+  - id: pordata-ase
+    entidade: PORDATA
+    titulo: Despesas da ação social escolar no ensino não superior, Continente
+    data: 1993 a 2024
+    url: https://www.pordata.pt/portugal/despesas+da+acao+social+escolar+no+ensino+nao+superior+total+e+por+subsistema+de+ensino+++continente-1078
     tipo: primaria
 correcoes: []
